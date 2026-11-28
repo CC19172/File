@@ -57,8 +57,7 @@
     "D_codes": [
       "D01",
       "D02",
-      "D05",
-      "D07"
+      "D05"
     ],
     "L_level": 5,
     "decision": "INCLUDE",
@@ -76,7 +75,7 @@
     "evidence": [
       {
         "source_id": "ABSTRACT",
-        "supports": "摘要研究范围、33项研究及四类融合因素支持D01、D02、D05、D07。"
+        "supports": "摘要研究范围、33项研究及四类融合因素支持D01、D02、D05。"
       }
     ],
     "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
@@ -388,8 +387,7 @@
     "D_codes": [
       "D01",
       "D03",
-      "D06",
-      "D07"
+      "D06"
     ],
     "L_level": 5,
     "decision": "INCLUDE",
