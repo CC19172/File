@@ -230,39 +230,45 @@
     "title": "创设聋童快乐学说话的环境",
     "year": "2010-02-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D02",
+      "D05",
+      "D01"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "U_codes": [],
+    "study_content": "聋童语言康复教育中生活、游戏、家庭和社会学习环境的教学实践分析。",
+    "reason": "刘少敏在《现代特殊教育》康复栏目结合康复中心教学实践，分析布置词句卡与学习乐园、组织角色游戏、运用多媒体及家庭亲子语言活动等具体教学策略，并介绍聋健融合活动。属于直接面向聋童的语言习得与教育性康复实践，而非临床听阈或识别测验；作者报告的效果未提供量化对照。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 38,
+        "supports": "题名及刘少敏署名；聋童日常语言学习环境、词句卡、学习乐园、游戏语言训练"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 39,
+        "supports": "电教媒体、语言展示、家庭康复教育、聋健融合学习的具体做法"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查2个PDF页面；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "创设聋童快乐学说话的环境",
+      "reason": "第一页题名及刘少敏署名相符",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03325/CNKI-JNL-03325.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
@@ -272,39 +278,39 @@
     "title": "我和孩子过圣诞",
     "year": "2010-02-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
-    "primary_E": null,
-    "U_codes": [
-      "U01"
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D12"
     ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "聋校中队辅导员对11名聋童圣诞主题活动的第一人称纪实及感悟。",
+    "reason": "徐美娟在《现代特殊教育》讲述·心语栏目讲述与11名聋童组织圣诞活动的经历，包括合作布置、比赛和学生自评，并感悟教育意义。具有教育活动内容，但全文为个人经验随笔和情感叙事，非独立学术研究或系统教学论述，按E12非学术条目排除；体裁边界建议人工复核。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 46,
+        "supports": "讲述·心语栏目、徐美娟署名、活动纪实及教育感悟；页面右下另一篇文章不属本目标"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查1个PDF页面的目标文章；独立复核未完成；体裁边界建议人工复核",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "我和孩子过圣诞",
+      "reason": "题名及徐美娟署名相符",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03328/CNKI-JNL-03328.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
