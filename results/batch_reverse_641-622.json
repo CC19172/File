@@ -1,0 +1,1025 @@
+{
+  "start_index": 641,
+  "end_index": 622,
+  "pdf_count": 20,
+  "no_pdf_count": 0,
+  "summary": {
+    "INCLUDE": 13,
+    "EXCLUDE": 4,
+    "UNCERTAIN": 3
+  },
+  "results": [
+    {
+      "original_index": 641,
+      "id": "CNKI-JNL-04623",
+      "title": "实践实验聋校项目 进行教育教学改革",
+      "author": "王玉泉",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "南京聋校结合实验项目，分项说明教师培训、课程和课外教学改革、个别化口语训练及随班就读",
+      "reason": "南京聋校结合实验项目，分项说明教师培训、课程和课外教学改革、个别化口语训练及随班就读。第2页具体交代试点学校联络、专职教师巡回辅导及转学后书面答疑，属于有实际学校经验和教育活动的项目分析。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "六、推进随班就读",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "实践实验聋校项目 进行教育教学改革",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "王玉泉",
+        "author_status": "MATCH",
+        "manifest_date": "2000-09-15",
+        "pdf_issue": "现代特殊教育，2000年第5期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 640,
+      "id": "CNKI-JNL-04622",
+      "title": "基本康复聋儿随班就读衔接初探",
+      "author": "朱绣梅",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "把基本康复聋儿从语训机构进入普通教育作为衔接问题，说明入班前的识字、阅读和课堂规则准备，以及入班后的学习、心理和家校支持",
+      "reason": "把基本康复聋儿从语训机构进入普通教育作为衔接问题，说明入班前的识字、阅读和课堂规则准备，以及入班后的学习、心理和家校支持。两页均为针对目标人群的实施分析，页内插图未作为效果证据。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "加强家校联系",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "基本康复聋儿随班就读衔接初探",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "朱绣梅",
+        "author_status": "MATCH",
+        "manifest_date": "2000-09-15",
+        "pdf_issue": "现代特殊教育，2000年第5期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 639,
+      "id": "CNKI-JNL-04621",
+      "title": "特殊学校教师特别需要加强语言修养",
+      "author": "银春铭",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "目标正文界定教师职业口语，并讨论视障、智力障碍及聋生等学生的共通需要，具体分组例证聚焦盲校与弱智学校",
+      "reason": "目标正文界定教师职业口语，并讨论视障、智力障碍及聋生等学生的共通需要，具体分组例证聚焦盲校与弱智学校。涉及聋生的表述未展开专项教学做法。同页排印的学校管理文章不属于银春铭正文。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "特殊学校教师语言修养的要求",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "特殊学校教师特别需要加强语言修养",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "银春铭",
+        "author_status": "MATCH",
+        "manifest_date": "2000-09-15",
+        "pdf_issue": "现代特殊教育，2000年第5期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 638,
+      "id": "CNKI-JNL-04620",
+      "title": "教师队伍建设的“四个一”",
+      "author": "孙宝艳",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "作者以本校师资建设为例，依次讨论队伍目标、岗位制度、职业精神与骨干人才培养",
+      "reason": "作者以本校师资建设为例，依次讨论队伍目标、岗位制度、职业精神与骨干人才培养。全文方案以特教教师整体为对象，未就听障学生的教学需要或听障教师专门能力提供案例、数据或教学分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "教师队伍建设的“四个一”",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 1,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "教师队伍建设的“四个一”",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "孙宝艳",
+        "author_status": "MATCH",
+        "manifest_date": "2000-09-15",
+        "pdf_issue": "现代特殊教育，2000年第5期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 637,
+      "id": "CNKI-JNL-04619",
+      "title": "特教短波",
+      "author": "",
+      "I1": "不明",
+      "I2": "不明",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U01",
+        "U10"
+      ],
+      "study_content": "同名栏目扫描页记载2003年已实施的举措和2002年底的挂牌活动，版边为2003年第6期，与清单2000年7月日期冲突",
+      "reason": "同名栏目扫描页记载2003年已实施的举措和2002年底的挂牌活动，版边为2003年第6期，与清单2000年7月日期冲突。该扫描还与628号供档逐字节相同。目标摘要缺失，无法代替全文作决定。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "2003年伊始",
+          "supports": "供档身份或刊期核对"
+        }
+      ],
+      "review_status": "已目视核对所附PDF；目标全文缺失；独立复核未完成",
+      "decision_stage": "MATERIAL_CHECK",
+      "evidence_basis": "PDF_IDENTITY_MISMATCH",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01",
+        "U10"
+      ],
+      "pdf_content_status": "MISMATCH",
+      "pdf_pages": 1,
+      "pdf_title_check": {
+        "status": "MISMATCH",
+        "pdf_title": "特教短波",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "供档同名，出版期或分篇与清单不一致"
+      },
+      "identity_check": {
+        "pdf_author": null,
+        "author_status": "COLUMN_WITHOUT_SINGLE_BYLINE",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2003年第6期",
+        "issue_status": "MISMATCH",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 636,
+      "id": "CNKI-JNL-04618",
+      "title": "中国特殊教育的世纪回顾",
+      "author": "何文明",
+      "I1": "不明",
+      "I2": "不明",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U01",
+        "U10"
+      ],
+      "study_content": "题名和署名与清单相符，但页面为《现代特殊教育》2000年第6期，其起始年份、正文及跨页续文对应658号11月条目",
+      "reason": "题名和署名与清单相符，但页面为《现代特殊教育》2000年第6期，其起始年份、正文及跨页续文对应658号11月条目。636号清单日期为7月，该期相邻已核对记录页脚为第4期。当前供档无法确认目标的7月分篇，且无目标摘要。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "1995年",
+          "supports": "供档身份或刊期核对"
+        }
+      ],
+      "review_status": "已目视核对所附PDF；目标全文缺失；独立复核未完成",
+      "decision_stage": "MATERIAL_CHECK",
+      "evidence_basis": "PDF_IDENTITY_MISMATCH",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01",
+        "U10"
+      ],
+      "pdf_content_status": "MISMATCH",
+      "pdf_pages": 4,
+      "pdf_title_check": {
+        "status": "MISMATCH",
+        "pdf_title": "中国特殊教育的世纪回顾",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "供档同名，出版期或分篇与清单不一致"
+      },
+      "identity_check": {
+        "pdf_author": "何文明",
+        "author_status": "MATCH",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2000年第6期",
+        "issue_status": "MISMATCH",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 635,
+      "id": "CNKI-JNL-04617",
+      "title": "听障教育教学模式研究",
+      "author": "王联心",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "说明教学模式的概念、构建方法和听障课堂模式，并以第2页表格归纳不同模式的教学结构及应用条件",
+      "reason": "说明教学模式的概念、构建方法和听障课堂模式，并以第2页表格归纳不同模式的教学结构及应用条件。正文结合聋生语言和课堂学习特点解释模式与教学策略，属于独立的听障教育方法论述。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "现已形成的听障教育教学模式及其教学结构",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听障教育教学模式研究",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "王联心",
+        "author_status": "MATCH",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2000年第4期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 634,
+      "id": "CNKI-JNL-04616",
+      "title": "港沪两地聋童语言教学之比较",
+      "author": "王艺花",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "比较香港和上海两地聋童课程安排、语文课堂分组、语言环境与课外阅读资源，并讨论不同地区沟通方式及教学条件对实践的影响",
+      "reason": "比较香港和上海两地聋童课程安排、语文课堂分组、语言环境与课外阅读资源，并讨论不同地区沟通方式及教学条件对实践的影响。第二页同时排有另一篇教学模式文章，审核仅取左栏目标续文。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "港沪两地聋童语言教学情况有相异之处",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "港沪两地聋童语言教学之比较",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "王艺花",
+        "author_status": "MATCH",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2000年第4期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 633,
+      "id": "CNKI-JNL-04615",
+      "title": "积极探索聋校管理新途径",
+      "author": "刘立新",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "作者以北京第一聋人学校参加实验项目为背景，说明学校管理、学科教学和随班就读指导的调整，并在第2页图中区分对内教学研究、对外社区服务与随班就读职能",
+      "reason": "作者以北京第一聋人学校参加实验项目为背景，说明学校管理、学科教学和随班就读指导的调整，并在第2页图中区分对内教学研究、对外社区服务与随班就读职能。内容具体对应聋校改革。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "积极探索聋校管理新途径",
+          "supports": "相关教学内容或文体证据"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "教育教学",
+          "supports": "图示列出学校对内与对外教育职能"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "积极探索聋校管理新途径",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "刘立新",
+        "author_status": "MATCH",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2000年第4期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 632,
+      "id": "CNKI-JNL-04614",
+      "title": "听力障碍学生掌握量词特点的调查",
+      "author": "傅昆",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以45名11至18岁听障学生为调查对象，用量词填空任务比较不同年级的使用情况",
+      "reason": "以45名11至18岁听障学生为调查对象，用量词填空任务比较不同年级的使用情况。第1页报告方法和分组结果，第2页表格及讨论分析错误和教学影响。量词掌握属于语言发展和语文学习。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "听力障碍学生掌握量词特点的调查",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听力障碍学生掌握量词特点的调查",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "傅昆",
+        "author_status": "MATCH",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2000年第4期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 631,
+      "id": "CNKI-JNL-04613",
+      "title": "访英观感",
+      "author": "沈玉林",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08",
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "正文以本刊记者名义记录英国考察，叙述院校、协会和社区机构见闻，并反思口语教育和师资问题",
+      "reason": "正文以本刊记者名义记录英国考察，叙述院校、协会和社区机构见闻，并反思口语教育和师资问题。正文呈现为记者访问随笔，文献资格按报道体裁排除。首页同时排印的其他文章未参与决定。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "本刊记者",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 3,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "访英观感",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "沈玉林",
+        "author_status": "MATCH",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2000年第4期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": "原页题名带分篇标记（下）"
+      }
+    },
+    {
+      "original_index": 630,
+      "id": "CNKI-JNL-04612",
+      "title": "向现代化的一流学校迈进",
+      "author": "周绍仪",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "综合特校的办学分析明确把聋哑儿童纳入义务教育目标，并在第2页提出建设聋生测听室和语言训练室以强化口语训练，形成具体听障教育措施",
+      "reason": "综合特校的办学分析明确把聋哑儿童纳入义务教育目标，并在第2页提出建设聋生测听室和语言训练室以强化口语训练，形成具体听障教育措施。学校整体师资、职业教育内容未视为听障专属。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "强化学生口语训练",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 3,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "向现代化的一流学校迈进",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "周绍仪",
+        "author_status": "MATCH",
+        "manifest_date": "2000-07-15",
+        "pdf_issue": "现代特殊教育，2000年第4期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 629,
+      "id": "CNKI-JNL-04611",
+      "title": "面向从婴幼儿期至成人、老年期的障碍者——日本障碍者的设施和学校",
+      "author": "西村章次;姜丽华",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E16",
+      "U_codes": [],
+      "study_content": "首页区分西村章次撰文与姜丽华翻译，第3页译者说明进一步确认译文身份",
+      "reason": "首页区分西村章次撰文与姜丽华翻译，第3页译者说明进一步确认译文身份。正文介绍日本不同残障群体的设施和教育安排，涉及盲聋学校义务教育，但按单纯译文的资格条款排除。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "西村章次 文",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 3,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "面向从婴幼儿期至成人、老年期的障碍者——日本障碍者的设施和学校",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "西村章次（文）；姜丽华（译）",
+        "author_status": "MATCH",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2000年第3期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 628,
+      "id": "CNKI-JNL-04610",
+      "title": "特教短波",
+      "author": "",
+      "I1": "不明",
+      "I2": "不明",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U01",
+        "U10"
+      ],
+      "study_content": "所附PDF是载有2003年措施的同名短波栏目，版边为2003年第6期，与2000年5月清单记录冲突，且与637号文件逐字节相同",
+      "reason": "所附PDF是载有2003年措施的同名短波栏目，版边为2003年第6期，与2000年5月清单记录冲突，且与637号文件逐字节相同。仓库未提供可核定归属的目标摘要，暂不能按实质内容决定。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "2003年伊始",
+          "supports": "供档身份或刊期核对"
+        }
+      ],
+      "review_status": "已目视核对所附PDF；目标全文缺失；独立复核未完成",
+      "decision_stage": "MATERIAL_CHECK",
+      "evidence_basis": "PDF_IDENTITY_MISMATCH",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01",
+        "U10"
+      ],
+      "pdf_content_status": "MISMATCH",
+      "pdf_pages": 1,
+      "pdf_title_check": {
+        "status": "MISMATCH",
+        "pdf_title": "特教短波",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "供档同名，出版期或分篇与清单不一致"
+      },
+      "identity_check": {
+        "pdf_author": null,
+        "author_status": "COLUMN_WITHOUT_SINGLE_BYLINE",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2003年第6期",
+        "issue_status": "MISMATCH",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 627,
+      "id": "CNKI-JNL-04609",
+      "title": "发展聋人高等教育和高等职业技术教育的几个问题",
+      "author": "鲍国东",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以聋人高等教育和高职教育为中心，结合聋人工学院办学、毕业生去向及就业反馈讨论培养目标、教育机会、专业设置与教学手段",
+      "reason": "以聋人高等教育和高职教育为中心，结合聋人工学院办学、毕业生去向及就业反馈讨论培养目标、教育机会、专业设置与教学手段。就业材料用于分析培养成效，论文核心问题属于成人和职业教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "发展聋人高等教育和高等职业技术教育的几个问题",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "发展聋人高等教育和高等职业技术教育的几个问题",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "鲍国东",
+        "author_status": "MATCH",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2000年第3期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 626,
+      "id": "CNKI-JNL-04608",
+      "title": "语文教学中渗透思想品德教育方法略谈",
+      "author": "邱小玲",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "文章围绕聋校语文课如何渗透德育，分别论述词汇训练、语言训练课、课文阅读和作文教学，结合具体课例说明怎样组织口语和表达练习",
+      "reason": "文章围绕聋校语文课如何渗透德育，分别论述词汇训练、语言训练课、课文阅读和作文教学，结合具体课例说明怎样组织口语和表达练习。第2页其他文章与目标续文按版面划分。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "在语言训练课中进行思想品德教育",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "语文教学中渗透思想品德教育方法略谈",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "邱小玲",
+        "author_status": "MATCH",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2000年第3期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 625,
+      "id": "CNKI-JNL-04607",
+      "title": "发挥写字教学中的教育功能",
+      "author": "李薇",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D01"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "正文直接以聋生写字课堂为对象，说明图片和教师示范、逐个检查、反复练习及家校配合，并讨论书写教学的审美和习惯培养",
+      "reason": "正文直接以聋生写字课堂为对象，说明图片和教师示范、逐个检查、反复练习及家校配合，并讨论书写教学的审美和习惯培养。页底的看话训练属于另一篇文章，未计入本条。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "聋生一入学就应该教会他们正确的执笔方法",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 1,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "发挥写字教学中的教育功能",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "李薇",
+        "author_status": "MATCH",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2000年第3期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 624,
+      "id": "CNKI-JNL-04606",
+      "title": "将手语作为教学语言 让聋生获取全方位信息",
+      "author": "王玉珍",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D01"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "先论述聋人在学习生活中的手语使用和手语、阅读、说话训练的结合，再解释各科课堂为何需要借助手语完整呈现知识，结合教学实践反思教师使用手语的局限，主题为课堂手语教学",
+      "reason": "先论述聋人在学习生活中的手语使用和手语、阅读、说话训练的结合，再解释各科课堂为何需要借助手语完整呈现知识，结合教学实践反思教师使用手语的局限，主题为课堂手语教学。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "excerpt": "聋校各科的课堂教学中都应坚持用手语作为教学语言",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "将手语作为教学语言 让聋生获取全方位信息",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "王玉珍",
+        "author_status": "MATCH",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2000年第3期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 623,
+      "id": "CNKI-JNL-04605",
+      "title": "略谈聋童数学学习的特殊需要",
+      "author": "向汝森",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D01"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "分析聋童数学学习所需的数学语言、任务难度安排与练习组织，结合计算及应用题教学讨论表述和反馈",
+      "reason": "分析聋童数学学习所需的数学语言、任务难度安排与练习组织，结合计算及应用题教学讨论表述和反馈。第3页目标续文与王玉珍的手语教学文章同页，后者未计入本条。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "略谈聋童数学学习的特殊需要",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 3,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "略谈聋童数学学习的特殊需要",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "向汝森",
+        "author_status": "MATCH",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2000年第3期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    },
+    {
+      "original_index": 622,
+      "id": "CNKI-JNL-04604",
+      "title": "归因理论在聋教育工作中的运用",
+      "author": "林未延",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D04",
+        "D01"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "把归因理论用于聋校学习辅导，说明通过个别谈话识别学生归因，分析失败原因，并引导学生形成对学习有利的解释",
+      "reason": "把归因理论用于聋校学习辅导，说明通过个别谈话识别学生归因，分析失败原因，并引导学生形成对学习有利的解释。第2页续文的家校沟通、奖励及反馈进一步明确其教育实施场景。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "excerpt": "通过个别谈心，真实掌握聋学生的归因形态",
+          "supports": "相关教学内容或文体证据"
+        }
+      ],
+      "review_status": "逐页目视核读并结合中文OCR；涉及表格或职能图的证据已目视定位；独立复核未完成",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_TEXT_PRESENT",
+      "pdf_pages": 2,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "归因理论在聋教育工作中的运用",
+        "source_id": "P1",
+        "pdf_page": 1,
+        "reason": "原页标题与清单相符，已归一空格、换行及标点"
+      },
+      "identity_check": {
+        "pdf_author": "林未延",
+        "author_status": "MATCH",
+        "manifest_date": "2000-05-15",
+        "pdf_issue": "现代特殊教育，2000年第3期",
+        "issue_status": "CONSISTENT",
+        "pdf_version_note": null
+      }
+    }
+  ]
+}
