@@ -1,4 +1,26 @@
 {
   "schema_version": 1,
-  "claims": {}
+  "claims": {
+    "CNKI-JNL-04379": {
+      "worker": "D",
+      "run_token": "D-20261128T201048583Z-eg0v0yy4",
+      "sequence": 509,
+      "claimed_at": "2026-11-28T20:10:48.583Z",
+      "expires_at": "2026-11-28T22:10:48.583Z"
+    },
+    "CNKI-JNL-04378": {
+      "worker": "D",
+      "run_token": "D-20261128T201048583Z-eg0v0yy4",
+      "sequence": 508,
+      "claimed_at": "2026-11-28T20:10:48.583Z",
+      "expires_at": "2026-11-28T22:10:48.583Z"
+    },
+    "CNKI-JNL-04377": {
+      "worker": "D",
+      "run_token": "D-20261128T201048583Z-eg0v0yy4",
+      "sequence": 507,
+      "claimed_at": "2026-11-28T20:10:48.583Z",
+      "expires_at": "2026-11-28T22:10:48.583Z"
+    }
+  }
 }
