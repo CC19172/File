@@ -44,26 +44,26 @@
 43,WOS,WOS-001814545000003,Exploring British Sign Language (BSL) Terminology in Animation and Games,已审核,UNCERTAIN,,"U01,U04,U10"
 44,WOS,WOS-001822901900001,Knowledge Gaps and Barriers to Inclusive Practice: A Cross-Sectional Study of Primary School Teachers on Supporting Verbal Deaf and Hard-of-Hearing Students in an Urban Malaysian Context,已审核,INCLUDE,,
 45,WOS,WOS-001845235500001,Speech-language pathologists' perceptions of common myths related to deaf and hard of hearing children who use signed language,已审核,INCLUDE,,
-46,WOS,WOS-001852002900001,Hearing loss and tympanostomy tube outcomes in primary ciliary dyskinesia,未审核,,,
-47,WOS,WOS-001876340900001,Barriers and facilitators to educational inclusion of deaf and hard-of-hearing students in mainstream educational settings: a scoping review,未审核,,,
-48,WOS,WOS-001881154800001,"Intersectionality of Giftedness, Deafness, and Latina Identity: A Narrative Inquiry",未审核,,,
-49,WOS,WOS-001888761300013,"Prevalence and predictors of vision, hearing, and locomotor impairments among the elderly in Chengalpattu District, Tamil Nadu, India: A cross-sectional study",未审核,,,
-50,WOS,WOS-001890001300001,Oral Health in Deaf and Hard-of-Hearing Individuals: Addressing Widespread Global Health Barriers Through Emerging Digital Technologies-A Comprehensive Review,未审核,,,
-51,WOS,WOS-001897222500044,Agreement Between a Mobile Self-Administered Comprehensive Geriatric Assessment Screening Tool and Geriatrician-Administered Assessment: Cross-Sectional Feasibility Study,未审核,,,
-52,WOS,WOS-001901758200001,Thirty years of scholarship in JDSDE: a systematic mapping review,未审核,,,
-53,WOS,WOS-001906185400001,Hearing Intervention for Older Adults With Mild Cognitive Impairment,未审核,,,
-54,WOS,WOS-001908265000001,Environmental underreporting in deaf education: a scoping review and proposal,未审核,,,
-55,WOS,WOS-001920597200001,Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study,未审核,,,
-56,WOS,WOS-001924086100001,Does automatic captioning provide the same access as an interpreter?,未审核,,,
-57,WOS,WOS-A1983QR25200005,EARLY-CHILDHOOD EDUCATION - A MEANS TO EARLIER DIAGNOSIS OF HEARING IMPAIRMENT IN THE MULTIHANDICAPPED,未审核,,,
-58,WOS,WOS-A1983RV48300005,MANAGING THE COMMUNICATION AND EDUCATION NEEDS OF CONGENITALLY HEARING-IMPAIRED PATIENTS,未审核,,,
-59,WOS,WOS-A1997WU92200001,Best academic practices for inclusive classrooms,未审核,,,
-60,WOS,WOS-A1992GY78700003,EDUCATION OF HEARING-IMPAIRED CHILDREN IN THE UNITED-STATES,未审核,,,
-61,WOS,WOS-000279319800015,The University of Hartford and CREC Soundbridge: A New Master's of Education in Aural Habilitation and Education of Hearing Impaired Children,未审核,,,
-62,WOS,WOS-A1982PK46800007,AUDIOLOGY IN HEARING EDUCATION - TEMPORAL INTEGRATION FUNCTIONS IN HEARING-IMPAIRED CHILDREN,未审核,,,
-63,WOS,WOS-A1982PK46800008,AUDIOLOGY IN HEARING EDUCATION - REVISION BEHAVIORS OF NORMAL AND HEARING-IMPAIRED CHILDREN,未审核,,,
-64,WOS,WOS-001695923400001,"Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",未审核,,,
-65,WOS,WOS-000886782000001,A Scoping Review of School-Based Sexuality Education for Children With Disabilities,未审核,,,
+46,WOS,WOS-001852002900001,Hearing loss and tympanostomy tube outcomes in primary ciliary dyskinesia,已审核,INCLUDE,,
+47,WOS,WOS-001876340900001,Barriers and facilitators to educational inclusion of deaf and hard-of-hearing students in mainstream educational settings: a scoping review,已审核,INCLUDE,,
+48,WOS,WOS-001881154800001,"Intersectionality of Giftedness, Deafness, and Latina Identity: A Narrative Inquiry",已审核,INCLUDE,,
+49,WOS,WOS-001888761300013,"Prevalence and predictors of vision, hearing, and locomotor impairments among the elderly in Chengalpattu District, Tamil Nadu, India: A cross-sectional study",已审核,EXCLUDE,E02,
+50,WOS,WOS-001890001300001,Oral Health in Deaf and Hard-of-Hearing Individuals: Addressing Widespread Global Health Barriers Through Emerging Digital Technologies-A Comprehensive Review,已审核,INCLUDE,,
+51,WOS,WOS-001897222500044,Agreement Between a Mobile Self-Administered Comprehensive Geriatric Assessment Screening Tool and Geriatrician-Administered Assessment: Cross-Sectional Feasibility Study,已审核,EXCLUDE,E09,
+52,WOS,WOS-001901758200001,Thirty years of scholarship in JDSDE: a systematic mapping review,已审核,INCLUDE,,
+53,WOS,WOS-001906185400001,Hearing Intervention for Older Adults With Mild Cognitive Impairment,已审核,UNCERTAIN,,"U01,U04,U06"
+54,WOS,WOS-001908265000001,Environmental underreporting in deaf education: a scoping review and proposal,已审核,INCLUDE,,
+55,WOS,WOS-001920597200001,Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study,已审核,UNCERTAIN,,"U01,U03,U04,U10"
+56,WOS,WOS-001924086100001,Does automatic captioning provide the same access as an interpreter?,已审核,INCLUDE,,
+57,WOS,WOS-A1983QR25200005,EARLY-CHILDHOOD EDUCATION - A MEANS TO EARLIER DIAGNOSIS OF HEARING IMPAIRMENT IN THE MULTIHANDICAPPED,已审核,INCLUDE,,
+58,WOS,WOS-A1983RV48300005,MANAGING THE COMMUNICATION AND EDUCATION NEEDS OF CONGENITALLY HEARING-IMPAIRED PATIENTS,已审核,UNCERTAIN,,"U01,U03,U04,U08"
+59,WOS,WOS-A1997WU92200001,Best academic practices for inclusive classrooms,已审核,UNCERTAIN,,"U01,U03,U04,U08"
+60,WOS,WOS-A1992GY78700003,EDUCATION OF HEARING-IMPAIRED CHILDREN IN THE UNITED-STATES,已审核,UNCERTAIN,,"U01,U03,U04,U08"
+61,WOS,WOS-000279319800015,The University of Hartford and CREC Soundbridge: A New Master's of Education in Aural Habilitation and Education of Hearing Impaired Children,已审核,UNCERTAIN,,"U01,U03,U04,U08"
+62,WOS,WOS-A1982PK46800007,AUDIOLOGY IN HEARING EDUCATION - TEMPORAL INTEGRATION FUNCTIONS IN HEARING-IMPAIRED CHILDREN,已审核,UNCERTAIN,,"U01,U03,U04,U08"
+63,WOS,WOS-A1982PK46800008,AUDIOLOGY IN HEARING EDUCATION - REVISION BEHAVIORS OF NORMAL AND HEARING-IMPAIRED CHILDREN,已审核,UNCERTAIN,,"U01,U03,U04,U08"
+64,WOS,WOS-001695923400001,"Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",已审核,UNCERTAIN,,"U01,U03,U04,U05"
+65,WOS,WOS-000886782000001,A Scoping Review of School-Based Sexuality Education for Children With Disabilities,已审核,INCLUDE,,
 66,WOS,WOS-000252300600008,Accomodations for athletic training students with hearing loss,未审核,,,
 67,WOS,WOS-000258013300001,Issues and Trends in American Annals of the Deaf Publications 2001 to 2007,未审核,,,
 68,WOS,WOS-A1979GM14400011,EDUCATION OF INDIVIDUALS WITH SEVERE HEARING-LOSS,未审核,,,
