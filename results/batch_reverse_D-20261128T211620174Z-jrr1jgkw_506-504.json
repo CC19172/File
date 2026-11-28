@@ -1,0 +1,171 @@
+{
+  "worker": "D",
+  "run_token": "D-20261128T211620174Z-jrr1jgkw",
+  "version": 1,
+  "order": "descending",
+  "base_commit": "0aab8db9539958decc664b2db99b815b53f6c407",
+  "revision_basis": "稳定ID首次审核",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "7625edc4721a50fcea9c5eb8634b3621813da7ab",
+  "records": [
+    {
+      "sequence": 506,
+      "id": "CNKI-JNL-04376",
+      "title": "聋校语文教学要处理好小学与初中的衔接",
+      "authors": "刘德华;黄素芬",
+      "year": "2003-06-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04376/CNKI-JNL-04376.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋校语文教学要处理好小学与初中的衔接",
+        "source_id": "P1",
+        "reason": "扫描页题名及作者与清单一致"
+      },
+      "pdf_authors": "刘德华；黄素芬",
+      "pdf_journal": "现代特殊教育",
+      "pdf_issue": "2003-6",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "作者结合聋校采用普通九年义务教育教材后的实践，分析初中语文在内容、容量与目标上变化带来的衔接困难，具体讨论预习复习、读说训练及自主释疑，并举六年级课文练习实例。第二页仅用分隔线下的目标续文。",
+      "study_content": "作者结合聋校采用普通九年义务教育教材后的实践，分析初中语文在内容、容量与目标上变化带来的衔接困难，具体讨论预习复习、读说训练及自主释疑，并举六年级课文练习实例",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "采用教材后的衔接难点、预习复习及六年级教学实例"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "页下目标续文的读说训练和自我释疑"
+        }
+      ],
+      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读的目标正文页，无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 505,
+      "id": "CNKI-JNL-04375",
+      "title": "贴近生活·符合规律·以人为本——聋校思品教育中的“三个要”",
+      "authors": "黄佩泉",
+      "year": "2003-06-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04375/CNKI-JNL-04375.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "贴近生活·符合规律·以人为本——聋校思品教育中的“三个要”",
+        "source_id": "P1",
+        "reason": "扫描页题名及作者与清单一致"
+      },
+      "pdf_authors": "黄佩泉",
+      "pdf_journal": "现代特殊教育",
+      "pdf_issue": "2003-6",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "正文以聋校思想品德教育为核心，结合课堂、宿舍与校园中的具体情境，分析如何将课程与生活相联系，并利用知心信箱、个别辅导、师生沟通等方式处理聋生的知行衔接。第2页右栏为另文。",
+      "study_content": "正文以聋校思想品德教育为核心，结合课堂、宿舍与校园中的具体情境，分析如何将课程与生活相联系，并利用知心信箱、个别辅导、师生沟通等方式处理聋生的知行衔接",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "生活化思品课堂、知心信箱及个别化教育实例"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "左栏目标续文中以学生为本的师生沟通及行为指导"
+        }
+      ],
+      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读的目标正文页，无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 504,
+      "id": "CNKI-JNL-04374",
+      "title": "新一轮课改背景下的聋校数学课程改革",
+      "authors": "陈军",
+      "year": "2003-06-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04374/CNKI-JNL-04374.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "新一轮课改背景下的聋校数学课程改革",
+        "source_id": "P1",
+        "reason": "扫描页题名及作者与清单一致"
+      },
+      "pdf_authors": "陈军",
+      "pdf_journal": "现代特殊教育",
+      "pdf_issue": "2003-6",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "文章以义务教育数学新课标为背景，对聋校偏重笔算和几何证明的做法展开分析，具体讨论课程基本技能、实际应用与学习评价，并提出贴近聋生生活、适应个体差异的教材和课堂改革建议。",
+      "study_content": "文章以义务教育数学新课标为背景，对聋校偏重笔算和几何证明的做法展开分析，具体讨论课程基本技能、实际应用与学习评价，并提出贴近聋生生活、适应个体差异的教材和课堂改革建议",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "新课标与聋校计算教学的讨论"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "关于几何、数学基本技能与实际应用的分析"
+        },
+        {
+          "source_id": "P3",
+          "pdf_page": 3,
+          "supports": "面向聋校的评价、教材与课程实施建议"
+        }
+      ],
+      "review_status": "目视核读PDF第1–3页的全部目标正文，无不可读的目标正文页，无关键图表。模型初筛，独立复核未完成。"
+    }
+  ]
+}
