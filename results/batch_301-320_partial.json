@@ -557,39 +557,50 @@
     "title": "实在的理念 实用的专业 实效的职教——浙江省温岭市聋哑学校发展纪略",
     "year": "2010-06-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "U_codes": [],
+    "study_content": "温岭聋校职业高中联合办学、分年级职业技能课程和师资培养的实践论述。",
+    "reason": "作者张招才介绍温岭聋校职高建设，详细分析市场导向的专业选择、校校企合作、分年级技能训练、职业道德培养、双师型师资和课程补充支持。虽刊于博览·特校风采栏目，具有学校经验介绍性质，但包含具体、独立的职业教育模式和实施论述，暂纳入，体裁边界建议人工复核。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 36,
+        "supports": "目标文章上半页及独立题名图像（嵌入图片倒置，辨认题名和张招才署名）；职高创办背景"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 37,
+        "supports": "校校企合作、专业选择、职业道德、技能培训和分年级教学计划"
+      },
+      {
+        "source_id": "P0003",
+        "printed_page": 38,
+        "supports": "双师型师资、校本教材、普通职校课程及补充教学支持"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查3个实际PDF页的正文及第1页独立题名图像；独立复核未完成；体裁边界建议人工复核",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "实在的理念 实用的专业 实效的职教——浙江省温岭市聋哑学校发展纪略",
+      "reason": "第一页文字与独立嵌入的标题图像合并核对，题名及张招才署名对应",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03358/CNKI-JNL-03358.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
@@ -731,39 +742,50 @@
     "title": "中学聋生自我效能感对主观幸福感的影响",
     "year": "2010-06-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
     "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
-    "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E06",
+    "U_codes": [],
+    "study_content": "180名中学聋生一般自我效能感与主观幸福感及人口学因素关系的横断面调查。",
+    "reason": "对象为河南4所聋校中学生，研究使用一般自我效能感、生活满意度及情感量表，分析幸福感与一般自我效能感的关系。年级和父母文化程度是人口学分组或回归变量，不是教育过程或学习结果。讨论提出教师关心、鼓励和设置目标等建议，但未独立研究教育行为或学业自我效能，未达到L3门槛。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "supports": "题名、李迎春署名、摘要、研究对象和研究目的"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 36,
+        "supports": "测量工具为生活满意度、情感及一般自我效能；表2为人口学差异"
+      },
+      {
+        "source_id": "P0003",
+        "printed_page": 37,
+        "supports": "表4、表5相关和回归分析的变量及结果"
+      },
+      {
+        "source_id": "P0004",
+        "printed_page": 38,
+        "supports": "讨论中教育建议属研究结果的应用建议，未测量教育过程"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查5页扫描原文；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "中学聋生自我效能感对主观幸福感的影响",
+      "reason": "第一页题名、李迎春署名及2010年《中国特殊教育》第6期对应",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03375/CNKI-JNL-03375.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
