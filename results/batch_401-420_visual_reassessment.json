@@ -1,0 +1,1201 @@
+[
+  {
+    "sequence": 401,
+    "id": "CNKI-JNL-04117",
+    "title": "美哉,“画信”——特色教育一例述评",
+    "authors": "顾瑞华",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04117/CNKI-JNL-04117.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "苏州盲聋哑学校画信特色教育实践与教育功能分析。",
+    "reason": "正文以苏州市盲聋哑学校引入画信为案例，分析成功教育、观察和交往能力培养。第2页专门讨论聋生语言表达特点、绘画书法学习及通过画信与健听者交流，并说明全校聋生参与活动及听障学生社会交往课题。不是仅列举混合残疾类别，符合听障专项教育分析。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "JPEG标题及作者、刊面2005年第4期；画信教学引入及教育功能"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "聋生表达与交往适配、画信教学交流、全校聋生书法学习及专项教育课题"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "美哉，“画信”——特色教育一例述评",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 401
+  },
+  {
+    "sequence": 402,
+    "id": "CNKI-JNL-04118",
+    "title": "提高一日活动质量 促进聋幼儿全面发展",
+    "authors": "韩吉翔",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04118/CNKI-JNL-04118.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋幼儿一日活动组织、分层教学、游戏和语言训练的实践论述。",
+    "reason": "文章明确以聋幼儿为教育对象，论述一日活动的教育观、计划制定和游戏指导。第2页以给小动物找家为例按口语水平分层设定目标，讨论教师指导、多感官学习及听力语言训练，给出秋天水果的一日活动安排。具体教学实践满足I1至I4，非单纯听力康复。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "JPEG标题作者；一日活动的教育观及生活环节教育"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "分层口语教学、游戏指导、多感官学习及语言训练的具体设计"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "提高一日活动质量 促进聋幼儿全面发展",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 402
+  },
+  {
+    "sequence": 403,
+    "id": "CNKI-JNL-04119",
+    "title": "教育改变人命运",
+    "authors": "T·艾伦 赫尔威兹;杨军辉",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04119/CNKI-JNL-04119.pdf",
+    "pdf_page_count": 2,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D01"
+    ],
+    "L_level": 4,
+    "decision": "EXCLUDE",
+    "primary_E": "E16",
+    "U_codes": [],
+    "study_content": "聋人个人经历、聋人高等教育与职业转衔的译介文章。",
+    "reason": "首页明确标注原作者撰文、杨军辉翻译，并以成功者自述展开。第2页讨论聋人高等教育、职业意识培养与教育转衔，确有听障教育实质内容；但文末明确注明原文较长、本文作了删节，属于译文而非独立学术解读。按照资格规则E16排除，不以教育主题不足为理由。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "原作者及译者身份、成功者自述"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "高等教育与职业教育论述；文末明确注明原文删节"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "教育改变人命运",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 403
+  },
+  {
+    "sequence": 404,
+    "id": "CNKI-JNL-04120",
+    "title": "教育在先 防患未然",
+    "authors": "单多英",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04120/CNKI-JNL-04120.pdf",
+    "pdf_page_count": 1,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D09"
+    ],
+    "L_level": 4,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "针对聋生法治教育、社会融入及毕业就业指导的读者来信答复。",
+    "reason": "PDF全篇刊于生活栏目中的信箱，前半为读者晓霞致编辑的来信，后半为单多英答复，提出法治教育、社会融入和就业指导。虽与聋生教育直接相关，但篇章明确是读者咨询和答复，而非独立学术期刊论文或指南，按非学术条目E12排除。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "信箱栏目标识、读者来信和答复结构、法治教育及就业指导"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "教育在先 防患未然",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 404
+  },
+  {
+    "sequence": 405,
+    "id": "CNKI-JNL-04121",
+    "title": "随班就读:挑战教师驾驭大差异课堂教学的能力",
+    "authors": "叶立言",
+    "year": "2005-05-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04121/CNKI-JNL-04121.pdf",
+    "pdf_page_count": 3,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "融合教育教师的差异课堂教学、个别教学计划、康复指导、资源共享和教研能力。",
+    "reason": "文章以随班就读教师能力为主，PDF第2页具体报告普通小学五年级语文课中教师分次向听障学生提供文字提示以支持任务完成的课堂实例；第3页进一步论述听障学生听觉语言训练与日常同伴交流教学。混合对象存在听障专项教学分析，满足L3。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "标题作者及随班就读教育目标；该页下方另文不用于判断"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "听障学生语文课堂文字提示教具及学习任务实例"
+      },
+      {
+        "source_id": "P0003",
+        "page": 3,
+        "supports": "听障学生个别化听觉语言训练、同伴沟通与资源教师指导"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "随班就读:挑战教师驾驭大差异课堂教学的能力",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 405
+  },
+  {
+    "sequence": 406,
+    "id": "CNKI-JNL-04122",
+    "title": "服务社会,构建聋校职技教育发展之路",
+    "authors": "陈志军",
+    "year": "2005-05-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04122/CNKI-JNL-04122.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D01",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校职业技术教育的定位、课程建设、技能培养、教育评价及升学就业转衔。",
+    "reason": "两页完整正文证实宁波聋校以职业技术教育为核心，设置服装设计等专业及实习基地；第二页具体讨论多媒体辅助聋生学习、技能竞赛、操作评价及连锁式技能培养，并报告升学就业情况。教育对象和实质教学内容明确，支持纳入；补足此前第二页未读取的限制。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者、职技教育定位、专业课程和校企实践基地"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "多媒体教学、技能训练与考评、分阶段培养及教育结果"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "服务社会,构建聋校职技教育发展之路",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "INCLUDE"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 406
+  },
+  {
+    "sequence": 407,
+    "id": "CNKI-JNL-04124",
+    "title": "以管理促发展——特殊教育学校校长管理笔谈",
+    "authors": "",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04124/CNKI-JNL-04124.pdf",
+    "pdf_page_count": 5,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D08",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "四位聋校校长分别署名的德育管理、教科研、职业教育及综合高中办学论述合集。",
+    "reason": "首页主持人说明本期邀请校长笔谈，正文含四篇分别署名的实质教育论述，涉及聋生分年级德育、家长学校、聋校教科研管理、职业技术培养与综合高中课程设置。不同于纯新闻报道，包含独立教育分析；按清单作为一个合编条目纳入，不拆成四条，资格边界建议独立复核。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "JPEG总题名及主持人说明；广州聋人学校德育管理论述"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "针对聋生的分年级公民教育、家长学校和校刊实践"
+      },
+      {
+        "source_id": "P0004",
+        "page": 4,
+        "supports": "上海聋哑青年技术学校职业教育的课程与目标分析"
+      },
+      {
+        "source_id": "P0005",
+        "page": 5,
+        "supports": "北京第四聋校综合高中课程、分班与教育转衔设计"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "以管理促发展——特殊教育学校校长管理笔谈",
+      "reason": "JPEG总标题与清单一致；清单作者为空，正文为四位分别署名的校长笔谈。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "document_unit_note": "合集作为一个清单记录纳入；非四篇独立计数；资格建议人工独立复核",
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 407
+  },
+  {
+    "sequence": 408,
+    "id": "CNKI-JNL-04125",
+    "title": "了解·沟通·融合·促进——新形势下聋校师生关系初探",
+    "authors": "柴卫红",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04125/CNKI-JNL-04125.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校新课程改革中的师生关系、个别化教育、自主学习与综合评价。",
+    "reason": "正文围绕聋校课程改革后的师生沟通、学生个性发展、学习主动性及综合评价展开，列举数学课通过测量教室和操场帮助聋生理解长度单位的教学实例；第二页下方续文强调品德和社会实践教育。虽为经验性论述而非实验研究，听障教育关联明确。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者、聋校师生关系与具体数学教学实例"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "下方目标续文讨论综合评价、行为教育和社会实践；上方盲校另文排除在证据之外"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "了解·沟通·融合·促进——新形势下聋校师生关系初探",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 408
+  },
+  {
+    "sequence": 409,
+    "id": "CNKI-JNL-04126",
+    "title": "试析聋生青春期的过激行为",
+    "authors": "薛鹏;徐少玲",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04126/CNKI-JNL-04126.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D04",
+      "D05",
+      "D01"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋生青春期心理发展及学校教育支持、师生沟通和家校协作。",
+    "reason": "目标文章以聋校青春期学生为对象，针对心理发展和行为困扰分析学校教育需求，提出健康知识教学、教师心理辅导、沟通渠道、兴趣活动和家长合作等具体教育支持。第二页目标续文强调建立沟通与丰富课余活动。教育措施是独立主要内容，并非仅一般心理描述。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者及针对聋生的学校心理健康教育措施"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "下方目标续文涉及沟通渠道、家长协作及教育性课余活动；上方另文不纳入证据"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "试析聋生青春期的过激行为",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 409
+  },
+  {
+    "sequence": 410,
+    "id": "CNKI-JNL-04128",
+    "title": "在综合实践活动中渗透价值教育",
+    "authors": "罗英锡",
+    "year": "2005-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04128/CNKI-JNL-04128.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "特殊教育学校针对聋生的综合实践课程、价值教育及家庭学校社会资源合作。",
+    "reason": "文章给出综合实践活动目标表，涉及环境调查、劳动技能、合作与职业价值培养；后续明确围绕聋生听力障碍相关沟通需求、学习实践、质量评价和家校协作进行教育分析。第2页具体论述红领巾加工活动的质量检验和教育评价，证明并非一般特殊教育背景。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者与综合实践活动、价值教育目标表"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "明确的聋生教育分析、劳动实践评价及家校社会资源"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "在综合实践活动中渗透价值教育",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 410
+  },
+  {
+    "sequence": 411,
+    "id": "CNKI-JNL-04129",
+    "title": "由现实走向未来——全国加强和改进聋校德育工作会议综述",
+    "authors": "陈军",
+    "year": "2005-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04129/CNKI-JNL-04129.pdf",
+    "pdf_page_count": 1,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D04",
+      "D05"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "全国加强和改进聋校德育工作会议的动态报道。",
+    "reason": "全文刊载于博览栏目的动态板块，介绍2005年全国聋校德育会议的召开情况、教育部门发言与各校经验交流，总结参会者关于心理健康教育、校园文化及德育的观点。虽有听障教育具体内容，但作者主要报道会议过程与观点，未构成独立学术研究或学术论证，按E12排除。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "动态栏目标识、会议召开及参会情况、各方发言和会议总结；陈军署名"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "由现实走向未来——全国加强和改进聋校德育工作会议综述",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": {
+      "url": "https://www.quanben.io/n/gongheguojiaoyuxue70nianteshujiaoyuxuejuan/88.html",
+      "type": "二手参考文献，非原始摘要"
+    },
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 411
+  },
+  {
+    "sequence": 412,
+    "id": "CNKI-JNL-04131",
+    "title": "为聋幼儿康复创设良好的心理环境",
+    "authors": "毛文琴",
+    "year": "2005-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04131/CNKI-JNL-04131.pdf",
+    "pdf_page_count": 1,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D02",
+      "D04",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋幼儿语言康复教育中的心理环境、教师互动与家长协同。",
+    "reason": "正文以聋儿康复机构的幼儿教育为场景，讨论教师情感支持、尊重个体选择、宽松学习氛围和家长协作，并举出折纸活动与语言课堂的具体教学实例，强调通过教师引导调动聋幼儿语言学习的积极性。教育与儿童语言发展均是核心，而非纯临床听力功能恢复。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者；聋幼儿教育心理环境、语言课堂教学实例及家庭协作"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "为聋幼儿康复创设良好的心理环境",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 412
+  },
+  {
+    "sequence": 413,
+    "id": "CNKI-JNL-04132",
+    "title": "提高班级管理效率 正确处理四种关系",
+    "authors": "郑志强;侯海瑛",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04132/CNKI-JNL-04132.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "高年级聋生班级管理、学生自我教育与教师管理策略。",
+    "reason": "正文开篇明确针对高年级聋生特点，论述务实与理论、管理与放手、严格与宽容、限制与引导四种管理关系。具体提出班干部培养、学生参与班规制定、自我教育、行为习惯养成及教师指导，直接面向聋生学校教育和班级管理，具有明确独立教育内容。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者及高年级聋生班级管理对象、学生自治与干部培养"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "针对聋生的班规、行为习惯、自我教育及教师引导策略"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "提高班级管理效率 正确处理四种关系",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 413
+  },
+  {
+    "sequence": 414,
+    "id": "CNKI-JNL-04133",
+    "title": "班级管理的机智",
+    "authors": "韩孝艳;曹毓君;张瑞银",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04133/CNKI-JNL-04133.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "班主任教育机智在聋校班级管理、师生交流及学科学习支持中的应用。",
+    "reason": "文章从耐心、情境信心、潜移默化、学生主体性和非言语交流论述班级管理。第2页明确讨论聋生偏科及数学作业困难案例、教师协同支持；另分析神情和体态作为聋校师生沟通方式的教学意义。听障对象由正文而非作者单位确定，教育联系明确。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者、班主任教育机智与学校管理实践"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "聋生学科困难、数学教师协作案例及聋校非言语沟通策略"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "班级管理的机智",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 414
+  },
+  {
+    "sequence": 415,
+    "id": "CNKI-JNL-04134",
+    "title": "能说不打“手”“书”并重 以需为主——聋校语言教学模式新探",
+    "authors": "常建文",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04134/CNKI-JNL-04134.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D03",
+      "D05",
+      "D06"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校按学生语言需求实施口语、手语与书面语的教学模式。",
+    "reason": "文章依据聋生残余听力和口语能力差异提出语言教学模式，分别论述轻度耳聋学生口语交往及重度聋生手语、书面语学习。第2页详细介绍教师手语培训、学生手语教学、阅读、作文修改与书面交流实践，属于明确的语言课程、读写及师资教育分析。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者、不同听力语言能力学生的口语及手语书面语教育设计"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "校本手语培训、手语教学、阅读写作与交流训练"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "能说不打“手”“书”并重 以需为主——聋校语言教学模式新探",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 415
+  },
+  {
+    "sequence": 416,
+    "id": "CNKI-JNL-04135",
+    "title": "让聋幼儿用心灵去绘画",
+    "authors": "徐桃坤",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04135/CNKI-JNL-04135.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋幼儿绘画教育理念、教学指导、家庭美术教育及作品评价。",
+    "reason": "正文以听障幼儿美术活动为切入点，报告组织12位聋儿开展儿童绘画活动的实践背景，并区分低龄美术教育和高年级专业美术教育。第2页具体讨论尊重创造、家庭支持、视觉学习资源、教师指导及作品评价。属于有明确教育设计的聋幼儿艺术教育，不是娱乐活动。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者、12位聋儿绘画教育活动及聋幼儿美术教育宗旨"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "家庭美术教育、视觉学习、创造性教学及评价标准"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "让聋幼儿用心灵去绘画",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 416
+  },
+  {
+    "sequence": 417,
+    "id": "CNKI-JNL-04136",
+    "title": "国外学习障碍研究的整合化视角",
+    "authors": "王飞飞;冯维",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04136/CNKI-JNL-04136.pdf",
+    "pdf_page_count": 4,
+    "I1": "是",
+    "I2": "否",
+    "I3": "是",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 1,
+    "decision": "EXCLUDE",
+    "primary_E": "E02",
+    "U_codes": [],
+    "study_content": "国外学习障碍儿童的成因、教育安置与补偿和补救干预综述。",
+    "reason": "题名作者及刊面2005年第7—8期与本清单记录一致，正文主要讨论学习障碍儿童认知与非认知成因、融合安置及干预。第三页在一般融合教育资源中列举听觉障碍学生支持人员及器材，但没有进一步听障专项案例、数据或教学分析；其他部分均围绕学习障碍，故E02排除。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "JPEG标题及署名；学习障碍定义与文章目标"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "学习障碍成因与教育安置综述"
+      },
+      {
+        "source_id": "P0003",
+        "page": 3,
+        "supports": "一般融合教学资源中仅列举听觉障碍支持人员及器材；表1无听障专项分析"
+      },
+      {
+        "source_id": "P0004",
+        "page": 4,
+        "supports": "学习障碍补偿、补救及结语"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "国外学习障碍研究的整合化视角",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": {
+      "prior_note": {
+        "url": "https://jdzk.cbpt.cnki.net/portal/journal/portal/client/paper/752f4bc1e5f6a2a4bce7908b7408dac4",
+        "type": "其他论文参考文献，非目标摘要；年份待核实"
+      },
+      "visual_verification": "实际刊面《现代特殊教育》2005年第7–8期；未核实是否与此前其他期刊同名文献重复或转载，不据二手著录改变判定。"
+    },
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 417
+  },
+  {
+    "sequence": 418,
+    "id": "CNKI-JNL-04239",
+    "title": "开启天籁之音的人——记全国模范教师沈巧珠",
+    "authors": "许全中",
+    "year": "2004-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04239/CNKI-JNL-04239.pdf",
+    "pdf_page_count": 4,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05"
+    ],
+    "L_level": 4,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "关于聋校校长沈巧珠教育生涯、事迹与荣誉的人物报道。",
+    "reason": "PDF四页均围绕模范教师沈巧珠的工作经历、学校改革、家庭奉献及荣誉进行人物叙事。虽涉及聋儿语言训练、教育模式、融合学习和教师培养，但文献整体为人物通讯，非独立学术教育研究。依据用户补充的人物传记类不纳入规则及E12排除。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "JPEG标题及作者署名；生活栏目与人物事迹开篇"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "个人工作经历、荣誉及办学实践"
+      },
+      {
+        "source_id": "P0003",
+        "page": 3,
+        "supports": "个人事迹叙事及学校发展"
+      },
+      {
+        "source_id": "P0004",
+        "page": 4,
+        "supports": "个人奉献、办园经历和报道结尾"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "开启天籁之音的人——记全国模范教师沈巧珠",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 418
+  },
+  {
+    "sequence": 419,
+    "id": "CNKI-JNL-04240",
+    "title": "关注聋生的性健康教育",
+    "authors": "杨红花",
+    "year": "2004-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04240/CNKI-JNL-04240.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D10"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校学生青春期性健康教育的课程内容、实施策略和教育支持体系。",
+    "reason": "正文明确分析聋生因语言沟通障碍而面临的健康知识获取困难，提出分年龄教学、家校社会协作、师资培训、教材建设和咨询支持等具体措施。第二页下方为目标续文，顶部另文不混入证据。文章属于面向听障学生的实质学校健康教育分析，满足I1至I4。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者；聋生健康知识学习障碍及课程教育内容"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "下方目标续文：家庭学校协同、教材师资与咨询体系"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "关注聋生的性健康教育",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 419
+  },
+  {
+    "sequence": 420,
+    "id": "CNKI-JNL-04241",
+    "title": "浅谈聋校律动教师的基本素质",
+    "authors": "费书环",
+    "year": "2004-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04241/CNKI-JNL-04241.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校律动课教师的学科知识、沟通技能、动作示范及课堂教育能力。",
+    "reason": "文章以聋校律动课程及教师专业素养为对象，具体分析口语、手语和形体表达配合，教师动作示范、课堂组织、情感沟通及学生学习兴趣培养，并提供舞蹈教学示范实例。第一张PDF页下方是前一篇文章的续文，不作为本条证据；目标文章两页均已核读。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "上方目标题名及作者、聋校律动教师专业素养框架"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "手语和身体示范、课堂管理、舞蹈教学及师生沟通"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "浅谈聋校律动教师的基本素质",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    },
+    "visual_method": "直接解码PDF嵌入的JBIG2正文掩模与DCT/JPEG标题或插图层，逐页视觉检查；未进行页面合成；证据页码为PDF页序；非OCR",
+    "review_date": "2026-11-28",
+    "source_manifest_record": 420
+  }
+]
