@@ -1,0 +1,1001 @@
+[
+  {
+    "sequence": 86,
+    "id": "WOS-000672754400005",
+    "title": "THE INSERTION AND PERMANENCE OF DEAF STUDENTS IN INTEGRAL TECHNICAL EDUCATION",
+    "authors": "de Sousa, MP; Martins, TDD; Medeiros, NDM",
+    "year": 2021,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示聋生进入综合技术教育及持续就读，但无法确认实际研究方法、教育过程、结果及文献类型。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 86
+  },
+  {
+    "sequence": 87,
+    "id": "WOS-000200674000015",
+    "title": "Functional examination of hearing; Deaf-mutism and education of the deaf",
+    "authors": "Sonnenschein, R",
+    "year": 1931,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。与第81条同作者同年且题名高度一致，并与其他年度相似题名记录相关；需核实刊名卷期页码和正文，不能据此判重。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 87,
+    "possible_duplicate_sequences": [
+      80,
+      81,
+      83,
+      85,
+      89,
+      97,
+      100
+    ],
+    "duplicate_status": "UNVERIFIED",
+    "duplicate_note": "相近题名及作者拼写，部分标明年度综述，可能为独立年度系列；不能据此确认重复。"
+  },
+  {
+    "sequence": 88,
+    "id": "WOS-000448636300004",
+    "title": "Quality Education and Sustainable Learning Trajectories for Deaf Learners",
+    "authors": "Moores, DF",
+    "year": 2018,
+    "doi": "10.1353/aad.2018.0029",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示聋人学习者教育质量与学习轨迹；缺少实际论证、研究内容及类型，不能确认是否为独立研究或编辑性文章。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 88
+  },
+  {
+    "sequence": 89,
+    "id": "WOS-000200647300008",
+    "title": "The functional examination of hearing - Deaf-mutism and the education of the deaf",
+    "authors": "Sonnenscheinn, R",
+    "year": 1929,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。作者拼写与Sonnenschein系列近似、题名高度相似；年份不同，须核实是否为系列年度综述或重复条目。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 89,
+    "possible_duplicate_sequences": [
+      80,
+      81,
+      83,
+      85,
+      87,
+      97,
+      100
+    ],
+    "duplicate_status": "UNVERIFIED",
+    "duplicate_note": "相近题名及作者拼写，部分标明年度综述，可能为独立年度系列；不能据此确认重复。"
+  },
+  {
+    "sequence": 90,
+    "id": "WOS-000279319800016",
+    "title": "Fontbonne University: Collaboration in Speech-Language Pathology and Early Intervention in Deaf Education",
+    "authors": "Rice, G; Lenihan, S",
+    "year": 2010,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示大学专业合作与聋人早期教育，无法区分实质教育研究、项目介绍或宣传性文章。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 90
+  },
+  {
+    "sequence": 91,
+    "id": "WOS-000206920200002",
+    "title": "OF THE UTILIZATION OF CHLOROFORM IN THE RE-EDUCATION OF DEAF AND DUMB PSYCHICS",
+    "authors": "Rayneau, AJ; Boutet, A",
+    "year": 1916,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名同时涉及历史临床治疗及再教育，无法确定再教育是否指教育性活动、临床治疗或其他含义。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 91
+  },
+  {
+    "sequence": 92,
+    "id": "WOS-000246772200002",
+    "title": "Anti-subordination above all: A disability perspective",
+    "authors": "Colker, R",
+    "year": 2007,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示广义残疾理论，无法确定是否包含听障人群及专项教育政策或教育分析。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 92
+  },
+  {
+    "sequence": 93,
+    "id": "WOS-000209721500003",
+    "title": "The Benevolent Education of Maritime Laborers at America's First Schools for the Deaf",
+    "authors": "Eyring, M",
+    "year": 2013,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示美国早期聋校与劳动者教育，无法核实历史研究对象、史料论证与文献类型。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 93
+  },
+  {
+    "sequence": 94,
+    "id": "WOS-001160740600001",
+    "title": "A critical sociocultural turn in deaf education: operationalizing the Enduring Principles of Learning within the bright triad",
+    "authors": "Howerton-Fox, A; Viesca, KM; Teemant, A",
+    "year": 2024,
+    "doi": "10.1080/09687599.2024.2313111",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示聋人教育理论，但未取得理论论证及操作化内容，也不能确认研究或综述资格。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 94
+  },
+  {
+    "sequence": 95,
+    "id": "WOS-000448636300005",
+    "title": "What's It Like to Be Deaf? Reflections on Signed Language, Sustainable Development, and Equal Opportunities",
+    "authors": "Paul, PV",
+    "year": 2018,
+    "doi": "10.1353/aad.2018.0030",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示手语、发展与平等机会，尚不能确定是否存在具体教育权益、教学或学习分析，以及文献类型。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 95
+  },
+  {
+    "sequence": 96,
+    "id": "WOS-A1984SV78000010",
+    "title": "AFTER EARLY IDENTIFICATION WHAT FOLLOWS - A STUDY OF SOME ASPECTS OF DEAF EDUCATION FROM AN OTOLARYNGOLOGICAL VIEWPOINT",
+    "authors": "STEWART, IF",
+    "year": 1984,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名涉及早期识别与聋人教育，无法确认临床讨论中是否有独立教育分析或实质教育性康复。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 96
+  },
+  {
+    "sequence": 97,
+    "id": "WOS-000200631200009",
+    "title": "Funtctional examination of hearing - Deaf-mutism and the education of the deaf : Annual review of the literature",
+    "authors": "Sonnenschein, R",
+    "year": 1928,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示年度文献综述，与同作者其他年度记录相似；可能是独立年度综述，不能直接判重，亦无法核实具体教育分析。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 97,
+    "possible_duplicate_sequences": [
+      80,
+      81,
+      83,
+      85,
+      87,
+      89,
+      100
+    ],
+    "duplicate_status": "UNVERIFIED",
+    "duplicate_note": "相近题名及作者拼写，部分标明年度综述，可能为独立年度系列；不能据此确认重复。"
+  },
+  {
+    "sequence": 98,
+    "id": "WOS-000173894600006",
+    "title": "Yours, mine, and ours - Analysis with a deaf patient and a hearing analyst",
+    "authors": "Serani, D",
+    "year": 2001,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示聋人患者与健听分析师，不能确认是临床心理研究还是包含教育性分析，不能凭题名排除。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 98
+  },
+  {
+    "sequence": 99,
+    "id": "WOS-000201772800005",
+    "title": "Defects in the zone of language (word-deafness and word-blindness) and their influence in education and behavior.",
+    "authors": "McCready, EB",
+    "year": 1926,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名含历史术语word-deafness，不能将其直接等同于听力损失；需核实对象及教育联系。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 99
+  },
+  {
+    "sequence": 100,
+    "id": "WOS-000200629400007",
+    "title": "The functional examination of hearing - Deaf-mutism and the education of the deaf annual review of the literature",
+    "authors": "Sonnenschein, R",
+    "year": 1927,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示年度文献综述，与同作者其他年度记录相似；需确认独立年度综述、转载或重复情况及实际教育内容。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 100,
+    "possible_duplicate_sequences": [
+      80,
+      81,
+      83,
+      85,
+      87,
+      89,
+      97
+    ],
+    "duplicate_status": "UNVERIFIED",
+    "duplicate_note": "相近题名及作者拼写，部分标明年度综述，可能为独立年度系列；不能据此确认重复。"
+  },
+  {
+    "sequence": 101,
+    "id": "WOS-000448636300006",
+    "title": "A Sustainability Perspective on the Potentialities of Being Deaf: Toward Further Reflexivity in Deaf Studies and Deaf Education",
+    "authors": "De Clerck, GAM",
+    "year": 2018,
+    "doi": "10.1353/aad.2018.0031",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示聋人研究和教育的可持续发展视角，但未取得论证、教育分析及文献类型证据。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 101
+  },
+  {
+    "sequence": 102,
+    "id": "WOS-000188900200197",
+    "title": "The education of the deaf - Its present state in England, with suggestions as to its future modifications and development.",
+    "authors": "Yearsley, M",
+    "year": 1911,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。第102、103、104条作者、年份及题名高度一致；缺少卷期页码与原文，无法确认是否重复收录、转载或不同条目。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 102,
+    "possible_duplicate_sequences": [
+      103,
+      104
+    ],
+    "duplicate_status": "UNVERIFIED"
+  },
+  {
+    "sequence": 103,
+    "id": "WOS-000188900200256",
+    "title": "The education of the deaf: Its present state in England, with suggestions as to its future modifications and development.",
+    "authors": "Yearsley, M",
+    "year": 1911,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。第102、103、104条作者、年份及题名高度一致；缺少卷期页码与原文，无法确认是否重复收录、转载或不同条目。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 103,
+    "possible_duplicate_sequences": [
+      102,
+      104
+    ],
+    "duplicate_status": "UNVERIFIED"
+  },
+  {
+    "sequence": 104,
+    "id": "WOS-000188900200226",
+    "title": "The education of the deaf: Its present state in England, with suggestions as to its future modifications and development.",
+    "authors": "Yearsley, M",
+    "year": 1911,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。第102、103、104条作者、年份及题名高度一致；缺少卷期页码与原文，无法确认是否重复收录、转载或不同条目。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 104,
+    "possible_duplicate_sequences": [
+      102,
+      103
+    ],
+    "duplicate_status": "UNVERIFIED"
+  },
+  {
+    "sequence": 105,
+    "id": "WOS-000334058200002",
+    "title": "Prominent Messages in Television Drama Switched at Birth Promote Attitude Change Toward Deafness",
+    "authors": "An, SK; Paine, LE; McNiel, JN; Rask, A; Holder, JT; Varan, D",
+    "year": 2014,
+    "doi": "10.1080/15205436.2013.804934",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目元数据，实际研究内容未核实。",
+    "reason": "GitHub清单无原始摘要及PDF地址，原始ZIP对应ID目录仅有文献信息和历史待核查结果，无目标正文或原始摘要。题名提示媒体传播及态度变化，但无法确定是否具有明确的教育性设计、学习活动或仅为媒介效果研究。按现行规则不得凭题名纳排，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U08"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv对应ID的题名、作者、年份及DOI（如有）；abstract与pdf_url为空。原始ZIP对应目录和文献信息.txt确认有PDF=否、有摘要=否。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行正文或摘要内容判断；未开展外部检索；独立人工复核未完成。",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未提供目标PDF，无法核对身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 105
+  }
+]
