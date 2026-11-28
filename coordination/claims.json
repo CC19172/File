@@ -1,33 +1,4 @@
 {
   "schema_version": 1,
-  "claims": {
-    "CNKI-JNL-04386": {
-      "worker": "D",
-      "run_token": "D-20261128T180626297Z-m1hbmup4",
-      "sequence": 516,
-      "claimed_at": "2026-11-28T18:06:26.297Z",
-      "expires_at": "2026-11-28T20:06:26.297Z"
-    },
-    "CNKI-JNL-04385": {
-      "worker": "D",
-      "run_token": "D-20261128T180626297Z-m1hbmup4",
-      "sequence": 515,
-      "claimed_at": "2026-11-28T18:06:26.297Z",
-      "expires_at": "2026-11-28T20:06:26.297Z"
-    },
-    "CNKI-JNL-04384": {
-      "worker": "D",
-      "run_token": "D-20261128T180626297Z-m1hbmup4",
-      "sequence": 514,
-      "claimed_at": "2026-11-28T18:06:26.297Z",
-      "expires_at": "2026-11-28T20:06:26.297Z"
-    },
-    "CNKI-JNL-04383": {
-      "worker": "D",
-      "run_token": "D-20261128T180626297Z-m1hbmup4",
-      "sequence": 513,
-      "claimed_at": "2026-11-28T18:06:26.297Z",
-      "expires_at": "2026-11-28T20:06:26.297Z"
-    }
-  }
+  "claims": {}
 }
