@@ -1,0 +1,949 @@
+[
+  {
+    "sequence": 106,
+    "id": "WOS-001121313500001",
+    "title": "An Examination of the Social Skills of Preschool-Age Children with Cochlear Implants",
+    "authors": "Kutlu, S; Yücel, E",
+    "year": "2023",
+    "doi": "10.21565/ozelegitimdergisi.1277447",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅书目元数据",
+    "reason": "题名涉及人工耳蜗学前儿童社会技能，但无正文或摘要，无法确认测量是否涉及学校适应、学习或发展教育联系及文献资格。不能仅凭题名判断。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv及原ZIP对应ID目录均无PDF及原始摘要。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行内容审核；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无目标PDF，不能核查实际题名。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 106
+  },
+  {
+    "sequence": 107,
+    "id": "WOS-000200514300010",
+    "title": "The functional examination of hearing - Annual summary on the problems of the deaf, papers relating to deaf-mutism and education of deaf children, mechanical devices for hearing, lip reading, and so forth",
+    "authors": "Sonnenschein, R",
+    "year": "1925",
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅书目元数据",
+    "reason": "题名提示年度文献综述及聋人教育等主题，缺少摘要及主文，无法确定具体教育论证及独立发表资格。与此前同作者系列年度综述相似，需核实是否独立发表，不能直接判重。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv及原ZIP对应ID目录均无PDF及原始摘要。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行内容审核；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无目标PDF，不能核查实际题名。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 107,
+    "possible_duplicate_sequences": [
+      80,
+      81,
+      83,
+      85,
+      87,
+      89,
+      97,
+      100
+    ],
+    "duplicate_status": "UNVERIFIED"
+  },
+  {
+    "sequence": 108,
+    "id": "WOS-000318199200015",
+    "title": "HISTORY AND THEORY OF EXPERIMENT IN ZAGORSK. BEGINNING (I)",
+    "authors": "Pushchaev, YV",
+    "year": "2013",
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅书目元数据",
+    "reason": "题名涉及Zagorsk实验历史和理论，但原始清单与ZIP均无摘要或PDF；不能由题名或已知历史背景补全具体听障教育研究，保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "manifest.csv及原ZIP对应ID目录均无PDF及原始摘要。"
+      }
+    ],
+    "review_status": "模型材料缺失核查；未进行内容审核；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无目标PDF，不能核查实际题名。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 108
+  },
+  {
+    "sequence": 109,
+    "id": "WOS-000760944900005",
+    "title": "Transitions Out of Early Intervention A Qualitative Investigation of Families' Experiences",
+    "authors": "Mahurin-Smith, J",
+    "year": "2022",
+    "doi": "10.1097/IYC.0000000000000211",
+    "I1": "是",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U05"
+    ],
+    "study_content": "家庭退出早期干预并转入学前特殊教育的质性研究",
+    "reason": "原始摘要明确8名母亲参与半结构访谈并采用解释现象学分析，研究转衔、家庭焦虑和结构化转衔课程。教育内容明确，但未说明儿童残疾类别或听障专项资料，无主文可反查，不能确认I2及I4。",
+    "evidence_basis": "ABSTRACT_ONLY",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "研究对象、转衔课程及质性结果；未说明听障专项对象。"
+      }
+    ],
+    "review_status": "模型摘要初筛；原始摘要与清单ID关联，未提供PDF；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无目标PDF，不能核查实际题名。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 109
+  },
+  {
+    "sequence": 110,
+    "id": "WOS-000304348800002",
+    "title": "Mosuos' awareness of taxonomic relations in word associations, lexicon decisions and semantic categorizations",
+    "authors": "Zhang, JJ; Lin, N; Li, DG",
+    "year": "2012",
+    "doi": "10.1111/j.1467-9450.2012.00938.x",
+    "I1": "是",
+    "I2": "否",
+    "I3": "是",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 1,
+    "decision": "EXCLUDE",
+    "primary_E": "E01",
+    "U_codes": [],
+    "study_content": "摩梭族与汉族青年分类概念认知及教育文化比较",
+    "reason": "正文三项实验研究摩梭族和汉族青年词联想、词汇判断及语义分类。听障青少年仅作为既往研究和讨论类比，非本研究对象；正文教育论证针对摩梭族儿童，不能据此建立听障教育联系。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "题名及研究目标"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "既有聋童研究及本研究摩梭族对象"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "第二项实验样本为摩梭族与汉族青年"
+      },
+      {
+        "source_id": "P0008",
+        "supports": "教育政策讨论针对摩梭儿童"
+      }
+    ],
+    "review_status": "模型初筛；首页渲染目视核对，正文关键章节文本核查；未逐页目视核查全部图表；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Mosuos' awareness of taxonomic relations in word associations, lexicon decisions and semantic categorizations",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 110
+  },
+  {
+    "sequence": 111,
+    "id": "WOS-000892611500011",
+    "title": "Questionnaire on the linguistic knowledge and academic training of deaf people in the Balearic Islands (2018)",
+    "authors": "Barcelo-Coblijn, L; Martin, CJ",
+    "year": "2022",
+    "doi": "10.2436/20.2504.01.194",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D03",
+      "D06",
+      "D08",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "巴利阿里群岛聋人语言知识、读写能力、教育程度与就业调查",
+    "reason": "目标原始摘要明确对聋人群体开展问卷，调查语言知识、读写能力及教育培训水平，并讨论就业领域与教育获得障碍之间的联系。教育程度是研究结果而非一般协变量，听障教育机会和学习能力为核心内容。",
+    "evidence_basis": "ABSTRACT_ONLY",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "问卷对象为聋人，调查语言、读写、教育培训水平，并讨论教育获得障碍。"
+      }
+    ],
+    "review_status": "模型摘要初筛；原始摘要与清单ID关联，未提供PDF；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无目标PDF，不能核查实际题名。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 111
+  },
+  {
+    "sequence": 112,
+    "id": "WOS-A1993MD01900003",
+    "title": "LANGUAGE DISTURBANCES IN CEREBRAL-PALSY WITH MUTISM",
+    "authors": "MAZEAU, M; MARCHAND, MH; BRET, MD",
+    "year": "1993",
+    "doi": null,
+    "I1": "是",
+    "I2": "否",
+    "I3": "是",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 1,
+    "decision": "EXCLUDE",
+    "primary_E": "E01",
+    "U_codes": [],
+    "study_content": "无口语表达的脑瘫儿童语言障碍分类研究",
+    "reason": "原始摘要明确18名无口语表达的脑瘫儿童，研究语言理解障碍分类及个体康复教育建议；其中verbal deafness指语言理解障碍分类，不能等同于听力损失。研究对象为脑瘫及语言障碍，非明确听障教育对象。",
+    "evidence_basis": "ABSTRACT_ONLY",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "研究对象为脑瘫儿童；分类依据语言理解和表达功能，非听力损失。"
+      }
+    ],
+    "review_status": "模型摘要初筛；原始摘要与清单ID关联，未提供PDF；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无目标PDF，不能核查实际题名。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 112
+  },
+  {
+    "sequence": 113,
+    "id": "WOS-000287539700002",
+    "title": "Brain activations associated with sign production using word and picture inputs in deaf signers",
+    "authors": "Hu, ZG; Wang, WJ; Liu, HY; Peng, DL; Yang, YH; Li, KC; Zhang, JX; Ding, GS",
+    "year": "2011",
+    "doi": "10.1016/j.bandl.2010.11.006",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D04",
+      "D06"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋人手语者从文字与图片产生手语的认知神经机制研究",
+    "reason": "虽采用功能磁共振，但并非一般脑功能比较：研究明确围绕聋生书面语加工，将印刷词转为手语与图片命名比较，结果讨论书面语作为第二语言的形义联系及缺少语音通达对词汇加工的影响，并结合手语习得年龄和家庭语言经验解释边界。按D04及D06纳入，L3；未直接测量教学效果。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "读写教育问题及文字转手语研究目的"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "文字与图片手语产出比较任务"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "书面语第二语言学习及形义通达机制讨论"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "手语习得年龄和家庭语言经验局限"
+      }
+    ],
+    "review_status": "模型初筛；首页渲染目视核对，正文关键章节文本核查；未逐页目视核查全部图表；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Brain activations associated with sign production using word and picture inputs in deaf signers",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 113
+  },
+  {
+    "sequence": 114,
+    "id": "WOS-000079526600011",
+    "title": "The relationship of self-rated vision and hearing to functional status and well-being among seniors 70 years and older",
+    "authors": "Lee, P; Smith, JP; Kington, R",
+    "year": "1999",
+    "doi": "10.1016/S0002-9394(98)00418-8",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "70岁以上老年人自评视听功能与日常功能状态关系",
+    "reason": "六页扫描版经目视核对，研究基于7320名社区老年人调查，分析自评视力及听力与日常生活功能状态的关系。教育仅作为社会人口学调整变量，表3、表4及讨论不支持教育过程或听障教育结果。按E09排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "题名、摘要及研究结局"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "方法及人口学控制变量"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "表3和表4功能状态调整分析"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "附录所列日常生活活动"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "The relationship of self-rated vision and hearing to functional status and well-being among seniors 70 years and older",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 114
+  },
+  {
+    "sequence": 115,
+    "id": "WOS-000406831100044",
+    "title": "Interventions to prevent occupational noise-induced hearing loss",
+    "authors": "Tikka, C; Verbeek, JH; Kateman, E; Morata, TC; Dreschler, WA; Ferrite, S",
+    "year": "2017",
+    "doi": "10.1002/14651858.CD006396.pub4",
+    "I1": "是",
+    "I2": "否",
+    "I3": "是",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 4,
+    "decision": "EXCLUDE",
+    "primary_E": "E01",
+    "U_codes": [],
+    "study_content": "职业噪声性听力损失预防措施Cochrane综述",
+    "reason": "正文独立分析噪声暴露工人听力保护器佩戴训练及听力保护计划，确有职业安全培训，但研究对象是职业噪声暴露或听损风险工人，培训目的为预防噪声损伤；未建立已有听障者专项教育研究。个别听阈变化后的监测属于听损预防监测，不构成听障专项培训。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "封面题名及DOI"
+      },
+      {
+        "source_id": "P0020",
+        "supports": "纳入标准及预防结局"
+      },
+      {
+        "source_id": "P0026",
+        "supports": "噪声暴露工人及培训内容"
+      },
+      {
+        "source_id": "P0035",
+        "supports": "听力保护干预结果总结"
+      }
+    ],
+    "review_status": "模型初筛；首页渲染目视核对，正文关键章节文本核查；未逐页目视核查全部图表；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Interventions to prevent occupational noise-induced hearing loss",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 115
+  },
+  {
+    "sequence": 116,
+    "id": "WOS-000423077800017",
+    "title": "The Effect of Hearing Loss on Novel Word Learning in Infant- and Adult-Directed Speech",
+    "authors": "Robertson, VS; von Hapsburg, D; Hay, JS",
+    "year": "2017",
+    "doi": "10.1097/AUD.0000000000000455",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D02",
+      "D04"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障幼儿在面向婴儿和成人的言语条件下新词学习实验",
+    "reason": "研究纳入16名感音神经性听损幼儿和16名听力正常匹配幼儿，通过听看范式比较两种言语类型下新词学习准确性和反应时间。新词习得为直接测量结果，不是纯言语识别，符合儿童语言学习及认知学习主题。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "题名及新词学习目的"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "参与者及方法"
+      },
+      {
+        "source_id": "P0009",
+        "supports": "新词学习结果"
+      },
+      {
+        "source_id": "P0012",
+        "supports": "听障儿童词汇学习及讨论"
+      }
+    ],
+    "review_status": "模型初筛；首页渲染目视核对，正文关键章节文本核查；未逐页目视核查全部图表；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "The Effect of Hearing Loss on Novel Word Learning in Infant- and Adult-Directed Speech",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 116
+  },
+  {
+    "sequence": 117,
+    "id": "WOS-000426652200001",
+    "title": "A program to respond to otitis media in remote Australian Aboriginal communities: a qualitative investigation of parent perspectives",
+    "authors": "Jones, C; Sharma, M; Harkus, S; McMahon, C; Taumoepeau, M; Demuth, K; Mattock, K; Rosas, L; Wing, R; Pawar, S; Hampshire, A",
+    "year": "2018",
+    "doi": "10.1186/s12887-018-1081-3",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05",
+      "D10"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "澳大利亚偏远原住民社区中耳炎相关听损儿童家庭语言与入学准备项目",
+    "reason": "LiTTLe项目明确应对中耳炎相关波动性听损风险，促进幼儿语言输入、家长听力健康知识与入学准备。访谈9名照护者、涉及12名儿童，独立分析听损儿童手势沟通、语言策略、早期读写活动和学校准备。具备听障专项教育案例，而非单纯耳病治疗。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "项目教育与听力健康目标"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "波动性听损儿童的语言输入项目设计"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "家长语言与听力知识学习"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "听损幼儿沟通策略"
+      }
+    ],
+    "review_status": "模型初筛；首页渲染目视核对，正文关键章节文本核查；未逐页目视核查全部图表；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "A program to respond to otitis media in remote Australian Aboriginal communities: a qualitative investigation of parent perspectives",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 117
+  },
+  {
+    "sequence": 118,
+    "id": "WOS-000428881100007",
+    "title": "Superordinate Precision: An Examination of Academic Writing Among Bilingual Deaf and Hard of Hearing Students",
+    "authors": "Scott, JA; Hoffmeister, RJ",
+    "year": "2018",
+    "doi": "10.1093/deafed/enx052",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D03",
+      "D06"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "双语聋及重听中学生学术英语定义写作上位概念精确性研究",
+    "reason": "研究针对双语聋校学生，测量美国手语能力、学术英语、阅读理解与定义写作上位概念精确性。正文报告语言能力与写作表现关系，并讨论学术写作测评和教学含义，属于直接学业及双语读写研究。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究题名与读写教育目的"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "研究问题与方法"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "写作精确性评价及结果"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "回归结果及学术写作讨论"
+      }
+    ],
+    "review_status": "模型初筛；首页渲染目视核对，正文关键章节文本核查；未逐页目视核查全部图表；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Superordinate Precision: An Examination of Academic Writing Among Bilingual Deaf and Hard of Hearing Students",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 118
+  },
+  {
+    "sequence": 119,
+    "id": "CNKI-JNL-00061",
+    "title": "江苏省兴化市特殊教育学校——育自立人生,筑融合之路",
+    "authors": "",
+    "year": "2026-04-10",
+    "doi": null,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育学校图文宣传介绍",
+    "reason": "一页图片型PDF经目视核读，标题与清单一致，内容为学校沿革、育人理念、康复与职业教育办学特色、荣誉及活动照片；没有独立学术研究问题、方法或论证结构，属于学校宣传介绍。即使涉及特殊教育，仍不符合学术文献类型资格。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校概况、办学理念、荣誉及活动照片，整页图文宣传"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "江苏省兴化市特殊教育学校——育自立人生,筑融合之路",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 119
+  },
+  {
+    "sequence": 120,
+    "id": "CNKI-JNL-00068",
+    "title": "长春大学特殊教育学院学生作品",
+    "authors": "隆双;徐文静",
+    "year": "2026-03-30",
+    "doi": null,
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育学院学生美术作品展示",
+    "reason": "一页图片型PDF经目视核读，标题匹配，页面展示两幅美术作品及名称、作者（听障学生）、指导教师信息，无独立研究或教育分析正文。作者具有听障身份并不能使作品展示成为学术研究。按类型不符排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "作品插图及作品名称、作者、指导教师标签"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "长春大学特殊教育学院学生作品",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 120
+  },
+  {
+    "sequence": 121,
+    "id": "CNKI-JNL-00081",
+    "title": "浙江省宁波市特殊教育中心学校——以生为本 融爱汇智",
+    "authors": "",
+    "year": "2026-02-10",
+    "doi": null,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育中心学校图文办学介绍",
+    "reason": "两页扫描图文材料已全部目视核查，展示宁波市特殊教育中心学校职业教育、校企合作、课程与实习及相关荣誉和活动照片，包含听障学生职业教育事实，但呈现形式为学校办学成果宣传，不是独立学术论文。按资格优先E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "校名标题、职业教育简介及照片"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "课程、就业及校企合作成果宣传"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "浙江省宁波市特殊教育中心学校——以生为本 融爱汇智",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 121
+  },
+  {
+    "sequence": 122,
+    "id": "CNKI-JNL-00100",
+    "title": "长春大学特殊教育学院学生作品",
+    "authors": "孙思杰;杨晓盼;宁欢欢;费维嵘",
+    "year": "2025-12-30",
+    "doi": null,
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育学院学生设计作品展示",
+    "reason": "两页图像PDF均已目视核对，实际为IP形象设计、海报、数字插画等学生作品及作者和指导教师标注；无研究方法、教育过程分析或学术论证。听障学生创作不等于学术教育研究，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "IP形象设计作品及作者指导教师"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "海报、数字插画作品展示"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "长春大学特殊教育学院学生作品",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 122
+  },
+  {
+    "sequence": 123,
+    "id": "CNKI-JNL-00120",
+    "title": "长春大学特殊教育学院学生作品",
+    "authors": "郑伟杰;王笑娜;费维嵘;宁欢欢",
+    "year": "2025-10-30",
+    "doi": null,
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育学院学生艺术与设计作品展示",
+    "reason": "两页图像PDF均为作品展页，题名与清单相符，内容为海报、数字插画、雕塑等作品及听障学生作者与指导教师信息；无独立学术正文，不能因作者身份或作品题材而纳入听障教育研究。按类型不符排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "海报作品及作品作者、导师标注"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "数字插画、雕塑等作品展示"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "长春大学特殊教育学院学生作品",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 123
+  },
+  {
+    "sequence": 124,
+    "id": "CNKI-JNL-00198",
+    "title": "长春大学特殊教育学院学生作品",
+    "authors": "石丹阳;刘天琪",
+    "year": "2025-05-15",
+    "doi": null,
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育学院学生插画及绘画作品展示",
+    "reason": "一页图像PDF已目视核对，内容为两幅艺术作品及作品名称、听障学生作者和指导教师信息，未包含研究问题、方法、结果或独立教育论证。属于学生作品展示而非学术论文，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "两幅艺术作品与作者、指导教师标签"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "长春大学特殊教育学院学生作品",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 124
+  },
+  {
+    "sequence": 125,
+    "id": "CNKI-JNL-00204",
+    "title": "长春大学特殊教育学院学生作品",
+    "authors": "于婷;杨晓盼;许巾巾;尹雨晴",
+    "year": "2025-04-30",
+    "doi": null,
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育学院学生角色设计、插画与油画展示",
+    "reason": "两页图像PDF已全部目视核对，内容为角色设计、IP形象、插画、油画等学生作品及作者和指导教师标签。没有独立学术研究或教育分析正文；类型资格明确不符，不因听障作者身份将作品展页纳入。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "角色设计与IP形象作品展示"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "插画、油画及作者指导教师标注"
+      }
+    ],
+    "review_status": "模型初筛；自动提取无正文，全部页面渲染及目视检查，未OCR；独立人工复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "长春大学特殊教育学院学生作品",
+      "reason": "原ZIP目标PDF首页实际题名与清单一致；有作者的条目结合作者信息核对。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+    "source_manifest_record": 125
+  }
+]
