@@ -1,0 +1,157 @@
+{
+  "worker": "D",
+  "run_token": "D-20261128T220655988Z-rus8go9a",
+  "version": 1,
+  "order": "descending",
+  "base_commit": "516b1f0014bd6f47a7697118b424219323b68e2f",
+  "revision_basis": "稳定ID首次审核",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "7625edc4721a50fcea9c5eb8634b3621813da7ab",
+  "records": [
+    {
+      "sequence": 503,
+      "id": "CNKI-JNL-04373",
+      "title": "爱心·奉献",
+      "authors": "李春霖",
+      "year": "2003-05-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04373/CNKI-JNL-04373.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "爱心·奉献",
+        "source_id": "P1",
+        "reason": "扫描页题名及署名与清单对应"
+      },
+      "pdf_authors": "李春霖",
+      "pdf_journal": "现代特殊教育",
+      "pdf_issue": "2003-5",
+      "pdf_doi_status": "清单及核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "教师在师生心语栏目撰写的职业感想，围绕特教教师的投入与奉献，举聋儿发声训练和师生交流等见闻。全文同时涉及多类残疾学生，聋儿片段服务于抒情叙事，没有独立的课程、课堂、学习或语言康复分析。",
+      "study_content": "教师在师生心语栏目撰写的职业感想，围绕特教教师的投入与奉献，举聋儿发声训练和师生交流等见闻",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "栏目、题名与署名，以及右栏听障相关见闻和全文结语"
+        }
+      ],
+      "review_status": "目视核读PDF第1–1页的全部目标正文，无不可读目标页。栏目装饰图已查看，无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 502,
+      "id": "CNKI-JNL-04372",
+      "title": "为学生的明天奠基——江苏省宜兴市聋校积极研发职教校本课程的实践报告",
+      "authors": "沈玉林",
+      "year": "2003-05-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04372/CNKI-JNL-04372.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "为学生的明天奠基——江苏省宜兴市聋校积极研发职教校本课程的实践报告",
+        "source_id": "P1",
+        "reason": "扫描页题名及署名与清单对应"
+      },
+      "pdf_authors": "本刊记者沈玉林",
+      "pdf_journal": "现代特殊教育",
+      "pdf_issue": "2003-5",
+      "pdf_doi_status": "清单及核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "期刊实践报告对宜兴聋校陶艺校本课程作具体分析，交代课程开发的地方产业背景、实施时间、六至九年级课程安排和职业分流，说明教材、评价配套和学生作品表现。署名为记者，全文具备独立的课程实践分析。",
+      "study_content": "期刊实践报告对宜兴聋校陶艺校本课程作具体分析，交代课程开发的地方产业背景、实施时间、六至九年级课程安排和职业分流，说明教材、评价配套和学生作品表现",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "题名、署名及陶艺校本课程开发背景"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "分年级课时与内容、教材及评价方案和实践表现"
+        }
+      ],
+      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读目标页。题图已查看，无关键数据图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 501,
+      "id": "CNKI-JNL-04371",
+      "title": "你的笑容真美——聋校心理教育个案分析",
+      "authors": "张双平;李桃芬",
+      "year": "2003-05-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04371/CNKI-JNL-04371.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "你的笑容真美——聋校心理教育个案分析",
+        "source_id": "P1",
+        "reason": "扫描页题名及署名与清单对应"
+      },
+      "pdf_authors": "张双平；李桃芬",
+      "pdf_journal": "现代特殊教育",
+      "pdf_issue": "2003-5",
+      "pdf_doi_status": "清单及核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "聋校心理教育个案描述一名六年级听障学生，记录教师组织表情游戏、同伴互评及积极反馈的过程，并报告之后观察到的课堂与学习表现变化。结果为教师的个案观察。两页分隔线另一侧的文章不用于本决定。",
+      "study_content": "聋校心理教育个案描述一名六年级听障学生，记录教师组织表情游戏、同伴互评及积极反馈的过程，并报告之后观察到的课堂与学习表现变化",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "上半页目标文题名、署名、学生状态及情绪教育游戏"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "下半页目标续文的同伴互评、听力情况及教师观察"
+        }
+      ],
+      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读目标页。目标文章无关键图表，第二页上半页插图属另一篇文章。模型初筛，独立复核未完成。"
+    }
+  ]
+}
