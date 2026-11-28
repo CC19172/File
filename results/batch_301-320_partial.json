@@ -320,39 +320,55 @@
     "title": "文化构建:学校活力的源泉所在",
     "year": "2010-01-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "U_codes": [],
+    "study_content": "以上海市聋哑青年技术学校为例分析学校文化和职业课程建设。",
+    "reason": "文章以该聋校办学实践为基础，独立论述理念、环境、管理及课程文化。课程部分分析升学与就业双预备模式、文化课与专业课配置、专业设置本土化、课程资源和校本开发，明确针对聋生教育需要，并非单纯学校宣传。目标文章首末页与其他文章共享版面，已区分。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 15,
+        "supports": "题名、沈幼生及杨七平署名；聋生中等职业教育学校背景"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 16,
+        "supports": "聋生职业教育目标及学校环境育人"
+      },
+      {
+        "source_id": "P0003",
+        "printed_page": 17,
+        "supports": "双预备课程、专业设置和课程结构"
+      },
+      {
+        "source_id": "P0004",
+        "printed_page": 18,
+        "supports": "目标文章下半页的校本课程开发和教师专业发展"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查目标正文；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "文化构建:学校活力的源泉所在",
+      "reason": "扫描原文题名与作者和清单一致（标点差异不影响身份）",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03331/CNKI-JNL-03331.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
@@ -446,39 +462,39 @@
     "title": "浙江地市级特校校长集聚温岭聋校研讨特校发展",
     "year": "2010-05-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
-    "primary_E": null,
-    "U_codes": [
-      "U01"
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D09"
     ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "记者报道浙江特校校长研讨会及温岭聋校职业教育办学经验。",
+    "reason": "《现代特殊教育》动态栏目正文采用本刊讯形式，署名本刊记者达理，简报特校校长会议、发言和校校企合作模式。虽包含温岭聋校职业教育内容，但目标条目是新闻简讯，并未开展独立学术研究或系统教学论证，按资格排除E12。该页上半部分是其他文章，不作为证据。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 34,
+        "supports": "页面下半部动态栏目、题名、本刊讯、会议报道及记者署名"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查目标正文；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "浙江地市级特校校长集聚温岭聋校研讨特校发展",
+      "reason": "扫描原文题名与作者和清单一致（标点差异不影响身份）",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03355/CNKI-JNL-03355.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
