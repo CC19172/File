@@ -1,0 +1,159 @@
+{
+  "worker": "D",
+  "run_token": "D-20261128T201048583Z-eg0v0yy4",
+  "version": 1,
+  "order": "descending",
+  "base_commit": "a97a2e4e582ab8e051b98167795b06628847d2c4",
+  "revision_basis": "稳定ID首次审核",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "7625edc4721a50fcea9c5eb8634b3621813da7ab",
+  "records": [
+    {
+      "sequence": 509,
+      "id": "CNKI-JNL-04379",
+      "title": "一项前景光明的探索",
+      "authors": "张宁生;胡雅梅;黄丽娇",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04379/CNKI-JNL-04379.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "一项前景光明的探索",
+        "source_id": "P1",
+        "reason": "扫描页题名及作者对应清单"
+      },
+      "pdf_authors": "张宁生；胡雅梅；黄丽娇",
+      "pdf_issue": null,
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "署名文章从作者所做聋人文化调查出发，对中国聋校的双语双文化教学模式展开独立论证，具体讨论作为第一语言的手语、聋人教师在课堂中的作用以及聋人文化课程内容。页尾注明节选自调查报告，未见库内重复的决定性证据。",
+      "study_content": "署名文章从作者所做聋人文化调查出发，对中国聋校的双语双文化教学模式展开独立论证，具体讨论作为第一语言的手语、聋人教师在课堂中的作用以及聋人文化课程内容",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "署名、教学模式的三项独立论证及页尾节选说明"
+        }
+      ],
+      "review_status": "目视阅读1页，无数据图表。边栏刊期难辨，清单登记为2003-09-15。目标正文无不可读页。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 508,
+      "id": "CNKI-JNL-04378",
+      "title": "一切为了聋儿——“第三届聋儿双语双文化经验交流会”侧记",
+      "authors": "黎红;雨林;毛羽",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04378/CNKI-JNL-04378.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "一切为了聋儿——“第三届聋儿双语双文化经验交流会”侧记",
+        "source_id": "P2",
+        "reason": "第2页题名符合清单；毛羽为摄影署名"
+      },
+      "pdf_authors": "本刊记者黎红、雨林；摄影毛羽",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D06"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "正文为记者撰写的会议侧记，报道聋儿双语实验班实例与项目组介绍，并转述与会者关于师资、手语规范和后续评估的意见。虽含具体教育材料，条目体裁为会议报道，未提供记者独立开展的学术分析，按E12排除。",
+      "study_content": "正文为记者撰写的会议侧记，报道聋儿双语实验班实例与项目组介绍，并转述与会者关于师资、手语规范和后续评估的意见",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "右栏为目标侧记开篇，左栏为另文"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "实际题名、记者与摄影署名及实验班实例"
+        },
+        {
+          "source_id": "P3",
+          "pdf_page": 3,
+          "supports": "项目组介绍与会议发言报道"
+        }
+      ],
+      "review_status": "目视阅读全部3页，核查第2页题图与署名，无数据图表。目标正文无不可读页。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 507,
+      "id": "CNKI-JNL-04377",
+      "title": "关注“双语教学”",
+      "authors": "达理",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04377/CNKI-JNL-04377.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "关注“双语教学”",
+        "source_id": "P1",
+        "reason": "左栏标题符合清单；达理为栏目主持"
+      },
+      "pdf_authors": "栏目主持：达理",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "否",
+      "D_codes": [
+        "D06"
+      ],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "目标文章以主持人语引介本期聋儿双语专题，简述双语双文化教学的定义、国内外背景及争议，并引导读者阅读随后的会议报道与两篇观点文章。正文属于栏目导读，未提供独立的教育研究或论证，按E12排除。",
+      "study_content": "目标文章以主持人语引介本期聋儿双语专题，简述双语双文化教学的定义、国内外背景及争议，并引导读者阅读随后的会议报道与两篇观点文章",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "左栏主持人语、栏目主持署名及对后续专题文章的导读，右栏为另文"
+        }
+      ],
+      "review_status": "目视阅读1页，无数据图表。目标正文无不可读页。模型初筛，独立复核未完成。"
+    }
+  ]
+}
