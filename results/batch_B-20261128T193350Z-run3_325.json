@@ -1,0 +1,36 @@
+[
+  {
+    "id": "CNKI-JNL-03425",
+    "sequence": 325,
+    "title": "徐州市特殊教育中心康复融合教育概览",
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "单页机构图文展示，介绍康复教育中心及设施、训练和融合活动。",
+    "reason": "目标PDF为单页彩色机构介绍，题名与清单相符，正文为机构规模简介及五幅活动、设施照片和图注，署有供稿与责任编辑信息。页面没有独立学术论证或研究结构，属于宣传展示性质而非学术期刊论文；虽涉及聋儿康复融合教育，基本资格不满足，按E12排除。",
+    "evidence": [
+      {
+        "source_id": "P1",
+        "pdf_page": 1,
+        "supports": "单页图文展示的实际版式、机构简介及活动照片支持类型判定。"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "徐州市特殊教育中心康复融合教育概览",
+      "reason": "单页彩色图像标题一致",
+      "source_id": "P1"
+    },
+    "pdf_content_status": "TARGET_PAGE_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "evidence_basis": "PDF_VISUAL",
+    "review_status": "模型初筛；目视核读PDF唯一页内嵌彩色图像（倒置）；独立复核未完成。",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  }
+]
