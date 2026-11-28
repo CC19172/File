@@ -154,37 +154,42 @@
     "cnki_pdf_internal_file_code": "MSJY201424097",
     "pdf_page_object_count": 1,
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02328/CNKI-JNL-02328.pdf",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D06",
+      "D07"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U02",
-      "U03",
-      "U04"
+    "U_codes": [],
+    "study_content": "手语动画作为聋人手语学习资源的开发必要性与设计流程。",
+    "reason": "目视核读单页，题名及王宇署名匹配。文章独立讨论聋童口语训练和手语学习的教育需求，明确手语动画为教学资源，分析资源设计目的、词汇确定、角色场景与动作设计等流程。虽技术开发占较大篇幅且无学习效果验证，但存在具体听障手语教育资源论证，达到L3；按边界规则纳入。",
+    "evidence_basis": "PDF_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "printed_page": 111,
+        "supports": "摘要、开发必要性、设计目的与开发流程明确联系聋童手语学习；无效果评估。"
+      }
     ],
-    "study_content": "目标原文内容待核实",
-    "reason": "图像型PDF未读到正文，且清单无摘要，精确题名作者检索未取得匹配原始摘要。手语动画可能属于教育资源或单纯技术开发，现无证据区分，不依据题名排除或纳入。",
-    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
-    "decision_stage": "ATTEMPTED_SCREENING",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U02"
-    ],
-    "evidence": [],
-    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "review_status": "模型初筛；CCITT扫描页解码为PNG并目视核查全部目标页；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "手语动画开发探讨",
+      "reason": "第1页题名及作者署名与清单对应",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "pdf_content_status": "TARGET_ARTICLE",
+    "search_date": "2026-11-28",
+    "visual_reassessment_date": "2026-11-28"
   },
   {
     "sequence": 205,
@@ -286,37 +291,51 @@
     "cnki_pdf_internal_file_code": "KFJY201503092",
     "pdf_page_object_count": 2,
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02359/CNKI-JNL-02359.pdf",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D06",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U02",
-      "U03",
-      "U04"
+    "U_codes": [],
+    "study_content": "聋人大学生汉语课程的阅读写作内容、学生中心教学、手语与多媒体支持及实践活动。",
+    "reason": "目视核读两页，王丹阳署名、题名与清单匹配，刊于《开封教育学院学报》2015年第3期。文章具体讨论阅读选篇、实用文体写作、分组讨论、学习兴趣与自学能力培养、多媒体及手语辅助教学和课外实践，心理关怀与汉语教学直接结合，符合I1–I4。",
+    "evidence_basis": "PDF_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "printed_page": 193,
+        "supports": "题名、作者、摘要及阅读与实用写作教学内容选择"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "printed_page": 194,
+        "supports": "学生中心教学、学习兴趣、自学能力、多媒体、手语与开放课堂"
+      }
     ],
-    "study_content": "目标原文内容待核实",
-    "reason": "目标PDF为图像型，尚未读出正文；网络仅出现同题题目列表而非王丹阳原始摘要，不能判定其为语言教育、心理教育或一般心理关怀。",
-    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
-    "decision_stage": "ATTEMPTED_SCREENING",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U02"
-    ],
-    "evidence": [],
-    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "review_status": "模型初筛；CCITT扫描页解码为PNG并目视核查全部目标页；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "汉语言视角下的聋生心灵关怀",
+      "reason": "第1页题名及作者署名与清单对应",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "pdf_content_status": "TARGET_ARTICLE",
+    "search_date": "2026-11-28",
+    "visual_reassessment_date": "2026-11-28",
+    "verified_doi": "10.3969/j.issn.1008-9640.2015.03.091"
   },
   {
     "sequence": 208,
@@ -328,43 +347,57 @@
     "cnki_pdf_internal_file_code": "KFJY201503083",
     "pdf_page_object_count": 2,
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02360/CNKI-JNL-02360.pdf",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D04",
+      "D05",
+      "D10"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U02",
-      "U03",
-      "U04"
+    "U_codes": [],
+    "study_content": "聋人大学生心理健康教育体系、双语师资、专用教材、课程设计和校园支持。",
+    "reason": "目视核读两页，郭爱鸽署名、题名与清单一致，刊于《开封教育学院学报》2015年第3期。除心理健康现状外，文章独立分析教育体系和教师培养，并具体提出课程知识、体验和行为训练相结合、案例与角色扮演、团体训练、可视化双语教材等教学方案，教育为核心，符合I1–I4。",
+    "evidence_basis": "PDF_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "printed_page": 173,
+        "supports": "题名、作者、摘要及教育制度和师资建设"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "printed_page": 174,
+        "supports": "教育课程、具体教学形式、专用教材、资源及校园支持网络"
+      }
     ],
-    "study_content": "目标原文内容待核实",
-    "reason": "目标PDF为图像型且无清单摘要；联网仅见其他论文对题名的引用，未取得郭爱鸽的原始摘要。心理健康教育是否有实质课程或教育分析仍须核实。",
-    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
-    "decision_stage": "ATTEMPTED_SCREENING",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U02"
-    ],
-    "evidence": [],
-    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "review_status": "模型初筛；CCITT扫描页解码为PNG并目视核查全部目标页；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "聋人大学生心理健康教育的现状与思考",
+      "reason": "第1页题名及作者署名与清单对应",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "UNREADABLE_SCAN",
+    "pdf_content_status": "TARGET_ARTICLE",
     "links": [
       {
         "url": "https://www.oalib.com/research/6762879",
         "type": "其他文献引用线索，不作纳排证据"
       }
     ],
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "visual_reassessment_date": "2026-11-28",
+    "verified_doi": "10.3969/j.issn.1008-9640.2015.03.082"
   },
   {
     "sequence": 209,
