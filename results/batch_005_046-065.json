@@ -1,0 +1,939 @@
+[
+  {
+    "sequence": 46,
+    "id": "WOS-001852002900001",
+    "title": "Hearing loss and tympanostomy tube outcomes in primary ciliary dyskinesia",
+    "authors": "Arida-Moody, L; Solis, RN; O'Connor, MG; Virgin, FW",
+    "year": 2026,
+    "doi": "10.1016/j.ijporl.2026.112969",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "原发性纤毛运动障碍儿童的听损、置管结局及教育支持需求。",
+    "reason": "目标摘要报告40名患者的回顾性病历研究，26名确诊听损，其中5名需要学校个别化教育计划（IEP），并明确将IEP列入数据收集及结果。这是听损儿童具体教育支持需求，而非仅报告受教育年限，符合D01。原PDF为2016年同疾病综述，不作为目标研究内容证据。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要Methods与Results：教育计划为明确采集变量，听损亚组5/26需要IEP。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Primary Ciliary Dyskinesia",
+      "reason": "第1页为Knowles等2016年综述，题名作者及年份不同。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 46
+  },
+  {
+    "sequence": 47,
+    "id": "WOS-001876340900001",
+    "title": "Barriers and facilitators to educational inclusion of deaf and hard-of-hearing students in mainstream educational settings: a scoping review",
+    "authors": "Al-Ghanim, SA; Maamor, N; Khairuddin, KF; Wahab, NAA",
+    "year": 2026,
+    "doi": "10.1093/jdsade/enag067",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "使用口语和聆听技术的听障学生普通学校融合教育影响因素范围综述。",
+    "reason": "摘要明确使用PCC框架检索三库及灰色文献，汇总21国33项研究，独立分析学生、教师、环境及家庭因素，包括语言沟通能力、教师培训、资源和家校合作。学校融合教育为核心，听障指向明确。PDF是联合国公约，不代替目标论文。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要研究范围、33项研究及四类融合因素支持D01、D02、D05、D07。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Convention on the Rights of Persons with Disabilities and Optional Protocol",
+      "reason": "第1页为联合国公约封面；全文文本检索未发现目标题名。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 47
+  },
+  {
+    "sequence": 48,
+    "id": "WOS-001881154800001",
+    "title": "Intersectionality of Giftedness, Deafness, and Latina Identity: A Narrative Inquiry",
+    "authors": "Desmet, OA; Guzman-Roman, S; Miller, E",
+    "year": 2026,
+    "doi": "10.1177/02614294261418883",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D08"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障、资优与拉丁裔身份交叉对教育经历的影响：叙事探究。",
+    "reason": "摘要说明使用自我叙事、反思日志及三维叙事框架分析一名22岁研究生的教育经历，形成资优识别、合理便利、家庭倡导、文化导航等主题。这是有方法和主题分析的教育质性研究，并非单纯人物传记。现有三页PDF仅访谈问卷，不将问卷当作结果。",
+    "evidence_basis": "ABSTRACT_SUPPLEMENT",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要明确叙事研究方法、教育经历及四个主题，包括资优识别和支持需求。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": "Interview Questionnaire for Gifted DHH Latina Study",
+      "reason": "第1页明确为补充访谈问卷，第2—3页为访谈问题，未见期刊主文。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "SUPPLEMENT_ONLY",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 48
+  },
+  {
+    "sequence": 49,
+    "id": "WOS-001888761300013",
+    "title": "Prevalence and predictors of vision, hearing, and locomotor impairments among the elderly in Chengalpattu District, Tamil Nadu, India: A cross-sectional study",
+    "authors": "Gollapalli, PK; Ramesh, P; Kannan, SR; Vijayan, M; Anushuya, M; Meena, D",
+    "year": 2026,
+    "doi": "10.4103/jncd.jncd_94_26",
+    "I1": "是",
+    "I2": "否",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E02",
+    "U_codes": [],
+    "study_content": "印度农村老年人视力、听力及运动障碍患病率和预测因素横断面调查。",
+    "reason": "目标摘要报告340名一般老年人的多类功能障碍患病率，文盲状态与总体障碍有关。听损有患病率数据但无听障专项教育研究，健康教育仅在结论列作一般建议，不能把总体障碍风险的教育变量解释为听障教育。原PDF为印度老龄化报告，不作内容证据。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要Methods、Results及Conclusion：一般老年群体、多种障碍患病率与总体风险，教育仅风险变量及建议。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "India Ageing Report 2023: Caring for Our Elders—Institutional Responses",
+      "reason": "第1页为2023年印度老龄化报告封面，184页报告文本中未检出目标题名。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 49
+  },
+  {
+    "sequence": 50,
+    "id": "WOS-001890001300001",
+    "title": "Oral Health in Deaf and Hard-of-Hearing Individuals: Addressing Widespread Global Health Barriers Through Emerging Digital Technologies-A Comprehensive Review",
+    "authors": "Di Palo, MP; Di Spirito, F; Giordano, F; De Benedetto, G; Colacurcio, EG; Ferraro, V; Prevete, O; Di Giulio, A; Garofano, M; Nunziante, A; Bramanti, A",
+    "year": 2026,
+    "doi": "10.3390/dj14090589",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D10",
+      "D09"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障者口腔健康、健康素养与数字技术的综合综述。",
+    "reason": "正确正文独立综合为听障者开发的手语及字幕口腔健康应用、四周教育干预的知识结果、知识和教育材料可及障碍，以及牙科专业人员手语培训证据。教育内容不止数字技术未来设想或一般就医沟通，符合D10及相关专业人员教育D09。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "题名、作者、综述目标及发表信息"
+      },
+      {
+        "source_id": "P0039",
+        "supports": "针对听障者的移动口腔健康教育干预及知识结果"
+      },
+      {
+        "source_id": "P0053",
+        "supports": "独立口腔健康意识与知识章节"
+      },
+      {
+        "source_id": "P0062",
+        "supports": "牙科专业人员专项手语课程和培训分析"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF首页目视及关键章节文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Oral Health in Deaf and Hard-of-Hearing Individuals: Addressing Widespread Global Health Barriers Through Emerging Digital Technologies-A Comprehensive Review",
+      "reason": "本地原始PDF首页目视及文本核对，题名作者、期刊及DOI与仓库清单相符。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 50
+  },
+  {
+    "sequence": 51,
+    "id": "WOS-001897222500044",
+    "title": "Agreement Between a Mobile Self-Administered Comprehensive Geriatric Assessment Screening Tool and Geriatrician-Administered Assessment: Cross-Sectional Feasibility Study",
+    "authors": "De Oliveira, DFCQ; Cupertino, AP; Silveira, SM; Barbosa, RC; de Vasconcellos, LS; Fernandes, LS",
+    "year": 2026,
+    "doi": "10.2196/90863",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "移动自填老年综合评估与医生评估的一致性及可行性研究。",
+    "reason": "目标摘要明确80名一般老年人完成自填与医生评估，听力障碍仅为多维临床筛查域之一，评价的是两种方式的一致性；受教育年限仅作样本描述。自填临床量表不是教育性学习活动，研究结果没有听障教育联系。原PDF为2016年人口老龄化工作论文。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要Objective、Methods及Results明确临床筛查一致性、听损评价域及教育水平样本描述。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "The Global Demography of Aging: Facts, Explanations, Future",
+      "reason": "第1页标注Bloom与Luca 2016年IZA工作论文，目标题名未在全文文本检出。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 51
+  },
+  {
+    "sequence": 52,
+    "id": "WOS-001901758200001",
+    "title": "Thirty years of scholarship in JDSDE: a systematic mapping review",
+    "authors": "Ghanbar, H; Asghari, M; Ekrami, NF",
+    "year": 2026,
+    "doi": "10.1093/jdsade/enag070",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D05",
+      "D06"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "JDSDE三十年学术研究的系统映射综述。",
+    "reason": "正确正文以1996—2025年990个发表条目为语料，其中810篇实证论文编码参与者、教育场景和研究方法；独立分析K–12及其他教育环境分布，讨论手语、读写教育、早期干预及家庭研究的变化。具有明确听障教育学术史与研究主题分析，而非仅凭期刊名称纳入。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "目标题名、作者、2026年出版信息与研究规模"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "全语料及实证论文编码方法"
+      },
+      {
+        "source_id": "P0011",
+        "supports": "教育微观场景独立分析"
+      },
+      {
+        "source_id": "P0015",
+        "supports": "手语、读写、早期干预及家庭研究主题讨论"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF首页目视及关键章节文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Thirty years of scholarship in JDSDE: a systematic mapping review",
+      "reason": "本地原始PDF首页目视及文本核对，题名作者、期刊及DOI与仓库清单相符。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 52
+  },
+  {
+    "sequence": 53,
+    "id": "WOS-001906185400001",
+    "title": "Hearing Intervention for Older Adults With Mild Cognitive Impairment",
+    "authors": "Chen, Y; Shi, HB; Xiang, ML; Li, X; Wang, ZL; Lu, W; Shen, YL; Fang, Y; Chen, J; Guan, L; Zhao, FF; Wu, ZC; Tian, R; Yu, QF; Han, K; Sheng, HB; Chen, SQ; Sun, JY; Liu, GY; Wu, H",
+    "year": 2026,
+    "doi": "10.1001/jamaneurol.2026.3395",
+    "I1": "是",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U04",
+      "U06"
+    ],
+    "study_content": "听障及轻度认知损害老年人助听器干预对认知结局的随机临床试验。",
+    "reason": "摘要报告703名受试者随机接受助听器干预或听力照护教育，主要结局为认知障碍进展。教育对照组确实存在，但摘要未报告具体课程、沟通技能训练或知识学习内容，无法区分实质健康教育与常规告知。提供的是2023年研究方案而非2026年结果论文，不能用计划内容替代实际实施证据，保留待核查。",
+    "evidence_basis": "ABSTRACT_SUPPLEMENT",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要Interventions明确助听器与听力照护教育两组；主要和次要结局为认知，未交代教育内容。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": "Chinese Hearing Solution for Improvement of Cognition in Elders Randomized Controlled Trial (CHOICE-RCT) Protocol",
+      "reason": "第1页明确为2023年11月17日第6.0版研究方案，非目标结果论文。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "SUPPLEMENT_ONLY",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 53
+  },
+  {
+    "sequence": 54,
+    "id": "WOS-001908265000001",
+    "title": "Environmental underreporting in deaf education: a scoping review and proposal",
+    "authors": "Chappell, M; Bobrycki, A; Spivey, C",
+    "year": 2026,
+    "doi": "10.1093/jdsade/enag071",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D06",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障学生数学和读写共同发展相关学校及课堂因素的范围综述。",
+    "reason": "摘要明确检索三个数据库，最终纳入三项研究，分析ASL–英语双语项目与数学、读写结果的关系，指出课堂环境因素报告不足，并提出CLEAR环境记录框架。具有听障专项教育结果和环境分析，不能因课堂机制未被分离而排除。扫描PDF实际为2010年会议声明及附页。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要目标、筛选方法、三项纳入研究及双语项目学业结局支持听障教育关联。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Vancouver 2010: A New Era: Deaf Participation and Collaboration",
+      "reason": "三页图像逐页目视核查，第1页是2010年会议原则声明，第2页未来协定，第3页定义，非目标论文。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 54
+  },
+  {
+    "sequence": 55,
+    "id": "WOS-001920597200001",
+    "title": "Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study",
+    "authors": "Schoonover, T; Horton, E; Frawley, C; Bradley, K",
+    "year": 2026,
+    "doi": "10.1177/00343552261496453",
+    "I1": "是",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U10"
+    ],
+    "study_content": "咨询专业学生使用图像回忆录减少能力主义的教学试点研究。",
+    "reason": "目标摘要表明比较实验组与对照组以评估图像回忆录教学对咨询专业学生能力主义观念的影响，教育研究指向明确，但未说明使用的作品、残疾类别及是否有听障专项教学内容或数据。不能根据一般残疾教育推定听障教育，也不能因摘要简略直接排除。原PDF为2015年另一篇教学文章。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要描述一般能力主义教学试点及实验对照设计，未报告具体残疾对象或听障专项内容。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Using Graphic Memoirs to Discuss Social Justice Issues in the Secondary Classroom",
+      "reason": "第1页作者Margaret Robbins，2015年The ALAN Review，非目标2026年试点研究。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 55
+  },
+  {
+    "sequence": 56,
+    "id": "WOS-001924086100001",
+    "title": "Does automatic captioning provide the same access as an interpreter?",
+    "authors": "Fitzmaurice, SB; Kurz, K",
+    "year": 2026,
+    "doi": "10.1093/jdsade/enag075",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D03",
+      "D06",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "自动语音识别字幕与美国手语口译在教育视频中的学习理解比较。",
+    "reason": "目标摘要报告4名英语读写能力较高的聋人成年参与者，比较K–12内容视频的实时自动字幕与ASL口译，使用前后测及体验资料分析学习增益与注意负担。研究是教育无障碍和学习理解的实质比较，非单纯字幕准确率测定；样本小限制外推，不影响纳入。原PDF为另一项字幕准确性研究。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要报告教学视频、两种教育接入条件、理解前后测及体验分析。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Accuracy of Speech-to-Text Captioning for Students Who are Deaf or Hard of Hearing",
+      "reason": "第1页题名及作者Pam Millett与目标Fitzmaurice、Kurz不同。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 56
+  },
+  {
+    "sequence": 57,
+    "id": "WOS-A1983QR25200005",
+    "title": "EARLY-CHILDHOOD EDUCATION - A MEANS TO EARLIER DIAGNOSIS OF HEARING IMPAIRMENT IN THE MULTIHANDICAPPED",
+    "authors": "BERGSTROM, L; TESSIER, A",
+    "year": 1983,
+    "doi": "10.1016/S0165-5876(83)80021-4",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "多重障碍幼儿早期教育与听损诊断的跨专业协作。",
+    "reason": "目标摘要明确医学院耳科及听力学人员与三岁以下多重障碍幼儿特殊教育学校协作，在诊断和教育功能评估同时提供言语语言等教育性干预，并让家长学习在校及家庭观察与支持儿童。这是听损专项教育和家庭支持实践。单页扫描PDF实际为1971年另一篇先天性聋高危登记文章。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "原始摘要明确特殊教育学校、听损诊断协作、语言干预、教育功能评估和家长学习。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "A High Risk Registry to Find Congenital Deafness",
+      "reason": "第1页目视确认为Bergstrom等1971年文章，非1983年目标Bergstrom与Tessier论文。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 57
+  },
+  {
+    "sequence": 58,
+    "id": "WOS-A1983RV48300005",
+    "title": "MANAGING THE COMMUNICATION AND EDUCATION NEEDS OF CONGENITALLY HEARING-IMPAIRED PATIENTS",
+    "authors": "COX, BP; HORN, RM",
+    "year": 1983,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目记录，无法核实研究内容。",
+    "reason": "仓库清单有题名、作者和1983年年份，无DOI、原始摘要及PDF；题名可能提示听障沟通及教育需求，但不能证实文献类型、研究目的、实际教育内容及直接联系。按现行规则保留待核查，不凭题名纳排。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仓库manifest.csv：仅有题名、作者、年份及部分DOI；未提供摘要和PDF，不能支持内容纳排。"
+      }
+    ],
+    "review_status": "模型材料缺失检查；未进行正文或摘要内容判断；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "清单无PDF地址，本地材料目录无PDF。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 58
+  },
+  {
+    "sequence": 59,
+    "id": "WOS-A1997WU92200001",
+    "title": "Best academic practices for inclusive classrooms",
+    "authors": "KingSears, ME",
+    "year": 1997,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目记录，无法核实融合课堂研究对象及内容。",
+    "reason": "清单仅有题名、作者和年份，未提供原始摘要、DOI或PDF。融合课堂是可能的教育主题，但不能确定目标论文是否包含听障学生专项教学或数据，也不能核实文章类型。保留待核查，不能仅凭一般教育题名排除听障关联。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仓库manifest.csv：仅有题名、作者、年份及部分DOI；未提供摘要和PDF，不能支持内容纳排。"
+      }
+    ],
+    "review_status": "模型材料缺失检查；未进行正文或摘要内容判断；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "清单无PDF地址，本地材料目录无PDF。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 59
+  },
+  {
+    "sequence": 60,
+    "id": "WOS-A1992GY78700003",
+    "title": "EDUCATION OF HEARING-IMPAIRED CHILDREN IN THE UNITED-STATES",
+    "authors": "GLASSCOCK, ME",
+    "year": 1992,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目记录，题名涉及美国听障儿童教育。",
+    "reason": "清单题名提示听障儿童教育，但没有摘要、DOI或PDF，无法区分学术研究、评论、其他类型，也无法确认研究内容、教育分析及发表资格。题名仅作为后续检索线索，不能替代原文或原始摘要；保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仓库manifest.csv：仅有题名、作者、年份及部分DOI；未提供摘要和PDF，不能支持内容纳排。"
+      }
+    ],
+    "review_status": "模型材料缺失检查；未进行正文或摘要内容判断；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "清单无PDF地址，本地材料目录无PDF。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 60
+  },
+  {
+    "sequence": 61,
+    "id": "WOS-000279319800015",
+    "title": "The University of Hartford and CREC Soundbridge: A New Master's of Education in Aural Habilitation and Education of Hearing Impaired Children",
+    "authors": "Paterson, MM; Cole, E",
+    "year": 2010,
+    "doi": null,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目记录，可能涉及听障儿童教育专业硕士项目。",
+    "reason": "书目题名提示大学与机构合作的听障儿童教育和听觉康复硕士项目，但无DOI、原始摘要及PDF，无法确认是学术研究、课程介绍或其他条目，也无法核实具体课程与结果。现行规则禁止仅凭题名纳入或排除，故保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仓库manifest.csv：仅有题名、作者、年份及部分DOI；未提供摘要和PDF，不能支持内容纳排。"
+      }
+    ],
+    "review_status": "模型材料缺失检查；未进行正文或摘要内容判断；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "清单无PDF地址，本地材料目录无PDF。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 61
+  },
+  {
+    "sequence": 62,
+    "id": "WOS-A1982PK46800007",
+    "title": "AUDIOLOGY IN HEARING EDUCATION - TEMPORAL INTEGRATION FUNCTIONS IN HEARING-IMPAIRED CHILDREN",
+    "authors": "DEMPSEY, JJ; MAXON, AB",
+    "year": 1982,
+    "doi": "10.1097/00003446-198209000-00007",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目记录，题名涉及听障儿童时间整合功能。",
+    "reason": "清单提供1982年题名、作者、DOI，但无原始摘要与PDF。无法判断题名中的听觉教育是否只是栏目背景，时间整合功能是否仅为临床听力学测量，或与儿童学习有实质联系。DOI可供后续定位主文，但本轮不能凭题名裁决。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仓库manifest.csv：仅有题名、作者、年份及部分DOI；未提供摘要和PDF，不能支持内容纳排。"
+      }
+    ],
+    "review_status": "模型材料缺失检查；未进行正文或摘要内容判断；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "清单无PDF地址，本地材料目录无PDF。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 62
+  },
+  {
+    "sequence": 63,
+    "id": "WOS-A1982PK46800008",
+    "title": "AUDIOLOGY IN HEARING EDUCATION - REVISION BEHAVIORS OF NORMAL AND HEARING-IMPAIRED CHILDREN",
+    "authors": "GIVENS, GD; GREENFELD, D",
+    "year": 1982,
+    "doi": "10.1097/00003446-198209000-00008",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "仅有书目记录，题名涉及普通与听障儿童的修正行为。",
+    "reason": "清单提供1982年题名、作者及DOI，但无摘要或PDF。题名中的修正行为可能涉及语言、沟通或其他测量，无法核实具体操作、研究结果、教育联系及文章类型。不能从题名推断纳入主题，按缺证据规则保留待核查。",
+    "evidence_basis": "METADATA_ONLY",
+    "decision_stage": "METADATA_ONLY",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仓库manifest.csv：仅有题名、作者、年份及部分DOI；未提供摘要和PDF，不能支持内容纳排。"
+      }
+    ],
+    "review_status": "模型材料缺失检查；未进行正文或摘要内容判断；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "清单无PDF地址，本地材料目录无PDF。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 63
+  },
+  {
+    "sequence": 64,
+    "id": "WOS-001695923400001",
+    "title": "Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",
+    "authors": "Ogondiek, J",
+    "year": 2026,
+    "doi": "10.1080/1045988X.2026.2630343",
+    "I1": "是",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U05"
+    ],
+    "study_content": "坦桑尼亚残疾学生辅助技术可用性、使用与学业表现的横断面研究。",
+    "reason": "目标摘要明确学校辅助技术供给及使用与残疾学生学业表现的研究，但未说明残疾类别、听障学生样本、听障设备或听障专项分析。教育关联充分，听障指向仍不能确定。没有PDF，无法反查混合群体中的专项结果；保留待核查而非凭宽泛残疾类别排除。",
+    "evidence_basis": "ABSTRACT_ONLY",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要报告学校辅助技术及学业结果，但未给出听障专项对象或结果。"
+      }
+    ],
+    "review_status": "模型摘要初筛；未获得目标主文；使用仓库manifest中与题名、作者及DOI（如有）绑定的原始摘要；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "清单无PDF地址，本地材料目录无PDF。",
+      "source_id": null
+    },
+    "pdf_content_status": "MISSING",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 64
+  },
+  {
+    "sequence": 65,
+    "id": "WOS-000886782000001",
+    "title": "A Scoping Review of School-Based Sexuality Education for Children With Disabilities",
+    "authors": "Stoffers, M; Barnes, TN; Xia, Y; Jackson, J",
+    "year": 2023,
+    "doi": "10.1177/00224669221134532",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D10"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "残疾儿童学校性健康教育干预的范围综述。",
+    "reason": "正确正文纳入30篇文献，表1明确区分Jhai（2017）8名15—18岁聋及听障学生，表2逐研究提取其聋校小组课程、12次课共25小时、教育实施人员和社会技能主题。两表联合证实具体听障专项教育案例，超过仅列残疾人数的门槛，符合D01与D10；不据此推断课程效果。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "目标题名、作者、出版信息及综述目标"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "纳入研究对象分类及研究特征"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "表1中听障专项研究的对象及人数，已目视核验"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "表2中同一研究的课程安排、教育人员和聋校环境，已目视核验"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF首页目视及关键章节文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "A Scoping Review of School-Based Sexuality Education for Children With Disabilities",
+      "reason": "本地原始PDF首页目视及文本核对，题名作者、期刊及DOI与仓库清单相符。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "source_manifest_record": 65
+  }
+]
