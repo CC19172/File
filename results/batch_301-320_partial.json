@@ -61,15 +61,17 @@
     "decision": "UNCERTAIN",
     "primary_E": null,
     "U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库清单列有PDF路径，但GitHub读取接口返回空的二进制内容，不能核对题名、作者和正文。清单无摘要，本次公开检索未确认目标原始摘要；不能依据题名推定纳排。",
+    "reason": "本轮再次核查：GitHub文件读取接口返回空二进制内容，未能取得目标正文核对题名、作者及文献内容；按题名和作者进行公开检索未确认目标原始摘要。仓库清单摘要字段为空，不能仅凭题名纳排，继续保留UNCERTAIN。",
     "evidence_basis": "META_ONLY",
     "decision_stage": "PENDING_EVIDENCE",
     "fulltext_decision": "UNCERTAIN",
     "fulltext_U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "evidence": [
       {
@@ -77,7 +79,7 @@
         "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "补审已尝试读取及公开检索；仍缺可核查正文或原始摘要；独立复核未完成",
     "pdf_title_check": {
       "status": "UNCERTAIN",
       "pdf_title": null,
@@ -103,15 +105,17 @@
     "decision": "UNCERTAIN",
     "primary_E": null,
     "U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库清单列有PDF路径，但GitHub读取接口返回空的二进制内容，不能核对题名、作者和正文。清单无摘要，本次公开检索未确认目标原始摘要；不能依据题名推定纳排。",
+    "reason": "本轮再次核查：GitHub文件读取接口返回空二进制内容，未能取得目标正文核对题名、作者及文献内容；按题名和作者进行公开检索未确认目标原始摘要。仓库清单摘要字段为空，不能仅凭题名纳排，继续保留UNCERTAIN。",
     "evidence_basis": "META_ONLY",
     "decision_stage": "PENDING_EVIDENCE",
     "fulltext_decision": "UNCERTAIN",
     "fulltext_U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "evidence": [
       {
@@ -119,7 +123,7 @@
         "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "补审已尝试读取及公开检索；仍缺可核查正文或原始摘要；独立复核未完成",
     "pdf_title_check": {
       "status": "UNCERTAIN",
       "pdf_title": null,
@@ -145,15 +149,17 @@
     "decision": "UNCERTAIN",
     "primary_E": null,
     "U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库清单列有PDF路径，但GitHub读取接口返回空的二进制内容，不能核对题名、作者和正文。清单无摘要，本次公开检索未确认目标原始摘要；不能依据题名推定纳排。",
+    "reason": "本轮再次核查：GitHub文件读取接口返回空二进制内容，未能取得目标正文核对题名、作者及文献内容；按题名和作者进行公开检索未确认目标原始摘要。仓库清单摘要字段为空，不能仅凭题名纳排，继续保留UNCERTAIN。",
     "evidence_basis": "META_ONLY",
     "decision_stage": "PENDING_EVIDENCE",
     "fulltext_decision": "UNCERTAIN",
     "fulltext_U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "evidence": [
       {
@@ -161,7 +167,7 @@
         "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "补审已尝试读取及公开检索；仍缺可核查正文或原始摘要；独立复核未完成",
     "pdf_title_check": {
       "status": "UNCERTAIN",
       "pdf_title": null,
@@ -387,15 +393,17 @@
     "decision": "UNCERTAIN",
     "primary_E": null,
     "U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库清单列有PDF路径，但GitHub读取接口返回空的二进制内容，不能核对题名、作者和正文。清单无摘要，本次公开检索未确认目标原始摘要；不能依据题名推定纳排。",
+    "reason": "本轮再次核查：GitHub文件读取接口返回空二进制内容，未能取得目标正文核对题名、作者及文献内容；按题名和作者进行公开检索未确认目标原始摘要。仓库清单摘要字段为空，不能仅凭题名纳排，继续保留UNCERTAIN。",
     "evidence_basis": "META_ONLY",
     "decision_stage": "PENDING_EVIDENCE",
     "fulltext_decision": "UNCERTAIN",
     "fulltext_U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "evidence": [
       {
@@ -403,7 +411,7 @@
         "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "补审已尝试读取及公开检索；仍缺可核查正文或原始摘要；独立复核未完成",
     "pdf_title_check": {
       "status": "UNCERTAIN",
       "pdf_title": null,
@@ -420,39 +428,55 @@
     "title": "向希望的延伸——我国部分聋校高中课程建设综述(下)",
     "year": "2010-05-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "U_codes": [],
+    "study_content": "我国部分聋校高中教材建设和课程建设实践的跨校综述（下篇）。",
+    "reason": "《现代特殊教育》2010年第5期，四位作者独立总结聋校高中教材建设经验，具体分析普通教材的选择、删改、补充及校本教材开发，并按学校办学类型、学习能力与升学就业需要总结策略。包含多校具体课程案例，实质是聋校课程分析而非简单会议报道。已目视核读前5页，后2页尚未目视核读；纳入依据充分但全文完整性待复查。",
+    "evidence_basis": "PDF_PAGE_IMAGE_PARTIAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 4,
+        "supports": "题名、四位作者、教材建设主题及普通教材选择分析"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 5,
+        "supports": "泉州、毕节、芜湖等校的课程教材具体改编实例"
+      },
+      {
+        "source_id": "P0003",
+        "printed_page": 6,
+        "supports": "英语、心理健康教育、职业道德和校本教材开发"
+      },
+      {
+        "source_id": "P0005",
+        "printed_page": 8,
+        "supports": "教材加工经验和升学就业双预备教育模式"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；核读7页PDF中前5页，后2页未核读；已有明确纳入证据，独立复核及剩余页面检查未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "向希望的延伸——我国部分聋校高中课程建设综述（下）",
+      "reason": "原文题名与沈玉林、冯金宝、陈智才、柯斌署名对应",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE_PARTIAL_REVIEW",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03354/CNKI-JNL-03354.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
@@ -619,15 +643,17 @@
     "decision": "UNCERTAIN",
     "primary_E": null,
     "U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库清单列有PDF路径，但GitHub读取接口返回空的二进制内容，不能核对题名、作者和正文。清单无摘要，本次公开检索未确认目标原始摘要；不能依据题名推定纳排。",
+    "reason": "本轮再次核查：GitHub文件读取接口返回空二进制内容，未能取得目标正文核对题名、作者及文献内容；按题名和作者进行公开检索未确认目标原始摘要。仓库清单摘要字段为空，不能仅凭题名纳排，继续保留UNCERTAIN。",
     "evidence_basis": "META_ONLY",
     "decision_stage": "PENDING_EVIDENCE",
     "fulltext_decision": "UNCERTAIN",
     "fulltext_U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "evidence": [
       {
@@ -635,7 +661,7 @@
         "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "补审已尝试读取及公开检索；仍缺可核查正文或原始摘要；独立复核未完成",
     "pdf_title_check": {
       "status": "UNCERTAIN",
       "pdf_title": null,
@@ -700,39 +726,40 @@
     "title": "聋哑儿童 无声世界的有声梦想",
     "year": "2010-06-01",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
+    "I1": "否",
+    "I2": "是",
     "I3": "不明",
     "I4": "不明",
     "D_codes": [],
     "L_level": null,
-    "decision": "UNCERTAIN",
-    "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "《中国报道》封面新闻报道，记者介绍听障儿童相关情况。",
+    "reason": "PDF共4页，第一页图像标明封面报道栏目，第二页文字经内嵌Adobe-GB1字符编码解码，题名与清单一致，作者署名为本刊记者王新玲和本刊实习记者束丽娜，并有CHINA REPORT页脚。原始版面及署名明确为新闻报道而非独立学术期刊论文，故资格优先E12排除；未全文核读，不对全部教育内容作判断。",
+    "evidence_basis": "PDF_PAGE_IMAGE_AND_DECODED_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "supports": "封面图像含COVER STORY栏目标识"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 45,
+        "supports": "PDF文字编码解码确认目标题名、本刊记者王新玲、本刊实习记者束丽娜及CHINA REPORT页脚"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；资格反证明确后提前终止；未全文核读；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "聋哑儿童 无声世界的有声梦想",
+      "reason": "PDF第二页内嵌文字字符编码解码与题名及两位作者一致",
+      "source_id": "P0002"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03367/CNKI-JNL-03367.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
@@ -848,15 +875,17 @@
     "decision": "UNCERTAIN",
     "primary_E": null,
     "U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库清单列有PDF路径，但GitHub读取接口返回空的二进制内容，不能核对题名、作者和正文。清单无摘要，本次公开检索未确认目标原始摘要；不能依据题名推定纳排。",
+    "reason": "本轮再次核查：GitHub文件读取接口返回空二进制内容，未能取得目标正文核对题名、作者及文献内容；按题名和作者进行公开检索未确认目标原始摘要。仓库清单摘要字段为空，不能仅凭题名纳排，继续保留UNCERTAIN。",
     "evidence_basis": "META_ONLY",
     "decision_stage": "PENDING_EVIDENCE",
     "fulltext_decision": "UNCERTAIN",
     "fulltext_U_codes": [
-      "U01"
+      "U01",
+      "U02"
     ],
     "evidence": [
       {
@@ -864,7 +893,7 @@
         "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "补审已尝试读取及公开检索；仍缺可核查正文或原始摘要；独立复核未完成",
     "pdf_title_check": {
       "status": "UNCERTAIN",
       "pdf_title": null,
