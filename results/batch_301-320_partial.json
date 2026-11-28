@@ -504,39 +504,50 @@
     "title": "注重课堂语言实践 提高聋生语文能力",
     "year": "2010-06-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "U_codes": [],
+    "study_content": "聋校语文课堂语言实践的特点、语言习得路径及教学方法。",
+    "reason": "以聋校语文教学为中心，分析聋生语言学习的情境性、模仿性、生活性，以及自然习得与有计划教学的结合；通过课文《养蚕》《老山羊请客》等教学案例说明积累式、探究式、应用式语言实践。属于明确针对听障学生的教学论述，未提供对照试验。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 20,
+        "supports": "题名、程琼署名；聋校语文课堂实践的重要性与特点"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 21,
+        "supports": "习得与学得路径、积累及探究式实践案例"
+      },
+      {
+        "source_id": "P0003",
+        "printed_page": 22,
+        "supports": "目标文章下半部：应用式实践和结论"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查目标正文；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "注重课堂语言实践 提高聋生语文能力",
+      "reason": "扫描原文题名与作者和清单一致（标点差异不影响身份）",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03357/CNKI-JNL-03357.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
@@ -630,39 +641,45 @@
     "title": "聋校教师的特殊性",
     "year": "2010-02-10",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "U_codes": [],
+    "study_content": "论述聋校教师专业知识、能力及教学方法的特殊要求。",
+    "reason": "《绥化学院学报》2010年第30卷第1期学术论述，作者王敏。结合聋校学生特点，具体讨论教师的专业知识、手语沟通、教学能力及直观教学、练习教学和多媒体运用，并提出教师改进建议。教育对象、教师专业能力与教学论述明确；无实证效果数据。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 11,
+        "supports": "题名、作者、摘要、期刊卷期；教育对象和教师专业要求"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 12,
+        "supports": "教师专业能力、直观教学、练习教学及建议；参考文献及英文摘要"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查目标正文；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "聋校教师的特殊性",
+      "reason": "扫描原文题名与作者和清单一致（标点差异不影响身份）",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03364/CNKI-JNL-03364.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   },
@@ -842,39 +859,50 @@
     "title": "试论视觉文化对聋生智力开发的价值",
     "year": "2010-10-15",
     "doi": "",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D04",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U01"
-    ],
-    "study_content": "未核读目标正文或原始摘要。",
-    "reason": "仓库PDF二进制可获取，但本轮未完成扫描页图像目视核查。清单无摘要，本次检索未取得足以支持纳排的已确认原始摘要，故仅暂列待核查，不是完成全文筛选。",
-    "evidence_basis": "META_ONLY",
-    "decision_stage": "PENDING_EVIDENCE",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U01"
-    ],
+    "U_codes": [],
+    "study_content": "结合调查和理论分析视觉文化对聋生学习及认知发展的教育价值。",
+    "reason": "葛修娟讨论聋生视觉能力现状，报告学习计算机课程的媒介偏好及学习软件使用问题，进一步提出按年龄发展特点实施视觉教学、图像与学科知识整合、媒体辅助教学等策略，具有直接的教育关联；调查样本和方法报告有限，不将作者的智力开发主张视为因果证据。",
+    "evidence_basis": "PDF_PAGE_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
     "evidence": [
       {
-        "source_id": "META",
-        "supports": "清单ID、题名、作者和PDF路径；仅证明元数据，不证明研究内容"
+        "source_id": "P0001",
+        "printed_page": 15,
+        "supports": "题名、作者；视觉能力调查与计算机课程学习方式"
+      },
+      {
+        "source_id": "P0002",
+        "printed_page": 16,
+        "supports": "视觉文化的教育价值及不同年龄阶段教学设计"
+      },
+      {
+        "source_id": "P0003",
+        "printed_page": 17,
+        "supports": "目标文章下半部：总结及参考文献"
       }
     ],
-    "review_status": "本轮证据不足，未完成目标正文筛选；需后续审核；独立复核未完成",
+    "review_status": "模型初筛；目视核查目标正文；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "尚未目视核对目标正文题名与作者",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "试论视觉文化对聋生智力开发的价值",
+      "reason": "扫描原文题名与作者和清单一致（标点差异不影响身份）",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
+    "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03419/CNKI-JNL-03419.pdf",
     "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
   }
