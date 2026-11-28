@@ -10,3 +10,5 @@
 PDF按ID保存于review/WOS及review/CNKI。清单pdf_url为PDF直接地址。无PDF及摘要的记录不能凭题名作内容判断。请先核对PDF身份。
 
 用户补充规则：人物传记类不纳入。
+
+用户补充规则：PDF错配或只有补充材料时，优先以已确认属于目标文献的原始摘要筛选；只有摘要也不能支持明确纳排时才保留UNCERTAIN。详见[主筛选规则](screening_rules.txt)及[摘要替代审核说明](results/abstract_fallback_policy.md)。
