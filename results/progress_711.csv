@@ -8,12 +8,12 @@
 7,WOS,WOS-000402669200007,Vision and hearing impairment and occupational therapy education: Needs and current practice,已审核,INCLUDE,,
 8,WOS,WOS-000478587200001,Clinical Practice Guideline: Sudden Hearing Loss (Update),已审核,INCLUDE,,
 9,WOS,WOS-000629676100002,Congenital Hypothyroidism: A 2020-2021 Consensus Guidelines Update-An ENDO-European Reference Network Initiative Endorsed by the European Society for Pediatric Endocrinology and the European Society for Endocrinology,已审核,EXCLUDE,E11,
-10,WOS,WOS-000717413500001,The prevalence of frailty and its associated factors in an Italian institutionalized older population: findings from the cross-sectional Alvise Cornaro Center Study,已审核,UNCERTAIN,,"U01,U04"
+10,WOS,WOS-000717413500001,The prevalence of frailty and its associated factors in an Italian institutionalized older population: findings from the cross-sectional Alvise Cornaro Center Study,已审核,EXCLUDE,E09,
 11,WOS,WOS-000878164800001,Risk factors for dementia in Brazil: Differences by region and race,已审核,EXCLUDE,E09,
 12,WOS,WOS-000885901700004,"Cochlear Implantation: Concept, Results Outcomes and Quality of site",已审核,INCLUDE,,
-13,WOS,WOS-000905702600001,An analysis of how metalinguistic terms are realised in British sign language in the context of teaching English to deaf learners,已审核,UNCERTAIN,,"U01,U10"
-14,WOS,WOS-000923081300002,Association of Aging and Cognition With Complex Speech Understanding in Cochlear-Implanted Adults Use of a Modified National Institutes of Health (NIH) Toolbox Cognitive Assessment,已审核,UNCERTAIN,,"U01,U04,U07"
-15,WOS,WOS-000936036900001,Evaluation of Cognitive Functioning Before and After Cochlear Implantation in Adults Aged 55 Years and Older at Risk for Mild Cognitive Impairment,已审核,UNCERTAIN,,"U01,U04,U07"
+13,WOS,WOS-000905702600001,An analysis of how metalinguistic terms are realised in British sign language in the context of teaching English to deaf learners,已审核,INCLUDE,,
+14,WOS,WOS-000923081300002,Association of Aging and Cognition With Complex Speech Understanding in Cochlear-Implanted Adults Use of a Modified National Institutes of Health (NIH) Toolbox Cognitive Assessment,已审核,EXCLUDE,E06,
+15,WOS,WOS-000936036900001,Evaluation of Cognitive Functioning Before and After Cochlear Implantation in Adults Aged 55 Years and Older at Risk for Mild Cognitive Impairment,已审核,EXCLUDE,E09,
 16,WOS,WOS-000973373100001,Impact of Teeth on Social Participation: Modified Treatment Policy Approach,已审核,EXCLUDE,E01,
 17,WOS,WOS-001063585400001,Psychosomatic aspects in otorhinolaryngology-historical milestones,已审核,UNCERTAIN,,U04
 18,WOS,WOS-001087416500001,Does newborn hearing screening cause anxiety among mothers? A cross-sectional study from a tertiary hospital in Malaysia,已审核,EXCLUDE,E09,
