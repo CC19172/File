@@ -1,0 +1,422 @@
+[
+  {
+    "sequence": 16,
+    "id": "WOS-000973373100001",
+    "title": "Impact of Teeth on Social Participation: Modified Treatment Policy Approach",
+    "I1": "是",
+    "I2": "否",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E01",
+    "U_codes": [],
+    "study_content": "日本老年人牙齿保留与社会参与的纵向因果模型研究。",
+    "reason": "研究对象为日本一般老年人，主要暴露为天然牙数量，结局为社会参与频率。听力损失与教育年限分别作为时变和固定调整变量；未针对听障群体开展教育专项分析。即使社会参与具有潜在学习意义，也不能由此推定实际教育内容。",
+    "evidence": [
+      {
+        "source_id": "P0003",
+        "supports": "摘要说明暴露、结局及调整变量"
+      },
+      {
+        "source_id": "P0008",
+        "supports": "教育年限为协变量"
+      },
+      {
+        "source_id": "P0009",
+        "supports": "听损为协变量"
+      },
+      {
+        "source_id": "P0040",
+        "supports": "模型调整变量说明"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Impact of teeth on social participation: modified treatment policy approach",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 17,
+    "id": "WOS-001063585400001",
+    "title": "Psychosomatic aspects in otorhinolaryngology-historical milestones",
+    "I1": "是",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U04"
+    ],
+    "study_content": "以功能性听力障碍与慢性耳鸣为例回顾德国耳鼻喉科心身医学史。",
+    "reason": "文献独立讨论耳鼻喉医生的心身医学分级培训、课程时长与医患沟通；耳鸣治疗也涉及知识学习。但培训内容指向一般耳鼻喉心身医学，耳鸣患者不必然具有听力损失，尚难确认课程是否具有明确听障专项教育指向。保留待核查以统一专业教育边界。",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "德文题名、作者、DOI及研究目标"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "耳鸣治疗中的知识学习"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "专业继续教育课程及分级资格"
+      },
+      {
+        "source_id": "P0008",
+        "supports": "一般医患沟通与心身医学培训"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Psychosomatische Aspekte in der HNO-Heilkunde – historische Meilensteine",
+      "reason": "德文原题与英文元数据对应，作者和DOI一致",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 18,
+    "id": "WOS-001087416500001",
+    "title": "Does newborn hearing screening cause anxiety among mothers? A cross-sectional study from a tertiary hospital in Malaysia",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "新生儿听力筛查前后母亲焦虑的横断面调查。",
+    "reason": "研究比较新生儿筛查结果与母亲焦虑程度，母亲教育水平仅用于焦虑关联分析。研究未实施或评估家长教育，也未测量家长知识学习结果；讨论中建议筛查人员提高知识并解释转诊含义，属于临床筛查沟通建议，不构成独立教育分析。",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "摘要报告焦虑和教育水平相关分析"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "研究目的及问卷方法"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "初筛和复筛样本与焦虑结果"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "讨论中提出解释筛查及转诊含义"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Does newborn hearing screening cause anxiety among mothers? A cross-sectional study from a tertiary hospital in Malaysia",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 19,
+    "id": "WOS-001087923800002",
+    "title": "Underrepresentation of blind and deaf participants in the All of Us Research Program",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "精准医学研究队列中盲人和聋人的代表性及交叉人口学分析。",
+    "reason": "文献分别分析聋人与盲人参与精准医学队列的代表性，教育程度用于划分社会人口学交叉亚组，衡量的是研究参与差距而非教育获得、教育过程或学业结果。讨论建议对研究人员开展残疾偏见教育，但未分析听障专项培训内容或成效。",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究目标与交叉人口学变量"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "聋人队列按教育等类别分层"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "交叉分层的代表性差距"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "一般残疾研究招募及研究人员教育建议"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Underrepresentation of blind and deaf participants in the All of Us Research Program",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 20,
+    "id": "WOS-001158402400014",
+    "title": "Mobile and collaborative application to teach lip reading to deaf children",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋童唇读、词汇与句子学习的移动协作游戏教学设计。",
+    "reason": "整期PDF第27至35页为目标论文，作者、双语题名及DOI一致。研究针对初级基础教育聋童设计唇读学习工具，包含词汇句子教学、渐进式游戏、教师规划与协作任务，属于具体教学设计而非单纯设备性能或未来设想。未验证实际学习增益不影响纳入。",
+    "evidence": [
+      {
+        "source_id": "P0027",
+        "supports": "目标文献身份、教育目的和聋童对象"
+      },
+      {
+        "source_id": "P0031",
+        "supports": "个体词汇学习及教师组织协作游戏方案"
+      },
+      {
+        "source_id": "P0033",
+        "supports": "学生使用及词汇游戏流程"
+      },
+      {
+        "source_id": "P0034",
+        "supports": "游戏反馈与教师协作任务规划"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Aplicación móvil y colaborativa para enseñar la lectura labial a niños sordos / Mobile and collaborative application to teach lip reading to deaf children",
+      "reason": "整期PDF内目标论文第27—35页，双语题名作者及DOI一致",
+      "source_id": "P0027"
+    }
+  },
+  {
+    "sequence": 21,
+    "id": "WOS-001182434500001",
+    "title": "Multi-domain prognostic models used in middle-aged adults without known cognitive impairment for predicting subsequent dementia",
+    "I1": "是",
+    "I2": "否",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 1,
+    "decision": "EXCLUDE",
+    "primary_E": "E01",
+    "U_codes": [],
+    "study_content": "无已知认知障碍的中年人痴呆预测模型Cochrane综述。",
+    "reason": "研究对象为一般中年人群，目标为评价多因素痴呆预测模型。虽然将听损与低教育列入预设预测因子，但纳入模型没有使用听损变量，教育为疾病风险预测因素而非听障教育结局。正文结果与未来研究建议均不支持独立听障教育分析。",
+    "evidence": [
+      {
+        "source_id": "P0003",
+        "supports": "研究目的与预设风险因素"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "纳入模型未使用听损"
+      },
+      {
+        "source_id": "P0013",
+        "supports": "预测变量结果及未纳入听损"
+      },
+      {
+        "source_id": "P0024",
+        "supports": "未来研究建议"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Multi-domain prognostic models used in middle-aged adults without known cognitive impairment for predicting subsequent dementia (Review)",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 22,
+    "id": "WOS-001250284300001",
+    "title": "Population attributable fractions of modifiable risk factors for dementia: a systematic review and meta-analysis",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E07",
+    "U_codes": [],
+    "study_content": "痴呆可改变风险因素人群归因分值的系统综述与Meta分析。",
+    "reason": "研究分别汇总低教育、听力损失等痴呆危险因素的人群归因分值，听损与教育均为风险暴露而非听障者的教育过程或教育结果。不同因素的并列和合并归因分析不能证明听障与教育的实质联系；研究内容属于痴呆公共卫生风险评估。",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "摘要明确危险因素归因分析"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "低教育及听损分列的归因分值"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "风险因素汇总结果"
+      },
+      {
+        "source_id": "P0013",
+        "supports": "讨论分别解释教育与听损的风险机制"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Population attributable fractions of modifiable risk factors for dementia: a systematic review and meta-analysis",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 23,
+    "id": "WOS-001264008700001",
+    "title": "Clinical Practice Guideline: Age-Related Hearing Loss",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D10",
+      "D11"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "年龄相关听损指南中的患者教育、沟通策略与辅助技术。",
+    "reason": "指南对老年听损者及照护伙伴设独立教育与沟通策略行动声明，提供患者教育具体内容及沟通技能，并以听觉康复综述证据支持减少活动限制与参与限制。教育和策略内容超出常规验配告知，满足健康教育及成人教育性康复。",
+    "evidence": [
+      {
+        "source_id": "P0020",
+        "supports": "患者教育原则和教育内容表"
+      },
+      {
+        "source_id": "P0021",
+        "supports": "沟通策略行动声明及康复证据"
+      },
+      {
+        "source_id": "P0022",
+        "supports": "具体沟通策略"
+      },
+      {
+        "source_id": "P0023",
+        "supports": "辅助沟通技术及消费者培训"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Clinical Practice Guideline: Age-Related Hearing Loss",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 24,
+    "id": "WOS-001432068000001",
+    "title": "A Novel 3D-Printed Training Platform for Ossiculoplasty with Objective Performance Evaluation",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "面向医学生的听骨链重建手术模拟训练与技能评估。",
+    "reason": "研究明确针对传导性或混合性听损的听骨链重建手术，60名高年级医学生接受标准化授课和3D打印模型操作训练，并比较操作表现。按现行I2包含直接相关专业人员及D09技能培养的宽口径暂纳入；纯外科技能培训是否属于听障教育需统一边界。",
+    "evidence": [
+      {
+        "source_id": "P0002",
+        "supports": "手术目标为改善传导性或混合性听损"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "医学生分组与训练干预"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "培训评价及问卷结果"
+      },
+      {
+        "source_id": "P0010",
+        "supports": "培训结果与局限"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "A Novel 3D-Printed Training Platform for Ossiculoplasty with Objective Performance Evaluation",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  },
+  {
+    "sequence": 25,
+    "id": "WOS-001432410800014",
+    "title": "Enhancing communication in healthcare: Supports for interactions between adults with hearing loss and healthcare providers",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D10"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障成人与医护人员沟通支持的范围综述。",
+    "reason": "综述针对听障成人医疗沟通，独立提取医护人员教育培训主题，包括听损沟通知识研习、护士知识评估与短期课程；同时讨论按听障成人读写理解水平调整用药教育。存在听障专项职业教育与健康信息理解支持，不仅是一般无障碍服务。",
+    "evidence": [
+      {
+        "source_id": "P0005",
+        "supports": "医护人员专项培训和知识评估原始研究"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "教育培训主题表及用药教育可理解性"
+      },
+      {
+        "source_id": "P0009",
+        "supports": "专业人员听损沟通培训独立讨论"
+      }
+    ],
+    "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Enhancing communication in healthcare: Supports for interactions between adults with hearing loss and healthcare providers",
+      "reason": "正文题名与作者相符，允许大小写或版本差异",
+      "source_id": "P0001"
+    }
+  }
+]
