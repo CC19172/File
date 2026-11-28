@@ -815,42 +815,55 @@
     "cnki_pdf_internal_file_code": "MSJY201402084",
     "pdf_page_object_count": 2,
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02552/CNKI-JNL-02552.pdf",
-    "I1": "不明",
-    "I2": "不明",
-    "I3": "不明",
-    "I4": "不明",
-    "D_codes": [],
-    "L_level": null,
-    "decision": "UNCERTAIN",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D07",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
     "primary_E": null,
-    "U_codes": [
-      "U02",
-      "U10"
+    "U_codes": [],
+    "study_content": "听力障碍大学生3DMax课程的师资、就业导向内容、案例体验、反馈与竞赛教学策略。",
+    "reason": "视觉核读两页扫描原文，题名与高慧署名匹配，刊名为《艺术教育研究》。文章以听障大学生计算机辅助建模教学为核心，提出专业教师与手语教师协作、就业导向课程、案例体验教学、作品点评及设计竞赛等具体策略。属于直接教育分析，符合I1–I4。首张页面左栏为前一篇书法文章，未作为目标证据。",
+    "evidence_basis": "PDF_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "printed_page": 98,
+        "supports": "题名、作者、摘要及师资协作、课程教学内容设置"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "printed_page": 99,
+        "supports": "案例体验式教学、作业点评、竞赛训练与教育论证"
+      }
     ],
-    "study_content": "目标原文内容待核实",
-    "reason": "外部同题网页提供疑似原始摘要及部分正文，涉及听障大学生3DMax课程、师资与手语协作；但转录混入相邻书法文章，作者及原始刊期不可见。因目标PDF两页CCITT扫描未能目视核实，尚不满足作者匹配的摘要替代要求。",
-    "evidence_basis": "UNVERIFIED_EXTERNAL_EXCERPT",
-    "decision_stage": "ATTEMPTED_SCREENING",
-    "fulltext_decision": "UNCERTAIN",
-    "fulltext_U_codes": [
-      "U02"
-    ],
-    "evidence": [],
-    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "review_status": "模型初筛；CCITT扫描页解码为PNG并目视核查两页；独立复核未完成",
     "pdf_title_check": {
-      "status": "UNCERTAIN",
-      "pdf_title": null,
-      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
-      "source_id": null
+      "status": "MATCH",
+      "pdf_title": "浅析听力障碍大学生3DMax软件课程教学策略",
+      "reason": "第1页题名与高慧署名匹配清单",
+      "source_id": "P0001"
     },
-    "pdf_content_status": "UNREADABLE_SCAN",
+    "pdf_content_status": "TARGET_ARTICLE",
     "links": [
       {
         "url": "https://doc.xuehai.net/b5eafed8e55010d48bbaae9d6.html",
         "type": "同题候选摘要/正文转录，作者未核实"
       }
     ],
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "visual_reassessment_date": "2026-11-28"
   },
   {
     "sequence": 220,
