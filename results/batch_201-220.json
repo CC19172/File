@@ -1,0 +1,897 @@
+[
+  {
+    "sequence": 201,
+    "id": "CNKI-JNL-02305",
+    "title": "“师生互动”模式在特校教育教学中的运用",
+    "author": "王婕",
+    "year": "2014-11-25",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "CAIZ201433160",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02305/CNKI-JNL-02305.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "清单没有摘要；PDF为图像型页面，尚未取得可读正文。精确题名与作者检索、知网条目访问未取得目标原始摘要，无法确认特校对象是否具体涉及听障及师生互动教育分析。不得凭特校题名判定。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 202,
+    "id": "CNKI-JNL-02307",
+    "title": "聋人大学生二维动画设计的教学方法研究",
+    "author": "苏力健",
+    "year": "2014-12-15",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "DZLU201423184",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02307/CNKI-JNL-02307.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "网络检索找到题名、作者相符的期刊目录转列，但无目标摘要；PDF的字体映射仅含DOI字符、数字及标点，正文为图像，未读。不能将目录或题名作为听障教学内容的充分证据。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "links": [
+      {
+        "url": "https://www.qikan5.com/qikanzazhi_286735",
+        "type": "目录二手转列"
+      }
+    ],
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 203,
+    "id": "CNKI-JNL-02317",
+    "title": "五年制高职聋生特点分析及对策研究",
+    "author": "姜春耕;杨忠兰",
+    "year": "2014-09-15",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "JMSJ201409012",
+    "pdf_page_object_count": 2,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02317/CNKI-JNL-02317.pdf",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "五年制高职聋生在校特点及教育管理、学习能力和职业技能培养对策。",
+    "reason": "参考网转载的目标期刊文章题名与姜春耕、杨忠兰及2014年第9期相符，原始摘要明确围绕五年制高职聋生的学习生活特点与对策，页面可见正文亦讨论文化及专业课程学习困难。听障对象和教育直接关联明确；按摘要替代规则纳入，不视为全文完成。",
+    "evidence_basis": "ABSTRACT_EXTERNAL_MATCHED",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标摘要说明高职聋生特点分析及教育对策；期刊和作者匹配。",
+        "url": "https://www.fx361.com/page/2014/0417/21672304.shtml",
+        "location": "网页L26–46，另有正文L47–52；无PDF页码"
+      }
+    ],
+    "review_status": "模型摘要初筛；目标PDF正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "links": [
+      {
+        "url": "https://www.fx361.com/page/2014/0417/21672304.shtml",
+        "type": "题名作者期刊相符的原始摘要及截断正文"
+      }
+    ],
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 204,
+    "id": "CNKI-JNL-02328",
+    "title": "手语动画开发探讨",
+    "author": "王宇",
+    "year": "2014-12-25",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "MSJY201424097",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02328/CNKI-JNL-02328.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "图像型PDF未读到正文，且清单无摘要，精确题名作者检索未取得匹配原始摘要。手语动画可能属于教育资源或单纯技术开发，现无证据区分，不依据题名排除或纳入。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 205,
+    "id": "CNKI-JNL-02339",
+    "title": "浅谈如何突破英语听力障碍",
+    "author": "贾闯",
+    "year": "2015-02-15",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "JMSJ201502078",
+    "pdf_page_object_count": 2,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02339/CNKI-JNL-02339.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "图像型PDF未读到正文，精确检索未取得贾闯目标摘要。需辨别外语听力理解困难与临床听力损失人群；不能因英语听力障碍一词推定对象不符。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 206,
+    "id": "CNKI-JNL-02356",
+    "title": "听障人群信息感知特征的分析",
+    "author": "何海燕;陈昱",
+    "year": "2015-03-01",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "DXJY201503020",
+    "pdf_page_object_count": 2,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02356/CNKI-JNL-02356.pdf",
+    "I1": "是",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U04"
+    ],
+    "study_content": "匹配机构知识库的截断摘要提及听障者信息感知需求及公共环境、教学情境设计。",
+    "reason": "北京联合大学机构知识库题名、何海燕及陈昱、《大学教育》2015年匹配，但仅获得截断的摘要片段。虽明确涉及听障对象及教学情境，不能确认后文是否有独立具体的教育设计分析，故不强行给出L等级或纳排。",
+    "evidence_basis": "ABSTRACT_FRAGMENT",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "已匹配摘要片段；支持听障对象及教学情境背景，不足以确认L≥3。",
+        "url": "https://buu.irtree.com/articles.aspx?q=%7B%22clusterFilter%22%3A%22%7Cwriterids%2311417c1a08400a825e2c0%4011417%23%E4%BD%95%E6%B5%B7%E7%87%95%22%7D",
+        "location": "检索结果中的匹配摘要片段，无正文页码"
+      }
+    ],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 207,
+    "id": "CNKI-JNL-02359",
+    "title": "汉语言视角下的聋生心灵关怀",
+    "author": "王丹阳",
+    "year": "2015-03-20",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "KFJY201503092",
+    "pdf_page_object_count": 2,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02359/CNKI-JNL-02359.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "目标PDF为图像型，尚未读出正文；网络仅出现同题题目列表而非王丹阳原始摘要，不能判定其为语言教育、心理教育或一般心理关怀。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 208,
+    "id": "CNKI-JNL-02360",
+    "title": "聋人大学生心理健康教育的现状与思考",
+    "author": "郭爱鸽",
+    "year": "2015-03-20",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "KFJY201503083",
+    "pdf_page_object_count": 2,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02360/CNKI-JNL-02360.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "目标PDF为图像型且无清单摘要；联网仅见其他论文对题名的引用，未取得郭爱鸽的原始摘要。心理健康教育是否有实质课程或教育分析仍须核实。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "links": [
+      {
+        "url": "https://www.oalib.com/research/6762879",
+        "type": "其他文献引用线索，不作纳排证据"
+      }
+    ],
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 209,
+    "id": "CNKI-JNL-02371",
+    "title": "浅谈高校聋生思想政治教育",
+    "author": "王玉峰",
+    "year": "2015-03-05",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "CAIZ201507086",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02371/CNKI-JNL-02371.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "PDF图像正文未能读取，清单无摘要，精确检索未获得王玉峰目标原始摘要。虽然题名显示教育方向，仍需核实具体对象、论文类型及内容。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 210,
+    "id": "CNKI-JNL-02455",
+    "title": "可视化技术在聋生教学中的应用研究",
+    "author": "丁颖",
+    "year": "2015-08-11 13:46",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "SZJT201507088",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02455/CNKI-JNL-02455.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "PDF正文为图像，嵌入字体仅对应DOI等字符；网络同题网页未能核实作者和原始摘要，不能把未核实的范文页面当作丁颖目标论文证据。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "links": [
+      {
+        "url": "https://wispace.cc/thesis/education_theses/subject_education_theses/visualization-tech-in-deaf-students-teaching",
+        "type": "未核实同题网页"
+      }
+    ],
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 211,
+    "id": "CNKI-JNL-02458",
+    "title": "聋哑语文课堂教学有效性研究",
+    "author": "张黎明",
+    "year": "2015-08-25",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "CAIZ201524154",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02458/CNKI-JNL-02458.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "目标PDF图像正文无法读取，精确题名检索未获得张黎明目标原始摘要。需核实是否为听障语文教学的学术论述以及具体课堂分析，不以题名直接纳入。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 212,
+    "id": "CNKI-JNL-02459",
+    "title": "刍议互联网技术同特教美术课堂教学的整合",
+    "author": "吴丽华",
+    "year": "2015-11-15",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "CZZX201522144",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02459/CNKI-JNL-02459.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U05"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "目标PDF图像正文未读；精确题名检索未取得匹配原始摘要。特教美术可能涉及混合残疾或其他残疾群体，需核查听障专项教学分析，不能凭特教题名判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 213,
+    "id": "CNKI-JNL-02464",
+    "title": "新生儿听力障碍早期筛查的临床分析",
+    "author": "潘金兰",
+    "year": "2015-10-10",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "YXLT201529043",
+    "pdf_page_object_count": 3,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02464/CNKI-JNL-02464.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "清单摘要为空；PDF三页图像未读，知网条目未能访问，精确题名作者检索未获得原始摘要。临床筛查倾向不等于决定性排除证据，尚不能确认有无合格教育分析。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 214,
+    "id": "CNKI-JNL-02466",
+    "title": "论舞蹈教育对特殊儿童身心发展的影响",
+    "author": "张歆冉",
+    "year": "2015-09-25",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "CAIZ201527108",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02466/CNKI-JNL-02466.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U05"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "图像型PDF未读，检索仅找到目标题名的参考文献引用及其他近题研究，未取得张歆冉原始摘要。混合特殊儿童中是否有听障专项舞蹈教育分析待核实。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "links": [
+      {
+        "url": "https://www.baywatch.cn/jiaoyulunwen/wudaojiaoxuelunwen/109309.html",
+        "type": "他文参考文献线索"
+      }
+    ],
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 215,
+    "id": "CNKI-JNL-02468",
+    "title": "乌鲁木齐市特殊体育教育的现状的调查与研究",
+    "author": "刘跃峰;王丽娜",
+    "year": "2015-09-15",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "YATA201526143",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02468/CNKI-JNL-02468.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U05"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "PDF正文为扫描图像，字体映射仅含DOI等字符；未检索到匹配刘跃峰、王丽娜的原始摘要。特殊体育是否包含独立听障教育数据或教学分析不明。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 216,
+    "id": "CNKI-JNL-02475",
+    "title": "厦门市心欣幼儿园",
+    "author": "",
+    "year": "2014-11-25",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "XDTS202609027",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02475/CNKI-JNL-02475.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U08",
+      "U10"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "目标路径PDF为JPX图像，当前未能渲染；内部文件代码XDTS202609027与清单2014年存在明显年份线索冲突，但代码不能替代实际题名核验。外部幼儿园介绍不能证明目标条目内容，保留身份和类型待核。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02",
+      "U10"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_POSSIBLE_IDENTITY_CONFLICT",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 217,
+    "id": "CNKI-JNL-02527",
+    "title": "人人都有特殊需要,人人都需要特殊教育",
+    "author": "",
+    "year": "2015-11-15",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "JYYJ201608001",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02527/CNKI-JNL-02527.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U10"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "已目视读取单页嵌入JPEG，顶部标语与清单题名一致；但页中展示《中国特殊教育》2016年第8期封面、订阅须知及投稿方式，清单年份为2015。可能是同一标语的另一年度宣传页，尚不能确认是目标记录，不能据此直接排除目标文献。",
+    "evidence_basis": "PDF_IMAGE_IDENTITY_CONFLICT",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "页内为2016年第8期封面及征订宣传；支持年份冲突和所读材料属性，不证明目标文章类型。",
+        "page": 1
+      }
+    ],
+    "review_status": "模型初筛；已目视核查嵌入JPEG；目标身份仍待核查；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": "人人都有特殊需要，人人都需要特殊教育",
+      "reason": "题名标语相同，但图中2016年第8期与2015清单记录年份冲突；未确认同一版本",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "POSSIBLE_MISMATCH_PROMOTION",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 218,
+    "id": "CNKI-JNL-02544",
+    "title": "创特色 求发展——浙江省湖州市教育康复学校掠影",
+    "author": "",
+    "year": "2015-11-10",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "XDTS201521045",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02544/CNKI-JNL-02544.pdf",
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "湖州市教育康复学校图文宣传介绍。",
+    "reason": "PDF单页嵌入的两张图为同一版面的重复图像，标题与清单一致。内容介绍学校创办历史、学前至职高课程和荣誉，配活动照片，末尾为责任编辑及学校联系方式；属于机构风采宣传而非独立学术论文。依据资格优先规则E12排除，不否认其教育相关性。",
+    "evidence_basis": "PDF_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "单页学校概况、课程简介、活动照片、荣誉及联系方式，显示宣传性质。",
+        "page": 1
+      }
+    ],
+    "review_status": "模型初筛；目视PDF嵌入页图核查；资格排除；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "创特色 求发展——浙江省湖州市教育康复学校掠影",
+      "reason": "目视页图标题一致；无署名作者与清单一致",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_NONACADEMIC",
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 219,
+    "id": "CNKI-JNL-02552",
+    "title": "浅析听力障碍大学生3DMax软件课程教学策略",
+    "author": "高慧",
+    "year": "2014-01-25",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "MSJY201402084",
+    "pdf_page_object_count": 2,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02552/CNKI-JNL-02552.pdf",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U10"
+    ],
+    "study_content": "目标原文内容待核实",
+    "reason": "外部同题网页提供疑似原始摘要及部分正文，涉及听障大学生3DMax课程、师资与手语协作；但转录混入相邻书法文章，作者及原始刊期不可见。因目标PDF两页CCITT扫描未能目视核实，尚不满足作者匹配的摘要替代要求。",
+    "evidence_basis": "UNVERIFIED_EXTERNAL_EXCERPT",
+    "decision_stage": "ATTEMPTED_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [],
+    "review_status": "模型尝试核查；PDF数据已读取但正文不可读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "未读取实际页内题名，文件名或内部代码不作为正文身份依据",
+      "source_id": null
+    },
+    "pdf_content_status": "UNREADABLE_SCAN",
+    "links": [
+      {
+        "url": "https://doc.xuehai.net/b5eafed8e55010d48bbaae9d6.html",
+        "type": "同题候选摘要/正文转录，作者未核实"
+      }
+    ],
+    "search_date": "2026-11-28"
+  },
+  {
+    "sequence": 220,
+    "id": "CNKI-JNL-02571",
+    "title": "普特融合,促进毕业生体面就业——广州大学市政技术学院聋人大专班介绍",
+    "author": "",
+    "year": "2014-02-25",
+    "doi": "",
+    "cnki_pdf_internal_file_code": "XDTS201402001",
+    "pdf_page_object_count": 1,
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02571/CNKI-JNL-02571.pdf",
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "广州大学市政技术学院聋人大专班图文介绍。",
+    "reason": "已目视读取单页嵌入图像，题名与清单一致，无作者署名。版面以学院照片、交流活动和简短办学概况介绍招生、专业及毕业生就业情况，末尾仅列责任编辑。属于院校宣传介绍而不是具独立研究或学术论证的论文，按E12资格规则排除。",
+    "evidence_basis": "PDF_IMAGE",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "单页院校介绍、图片及责任编辑信息；内容性质为宣传而非学术论证。",
+        "page": 1
+      }
+    ],
+    "review_status": "模型初筛；目视PDF嵌入页图核查；资格排除；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "普特融合，促进毕业生体面就业——广州大学市政技术学院聋人大专班介绍",
+      "reason": "页图标题一致；无署名作者与清单一致",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_NONACADEMIC",
+    "search_date": "2026-11-28"
+  }
+]
