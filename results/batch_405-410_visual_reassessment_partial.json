@@ -1,0 +1,286 @@
+[
+  {
+    "sequence": 405,
+    "id": "CNKI-JNL-04121",
+    "title": "随班就读:挑战教师驾驭大差异课堂教学的能力",
+    "authors": "叶立言",
+    "year": "2005-05-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04121/CNKI-JNL-04121.pdf",
+    "pdf_page_count": 3,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "融合教育教师的差异课堂教学、个别教学计划、康复指导、资源共享和教研能力。",
+    "reason": "文章以随班就读教师能力为主，PDF第2页具体报告普通小学五年级语文课中教师分次向听障学生提供文字提示以支持任务完成的课堂实例；第3页进一步论述听障学生听觉语言训练与日常同伴交流教学。混合对象存在听障专项教学分析，满足L3。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "标题作者及随班就读教育目标；该页下方另文不用于判断"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "听障学生语文课堂文字提示教具及学习任务实例"
+      },
+      {
+        "source_id": "P0003",
+        "page": 3,
+        "supports": "听障学生个别化听觉语言训练、同伴沟通与资源教师指导"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "随班就读:挑战教师驾驭大差异课堂教学的能力",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  },
+  {
+    "sequence": 406,
+    "id": "CNKI-JNL-04122",
+    "title": "服务社会,构建聋校职技教育发展之路",
+    "authors": "陈志军",
+    "year": "2005-05-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04122/CNKI-JNL-04122.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D01",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校职业技术教育的定位、课程建设、技能培养、教育评价及升学就业转衔。",
+    "reason": "两页完整正文证实宁波聋校以职业技术教育为核心，设置服装设计等专业及实习基地；第二页具体讨论多媒体辅助聋生学习、技能竞赛、操作评价及连锁式技能培养，并报告升学就业情况。教育对象和实质教学内容明确，支持纳入；补足此前第二页未读取的限制。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者、职技教育定位、专业课程和校企实践基地"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "多媒体教学、技能训练与考评、分阶段培养及教育结果"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "服务社会,构建聋校职技教育发展之路",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "INCLUDE"
+    }
+  },
+  {
+    "sequence": 408,
+    "id": "CNKI-JNL-04125",
+    "title": "了解·沟通·融合·促进——新形势下聋校师生关系初探",
+    "authors": "柴卫红",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04125/CNKI-JNL-04125.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校新课程改革中的师生关系、个别化教育、自主学习与综合评价。",
+    "reason": "正文围绕聋校课程改革后的师生沟通、学生个性发展、学习主动性及综合评价展开，列举数学课通过测量教室和操场帮助聋生理解长度单位的教学实例；第二页下方续文强调品德和社会实践教育。虽为经验性论述而非实验研究，听障教育关联明确。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者、聋校师生关系与具体数学教学实例"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "下方目标续文讨论综合评价、行为教育和社会实践；上方盲校另文排除在证据之外"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "了解·沟通·融合·促进——新形势下聋校师生关系初探",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  },
+  {
+    "sequence": 409,
+    "id": "CNKI-JNL-04126",
+    "title": "试析聋生青春期的过激行为",
+    "authors": "薛鹏;徐少玲",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04126/CNKI-JNL-04126.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D04",
+      "D05",
+      "D01"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋生青春期心理发展及学校教育支持、师生沟通和家校协作。",
+    "reason": "目标文章以聋校青春期学生为对象，针对心理发展和行为困扰分析学校教育需求，提出健康知识教学、教师心理辅导、沟通渠道、兴趣活动和家长合作等具体教育支持。第二页目标续文强调建立沟通与丰富课余活动。教育措施是独立主要内容，并非仅一般心理描述。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者及针对聋生的学校心理健康教育措施"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "下方目标续文涉及沟通渠道、家长协作及教育性课余活动；上方另文不纳入证据"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "试析聋生青春期的过激行为",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  },
+  {
+    "sequence": 410,
+    "id": "CNKI-JNL-04128",
+    "title": "在综合实践活动中渗透价值教育",
+    "authors": "罗英锡",
+    "year": "2005-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04128/CNKI-JNL-04128.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "特殊教育学校针对聋生的综合实践课程、价值教育及家庭学校社会资源合作。",
+    "reason": "文章给出综合实践活动目标表，涉及环境调查、劳动技能、合作与职业价值培养；后续明确围绕聋生听力障碍相关沟通需求、学习实践、质量评价和家校协作进行教育分析。第2页具体论述红领巾加工活动的质量检验和教育评价，证明并非一般特殊教育背景。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "题名作者与综合实践活动、价值教育目标表"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "明确的聋生教育分析、劳动实践评价及家校社会资源"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "在综合实践活动中渗透价值教育",
+      "reason": "PDF标题及署名与清单相符，允许标点差异。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  }
+]
