@@ -1,0 +1,490 @@
+{
+  "scope": "前25篇中原UNCERTAIN的5条记录",
+  "source_cumulative_blob": "e6b1b9558d169e9893b2a28d70d53afc012aed30",
+  "rule": "screening_rules.txt：摘要替代审核",
+  "changed": 4,
+  "records": [
+    {
+      "sequence": 10,
+      "id": "WOS-000717413500001",
+      "before": {
+        "id": "WOS-000717413500001",
+        "title": "The prevalence of frailty and its associated factors in an Italian institutionalized older population: findings from the cross-sectional Alvise Cornaro Center Study",
+        "I1": "是",
+        "I2": "不明",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04"
+        ],
+        "study_content": "意大利养老机构老年人的衰弱患病率及相关因素横断面研究。",
+        "reason": "现有六页PDF为与目标论文对应的补充材料，仅有题名、作者及评估流程等，未包含期刊论文正文。摘要显示教育程度与听损分别是衰弱相关因素，初步倾向排除，但无法确认全文是否存在独立听障教育分析，故保留待核查并补取主文。",
+        "evidence": [
+          {
+            "source_id": "P0001",
+            "supports": "补充材料标题及作者与目标一致。"
+          },
+          {
+            "source_id": "P0003",
+            "supports": "明确标注补充信息。"
+          },
+          {
+            "source_id": "P0004",
+            "supports": "评估流程含教育程度与听力测量。"
+          },
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要显示独立衰弱相关因素，非全文证据。"
+          }
+        ],
+        "review_status": "模型初筛；独立复核未完成；目标全文缺失，材料及摘要审查",
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "pdf_title": "The prevalence of frailty and its associated factors in an Italian institutionalized older population: findings from the cross-sectional Alvise Cornaro Center Study",
+          "reason": "补充文件题名作者匹配，但目标文章正文缺失。",
+          "source_id": "P0001"
+        }
+      },
+      "after": {
+        "id": "WOS-000717413500001",
+        "title": "The prevalence of frailty and its associated factors in an Italian institutionalized older population: findings from the cross-sectional Alvise Cornaro Center Study",
+        "I1": "是",
+        "I2": "是",
+        "I3": "否",
+        "I4": "否",
+        "D_codes": [],
+        "L_level": 2,
+        "decision": "EXCLUDE",
+        "primary_E": "E09",
+        "U_codes": [],
+        "study_content": "意大利养老机构94名老年人衰弱患病率及相关因素的横断面研究。",
+        "reason": "原始摘要明确以养老机构老年人衰弱为结局，低教育水平与听力障碍分别作为独立相关因素纳入多变量分析；并未研究听障人群的教育获得、学习或教育干预。教育水平属于健康结局的解释变量，而非听障教育结果，故按摘要证据排除。原PDF仅补充材料，不能替代目标主文。",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要Aims、Methods与Results明确研究结局为衰弱，并报告低教育水平和听力障碍分别与衰弱相关。"
+          }
+        ],
+        "review_status": "模型摘要复审；目标主文缺失；独立人工复核未完成",
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "The prevalence of frailty and its associated factors in an Italian institutionalized older population: findings from the cross-sectional Alvise Cornaro Center Study",
+          "reason": "原PDF首页题名及作者对应，PDF第3页明确为补充信息，未取得目标期刊主文。",
+          "source_id": "P0001"
+        },
+        "sequence": 10,
+        "year": "2022",
+        "doi": "10.1007/s40520-021-02020-9",
+        "evidence_basis": "ABSTRACT_SUPPLEMENT",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "pdf_content_status": "SUPPLEMENT_ONLY",
+        "revision": {
+          "previous_decision": "UNCERTAIN",
+          "previous_U_codes": [
+            "U01",
+            "U04"
+          ],
+          "rule": "主筛选规则摘要替代条款复审",
+          "previous_record_path": "results/cumulative_001-045.json",
+          "previous_record_blob": "e6b1b9558d169e9893b2a28d70d53afc012aed30"
+        }
+      }
+    },
+    {
+      "sequence": 13,
+      "id": "WOS-000905702600001",
+      "before": {
+        "id": "WOS-000905702600001",
+        "title": "An analysis of how metalinguistic terms are realised in British sign language in the context of teaching English to deaf learners",
+        "I1": "不明",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D05",
+          "D06"
+        ],
+        "L_level": 5,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U10"
+        ],
+        "study_content": "聋人英语教学中英国手语元语言术语表达；期刊摘要描述协作式教师研究。",
+        "reason": "原始期刊摘要明确指向聋人英语课堂及教师专业研究，主题层面强烈支持纳入。但现有275页同题同作者PDF自称Doctor in Education学位论文，署于2021年，未证实含目标2023年期刊主文。不得以学位论文类型排除目标期刊论文，也不得将其内容冒作期刊全文，按身份错配保留。",
+        "evidence": [
+          {
+            "source_id": "P0001",
+            "supports": "学位论文封面同题同作者。"
+          },
+          {
+            "source_id": "P0002",
+            "supports": "标示Doctor in Education。"
+          },
+          {
+            "source_id": "P0003",
+            "supports": "学位论文原创性声明及2021日期。"
+          },
+          {
+            "source_id": "ABSTRACT",
+            "supports": "目标期刊摘要提供明确的聋人英语课堂教学主题。"
+          }
+        ],
+        "review_status": "模型初筛；独立复核未完成；目标全文缺失，材料及摘要审查",
+        "pdf_title_check": {
+          "status": "MISMATCH",
+          "pdf_title": "An analysis of how metalinguistic terms are realised in British Sign Language in the context of teaching English to deaf learners.",
+          "reason": "题名与作者相同，但PDF为学位论文，不是目标期刊文章。",
+          "source_id": "P0001"
+        }
+      },
+      "after": {
+        "id": "WOS-000905702600001",
+        "title": "An analysis of how metalinguistic terms are realised in British sign language in the context of teaching English to deaf learners",
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D06"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "英国手语中聋人英语课堂元语言术语表达的协作式实践者研究。",
+        "reason": "目标期刊原始摘要说明采用跨语实践理论与协作式实践者研究，对87个英语教学元语言术语开展访谈、手语表达引出及专业人员反思，结果指出英语课堂术语缺少共识和既定手语表达，并提出开发术语表。核心研究直接面向聋人英语及手语教育，符合D06。原PDF为同题学位论文，不用于期刊正文判断。",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "原始摘要报告英语教学术语、87个术语的引出任务、两阶段协作研究及英语课堂术语资源缺口。"
+          }
+        ],
+        "review_status": "模型摘要复审；目标主文缺失；独立人工复核未完成",
+        "pdf_title_check": {
+          "status": "MISMATCH",
+          "pdf_title": "An analysis of how metalinguistic terms are realised in British Sign Language in the context of teaching English to deaf learners.",
+          "reason": "同题同作者，但PDF第2页标明Doctor in Education，实际为学位论文而非目标期刊文章。",
+          "source_id": "P0001"
+        },
+        "sequence": 13,
+        "year": "2023",
+        "doi": "10.1080/14643154.2022.2158523",
+        "evidence_basis": "ABSTRACT_MISMATCH",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01",
+          "U10"
+        ],
+        "pdf_content_status": "WRONG_DOCUMENT",
+        "revision": {
+          "previous_decision": "UNCERTAIN",
+          "previous_U_codes": [
+            "U01",
+            "U10"
+          ],
+          "rule": "主筛选规则摘要替代条款复审",
+          "previous_record_path": "results/cumulative_001-045.json",
+          "previous_record_blob": "e6b1b9558d169e9893b2a28d70d53afc012aed30"
+        }
+      }
+    },
+    {
+      "sequence": 14,
+      "id": "WOS-000923081300002",
+      "before": {
+        "id": "WOS-000923081300002",
+        "title": "Association of Aging and Cognition With Complex Speech Understanding in Cochlear-Implanted Adults Use of a Modified National Institutes of Health (NIH) Toolbox Cognitive Assessment",
+        "I1": "是",
+        "I2": "是",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04",
+          "U07"
+        ],
+        "study_content": "成人CI使用者的年龄、认知测量适配与噪声言语理解关系。",
+        "reason": "现有单页PDF为目标论文数据共享声明，没有研究正文。摘要显示采用书面指令、视觉刺激适配认知测验，分析认知速度及噪声中言语理解，尚不能确认属于教育测评或认知学习研究，亦不能凭临床摘要排除全文独立教育分析。须补取正文。",
+        "evidence": [
+          {
+            "source_id": "P0001",
+            "supports": "数据共享声明，题名及DOI对应目标但非正文。"
+          },
+          {
+            "source_id": "ABSTRACT",
+            "supports": "研究对象、适配测验及言语识别结果。"
+          }
+        ],
+        "review_status": "模型初筛；独立复核未完成；目标全文缺失，材料及摘要审查",
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "pdf_title": "Association of Aging and Cognition With Complex Speech Understanding in Cochlear-Implanted Adults-Use of a Modified National Institutes of Health (NIH) Toolbox Cognitive Assessment",
+          "reason": "声明中引用的论文题名与DOI匹配，但无论文正文。",
+          "source_id": "P0001"
+        }
+      },
+      "after": {
+        "id": "WOS-000923081300002",
+        "title": "Association of Aging and Cognition With Complex Speech Understanding in Cochlear-Implanted Adults Use of a Modified National Institutes of Health (NIH) Toolbox Cognitive Assessment",
+        "I1": "是",
+        "I2": "是",
+        "I3": "否",
+        "I4": "否",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E06",
+        "U_codes": [],
+        "study_content": "20名成年人工耳蜗使用者的适配认知测验与噪声言语识别关系。",
+        "reason": "摘要明确研究目标为适配NIH Toolbox认知测验并探索认知状态与人工耳蜗噪声言语识别的关系；采用书面指令和视觉刺激是为减少听觉状态对认知测量的干扰，而非学校测评、教学或训练。主要结局为认知测验及噪声言语识别，属于临床认知与听力研究，缺乏实质学习或教育联系，按摘要排除。",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要Objective、Design及Main Outcomes明确临床认知测验适配和噪声言语识别；Results报告年龄与处理速度的关联。"
+          }
+        ],
+        "review_status": "模型摘要复审；目标主文缺失；独立人工复核未完成",
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "Association of Aging and Cognition With Complex Speech Understanding in Cochlear-Implanted Adults-Use of a Modified National Institutes of Health (NIH) Toolbox Cognitive Assessment",
+          "reason": "PDF第1页为Data Sharing Statement，引用目标题名及DOI，非文章主文。",
+          "source_id": "P0001"
+        },
+        "sequence": 14,
+        "year": "2023",
+        "doi": "10.1001/jamaoto.2022.4806",
+        "evidence_basis": "ABSTRACT_SUPPLEMENT",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "pdf_content_status": "SUPPLEMENT_ONLY",
+        "revision": {
+          "previous_decision": "UNCERTAIN",
+          "previous_U_codes": [
+            "U01",
+            "U04",
+            "U07"
+          ],
+          "rule": "主筛选规则摘要替代条款复审",
+          "previous_record_path": "results/cumulative_001-045.json",
+          "previous_record_blob": "e6b1b9558d169e9893b2a28d70d53afc012aed30"
+        }
+      }
+    },
+    {
+      "sequence": 15,
+      "id": "WOS-000936036900001",
+      "before": {
+        "id": "WOS-000936036900001",
+        "title": "Evaluation of Cognitive Functioning Before and After Cochlear Implantation in Adults Aged 55 Years and Older at Risk for Mild Cognitive Impairment",
+        "I1": "是",
+        "I2": "是",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04",
+          "U07"
+        ],
+        "study_content": "存在轻度认知损害风险的老年重度听损成人植入人工耳蜗前后认知变化。",
+        "reason": "现有单页PDF仅为数据共享声明。摘要表明干预为人工耳蜗植入，主要结局为认知测验，教育年限仅用于分析认知变化的相关因素，初步倾向非教育性认知研究；但未获得正文，不能排除独立教育或技能训练分析，保留待核查。",
+        "evidence": [
+          {
+            "source_id": "P0001",
+            "supports": "数据共享声明中的目标论文题名及DOI。"
+          },
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要描述植入、认知结局与教育年限分析。"
+          }
+        ],
+        "review_status": "模型初筛；独立复核未完成；目标全文缺失，材料及摘要审查",
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "pdf_title": "Evaluation of Cognitive Functioning Before and After Cochlear Implantation in Adults Aged 55 Years and Older at Risk for Mild Cognitive Impairment",
+          "reason": "声明中引用题名及DOI匹配，但无目标正文。",
+          "source_id": "P0001"
+        }
+      },
+      "after": {
+        "id": "WOS-000936036900001",
+        "title": "Evaluation of Cognitive Functioning Before and After Cochlear Implantation in Adults Aged 55 Years and Older at Risk for Mild Cognitive Impairment",
+        "I1": "是",
+        "I2": "是",
+        "I3": "否",
+        "I4": "否",
+        "D_codes": [],
+        "L_level": 2,
+        "decision": "EXCLUDE",
+        "primary_E": "E09",
+        "U_codes": [],
+        "study_content": "21名有轻度认知损害风险的老年重度听损成人植入人工耳蜗前后认知功能变化。",
+        "reason": "原始摘要明确干预为人工耳蜗植入，主要结局为RBANS-H认知功能，另报告噪声言语识别改善；教育年限仅用于分析认知测验变化的相关因素，未见学习训练、教育机会或教育结果作为研究目标。该研究的教育变量作用明确，按E09作摘要层面排除，不将植入本身等同教育性康复。",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要Intervention、Main Outcome与Results明确干预及认知结局，并报告教育年限与认知得分变化无关联。"
+          }
+        ],
+        "review_status": "模型摘要复审；目标主文缺失；独立人工复核未完成",
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "Evaluation of Cognitive Functioning Before and After Cochlear Implantation in Adults Aged 55 Years and Older at Risk for Mild Cognitive Impairment",
+          "reason": "PDF第1页为Data Sharing Statement，引用目标题名及DOI，非文章主文。",
+          "source_id": "P0001"
+        },
+        "sequence": 15,
+        "year": "2023",
+        "doi": "10.1001/jamaoto.2022.5046",
+        "evidence_basis": "ABSTRACT_SUPPLEMENT",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "pdf_content_status": "SUPPLEMENT_ONLY",
+        "revision": {
+          "previous_decision": "UNCERTAIN",
+          "previous_U_codes": [
+            "U01",
+            "U04",
+            "U07"
+          ],
+          "rule": "主筛选规则摘要替代条款复审",
+          "previous_record_path": "results/cumulative_001-045.json",
+          "previous_record_blob": "e6b1b9558d169e9893b2a28d70d53afc012aed30"
+        }
+      }
+    },
+    {
+      "sequence": 17,
+      "id": "WOS-001063585400001",
+      "before": {
+        "sequence": 17,
+        "id": "WOS-001063585400001",
+        "title": "Psychosomatic aspects in otorhinolaryngology-historical milestones",
+        "I1": "是",
+        "I2": "是",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U04"
+        ],
+        "study_content": "以功能性听力障碍与慢性耳鸣为例回顾德国耳鼻喉科心身医学史。",
+        "reason": "文献独立讨论耳鼻喉医生的心身医学分级培训、课程时长与医患沟通；耳鸣治疗也涉及知识学习。但培训内容指向一般耳鼻喉心身医学，耳鸣患者不必然具有听力损失，尚难确认课程是否具有明确听障专项教育指向。保留待核查以统一专业教育边界。",
+        "evidence": [
+          {
+            "source_id": "P0001",
+            "supports": "德文题名、作者、DOI及研究目标"
+          },
+          {
+            "source_id": "P0006",
+            "supports": "耳鸣治疗中的知识学习"
+          },
+          {
+            "source_id": "P0007",
+            "supports": "专业继续教育课程及分级资格"
+          },
+          {
+            "source_id": "P0008",
+            "supports": "一般医患沟通与心身医学培训"
+          }
+        ],
+        "review_status": "模型初筛；独立复核未完成；本地PDF文本及首页核验；P编号为PDF实际页码",
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "Psychosomatische Aspekte in der HNO-Heilkunde – historische Meilensteine",
+          "reason": "德文原题与英文元数据对应，作者和DOI一致",
+          "source_id": "P0001"
+        }
+      },
+      "after": {
+        "sequence": 17,
+        "id": "WOS-001063585400001",
+        "title": "Psychosomatic aspects in otorhinolaryngology-historical milestones",
+        "I1": "是",
+        "I2": "是",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U04"
+        ],
+        "study_content": "德国耳鼻喉心身医学发展史，以功能性听力障碍和慢性耳鸣为例。",
+        "reason": "重新检查正文第5—8页：耳鸣再训练包含听觉系统知识学习、咨询及听觉练习；心身医学继续教育部分报告80小时课程、沟通模块及分级资格。但患者学习内容未明确限定听损群体，培训课程也面向一般耳鼻喉心身医学。是否具有符合D09/D10/D11的听障专项教育直接联系仍不足以确认，保留待核查。",
+        "evidence": [
+          {
+            "source_id": "P0005",
+            "supports": "功能性听障诊断、学校家庭冲突及耳鸣再训练背景"
+          },
+          {
+            "source_id": "P0006",
+            "supports": "耳鸣咨询中的知识学习和听觉练习，但未明确听损对象"
+          },
+          {
+            "source_id": "P0007",
+            "supports": "一般耳鼻喉心身医学分级培训和80小时课程"
+          },
+          {
+            "source_id": "P0008",
+            "supports": "一般医患沟通与继续教育总结"
+          }
+        ],
+        "review_status": "模型正文文本复审；教育直接联系仍待确认；独立人工复核未完成",
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "Psychosomatische Aspekte in der HNO-Heilkunde – historische Meilensteine",
+          "reason": "德文原题与英文元数据对应，作者和DOI一致",
+          "source_id": "P0001"
+        },
+        "year": "2023",
+        "doi": "10.1007/s00106-023-01349-z",
+        "evidence_basis": "PDF_TEXT",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U04"
+        ],
+        "pdf_content_status": "TARGET_ARTICLE",
+        "revision": {
+          "previous_decision": "UNCERTAIN",
+          "previous_U_codes": [
+            "U04"
+          ],
+          "rule": "主筛选规则摘要替代条款复审",
+          "previous_record_path": "results/cumulative_001-045.json",
+          "previous_record_blob": "e6b1b9558d169e9893b2a28d70d53afc012aed30"
+        }
+      }
+    }
+  ]
+}
