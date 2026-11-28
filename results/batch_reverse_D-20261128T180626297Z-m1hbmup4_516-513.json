@@ -1,0 +1,204 @@
+{
+  "worker": "D",
+  "run_token": "D-20261128T180626297Z-m1hbmup4",
+  "version": 1,
+  "order": "descending",
+  "base_commit": "7f69b12ea77d1f3532625c3bf64dcfabb7fba63e",
+  "revision_basis": "稳定ID首次审核",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "7625edc4721a50fcea9c5eb8634b3621813da7ab",
+  "records": [
+    {
+      "sequence": 516,
+      "id": "CNKI-JNL-04386",
+      "title": "土沃水足苗自壮——记江苏省特殊教育学科带头人赵庆",
+      "authors": "田雨;常仁",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04386/CNKI-JNL-04386.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "土沃水足苗自壮——记江苏省特殊教育学科带头人赵庆",
+        "source_id": "P1",
+        "reason": "题名及署名匹配；常仁为摄影署名"
+      },
+      "pdf_authors": "本刊记者田雨；摄影常仁",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "人物报道记录赵庆任教、竞赛、进修与科研经历。第2页有《春天来了》和人工造虹两个聋校语文教学实例，说明其教学做法，但这些内容服务于人物介绍。依据人物传记类条款及期刊条目类型门槛排除。",
+      "study_content": "人物报道记录赵庆任教、竞赛、进修与科研经历",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "人物版栏目、记者与摄影署名及任教经历"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "聋校语文课堂案例、个人科研经历及人物报道结语"
+        }
+      ],
+      "review_status": "目视核读全部2页，目标正文无不可读页。人物照片已查看，无关键数据图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 515,
+      "id": "CNKI-JNL-04385",
+      "title": "家长素质与聋儿康复效果分析",
+      "authors": "李云滔",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04385/CNKI-JNL-04385.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "家长素质与聋儿康复效果分析",
+        "source_id": "P1",
+        "reason": "题名及署名匹配"
+      },
+      "pdf_authors": "李云滔",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "报告84名聋儿家长的文化程度分布及学校语训后的教育去向，说明咨询、分层讲座、家校反馈和观摩示范课等家长培训做法，并结合三个聋儿案例讨论家庭听说训练与入学情况。所述关联出自描述性材料及作者解释。",
+      "study_content": "报告84名聋儿家长的文化程度分布及学校语训后的教育去向，说明咨询、分层讲座、家校反馈和观摩示范课等家长培训做法，并结合三个聋儿案例讨论家庭听说训练与入学情况",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "家长调查、家庭听说训练及语言运用"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "培训方式、学校语训情况与三个案例"
+        }
+      ],
+      "review_status": "目视核读全部2页，目标正文无不可读页。装饰照片已查看，无关键数据图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 514,
+      "id": "CNKI-JNL-04384",
+      "title": "《全国聋教育课程改革方案》在宁征求各方意见",
+      "authors": "常仁",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04384/CNKI-JNL-04384.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "《全国聋教育课程改革方案》在宁征求各方意见",
+        "source_id": "P1",
+        "reason": "题名及署名匹配"
+      },
+      "pdf_authors": "常仁",
+      "pdf_issue": null,
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "正文位于动态栏，报告南京征求聋教育课程改革草案意见的会议，转述与会者关于职业、沟通与交往等课程设置的讨论及后续修改安排。通读目标条目后确认属于会议信息报道，作者未展开独立的课程或政策分析。",
+      "study_content": "正文位于动态栏，报告南京征求聋教育课程改革草案意见的会议，转述与会者关于职业、沟通与交往等课程设置的讨论及后续修改安排",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "动态栏左上目标条目完整，含会议经过、各方意见及署名"
+        }
+      ],
+      "review_status": "目视核读全部1页，目标正文无不可读页。无关键图表；此页边栏未见可辨刊期，清单日期为2003-09-15。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 513,
+      "id": "CNKI-JNL-04383",
+      "title": "让每个孩子充满自信",
+      "authors": "孙裕昌",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04383/CNKI-JNL-04383.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "让每个孩子充满自信",
+        "source_id": "P1",
+        "reason": "题名及署名匹配"
+      },
+      "pdf_authors": "孙裕昌",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "文章面向多类残疾学生，但独立叙述聋生周婷婷做应用题时父亲如何反馈，并将该实例用于分析认可、自信和学习表现的联系；另列出聋生在个别化教育实践中的具体表现。首页分隔线下的聋校课本剧文字属其他文章，未用作依据。",
+      "study_content": "文章面向多类残疾学生，但独立叙述聋生周婷婷做应用题时父亲如何反馈，并将该实例用于分析认可、自信和学习表现的联系；另列出聋生在个别化教育实践中的具体表现",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "目标文章以残疾学生自信及学校教育为主题，分隔线以下为其他文章"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "周婷婷应用题反馈实例及听障学生个别化教育实例"
+        }
+      ],
+      "review_status": "目视核读全部2页，目标正文无不可读页。无关键图表。模型初筛，独立复核未完成。"
+    }
+  ]
+}
