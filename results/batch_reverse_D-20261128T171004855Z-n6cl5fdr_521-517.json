@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "worker": "D",
+  "run_token": "D-20261128T171004855Z-n6cl5fdr",
+  "order": "descending",
+  "base_commit": "7d1cf26cfebeeed07fe04ee5c190729212a35ba7",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "7625edc4721a50fcea9c5eb8634b3621813da7ab",
+  "revision_basis": "清单稳定ID首次审核；无现行结果",
+  "records": [
+    {
+      "sequence": 521,
+      "id": "CNKI-JNL-04391",
+      "title": "筑波技术短期大学:日本聋人高等工科教育",
+      "authors": "李强;鲍国东",
+      "year": "2003-12-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04391/CNKI-JNL-04391.pdf",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "日本聋人工科高等教育的院校案例",
+      "reason": "正文分别介绍听觉障碍与视觉障碍相关学科；其中听觉障碍学科有独立的工科课程与教学安排。文章具体分析小班授课、专业课程、实践训练及视觉教材和字幕资源，足以建立听障与教育的直接联系。",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "筑波技术短期大学:日本聋人高等工科教育",
+        "source_id": "P1",
+        "reason": "第一页标题与署名匹配清单"
+      },
+      "pdf_authors": "李强；鲍国东",
+      "pdf_issue": "2003-12",
+      "pdf_doi_status": "扫描页和清单均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "教育方法、职业技术教育及机械工学安排"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "电子信息课程、教育方法开发中心及字幕教材"
+        }
+      ],
+      "review_status": "扫描PDF目视核读第1–2页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 520,
+      "id": "CNKI-JNL-04390",
+      "title": "公开课上的一次电脑故障——对教育机智的反思",
+      "authors": "张剑瑾",
+      "year": "2003-12-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04390/CNKI-JNL-04390.pdf",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校语文课堂教学案例反思",
+      "reason": "作者以聋校语文公开课为案例，比较预设多媒体情境与重现真实故障情境的教学处理，记录聋童观察后对现场的口头或书面描述，并据此讨论如何利用突发情境发展语言能力。",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "公开课上的一次电脑故障——对教育机智的反思",
+        "source_id": "P1",
+        "reason": "第一页标题与署名匹配清单"
+      },
+      "pdf_authors": "张剑瑾",
+      "pdf_issue": "2003-12",
+      "pdf_doi_status": "扫描页和清单均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "课堂案例、聋童语言产出及三点教学反思"
+        }
+      ],
+      "review_status": "扫描PDF目视核读第1–1页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 519,
+      "id": "CNKI-JNL-04389",
+      "title": "博览·文摘",
+      "authors": "",
+      "year": "2003-10-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04389/CNKI-JNL-04389.pdf",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "文摘栏目及附带动态栏目",
+      "reason": "首张扫描页是《博览·文摘》，汇编故事叙述教学策略及张学良、吴燕生与中国聋教育两则文摘。后者涉及聋校创办及筹资，但目标条目是文摘栏目汇编。次页为独立的动态栏目。扫描页两页均标 2003-12，清单日期为 2003-10-15，须保留刊期差异。",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "博览·文摘",
+        "source_id": "P1",
+        "reason": "第一页栏目题名相符；刊期不同，不能确认同一刊期版本。"
+      },
+      "pdf_authors": null,
+      "pdf_issue": "2003-12",
+      "pdf_doi_status": "扫描页和清单均未见DOI",
+      "pdf_content_status": "SECTION_MATCH_ISSUE_DISCREPANCY",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "栏目标题、两则文摘及聋校创办史"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "另页为动态栏目，两页均标2003-12"
+        }
+      ],
+      "review_status": "扫描PDF目视核读第1–2页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 518,
+      "id": "CNKI-JNL-04388",
+      "title": "聋生的厌学心理及对策",
+      "authors": "李婉芳",
+      "year": "2003-10-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04388/CNKI-JNL-04388.pdf",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校学生厌学心理的教育实践分析",
+      "reason": "作者将聋生厌学与分数导向、寄宿管理和家庭支持相联系，结合所在学校的实践讨论多元评价、校园文化与心理疏导。正文聚焦聋生的学习动机和学校教育措施，提供实质性教育分析。",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋生的厌学心理及对策",
+        "source_id": "P1",
+        "reason": "第一页标题与署名匹配清单"
+      },
+      "pdf_authors": "李婉芳",
+      "pdf_issue": "2003-10",
+      "pdf_doi_status": "扫描页和清单均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "聋生厌学的原因和三个方面的学校教育对策"
+        }
+      ],
+      "review_status": "扫描PDF目视核读第1–1页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 517,
+      "id": "CNKI-JNL-04387",
+      "title": "牛群:捧着一颗心来",
+      "authors": "黎红",
+      "year": "2003-10-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04387/CNKI-JNL-04387.pdf",
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "本刊记者人物访谈",
+      "reason": "文章以记者问答和人物档案呈现牛群的个人经历、办校动机和慈善捐助。中段提及特校办学设想、教师培训和学生作品，但仍属于访谈中的办学叙事，未发现独立的听障教育分析。按人物报道及传记类补充规则排除。",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "牛群:捧着一颗心来",
+        "source_id": "P1",
+        "reason": "第一页标题与署名匹配清单"
+      },
+      "pdf_authors": "黎红",
+      "pdf_issue": "2003-10",
+      "pdf_doi_status": "扫描页和清单均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "本刊记者署名及人物访谈开篇"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "牛群档案"
+        },
+        {
+          "source_id": "P4",
+          "pdf_page": 4,
+          "supports": "办学设想与学生作品问答"
+        },
+        {
+          "source_id": "P5",
+          "pdf_page": 5,
+          "supports": "个人经历及题词"
+        }
+      ],
+      "review_status": "扫描PDF目视核读第1–5页（PDF实际页码），无不可读页。人物照片、档案栏及题词均已查看，无决定性数据图表。模型初筛，独立复核未完成。"
+    }
+  ]
+}
