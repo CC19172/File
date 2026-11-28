@@ -1,0 +1,217 @@
+[
+  {
+    "sequence": 401,
+    "id": "CNKI-JNL-04117",
+    "title": "美哉,“画信”——特色教育一例述评",
+    "authors": "顾瑞华",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04117/CNKI-JNL-04117.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "苏州盲聋哑学校画信特色教育实践与教育功能分析。",
+    "reason": "正文以苏州市盲聋哑学校引入画信为案例，分析成功教育、观察和交往能力培养。第2页专门讨论聋生语言表达特点、绘画书法学习及通过画信与健听者交流，并说明全校聋生参与活动及听障学生社会交往课题。不是仅列举混合残疾类别，符合听障专项教育分析。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "JPEG标题及作者、刊面2005年第4期；画信教学引入及教育功能"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "聋生表达与交往适配、画信教学交流、全校聋生书法学习及专项教育课题"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "美哉，“画信”——特色教育一例述评",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  },
+  {
+    "sequence": 402,
+    "id": "CNKI-JNL-04118",
+    "title": "提高一日活动质量 促进聋幼儿全面发展",
+    "authors": "韩吉翔",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04118/CNKI-JNL-04118.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋幼儿一日活动组织、分层教学、游戏和语言训练的实践论述。",
+    "reason": "文章明确以聋幼儿为教育对象，论述一日活动的教育观、计划制定和游戏指导。第2页以给小动物找家为例按口语水平分层设定目标，讨论教师指导、多感官学习及听力语言训练，给出秋天水果的一日活动安排。具体教学实践满足I1至I4，非单纯听力康复。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "JPEG标题作者；一日活动的教育观及生活环节教育"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "分层口语教学、游戏指导、多感官学习及语言训练的具体设计"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "提高一日活动质量 促进聋幼儿全面发展",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  },
+  {
+    "sequence": 403,
+    "id": "CNKI-JNL-04119",
+    "title": "教育改变人命运",
+    "authors": "T·艾伦 赫尔威兹;杨军辉",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04119/CNKI-JNL-04119.pdf",
+    "pdf_page_count": 2,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D01"
+    ],
+    "L_level": 4,
+    "decision": "EXCLUDE",
+    "primary_E": "E16",
+    "U_codes": [],
+    "study_content": "聋人个人经历、聋人高等教育与职业转衔的译介文章。",
+    "reason": "首页明确标注原作者撰文、杨军辉翻译，并以成功者自述展开。第2页讨论聋人高等教育、职业意识培养与教育转衔，确有听障教育实质内容；但文末明确注明原文较长、本文作了删节，属于译文而非独立学术解读。按照资格规则E16排除，不以教育主题不足为理由。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "原作者及译者身份、成功者自述"
+      },
+      {
+        "source_id": "P0002",
+        "page": 2,
+        "supports": "高等教育与职业教育论述；文末明确注明原文删节"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "教育改变人命运",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  },
+  {
+    "sequence": 404,
+    "id": "CNKI-JNL-04120",
+    "title": "教育在先 防患未然",
+    "authors": "单多英",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04120/CNKI-JNL-04120.pdf",
+    "pdf_page_count": 1,
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D09"
+    ],
+    "L_level": 4,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "针对聋生法治教育、社会融入及毕业就业指导的读者来信答复。",
+    "reason": "PDF全篇刊于生活栏目中的信箱，前半为读者晓霞致编辑的来信，后半为单多英答复，提出法治教育、社会融入和就业指导。虽与聋生教育直接相关，但篇章明确是读者咨询和答复，而非独立学术期刊论文或指南，按非学术条目E12排除。",
+    "evidence_basis": "PDF_IMAGE_LAYERS_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "supports": "信箱栏目标识、读者来信和答复结构、法治教育及就业指导"
+      }
+    ],
+    "review_status": "模型初筛；目标PDF全部主要正文图层及标题作者图层目视核查；独立复核未完成；未进行PDF整页合成渲染",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "教育在先 防患未然",
+      "reason": "PDF标题与署名可见并与清单一致（允许标点差异）。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE",
+    "external_metadata_note": null,
+    "rule_version": "screening_rules.txt blob 2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "prior_result": {
+      "path": "results/batch_401-420_partial_access.json",
+      "blob_sha": "a190628fa9ec13fa2f276b6eefdff17f892d1648",
+      "decision": "UNCERTAIN"
+    }
+  }
+]
