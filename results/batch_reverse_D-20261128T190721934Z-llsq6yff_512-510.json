@@ -1,0 +1,170 @@
+{
+  "worker": "D",
+  "run_token": "D-20261128T190721934Z-llsq6yff",
+  "version": 1,
+  "order": "descending",
+  "base_commit": "03f4362564e006b19c9dd50d1894a31d5cc4c96f",
+  "revision_basis": "稳定ID首次审核",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "7625edc4721a50fcea9c5eb8634b3621813da7ab",
+  "records": [
+    {
+      "sequence": 512,
+      "id": "CNKI-JNL-04382",
+      "title": "谈多媒体技术在聋人高等职业教育中的应用",
+      "authors": "史金芬",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04382/CNKI-JNL-04382.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "谈多媒体技术在聋人高等职业教育中的应用",
+        "source_id": "P1",
+        "reason": "扫描页题名与署名对应清单"
+      },
+      "pdf_authors": "史金芬",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "论述面向聋人高职教育的多媒体课件设计与实际课堂使用，说明如何借助交互反馈和视觉呈现适应学习需求。以《计算机电学基础》的 pn 结形成教学为实例，讨论用模拟呈现扩散和漂移过程及控制演示进度。",
+      "study_content": "论述面向聋人高职教育的多媒体课件设计与实际课堂使用，说明如何借助交互反馈和视觉呈现适应学习需求",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "高职课程面临的教学难点、课件组织和学习反馈"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "pn 结形成的课堂模拟实例与课件实践问题"
+        }
+      ],
+      "review_status": "目视核读全部2个PDF页面，目标正文无不可读页，无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 511,
+      "id": "CNKI-JNL-04381",
+      "title": "武汉市听障学生心理健康状况的调查",
+      "authors": "武汉市\"三类残疾儿童少年心理健康教育与心理辅导研究\"课题组;金国华",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04381/CNKI-JNL-04381.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "武汉市听障学生心理健康状况的调查",
+        "source_id": "P1",
+        "reason": "扫描页题名与署名对应清单"
+      },
+      "pdf_authors": "武汉市“三类残疾儿童少年心理健康教育与心理辅导研究”课题组；执笔金国华",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以武汉市第一聋校120名15–20岁学生为对象，结合问卷、座谈与访谈分析学习目的、学习习惯、学科兴趣、课堂理解困难和学习压力，另提出聋校心理健康教育课程与师资培训建议。学习和课堂体验有专项调查结果。",
+      "study_content": "以武汉市第一聋校120名15–20岁学生为对象，结合问卷、座谈与访谈分析学习目的、学习习惯、学科兴趣、课堂理解困难和学习压力，另提出聋校心理健康教育课程与师资培训建议",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "对象、样本、调查方法与学习习惯"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "学科兴趣、课堂手语理解困难及学习压力"
+        },
+        {
+          "source_id": "P3",
+          "pdf_page": 3,
+          "supports": "学校心理健康教育的课程与师资建议"
+        }
+      ],
+      "review_status": "目视核读全部3个PDF页面，目标正文无不可读页，无关键图表。模型初筛，独立复核未完成。"
+    },
+    {
+      "sequence": 510,
+      "id": "CNKI-JNL-04380",
+      "title": "“双语双文化”的困境",
+      "authors": "陈光华",
+      "year": "2003-09-15",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04380/CNKI-JNL-04380.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "“双语双文化”的困境",
+        "source_id": "P1",
+        "reason": "扫描页题名与署名对应清单"
+      },
+      "pdf_authors": "陈光华",
+      "pdf_issue": "2003-9",
+      "pdf_doi_status": "清单和已核读页面均未见DOI",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "文章依据早期手语输入与聋校双语教育文献，逐项论证手语规范、家庭语言输入、师资与翻译支持、口语机会及教育安置对双语双文化教育实施的影响，讨论特校与随班就读情境下的实施条件。",
+      "study_content": "文章依据早期手语输入与聋校双语教育文献，逐项论证手语规范、家庭语言输入、师资与翻译支持、口语机会及教育安置对双语双文化教育实施的影响，讨论特校与随班就读情境下的实施条件",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "双语教育目的、手语规范、早期家庭输入"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "语言习得证据、师资翻译及学校安置的实施问题"
+        }
+      ],
+      "review_status": "目视核读全部2个PDF页面，目标正文无不可读页，无关键图表。模型初筛，独立复核未完成。"
+    }
+  ]
+}
