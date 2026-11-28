@@ -1,0 +1,894 @@
+[
+  {
+    "sequence": 401,
+    "id": "CNKI-JNL-04117",
+    "title": "美哉,“画信”——特色教育一例述评",
+    "authors": "顾瑞华",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04117/CNKI-JNL-04117.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需确认画信案例涉及的实际教育对象及其与听障教育的联系。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 402,
+    "id": "CNKI-JNL-04118",
+    "title": "提高一日活动质量 促进聋幼儿全面发展",
+    "authors": "韩吉翔",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04118/CNKI-JNL-04118.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实一日活动的具体内容、教育性安排及文献类型。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 403,
+    "id": "CNKI-JNL-04119",
+    "title": "教育改变人命运",
+    "authors": "T·艾伦 赫尔威兹;杨军辉",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04119/CNKI-JNL-04119.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实是否为独立学术文章、译文或个人经历叙述。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 404,
+    "id": "CNKI-JNL-04120",
+    "title": "教育在先 防患未然",
+    "authors": "单多英",
+    "year": "2005-04-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04120/CNKI-JNL-04120.pdf",
+    "pdf_page_count": 1,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实教育对象、主题以及是否具有听障专项教育分析。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 405,
+    "id": "CNKI-JNL-04121",
+    "title": "随班就读:挑战教师驾驭大差异课堂教学的能力",
+    "authors": "叶立言",
+    "year": "2005-05-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04121/CNKI-JNL-04121.pdf",
+    "pdf_page_count": 3,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实融合课堂是否包含具体听障教学分析，而非一般差异教学。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 406,
+    "id": "CNKI-JNL-04122",
+    "title": "服务社会,构建聋校职技教育发展之路",
+    "authors": "陈志军",
+    "year": "2005-05-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04122/CNKI-JNL-04122.pdf",
+    "pdf_page_count": 2,
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D01"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "宁波聋校职业技术教育办学实践、课程设置与技能培养。",
+    "reason": "PDF首个完整页面显示题名与陈志军署名一致，刊面标注2005年第5期《现代特殊教育》。该页独立分析聋校职业教育定位、专业课程设置、校企实习与聋生技能培养，属于明确的教育性实践分析，支持I1–I4。第二页未能渲染，故为基于已目视核验正文的初步纳入，非完整全文审核。",
+    "evidence_basis": "PDF_PARTIAL_PAGE_IMAGE",
+    "decision_stage": "PARTIAL_FULL_TEXT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "page": 1,
+        "printed_page": 15,
+        "supports": "题名作者、刊物期次，以及聋校职业教育目标、专业课程、技能培养和实习基地的具体分析。"
+      }
+    ],
+    "review_status": "模型初筛；仅核读PDF第1页；第2页未能渲染；完整全文审核及独立复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "服务社会，构建聋校职技教育发展之路",
+      "reason": "PDF首个完整页图题名及作者与清单相符。",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE_PARTIAL_PAGE_READ",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 407,
+    "id": "CNKI-JNL-04124",
+    "title": "以管理促发展——特殊教育学校校长管理笔谈",
+    "authors": "",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04124/CNKI-JNL-04124.pdf",
+    "pdf_page_count": 5,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实校长笔谈的文章类型及有无听障专项教育管理分析。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 408,
+    "id": "CNKI-JNL-04125",
+    "title": "了解·沟通·融合·促进——新形势下聋校师生关系初探",
+    "authors": "柴卫红",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04125/CNKI-JNL-04125.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实师生关系的独立教育分析及期刊条目类型。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 409,
+    "id": "CNKI-JNL-04126",
+    "title": "试析聋生青春期的过激行为",
+    "authors": "薛鹏;徐少玲",
+    "year": "2005-09-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04126/CNKI-JNL-04126.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需区分一般行为描述与具体学校教育、心理支持分析。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 410,
+    "id": "CNKI-JNL-04128",
+    "title": "在综合实践活动中渗透价值教育",
+    "authors": "罗英锡",
+    "year": "2005-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04128/CNKI-JNL-04128.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实综合实践活动的对象和听障专项教育关联。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 411,
+    "id": "CNKI-JNL-04129",
+    "title": "由现实走向未来——全国加强和改进聋校德育工作会议综述",
+    "authors": "陈军",
+    "year": "2005-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04129/CNKI-JNL-04129.pdf",
+    "pdf_page_count": 1,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。外部参考书目仅确认该题名、作者及2005年第11期《现代特殊教育》出处；会议综述是否属于学术分析或会议报道须读原文。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": {
+      "url": "https://www.quanben.io/n/gongheguojiaoyuxue70nianteshujiaoyuxuejuan/88.html",
+      "type": "二手参考文献，非原始摘要"
+    }
+  },
+  {
+    "sequence": 412,
+    "id": "CNKI-JNL-04131",
+    "title": "为聋幼儿康复创设良好的心理环境",
+    "authors": "毛文琴",
+    "year": "2005-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04131/CNKI-JNL-04131.pdf",
+    "pdf_page_count": 1,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实康复心理环境是否涉及儿童语言学习、教学或具体教育支持。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 413,
+    "id": "CNKI-JNL-04132",
+    "title": "提高班级管理效率 正确处理四种关系",
+    "authors": "郑志强;侯海瑛",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04132/CNKI-JNL-04132.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实班级管理所针对的学生群体及具体分析。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 414,
+    "id": "CNKI-JNL-04133",
+    "title": "班级管理的机智",
+    "authors": "韩孝艳;曹毓君;张瑞银",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04133/CNKI-JNL-04133.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实班级管理是否针对听障学生，及是否属于独立学术文章。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 415,
+    "id": "CNKI-JNL-04134",
+    "title": "能说不打“手”“书”并重 以需为主——聋校语言教学模式新探",
+    "authors": "常建文",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04134/CNKI-JNL-04134.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实语言教学模式的具体教育分析及文章类型。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 416,
+    "id": "CNKI-JNL-04135",
+    "title": "让聋幼儿用心灵去绘画",
+    "authors": "徐桃坤",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04135/CNKI-JNL-04135.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实绘画活动是否为实质教育设计以及文章类型。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 417,
+    "id": "CNKI-JNL-04136",
+    "title": "国外学习障碍研究的整合化视角",
+    "authors": "王飞飞;冯维",
+    "year": "2005-08-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04136/CNKI-JNL-04136.pdf",
+    "pdf_page_count": 4,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U10",
+      "U08"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。外部期刊的参考文献将同名同作者文章著录为《中国特殊教育》2004年第10期26—30页，与清单2005年日期存在冲突；需核实目标身份、对象及是否有听障专项分析。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": {
+      "url": "https://jdzk.cbpt.cnki.net/portal/journal/portal/client/paper/752f4bc1e5f6a2a4bce7908b7408dac4",
+      "type": "其他论文参考文献，非目标摘要；年份待核实"
+    }
+  },
+  {
+    "sequence": 418,
+    "id": "CNKI-JNL-04239",
+    "title": "开启天籁之音的人——记全国模范教师沈巧珠",
+    "authors": "许全中",
+    "year": "2004-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04239/CNKI-JNL-04239.pdf",
+    "pdf_page_count": 4,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。题名提示人物报道的可能性，但未读取主文，不能仅凭题名确认传记或宣传性质。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 419,
+    "id": "CNKI-JNL-04240",
+    "title": "关注聋生的性健康教育",
+    "authors": "杨红花",
+    "year": "2004-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04240/CNKI-JNL-04240.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实性健康教育是否有具体课程、学习资源或教学分析，而非一般倡议。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  },
+  {
+    "sequence": 420,
+    "id": "CNKI-JNL-04241",
+    "title": "浅谈聋校律动教师的基本素质",
+    "authors": "费书环",
+    "year": "2004-11-15",
+    "doi": "",
+    "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04241/CNKI-JNL-04241.pdf",
+    "pdf_page_count": 2,
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02"
+    ],
+    "study_content": null,
+    "reason": "已取得仓库PDF二进制并检查结构，但正文为JBIG2扫描图像且未能渲染；清单无摘要，公开检索未获得经身份确认的目标原始摘要。需核实律动师资素质的具体教育分析及期刊文章类型。不凭题名作纳排判断。",
+    "evidence_basis": "METADATA_ONLY_PDF_UNREADABLE",
+    "decision_stage": "ACCESS_BLOCKED",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "evidence": [
+      {
+        "source_id": "META",
+        "supports": "仅确认清单记录及PDF路径；不能证明对象、主题或资格。"
+      }
+    ],
+    "review_status": "材料访问受阻；未读正文；未完成独立复核；不得计作已完成全文审核",
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "无法渲染含正文的扫描图像；文件名不能确认正文身份。",
+      "source_id": null
+    },
+    "pdf_content_status": "SCAN_IMAGE_UNRENDERED",
+    "external_metadata_note": null
+  }
+]
