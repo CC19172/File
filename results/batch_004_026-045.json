@@ -1,0 +1,923 @@
+[
+  {
+    "sequence": 26,
+    "id": "WOS-001435523300001",
+    "title": "Perceptions of e-learning by deaf and hard of hearing students using asynchronous multimedia tutorials",
+    "year": "2025",
+    "doi": "10.1007/s11423-025-10476-z",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D07",
+      "D03"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障学生异步多媒体化学学习资源的使用体验与设计。",
+    "reason": "研究招募聋及重听学生实际观看异步化学多媒体教程并调查学习体验，教程包含字幕、手语翻译、图像、播放控制和知识检测。研究独立讨论分段与冗余等多媒体学习原则在听障学习者中的适用性，核心是教育资源设计而非单纯技术性能。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究对象及学习研究目标"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "教程设计及招募"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "字幕、手语和知识检测设计"
+      },
+      {
+        "source_id": "P0021",
+        "supports": "教育设计原则分析"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Perceptions of e-learning by deaf and hard of hearing students using asynchronous multimedia tutorials",
+      "reason": "PDF正文题名与清单、作者对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 27,
+    "id": "WOS-001436459300001",
+    "title": "Do adolescents with hearing loss use social media and the internet differently from their hearing peers?",
+    "year": "2025",
+    "doi": "10.1017/S002221512400149X",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D07"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障青少年与听力正常同龄人的网络使用及教育用途比较。",
+    "reason": "比较27名听障与27名听力正常青少年的网络使用，教育用途量表维度为独立分析结果，而非受教育年限或背景变量。组间教育用途得分存在差异；正文进一步分析教育资源可及性以及字幕和手语支持。符合听障数字学习资源使用的实质分析门槛，但未测量学习成绩。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "对象、设计及教育用途比较"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "网络用途量表方法"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "教育用途维度比较结果"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "教育资源可及性具体分析"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Do adolescents with hearing loss use social media and the internet differently from their hearing peers?",
+      "reason": "PDF正文题名与清单、作者对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 28,
+    "id": "WOS-001455185000001",
+    "title": "Perception and reaction of undergraduate critical disability studies students to six short films depicting neuro-advancements",
+    "year": "2025",
+    "doi": "10.1007/s11569-025-00467-y",
+    "I1": "是",
+    "I2": "否",
+    "I3": "是",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 0,
+    "decision": "EXCLUDE",
+    "primary_E": "E01",
+    "U_codes": [],
+    "study_content": "残疾研究专业本科生观看神经技术短片后的伦理与社会反思。",
+    "reason": "研究虽为本科课程相关教育活动，但对象为一般残疾研究专业学生，内容是神经技术对广义残疾群体的影响。正文研究设计与主题分析未体现听障专项教学、案例或结果，聋文化和人工耳蜗相关条目出现于参考文献，不构成直接听障教育分析。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "89名本科生及六部短片的研究目标"
+      },
+      {
+        "source_id": "P0008",
+        "supports": "问卷与主题分析方法"
+      },
+      {
+        "source_id": "P0051",
+        "supports": "广义残疾影响主题结果"
+      },
+      {
+        "source_id": "P0056",
+        "supports": "聋文化及人工耳蜗相关参考文献"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Perception and reaction of undergraduate critical disability studies students to six short films depicting neuro-advancements",
+      "reason": "PDF正文题名与清单、作者对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 29,
+    "id": "WOS-001463253500016",
+    "title": "Attitudes of hearing-impaired athletes towards human rights in sports",
+    "year": "2025",
+    "doi": "10.5281/zenodo.15107062",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "119名听障运动员的体育人权态度调查。",
+    "reason": "研究对象为听障运动员，但主要测量个人权利、社会权利和团结权利等体育人权态度。学历仅作为分组人口学变量分析态度得分；讨论对体育俱乐部训练的解释并未形成学习过程、教育机会或教育性体育活动的独立分析，因此不满足听障教育实质联系。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0003",
+        "supports": "英文摘要及研究目标"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "人口学变量与量表方法"
+      },
+      {
+        "source_id": "P0009",
+        "supports": "按学历分组比较态度"
+      },
+      {
+        "source_id": "P0012",
+        "supports": "讨论及结论"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Actitudes de los atletas con discapacidad auditiva hacia los derechos humanos en el deporte / Attitudes of hearing-impaired athletes towards human rights in sports",
+      "reason": "原语言题名与英文元数据及作者、DOI对应",
+      "source_id": "P0002"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 30,
+    "id": "WOS-001512571900015",
+    "title": "Expert Consensus on the Role of Speech-Language Pathologists in Working With Deaf Children Who Use American Sign Language in the United States: A Classical e-Delphi Study",
+    "year": "2025",
+    "doi": "10.1044/2025_AJSLP-24-00298",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D02",
+      "D05",
+      "D06",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "专家德尔菲研究：服务使用美国手语聋童的言语语言病理专业人员资格与实践。",
+    "reason": "研究以多轮专家共识明确服务使用美国手语聋童的专业人员所需知识、临床技能、培训和资格要求，涉及儿童语言发展、手语能力、聋文化和教育环境。专业知识和教育认证属于独立研究内容，与听障儿童语言教育直接相连，符合相关专业人员教育范围。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究目的与资格共识"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "德尔菲研究设计"
+      },
+      {
+        "source_id": "P0026",
+        "supports": "教育认证与专业技能共识"
+      },
+      {
+        "source_id": "P0031",
+        "supports": "专项专业培养与能力讨论"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Expert Consensus on the Role of Speech-Language Pathologists in Working With Deaf Children Who Use American Sign Language in the United States: A Classical e-Delphi Study",
+      "reason": "PDF正文题名与清单、作者对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 31,
+    "id": "WOS-001533947000007",
+    "title": "Bimodal bilingual schools: knowledge and perceptions of pre-service teachers on the education of students with hearing impairment",
+    "year": "2025",
+    "doi": "10.63122/gf68zw63",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05",
+      "D06"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "105名职前教师对双模态双语学校、手语及听障学生融合教育的知识和观念。",
+    "reason": "扫描版不能自动提取文本，但目视核验了双语题名、作者、研究目的、105名职前教师的混合方法研究及结果。研究调查教师对听障学生入学形式、手语学习意愿和融合教学调整的看法，教育为核心。摘要与方法的问卷题数表述不一致，不影响本次纳排。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "西班牙文及英文题名、作者和摘要"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "融合学校与职前教师研究目标"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "混合方法、样本与问卷"
+      },
+      {
+        "source_id": "P0011",
+        "supports": "教师手语学习意愿及课程结果"
+      }
+    ],
+    "review_status": "模型初筛；扫描版关键页目视核读；独立复核未完成",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Colegios bilingües bimodales: conocimiento y percepciones de los futuros docentes sobre la educación del alumnado con discapacidad auditiva / Bimodal bilingual schools: knowledge and perceptions of pre-service teachers on the education of students with hearing impairment",
+      "reason": "目视核对双语题名、作者及期刊年份",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 32,
+    "id": "WOS-001692618700001",
+    "title": "Description and implementation of primary, secondary, and tertiary preventive strategies in otorhinolaryngology",
+    "year": "2026",
+    "doi": "10.1007/s00106-026-01746-0",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 1,
+    "decision": "EXCLUDE",
+    "primary_E": "E03",
+    "U_codes": [],
+    "study_content": "耳鼻喉科一级、二级与三级预防措施综述。",
+    "reason": "综述涵盖一般人群健康宣传、职业噪声防护、听力筛查、助听康复和耳鸣临床治疗。听障相关部分主要讨论筛查、治疗和功能恢复；一般健康宣传面向其他疾病或风险人群，未形成针对听障者的知识学习、技能训练或教育资源专项分析。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "预防策略研究目标"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "一般健康宣传与听力筛查"
+      },
+      {
+        "source_id": "P0005",
+        "supports": "三级预防及听力康复"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "总结临床预防措施"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Beschreibung und Anwendung primärer, sekundärer und tertiärer Präventionsmöglichkeiten in der Hals-, Nasen- und Ohrenheilkunde",
+      "reason": "原语言题名与英文元数据及作者、DOI对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 33,
+    "id": "WOS-001694667700001",
+    "title": "Avoiding unintended consequences: science of reading policies may harm deaf children",
+    "year": "2026",
+    "doi": "10.1093/jdsade/enag004",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D03",
+      "D06",
+      "D08"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "基于既有科学证据批判一刀切的阅读教学政策对聋童的影响。",
+    "reason": "作者综合聋人阅读及语言发展研究，独立论证强制语音意识和拼读教学政策与聋童多样化语言及阅读路径之间的冲突，并提出差异化阅读教学及资源支持。属于教育政策学术分析和叙述性证据论证，而非单纯政策原文；纳入不代表已证明政策造成因果伤害。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "发表信息和题名作者"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "摘要与阅读政策核心论点"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "政策及证据论证"
+      },
+      {
+        "source_id": "P0009",
+        "supports": "聋童阅读教学和课程调整"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Avoiding unintended consequences: science of reading policies may harm deaf children",
+      "reason": "PDF正文题名与清单、作者对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 34,
+    "id": "WOS-001742110100001",
+    "title": "Supporting communication and learning of deaf and hard-of-hearing students in secondary schools: Perspectives of health and education professionals",
+    "year": "2026",
+    "doi": "10.1080/14643154.2026.2657698",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "加拿大魁北克普通中学听障学生的沟通与学习需求。",
+    "reason": "目标摘要报告20名听障学生相关医疗和教育专业人员参加5个焦点小组，主题分析明确课堂平等对待、教职工听障知识、校内成人支持及持续语言学习需求。符合学校融合教育和师资支持等主题；上传PDF为联合国公约，并未作为研究内容证据。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Convention on the Rights of Persons with Disabilities and Optional Protocol",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 35,
+    "id": "WOS-001750090600001",
+    "title": "Educational Strategies in Children's Oral Health: A Critical Integrative Review on Pedagogical Foundations",
+    "year": "2026",
+    "doi": "10.1111/eje.70171",
+    "I1": "是",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U03",
+      "U04",
+      "U10"
+    ],
+    "study_content": "儿童口腔健康教育干预的教学理论基础整合综述。",
+    "reason": "目标摘要报告对76篇儿童口腔健康教育干预研究的教学理论分类，教育指向明确但没有说明是否包含听障儿童专项研究。综述范围广，摘要不能排除存在相关亚组，亦不足以确认听障教育关联。错误PDF为曼谷宣言，不能补足目标文献证据。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Bangkok Declaration: No Health Without Oral Health",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 36,
+    "id": "WOS-001766023000001",
+    "title": "Health literacy of the Deaf community: a scoping review",
+    "year": "2026",
+    "doi": "10.1093/jdsade/enag017",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D10"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋人群体健康素养范围综述。",
+    "reason": "综述明确以聋人健康素养为核心，纳入57项研究，涉及健康知识、信息获得及教育干预；结果独立汇总手语、视觉教学材料、健康教育课程和健康素养障碍。符合面向听障者的健康知识学习、资源和素养研究，不属于一般临床健康结局。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究目的及文章类型"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "纳入标准与研究构成"
+      },
+      {
+        "source_id": "P0010",
+        "supports": "健康教育干预结果"
+      },
+      {
+        "source_id": "P0026",
+        "supports": "手语及视觉教学策略分析"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Health literacy of the Deaf community: a scoping review",
+      "reason": "PDF正文题名与清单、作者对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  },
+  {
+    "sequence": 37,
+    "id": "WOS-001767048600013",
+    "title": "A Survey of Teachers' Knowledge of Audiology in an Educational Setting",
+    "year": "2026",
+    "doi": "10.1044/2025_LSHSS-24-00167",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "普通教育教师的教育听力学知识、资源接触与教学信心调查。",
+    "reason": "目标摘要明确调查美国七州93名教师对听障学生教学、教育听力学专业人员及资源的了解，报告教师信心、合作经验与服务认知不足。直接指向听障教育师资和学校支持，符合D01及D05。上传材料是ASHA教育听力师调查报告，不能替代目标期刊论文。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "2024 Schools Survey: Survey Summary Report, Educational Audiologists",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 38,
+    "id": "WOS-001769684400001",
+    "title": "Do I belong?: implications of the ASLPI",
+    "year": "2026",
+    "doi": "10.1093/jdsade/enag021",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D06",
+      "D08"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "10名聋人对美国手语能力面试（ASLPI）及评价公平性的体验研究。",
+    "reason": "目标摘要明确ASLPI用于学术与职业资格评价，访谈10名聋人并分析考核设计、互动与评价造成的语言审查、语码转换压力及能力与结果不一致。评价公平及手语教育领域资格准入具有直接教育联系，按L4纳入；仍需全文核实具体教育场景。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Enrollments in Languages Other Than English in US Institutions of Higher Education, Fall 2021",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 39,
+    "id": "WOS-001773314000001",
+    "title": "Single and Dual Sensory Loss and Cardiovascular Disease in US adults: Findings from the 2021 Behavioral Risk Factor Surveillance System",
+    "year": "2026",
+    "doi": "10.1177/19427891261450803",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "单一或双重感官障碍与美国成人心血管疾病的关联研究。",
+    "reason": "目标摘要明确听损、视损及双重感官损失为暴露，心血管疾病为结局；教育仅为多变量模型协变量，无听障教育过程、机会或学习结果。摘要对研究问题、模型与结果的描述足以支持摘要层面的排除。上传全球聋盲权利报告不是目标正文。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "At risk of exclusion from CRPD and SDGs implementation: Inequality and Persons with Deafblindness",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 40,
+    "id": "WOS-001780184900001",
+    "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
+    "year": "2026",
+    "doi": "10.1016/j.xcrm.2026.102802",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "跨33国七队列听障老年人助听器有效使用与可能痴呆风险。",
+    "reason": "原始摘要明确以助听器使用和听力改善为暴露、可能痴呆为结局，受教育程度仅作亚组特征。研究未以助听器使用学习、沟通技能培养或教育结果为研究内容；以听力改善定义的有效使用并不等于教育性训练。现有PDF只有同题补充信息。",
+    "evidence_basis": "ABSTRACT_SUPPLEMENT",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
+      "reason": "题名作者对应，但PDF仅补充材料，非期刊主文",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "SUPPLEMENT_ONLY"
+  },
+  {
+    "sequence": 41,
+    "id": "WOS-001787211800002",
+    "title": "Conducting reviews of amateur artistic performances of the deaf in the Kalinin region in 1949-1952",
+    "year": "2026",
+    "doi": "10.28995/2073-0101-2026-1-195-213",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D12"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "1949—1952年苏联加里宁地区聋人业余艺术汇演与文化教育历史研究。",
+    "reason": "目标摘要说明通过档案分析研究聋人协会俱乐部及戏剧艺术汇演的组织，明确汇演目标包含政治教育影响、自我表达和创造潜能发展，并报告社团参与与艺术形式变化。具有具体社区文化教育实践的历史分析，按D12暂纳入；尚需正文验证教育活动细节。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Publication Ethics and Publication Malpractice — Herald of an Archivist",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 42,
+    "id": "WOS-001812729200007",
+    "title": "Perceptions of Over-the-Counter Hearing Aids: A Qualitative Study Informed by the Technology Acceptance Model",
+    "year": "2026",
+    "doi": "10.3766/jaaa.250056",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D11"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障老年人结构化非处方助听器操作任务及使用障碍的质性研究。",
+    "reason": "目标摘要报告78名听障成人完成标准化10步设备管理任务，并通过访谈分析操作障碍、支持需求、知识理解变化及信心。独立助听器操作学习和知识缺口是实质分析主题，而非单纯听力改善或设备性能；符合D11。是否构成正式训练干预不作额外推断。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Author Instructions — Journal of the American Academy of Audiology",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 43,
+    "id": "WOS-001814545000003",
+    "title": "Exploring British Sign Language (BSL) Terminology in Animation and Games",
+    "year": "2026",
+    "doi": "10.1177/17468477261445395",
+    "I1": "是",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U04",
+      "U10"
+    ],
+    "study_content": "英国手语动画和游戏专业术语缺口与语言可及性探索。",
+    "reason": "目标摘要报告122个专业术语的收集及聋人社群参与审核，同时提及动画短片展示教育和职业场景的语言障碍。然而核心结果是术语缺口，摘要未清楚交代教育案例是否包含独立课程、学习或职业教育分析，故不能仅凭教育场景提及确定纳入。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "We need to talk about skills: A skills analysis of the UK Animation industry",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 44,
+    "id": "WOS-001822901900001",
+    "title": "Knowledge Gaps and Barriers to Inclusive Practice: A Cross-Sectional Study of Primary School Teachers on Supporting Verbal Deaf and Hard-of-Hearing Students in an Urban Malaysian Context",
+    "year": "2026",
+    "doi": "10.1177/21582440261463087",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "马来西亚小学教师支持使用听力设备的聋及重听学生融合教育的知识态度实践调查。",
+    "reason": "目标摘要报告349名小学教师问卷，独立分析听障融合教育知识、态度、实践及教师培训与教学经验的关联，明确指出听力设备与课堂声学知识缺口。听障学生学校融合与师资培养均是核心目标；联合国公约错配PDF不用于内容判断。",
+    "evidence_basis": "ABSTRACT_MISMATCH",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "目标文献原始摘要；研究目的、方法及结果支持上述摘要层面判断；无目标正文页码。"
+      }
+    ],
+    "review_status": "模型摘要初筛；用户指定错配或补充材料改用原始摘要；尚未全文及独立复核",
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "Convention on the Rights of Persons with Disabilities and Optional Protocol",
+      "reason": "PDF首页显示非目标文献；目标内容判断改用与清单ID、题名及DOI关联的原始摘要",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "WRONG_DOCUMENT"
+  },
+  {
+    "sequence": 45,
+    "id": "WOS-001845235500001",
+    "title": "Speech-language pathologists' perceptions of common myths related to deaf and hard of hearing children who use signed language",
+    "year": "2026",
+    "doi": "10.1093/jdsade/enag053",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D02",
+      "D06",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "言语语言病理师关于使用手语的聋及重听儿童常见误解的知识调查。",
+    "reason": "研究比较50名言语语言病理师中听障专项与一般专业人员对儿童手语、语言发展及教育可及性的认知，发现具体知识差异，并列出继续教育课程建议。直接分析听障儿童相关专业人员的专项知识及培养需要，满足专业教育及儿童语言教育主题。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究对象和知识研究目的"
+      },
+      {
+        "source_id": "P0007",
+        "supports": "问卷与方法"
+      },
+      {
+        "source_id": "P0010",
+        "supports": "专业人员比较结果"
+      },
+      {
+        "source_id": "P0015",
+        "supports": "继续教育主题建议"
+      }
+    ],
+    "review_status": "模型初筛；PDF关键正文文本核查；独立复核未完成；P编号对应PDF实际页码",
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "Speech-language pathologists' perceptions of common myths related to deaf and hard of hearing children who use signed language",
+      "reason": "PDF正文题名与清单、作者对应",
+      "source_id": "P0001"
+    },
+    "pdf_content_status": "TARGET_ARTICLE"
+  }
+]
