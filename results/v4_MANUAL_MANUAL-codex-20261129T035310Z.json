@@ -1,0 +1,139 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T035310Z",
+  "records": [
+    {
+      "id": "WOS-001695923400001",
+      "before": {
+        "id": "WOS-001695923400001",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U03",
+          "U05"
+        ],
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      },
+      "after": {
+        "id": "WOS-001695923400001",
+        "title": "Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",
+        "sequence": 64,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D07"
+        ],
+        "L_level": 3,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "坦桑尼亚学校辅助技术和学业表现调查",
+        "reason": "出版社关键词明确列出 hearing impairment；目标摘要报告学校辅助技术设备使用与残障学生学业表现的关联。用户确认按听障与教育两方面均有来源的初筛口径纳入。听障分项结果待全文验证。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISSING_PDF",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "出版社关键词明确列出 hearing impairment；目标摘要报告学校辅助技术设备使用与残障学生学业表现的关联。用户确认按听障与教育两方面均有来源的初筛口径纳入。听障分项结果待全文验证。",
+            "repository_path": "review/WOS/WOS-001695923400001/abstract.txt",
+            "source_url": "https://www.tandfonline.com/doi/abs/10.1080/1045988X.2026.2630343"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "source_id": null,
+          "reason": "仓库未见PDF"
+        },
+        "pdf_content_status": "PDF_MISSING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "review_status": "用户确认的题名和摘要初筛纳入；全文未完成核查。",
+        "decision_authority": "USER_CONFIRMED",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:53:10.989855+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035310Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-04982",
+      "before": {
+        "id": "CNKI-JNL-04982",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04",
+          "U08"
+        ],
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      },
+      "after": {
+        "id": "CNKI-JNL-04982",
+        "title": "大前庭水管综合征的相关因素分析及健康教育",
+        "sequence": 710,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D10"
+        ],
+        "L_level": 3,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "大前庭水管综合征与健康教育",
+        "reason": "题名明确列出健康教育；目标摘要片段描述大前庭水管综合征导致的感音神经性听力下降。用户确认按题名及摘要片段纳入，具体教育内容及文章类型待全文核验。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISSING_PDF",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "题名明确列出健康教育；目标摘要片段描述大前庭水管综合征导致的感音神经性听力下降。用户确认按题名及摘要片段纳入，具体教育内容及文章类型待全文核验。",
+            "repository_path": "review/CNKI/CNKI-JNL-04982/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "source_id": null,
+          "reason": "仓库未见PDF"
+        },
+        "pdf_content_status": "PDF_MISSING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "review_status": "用户确认的题名和摘要初筛纳入；全文未完成核查。",
+        "decision_authority": "USER_CONFIRMED",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:53:10.989855+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035310Z"
+      }
+    }
+  ]
+}
