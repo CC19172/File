@@ -1,0 +1,450 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T033654Z-87087fa9",
+  "records": [
+    {
+      "id": "WOS-A1995QF08900004",
+      "sequence": 1010,
+      "title": "HANDICAPS AND PERINATALITY - PERINATAL EVENTS AND MAJOR DISABILITIES",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "围产危险因素研究将聋、盲、运动障碍和严重智力障碍纳入同一病例框架，与602名在校对照比较",
+      "reason": "围产危险因素研究将聋、盲、运动障碍和严重智力障碍纳入同一病例框架，与602名在校对照比较。特殊教育委员会提供病例登记，学校是对照来源，未开展听障专项教育分析。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "Matériel et méthodes — Population. PDF第2页原文及图1。",
+          "supports": "围产危险因素研究将聋、盲、运动障碍和严重智力障碍纳入同一病例框架，与602名在校对照比较。特殊教育委员会提供病例登记，学校是对照来源，未开展听障专项教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Handicaps et périnatalité. II. Pathologie périnatale et déficiences graves",
+        "source_id": "P1",
+        "reason": "首页题名与作者匹配，1010为原法语题名与英文索引题名对应"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、2、5页目视，核对第2页纳入流程图。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001115492800001",
+      "sequence": 1009,
+      "title": "Identifying disability-related barriers to academic employment",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E11",
+      "U_codes": [],
+      "study_content": "论文综合障碍类别，对听障学者单列合理调整、披露顾虑等招聘障碍，并提出招聘与留任建议",
+      "reason": "论文综合障碍类别，对听障学者单列合理调整、披露顾虑等招聘障碍，并提出招聘与留任建议。分析对象是学术岗位就业过程，未评价听障学习、职业培训或教育转衔。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": "ness or partial hearing) Attitudinal barrier Fear of disclosure Inadequate provision of reasonable adjustment 3 Learning Learning or understanding ",
+          "supports": "论文综合障碍类别，对听障学者单列合理调整、披露顾虑等招聘障碍，并提出招聘与留任建议。分析对象是学术岗位就业过程，未评价听障学习、职业培训或教育转衔。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Identifying disability-related barriers to academic employment",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–11页关键正文及第9页表格文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001291874100001",
+      "sequence": 1008,
+      "title": "What did the Covid-19 pandemic reveal to deaf young people about their lives as young adults?",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07",
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋青年纵向研究独立分析疫情期间学校和高校学习经历：远程授课带来可回放材料和自主安排，也造成沟通便利缺失及学习成果受损",
+      "reason": "聋青年纵向研究独立分析疫情期间学校和高校学习经历：远程授课带来可回放材料和自主安排，也造成沟通便利缺失及学习成果受损。教育与学习是单独的结果主题。",
+      "evidence": [
+        {
+          "source_id": "P16",
+          "page": 16,
+          "quote": "control. Participants reported being able to tailor online learning to match their own individual needs and preferences which include the possibility o",
+          "supports": "聋青年纵向研究独立分析疫情期间学校和高校学习经历：远程授课带来可回放材料和自主安排，也造成沟通便利缺失及学习成果受损。教育与学习是单独的结果主题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "What did the Covid-19 pandemic reveal to deaf young people about their lives as young adults?",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、5–9、11、15–19页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-000675321800001",
+      "sequence": 1007,
+      "title": "Spatial Ability and Mathematics Achievement in Deaf Children: The Mediating Role of Processing Speed and Intelligence",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究纳入两所特殊教育学校256名三至九年级聋童，以课程数学考试成绩为结果，分析空间能力与学业表现的关系及加工速度、智力的中介作用",
+      "reason": "研究纳入两所特殊教育学校256名三至九年级聋童，以课程数学考试成绩为结果，分析空间能力与学业表现的关系及加工速度、智力的中介作用。听障学业为核心问题。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "eft or the “P” key when it was on the right. Curriculum‑Based Math Achievement In addition to the five computerized tests, general achievement scores for mathemat",
+          "supports": "研究纳入两所特殊教育学校256名三至九年级聋童，以课程数学考试成绩为结果，分析空间能力与学业表现的关系及加工速度、智力的中介作用。听障学业为核心问题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Spatial Ability and Mathematics Achievement in Deaf Children: The Mediating Role of Processing Speed and Intelligence",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–13页目标、方法、结果及讨论关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001334630000001",
+      "sequence": 1006,
+      "title": "Advancing neonatal hearing screening in Latin America: Insights from pediatric otolaryngologists",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "20个拉美国家的89名儿童耳鼻喉科医师报告新生儿听筛法规、实施及资源障碍",
+      "reason": "20个拉美国家的89名儿童耳鼻喉科医师报告新生儿听筛法规、实施及资源障碍。调查评估临床筛查服务，专业培训和公众教育属于后续建议，研究未独立分析教育内容。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "tigate neonatal hearing screening practices. Twelve questions were asked about legislation, implementation, and barriers to neonatal hearing screening. Resu",
+          "supports": "20个拉美国家的89名儿童耳鼻喉科医师报告新生儿听筛法规、实施及资源障碍。调查评估临床筛查服务，专业培训和公众教育属于后续建议，研究未独立分析教育内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Advancing neonatal hearing screening in Latin America: Insights from pediatric otolaryngologists",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页关键正文及问卷文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001903325300001",
+      "sequence": 1005,
+      "title": "Silence and resistance: representations of Black men and masculinities in the UK House of Commons 1979-2019",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "研究以英国下议院议事记录中黑人男性及男性气质的政治表述为对象，分析话语类型、发言人和权力关系",
+      "reason": "研究以英国下议院议事记录中黑人男性及男性气质的政治表述为对象，分析话语类型、发言人和权力关系。没有以听障者、听障相关专业人员、教育制度或资源为研究对象。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "ack men and masculinities represented within parliamentary debates, by whom, and with what effects? To address these questions, we conduct a quantitat",
+          "supports": "研究以英国下议院议事记录中黑人男性及男性气质的政治表述为对象，分析话语类型、发言人和权力关系。没有以听障者、听障相关专业人员、教育制度或资源为研究对象。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Silence and resistance: representations of Black men and masculinities in the UK House of Commons 1979-2019",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2页题名、署名、摘要及正文研究问题。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001196388200001",
+      "sequence": 1004,
+      "title": "Sign language choice and policy among the signing community in Kuwait",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "科威特聋人、手语教师及译员参与问卷和访谈",
+      "reason": "科威特聋人、手语教师及译员参与问卷和访谈。结果比较科威特手语和统一阿拉伯手语的习得场所，并结合聋校教师课堂语言能力、教学语言和课程政策讨论语言选择。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "SL learning, 49% stated that they learned it at training courses, 31.4% at school, 14.7% at home, and 4.9% don't know it. On the other hand, 37.3% d",
+          "supports": "科威特聋人、手语教师及译员参与问卷和访谈。结果比较科威特手语和统一阿拉伯手语的习得场所，并结合聋校教师课堂语言能力、教学语言和课程政策讨论语言选择。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Sign language choice and policy among the signing community in Kuwait",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、5–14页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001141014500023",
+      "sequence": 1003,
+      "title": "Informed choice and unbiased support: Parents' experiences of decision-making in paediatric deafness",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究访谈41名家长和27名健康或教育专业人员",
+      "reason": "研究访谈41名家长和27名健康或教育专业人员。除助听设备外，独立分析聋童早期语言干预的家庭选择，包括听说项目与手语双语项目、家长同步学习手语及影响选择的家庭支持。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "cluded Australian Sign Language (Auslan) and they learnt the language alongside their children. Two hearing parents felt that their deaf child provided an op- portunity for thems",
+          "supports": "研究访谈41名家长和27名健康或教育专业人员。除助听设备外，独立分析聋童早期语言干预的家庭选择，包括听说项目与手语双语项目、家长同步学习手语及影响选择的家庭支持。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Informed choice and unbiased support: Parents' experiences of decision-making in paediatric deafness",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001295223900001",
+      "sequence": 1002,
+      "title": "Exploring identity building, language transmission and educational strategies for immigrant d/Deaf multilingual learners",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对法国移民聋及重听学生、家长和专业人员的85次访谈分析家庭语言传承、学校语言选择及多语教学策略，明确涉及小学和中学的特殊与普通教育安排",
+      "reason": "对法国移民聋及重听学生、家长和专业人员的85次访谈分析家庭语言传承、学校语言选择及多语教学策略，明确涉及小学和中学的特殊与普通教育安排。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "A total of 85 semi-structured interviews were conducted with 28 young IDML (11 in primary schools and 17 in secondary school",
+          "supports": "对法国移民聋及重听学生、家长和专业人员的85次访谈分析家庭语言传承、学校语言选择及多语教学策略，明确涉及小学和中学的特殊与普通教育安排。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Exploring identity building, language transmission and educational strategies for immigrant d/Deaf multilingual learners",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–12页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    },
+    {
+      "id": "WOS-001595763500001",
+      "sequence": 1001,
+      "title": "Circles of Recognition: Deaf Identity, Sign Language, and Social Justice in Turn-of-the-Century Sweden",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "通过瑞典聋人及教师刊物等史料，分析世纪之交聋校口语主义、手语课堂地位及继续教育权利的争论",
+      "reason": "通过瑞典聋人及教师刊物等史料，分析世纪之交聋校口语主义、手语课堂地位及继续教育权利的争论。学校教育制度和听障者教育权益有独立的历史论证，人物材料用于分析政策争论。",
+      "evidence": [
+        {
+          "source_id": "P12",
+          "page": 12,
+          "quote": "anced a series of compelling argu­ ments for integrating sign language into deaf education – an approach he believed would also promote the recognition of deaf individuals.59",
+          "supports": "通过瑞典聋人及教师刊物等史料，分析世纪之交聋校口语主义、手语课堂地位及继续教育权利的争论。学校教育制度和听障者教育权益有独立的历史论证，人物材料用于分析政策争论。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Circles of Recognition: Deaf Identity, Sign Language, and Social Justice in Turn-of-the-Century Sweden",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–18页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:37:57.160179+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033654Z-87087fa9"
+    }
+  ]
+}
