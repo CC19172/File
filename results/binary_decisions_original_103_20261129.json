@@ -66,15 +66,15 @@
     "id": "WOS-A1982PK46800007",
     "title": "AUDIOLOGY IN HEARING EDUCATION - TEMPORAL INTEGRATION FUNCTIONS IN HEARING-IMPAIRED CHILDREN",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "原始摘要确认仅对感音性听损儿童测量不同频率与时长的听阈，应用是短纯音听力测定，未涉及教育。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/7141141/"
   },
   {
     "id": "WOS-A1982PK46800008",
     "title": "AUDIOLOGY IN HEARING EDUCATION - REVISION BEHAVIORS OF NORMAL AND HEARING-IMPAIRED CHILDREN",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "原始摘要比较听障与听力正常儿童在两个语言发展阶段的沟通修正能力，使用游戏对话和录像对语言与非语言修正进行独立分析，符合儿童语言发展范围。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/7141142/"
   },
   {
     "id": "WOS-001695923400001",
@@ -115,8 +115,8 @@
     "id": "WOS-000208023100020",
     "title": "The history of special education Italy and Europe Regarding a recent volume on the education of deaf people in the XIXth century",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "作者所在大学的正式出版记录将目标条目标为对罗伯托·萨尼主编的十九世纪意大利聋教育著作的书评。",
+    "source_url": "https://publicatt.unicatt.it/handle/10807/3915"
   },
   {
     "id": "WOS-A1997XT20900020",
@@ -149,9 +149,9 @@
   {
     "id": "WOS-A1986E303100003",
     "title": "EDUCATIONAL-ASPECTS OF TELEVISION SUBTITLING IN DEAF EDUCATION",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "出版社目录核实为研究论文；原始摘要说明进行了全国性聋童教育电视及视觉媒体使用调查，重点考察教学节目为聋童改编及学校字幕教学的实际需要。",
+    "source_url": "https://www.tandfonline.com/toc/tbit20/5/3?nav=tocList"
   },
   {
     "id": "WOS-000201489000203",
