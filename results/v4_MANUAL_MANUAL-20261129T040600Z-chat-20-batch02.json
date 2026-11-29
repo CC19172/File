@@ -1,0 +1,259 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040600Z-chat-20",
+  "records": [
+    {
+      "id": "WOS-001582967800001",
+      "sequence": 731,
+      "title": "Discrepancies Between Self-Reported Measures of Hearing With an Audiometric Measurement of Hearing and Associated Factors in Ethiopia National Ear and Hearing Survey",
+      "doi": "10.1177/00034894251372825",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "埃塞俄比亚全国耳与听力调查，5124名参与者，自报听力与纯音测听比较及相关因素分析。",
+      "reason": "教育程度是听力自报与测听差异的预测因素，研究测量听力评估一致性及临床关联，未涉及学习、教育机会或教学。摘要足以支持教育仅作为背景变量。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "埃塞俄比亚全国耳与听力调查，5124名参与者，自报听力与纯音测听比较及相关因素分析。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001582967800001/metadata.json",
+          "source_sha": "955d643d1214918451d3b826e3ce44f0fefb5f2a"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "0359306046f309dd81e33d43ce3953c9423ddd57",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:07.642Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001219216400001",
+      "sequence": 732,
+      "title": "Hearing impaired persons' experiences with the online Swedish Individualized Active Communication Education (I-ACE) program: A feasibility study",
+      "doi": "10.1016/j.invent.2024.100734",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D11"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "十名听障者参加五周线上个体化主动沟通教育课程，每周完成章节并接受反馈，以问卷和访谈评价课程可行性。",
+      "reason": "课程旨在训练日常沟通策略，具有章节学习、个别反馈及学习体验评价，属于听障成人教育性康复而非单纯听觉恢复；网络平台用于实际课程实施。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "十名听障者参加五周线上个体化主动沟通教育课程，每周完成章节并接受反馈，以问卷和访谈评价课程可行性。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001219216400001/metadata.json",
+          "source_sha": "fa439167d5f50764d447c2f0b1557e926f7fe6b0"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "e458d11c97f59d6eb7f75e6a35912c7269399072",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:07.642Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001863688400001",
+      "sequence": 733,
+      "title": "Design and validation of a multisensory game-based tooth brushing education tool for children with visual and hearing impairment",
+      "doi": "10.4103/jehp.jehp_346_26",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "开发并验证多感官游戏化刷牙教学工具，15名听障儿童和15名视障儿童参加四周七次游戏课程，报告听障组专项反馈。",
+      "reason": "研究实质设计并实施健康教育教学工具，明确包括听障儿童，且单独报告其可理解性和接受度，满足混合群体专项内容要求及教育直接关联。技能改善结果未明确按组报告，不据此宣称听障组独立效果。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "开发并验证多感官游戏化刷牙教学工具，15名听障儿童和15名视障儿童参加四周七次游戏课程，报告听障组专项反馈。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001863688400001/metadata.json",
+          "source_sha": "e290c9e3a8e8989b45d82343e66a327410bded1d"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "GitHub base64内容为空，未取得可读PDF。"
+      },
+      "pdf_content_status": "PDF_UNAVAILABLE",
+      "pdf_blob_sha": "19746cbd9b195bde3cd7b859cc3aa3f2e0fc83f8",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_UNAVAILABLE",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:07.642Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001879063400001",
+      "sequence": 734,
+      "title": "Peripheral hearing, brainstem auditory responses, and P300 potentials in Parkinson's disease: A cross-sectional study with one-year follow-up",
+      "doi": "10.1016/j.clineuro.2026.109648",
+      "I1": "不明",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "帕金森患者与健康对照进行纯音测听、脑干听觉诱发反应、P300及临床神经心理评估，一年随访。",
+      "reason": "研究考察临床感觉认知障碍，教育仅作为调整变量，无实质教育分析。清单年份2027、DOI含2026且PubMed检索提示2026在线发表，正式出版年份未核定，I1暂不明；已有独立主题反证，排除。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "帕金森患者与健康对照进行纯音测听、脑干听觉诱发反应、P300及临床神经心理评估，一年随访。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001879063400001/metadata.json",
+          "source_sha": "c5395c434cd92c6f2f1a33b477f1ec26b0c797c4"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "f53f079bc8eee535f0fc7b589bee562cf7705538",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:07.642Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20",
+      "external_verification_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42735483/"
+      ]
+    },
+    {
+      "id": "WOS-000549892300087",
+      "sequence": 735,
+      "title": "Effect of video-guided educational intervention on school engagement of adolescent students with hearing impairment Implications for health and physical education",
+      "doi": "10.1097/MD.0000000000020643",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "46名低学校参与度听障初中学生随机分配至字幕视频引导教育干预及常规照护对照组，评价行为、情感及认知参与。",
+      "reason": "教育干预直接面向听障青少年，内容为学校参与主题的字幕视频，并以学校参与为核心结局，符合学校教育和实质教育技术主题。摘要报告干预后及随访改善；未做独立全文效应复核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "46名低学校参与度听障初中学生随机分配至字幕视频引导教育干预及常规照护对照组，评价行为、情感及认知参与。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-000549892300087/metadata.json",
+          "source_sha": "1bfb87b1ddc75e03a547d2507b2019eb0b276a3f"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "00988c1e14d9832b8304fbd06a50a55e79eed2fe",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:07.642Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    }
+  ]
+}
