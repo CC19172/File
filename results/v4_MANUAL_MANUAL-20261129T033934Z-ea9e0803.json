@@ -1,0 +1,453 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T033934Z-ea9e0803",
+  "records": [
+    {
+      "id": "WOS-000901756500014",
+      "sequence": 990,
+      "title": "Ginkgo biloba for tinnitus",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "Cochrane综述评估银杏对耳鸣的疗效及不良事件，以对照试验衡量症状及生活质量",
+      "reason": "Cochrane综述评估银杏对耳鸣的疗效及不良事件，以对照试验衡量症状及生活质量。对象围绕耳鸣，综述问题和纳入试验均为治疗评价，没有听障教育或沟通技能培养内容。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " insomnia, anxiety or depression. Objectives To assess the eﬀects of Ginkgo biloba for tinnitus in adults and children. Search methods The Cochrane ENT Information Sp",
+          "supports": "Cochrane综述评估银杏对耳鸣的疗效及不良事件，以对照试验衡量症状及生活质量。对象围绕耳鸣，综述问题和纳入试验均为治疗评价，没有听障教育或沟通技能培养内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Ginkgo biloba for tinnitus",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、3、7页及研究目的、比较与结局关键文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-001397786600001",
+      "sequence": 989,
+      "title": "Black Deaf feminist methodology: The methodological complexities of conducting research with Black Deaf women using intersectionality and critical race grounded theories",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究使用校园观察、焦点小组和访谈分析25名黑人聋人女大学生在以白人和健听者为主的高校中的交叉身份及校园体验，具体讨论学生在校园中的参与及教育支持",
+      "reason": "研究使用校园观察、焦点小组和访谈分析25名黑人聋人女大学生在以白人和健听者为主的高校中的交叉身份及校园体验，具体讨论学生在校园中的参与及教育支持。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "he authors explored the lived experiences of 25 Black Deaf women attending college at a predominately White institution (PWI) with a majority- hearing student populat",
+          "supports": "研究使用校园观察、焦点小组和访谈分析25名黑人聋人女大学生在以白人和健听者为主的高校中的交叉身份及校园体验，具体讨论学生在校园中的参与及教育支持。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Black Deaf feminist methodology: The methodological complexities of conducting research with Black Deaf women using intersectionality and critical race grounded theories",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3页研究设计和正文结果讨论。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-001921432600001",
+      "sequence": 988,
+      "title": "From intelligent TPACK to Self-Efficacy: A PLS-SEM analysis of cognitive, psychological and organizational pathways in AI-enabled teaching",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "实证研究面向教师的人工智能教学技术知识、自我效能及组织支持，使用结构方程模型检验路径",
+      "reason": "实证研究面向教师的人工智能教学技术知识、自我效能及组织支持，使用结构方程模型检验路径。研究未抽取听障学习者、听障教育师资或听障教学资源作为独立对象。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "ssed using the ‘Bootstrapping algorithm with 5000 subsamples in PLS-SEM algorithm’. The preliminary analysis reveals that all four proposed dire",
+          "supports": "实证研究面向教师的人工智能教学技术知识、自我效能及组织支持，使用结构方程模型检验路径。研究未抽取听障学习者、听障教育师资或听障教学资源作为独立对象。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "From intelligent TPACK to Self-Efficacy: A PLS-SEM analysis of cognitive, psychological and organizational pathways in AI-enabled teaching",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究问题及方法、模型结果相关页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-001672246600001",
+      "sequence": 987,
+      "title": "Hearing the deaf nursing student: Navigating inclusive nurse education in ableist learning environments",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以聋人精神健康护理学生为具体案例，结合学生视角与支持者访谈，分析学位课程及临床实习中的学习便利、沟通支持和指导责任，具有独立的教育实践分析",
+      "reason": "以聋人精神健康护理学生为具体案例，结合学生视角与支持者访谈，分析学位课程及临床实习中的学习便利、沟通支持和指导责任，具有独立的教育实践分析。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " in place during the time of his placements. Seven semi-structured interviews of those supporting Sam took place. These were carried out with mutual consent and ",
+          "supports": "以聋人精神健康护理学生为具体案例，结合学生视角与支持者访谈，分析学位课程及临床实习中的学习便利、沟通支持和指导责任，具有独立的教育实践分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing the deaf nursing student: Navigating inclusive nurse education in ableist learning environments",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-001925379200001",
+      "sequence": 986,
+      "title": "Caregiver agency in supporting children with deafblindness",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究分析聋盲儿童照护者如何推动就学、沟通学习和独立能力发展，教育是独立的实证主题，正文具体讨论家长行动和学校资源障碍",
+      "reason": "研究分析聋盲儿童照护者如何推动就学、沟通学习和独立能力发展，教育是独立的实证主题，正文具体讨论家长行动和学校资源障碍。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "ture participation in society. Subtheme 1.1: education as a pathway to independence Most caregivers emphasised education as central to their children’s independence, w",
+          "supports": "研究分析聋盲儿童照护者如何推动就学、沟通学习和独立能力发展，教育是独立的实证主题，正文具体讨论家长行动和学校资源障碍。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Caregiver agency in supporting children with deafblindness",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–3、5、7–11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-001567481900001",
+      "sequence": 985,
+      "title": "Latinx parents of children with deafblindness: Tireless advocacy with mixed results",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈五名有学龄聋盲子女的拉美裔移民家长，分析对学校教学和资源的倡导，含家校沟通及口译等具体障碍与支持",
+      "reason": "访谈五名有学龄聋盲子女的拉美裔移民家长，分析对学校教学和资源的倡导，含家校沟通及口译等具体障碍与支持。教育服务是家长倡导的直接内容。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": "ed through an interpreter that “she tries to keep all the teachers updated so that he [her son, Jesus] could get the best he can at school.” Information that ",
+          "supports": "访谈五名有学龄聋盲子女的拉美裔移民家长，分析对学校教学和资源的倡导，含家校沟通及口译等具体障碍与支持。教育服务是家长倡导的直接内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Latinx parents of children with deafblindness: Tireless advocacy with mixed results",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、3、7–11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-000708758700005",
+      "sequence": 984,
+      "title": "Measuring Receptive ASL Skills in Novice Signers and Nonsigners",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以正在学习美国手语的健听成人和非签者为对象，比较标准化手语理解测验对初学阶段水平差异的区分能力，并与修读学期联系",
+      "reason": "以正在学习美国手语的健听成人和非签者为对象，比较标准化手语理解测验对初学阶段水平差异的区分能力，并与修读学期联系。结果服务于聋人社区所用手语的教学评估。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "icant others. ASL experience was measured by completed semesters of instruction, counting current enrollment as .5. We did not collect demographic information from",
+          "supports": "以正在学习美国手语的健听成人和非签者为对象，比较标准化手语理解测验对初学阶段水平差异的区分能力，并与修读学期联系。结果服务于聋人社区所用手语的教学评估。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Measuring Receptive ASL Skills in Novice Signers and Nonsigners",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、5、7页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-001742096400001",
+      "sequence": 983,
+      "title": "'It's time for action, not words' - training students to translate Amílcar Cabral's final speech into Portuguese sign language: Portuguese sign language at the crossroads of postcolonial studies and sign language translation studies",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "文章记录五名学生参与葡萄牙手语翻译项目，分析教学任务、词汇和概念协商、学生参与度及译员训练",
+      "reason": "文章记录五名学生参与葡萄牙手语翻译项目，分析教学任务、词汇和概念协商、学生参与度及译员训练。相关人物演讲作为翻译材料，研究对象为手语翻译学习过程。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " in the topic to volunteer. From the outset, five students volunteered for the translation task, and one student was exclusively dedicated to subtitling, ",
+          "supports": "文章记录五名学生参与葡萄牙手语翻译项目，分析教学任务、词汇和概念协商、学生参与度及译员训练。相关人物演讲作为翻译材料，研究对象为手语翻译学习过程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "'It's time for action, not words' - training students to translate Amílcar Cabral's final speech into Portuguese sign language: Portuguese sign language at the crossroads of postcolonial studies and sign language translation studies",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–3、5、7、9、11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-A1992JR90900014",
+      "sequence": 982,
+      "title": "INNOVATIVE APPROACH TO GENETIC-COUNSELING SERVICES FOR THE DEAF POPULATION",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D10"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "文章介绍面向聋人社区的遗传咨询服务，并独立描述遗传知识教育项目，设置讲座与工作坊，处理专业人员面向聋人的文化和沟通需求，具备明确的健康教育与人员教育活动",
+      "reason": "文章介绍面向聋人社区的遗传咨询服务，并独立描述遗传知识教育项目，设置讲座与工作坊，处理专业人员面向聋人的文化和沟通需求，具备明确的健康教育与人员教育活动。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "sumers both on and off the Gallaudet campus. Lectures and workshops addressing the medical and cultural considerations in the provision of genetic coun",
+          "supports": "文章介绍面向聋人社区的遗传咨询服务，并独立描述遗传知识教育项目，设置讲座与工作坊，处理专业人员面向聋人的文化和沟通需求，具备明确的健康教育与人员教育活动。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "INNOVATIVE APPROACH TO GENETIC-COUNSELING SERVICES FOR THE DEAF POPULATION",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2页项目结构及教育活动关键文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    },
+    {
+      "id": "WOS-000463126600008",
+      "sequence": 981,
+      "title": "Digital transformation to support literacy teaching to deaf Children: From storytelling to digital interactive storytelling",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D05",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "面向聋童识字教学，研究在课堂组织纸面叙事与数字互动叙事活动，安排小组重组故事、教师讲解和学生反馈，具体分析可及的数字工具如何支持读写教学",
+      "reason": "面向聋童识字教学，研究在课堂组织纸面叙事与数字互动叙事活动，安排小组重组故事、教师讲解和学生反馈，具体分析可及的数字工具如何支持读写教学。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": "d the opportunity to do the same activity of creating a story by arranging a new set of scrambled digital cards with the second story (biology class) using a ",
+          "supports": "面向聋童识字教学，研究在课堂组织纸面叙事与数字互动叙事活动，安排小组重组故事、教师讲解和学生反馈，具体分析可及的数字工具如何支持读写教学。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Digital transformation to support literacy teaching to deaf Children: From storytelling to digital interactive storytelling",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、5、7–11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:40:20.564463+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033934Z-ea9e0803"
+    }
+  ]
+}
