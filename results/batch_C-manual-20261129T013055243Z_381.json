@@ -1,0 +1,46 @@
+[
+  {
+    "worker": "C",
+    "sequence": 381,
+    "id": "CNKI-JNL-03887",
+    "title": "用青春为聋生打开一片美丽的天空——吴蓉老师情况简介",
+    "author": "",
+    "run_token": "C-manual-20261129T013055243Z",
+    "rule_blob_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "名师风采栏目人物情况简介，列示教师基本情况、科研获奖、教育教学成果及作品图片。",
+    "reason": "目标PDF仅一页，内嵌JPEG覆盖整页，标题与清单吻合。栏目为名师风采，正文按基本情况、教育科研成果、特色教育教学成果及作品展示分节，整体是教师个人情况和荣誉介绍，不是独立学术研究或教育论证。按用户明确的人物传记排除规则及基本资格I1判定E12。",
+    "evidence": [
+      {
+        "source_id": "P1",
+        "pdf_page": 1,
+        "supports": "整页图像题名、栏目及个人情况/成果列表支持身份和类型判定；页内作品图像及表格一并目视检查。"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "用青春为聋生打开一片美丽的天空——吴蓉老师情况简介",
+      "reason": "整页扫描标题与清单相符。",
+      "source_id": "P1"
+    },
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "evidence_basis": "PDF_VISUAL",
+    "pdf_content_status": "TARGET_MAIN_TEXT",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "review_status": "模型初筛；PDF第1页（唯一页）完整扫描图层目视检查，未进行独立复核。",
+    "pdf_pages": 1,
+    "read_pages": [
+      1
+    ],
+    "search_attempt": null
+  }
+]
