@@ -1,0 +1,929 @@
+[
+  {
+    "sequence": 186,
+    "id": "CNKI-JNL-01960",
+    "title": "花开有声,梦想启程",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "南京市南聋学校办学成果与活动展示。",
+    "reason": "单页图文介绍学校办学沿革、教育理念、学生发展和艺术、体育活动成果，照片呈现融合活动与课堂实践。内容为办学形象展示，并非独立研究或学术论证。虽涉及听障教育，但先行资格条件不满足，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校历史、办学介绍及活动照片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "花开有声,梦想启程",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 187,
+    "id": "CNKI-JNL-01977",
+    "title": "人人都有特殊需要,人人都需要特殊教育",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "《中国特殊教育》期刊宣传及订阅投稿信息。",
+    "reason": "页面展示2016年第8期封面，列明办刊宗旨、栏目、读者对象、订阅及投稿联系方式。题名为期刊宣传语，正文不属于学术研究，也未针对听障教育展开独立分析。2016年期次与清单对应，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "期刊封面、办刊宗旨、栏目及订阅投稿说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "人人都有特殊需要,人人都需要特殊教育",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 188,
+    "id": "CNKI-JNL-01980",
+    "title": "有爱无碍——江苏省张家港市特殊教育学校学生美术作品展",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "张家港市特殊教育学校学生美术作品展。",
+    "reason": "页面以学生美术作品、作品信息与展览照片为主，附简短学校艺术项目介绍，叙述活动开展及成果。未形成针对教育过程的独立研究论证。材料属于作品展示与展览介绍，按文献资格E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "美术作品、展览名称及简短活动介绍"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "有爱无碍——江苏省张家港市特殊教育学校学生美术作品展",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 189,
+    "id": "CNKI-JNL-02015",
+    "title": "聋校学科德育渗透之我见",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋校学科课堂德育渗透的教学实践论述。",
+    "reason": "正文围绕聋生语言障碍、认知规律及课堂特点，分教师认识、教学管理、教研和师德四方面提出具体德育渗透方案。包括数学数据、图表与应用题中的德育因素，手语、体态语及情境感染等教学方法。符合聋校课程教学及教师支持，属实践论述而非实证效果研究。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "四方面德育实施策略、数学教学示例、手语及体态语方法"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "聋校学科德育渗透之我见",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 190,
+    "id": "CNKI-JNL-02020",
+    "title": "满足需要 融入社会 牵手同行 发展中的扬中市特殊教育中心学校",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "扬中市特殊教育中心学校办学及康复教育介绍。",
+    "reason": "图文介绍学校发展、办学规模、康复训练、课程活动及获奖成果，配大量学生与师生活动图片，主要功能为学校宣传和机构展示，未提出独立研究问题或形成学术分析。依据资格条件按E12排除，不从学校名称推断听障专项研究。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "办学概况、康复与教学活动照片及成果"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "满足需要 融入社会 牵手同行 发展中的扬中市特殊教育中心学校",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 191,
+    "id": "CNKI-JNL-02021",
+    "title": "江苏省特殊教育现代化示范校——东台市特殊教育学校",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "东台市特殊教育学校现代化示范校简介。",
+    "reason": "同页上半部分为另一所幼儿园介绍，下半部分为清单目标东台市特殊教育学校办学简介。目标部分主要介绍师资、校舍、教育康复工作及荣誉，配活动照片，为学校宣传而非学术研究。目标确实存在于PDF中，不构成错配；按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "页面下半部目标题名、学校简介与图片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "江苏省特殊教育现代化示范校——东台市特殊教育学校",
+      "reason": "目标位于第1页下半部，附带幼儿园介绍",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 192,
+    "id": "CNKI-JNL-02029",
+    "title": "高校美术教师优秀作品选登",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "高校美术教师作品及个人艺术经历选登。",
+    "reason": "单页以绘画作品、作者照片及简短个人创作、任教和学习经历为主体，未提出教学问题、研究方法或独立学术论证。不能因为教师所在单位与特殊教育相关就推断存在听障专项教学研究。按作品选登体裁E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "作品选登栏目、绘画作品及教师简介"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "高校美术教师优秀作品选登",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 193,
+    "id": "CNKI-JNL-02031",
+    "title": "广州市聋人学校 融合·同美",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "广州市聋人学校融合及校园文化成果简介。",
+    "reason": "图文介绍聋人学校办学历史、学段设置、融合教育理念及艺术体育活动，配学生获奖和活动照片。虽明确面向听障学生且包含教育实践信息，但呈现方式为学校形象和办学成果宣传，未形成独立学术研究。按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "聋校简介、融合教育理念及照片展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "广州市聋人学校 融合·同美",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 194,
+    "id": "CNKI-JNL-02107",
+    "title": "灵敏素质练习对听力障碍学生健康发展的对比研究",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "邯郸特殊教育学校听障学生体育课灵敏素质训练比较实验。",
+    "reason": "正文以四年级7名与五年级14名听障学生为实验及对照班，在体育课中比较加入灵敏素质练习和常规教学，开展为期约一年的教学实验，测量体质与运动表现。教育性体育训练为实际干预，符合D01。非随机按班级分组且样本小，部分表格模糊，不据此推断确切因果效应。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究对象、班级分组、体育教学训练、实验过程和基线结果说明"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "教学后结果表、专项练习分析及结论"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "灵敏素质练习对听力障碍学生健康发展的对比研究",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；两页视觉核读，表1部分数据辨认不清，以正文及可读表2为依据；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 195,
+    "id": "CNKI-JNL-02114",
+    "title": "聋人舞蹈无障碍教学方式的探讨",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋人舞蹈教学模式与无障碍教学方式的论述。",
+    "reason": "正文比较传统律动课使用乐器或地板振动传递节奏的教学方式与新型示范模仿教学，讨论视频、专业教师面对面示范及学习信心培养。核心为聋人舞蹈教学，含具体教学模式分析，不是单纯艺术表演介绍。符合D01，未报告对照实验或可靠效果量。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "传统律动模式、新型模仿教学及舞蹈学习支持分析"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "聋人舞蹈无障碍教学方式的探讨",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 196,
+    "id": "CNKI-JNL-02194",
+    "title": "信息技术在听障学生思想品德教学中的应用",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障学生思想品德课程的信息技术辅助教学。",
+    "reason": "正文针对听障学生视觉记忆和形象思维特点，讨论图片视频、情境模拟、网络学习平台、自动练习反馈及闯关游戏等具体教学应用，并举课程内容示例。符合听障教育技术与课程教学。第2页上部为相邻论文，下部是目标续文及结语，并非错配。属于实践策略论述，不等同实验验证。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "教学作用、课程案例、现存问题和应用方案"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "页面下半部目标续文：情境、网络平台、游戏及结语"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "信息技术在听障学生思想品德教学中的应用",
+      "reason": "第1页及第2页下半部为目标正文，相邻论文不构成错配",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 197,
+    "id": "CNKI-JNL-02211",
+    "title": "走进听障孩子封闭的心灵",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D04",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "听障儿童情感教育的教师实践论述。",
+    "reason": "正文以特殊教育学校听障儿童为对象，围绕情感支持、教师榜样、创设情境和随机教育展开，具体描述寄宿生活中的支持、劳动示范及手语舞蹈活动，引导情感表达和社会学习。具有针对听障学生的实际教育案例及策略论证，符合D01、D04、D05，未报告系统干预效果。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "四类情感教育策略、寄宿支持、劳动及手语舞蹈教学案例"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "走进听障孩子封闭的心灵",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 198,
+    "id": "CNKI-JNL-02213",
+    "title": "“温暖贵州·福彩公益金福音工程——走进威宁”助听器验配活动启动",
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "威宁县公益助听器验配活动启动新闻。",
+    "reason": "页面报道公益项目启动日期、资助、助听器验配服务及参与单位，配现场照片。其功能为公益活动宣传和新闻报道，不是针对听障人群助听技能学习或教育康复的学术研究。即使涉及听障儿童的受益情况，资格已明确不符，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "公益活动标题、验配服务新闻及活动照片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "“温暖贵州·福彩公益金福音工程——走进威宁”助听器验配活动启动",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 199,
+    "id": "CNKI-JNL-02281",
+    "title": "浅谈在语文教学中引导聋生健康成长",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D04"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋生语文教学中健康成长和自主学习培养的策略论述。",
+    "reason": "正文围绕聋校语文教学，提出挖掘教材德育价值、教师言传身教、生活体验及自主学习培养，讨论多媒体结合具体课文和节日活动、合作学习等途径。教育关联明确且有听障专项教学分析，符合D01、D03、D04；文章为实践论述而非临床心理研究或实证试验。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "语文教材分析、生活体验、教师示范及自主学习策略"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "浅谈在语文教学中引导聋生健康成长",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 200,
+    "id": "CNKI-JNL-02300",
+    "title": "影视资源在听障生语文教学中的应用",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D07"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "影视资源在听障学生语文课程中的教学设计与应用。",
+    "reason": "两页正文分析影视资源对语文理解、兴趣、审美及情感学习的作用，并提出教师学生教材与影片关系、字幕筛选、课堂情境、重复播放及播放与讲解流程等具体设计。听障语文学习为核心，符合D01、D03、D07。未将作者对效果的论述视为已测量的学习增益。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "听障语文教学特点、影视资源应用的教育分析"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "影片选用、字幕与课堂设计、学习动机和播放流程"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "影视资源在听障生语文教学中的应用",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 221,
+    "id": "CNKI-JNL-02577",
+    "title": "特殊教育学校开展职业教育的现状分析及对策研究——以甲、乙两所特殊教育学校为例",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D09"
+    ],
+    "L_level": 4,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "两所特殊教育学校职业教育现状比较及对策。",
+    "reason": "研究虽涉及智力障碍与听力障碍学生，但第1页独立说明乙校听障五年级职业课程、麻制品编织、教材、师资、班额及实践场地问题，并对两校职业教育课程与支持差异作分析。第2页提出课程结构及社会实践改进。具有具体听障专项职业课程分析，符合D01和D09。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "甲乙学校比较及乙校听障班职业教育具体内容"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "课程与社会实践改进策略"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "特殊教育学校开展职业教育的现状分析及对策研究——以甲、乙两所特殊教育学校为例",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 222,
+    "id": "CNKI-JNL-02608",
+    "title": "无声世界亦多彩——陶艺塑造美好 爱心成就梦想",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D12"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "普通小学与特殊教育学校聋生共同参与陶艺活动的新闻纪实。",
+    "reason": "两页信息集锦栏目记录助残日联合陶艺活动，包括参观、教师指导、手语翻译、共同制作、作品展示及学生感受，配活动照片。虽为教育性艺术实践，但材料主体是单次活动纪实和感想，没有独立教学问题或系统学术分析，故按文献资格E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "活动报道栏目、参与学校及陶艺制作叙述"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "活动照片、作品展示与活动感受"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "无声世界亦多彩——陶艺塑造美好 爱心成就梦想",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 223,
+    "id": "CNKI-JNL-02639",
+    "title": "人人都有特殊需要,人人都需要特殊教育",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U01",
+      "U10"
+    ],
+    "study_content": "所附PDF为2016年第8期《中国特殊教育》期刊宣传页，2014年目标版本未确认。",
+    "reason": "清单和metadata.json标为2014年6月，PDF封面明确为2016年第8期，与第187篇宣传页内容一致，但两份PDF字节哈希不同，不能据此认定目标记录重复或将2016年页面的非学术属性直接用于2014年目标。目录无原始摘要，故保留身份错配及主文待核查。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "IDENTITY_CHECK",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01",
+      "U10"
+    ],
+    "pdf_content_status": "WRONG_VERSION",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "实际页面题名及2016年第8期期刊封面，与2014年目标年份不符"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MISMATCH",
+      "pdf_title": "人人都有特殊需要,人人都需要特殊教育",
+      "reason": "题名相同但期刊封面为2016年第8期，目标清单2014年6月；无原始摘要",
+      "source_id": "P0001"
+    },
+    "review_status": "模型视觉身份核查；目标版本未取得，原始摘要缺失；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 224,
+    "id": "CNKI-JNL-02713",
+    "title": "浅谈特殊儿童语言发展的早期教育",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D02",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "聋幼儿语言发展早期教育的教学实践与个别化康复教育策略。",
+    "reason": "虽题名使用特殊儿童，但全文聚焦聋幼儿2—3岁早期语言发展，具体论述早期教育、游戏化语言学习、因材施教、入学评估及个别化计划，并举颜色词教学和区域游戏实例，讨论教师专业要求。符合听障儿童语言习得与教师教育支持，不是纯临床听觉功能康复。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "聋幼儿语言发展、早期教育、游戏教学及个别化评估和实施策略"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "浅谈特殊儿童语言发展的早期教育",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  },
+  {
+    "sequence": 225,
+    "id": "CNKI-JNL-02717",
+    "title": "浅析中国教育手语翻译现状",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D06",
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "中国手语翻译行业发展、学校手语服务及专业人才培养的分析。",
+    "reason": "正文不限于教育场景，但独立讨论国内外高校手语翻译课程、聋校教师手语教学质量、翻译人员专业训练与资格认证，提出高校设置手语翻译专业、系统培养与考核等具体方案。符合手语教育及听障相关专业人员培养。行业就业部分不单独构成纳入理由。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "高校手语翻译教育发展、聋校教学及翻译人才能力问题"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "目标续文中专业设置、培养、考核与资格认证方案"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "浅析中国教育手语翻译现状",
+      "reason": "页面目标题名与清单对应，已核对有署名的研究条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF页面视觉核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T014031Z-186-200_221-225",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "GPT-6.2",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T01:43:21Z",
+    "reviewer_worker": "A",
+    "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+  }
+]
