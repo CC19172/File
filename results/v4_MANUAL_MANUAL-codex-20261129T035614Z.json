@@ -1,0 +1,518 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T035614Z",
+  "records": [
+    {
+      "id": "CNKI-JNL-01097",
+      "before": {
+        "id": "CNKI-JNL-01097",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U08"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "A",
+        "reviewer_run_token": "A-manual-20261129T012647Z-146-165"
+      },
+      "after": {
+        "id": "CNKI-JNL-01097",
+        "title": "从聋生陈大和聋校毕业证书看武汉聋教育历史",
+        "sequence": 152,
+        "I1": "否",
+        "I2": "是",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "从聋生陈大和聋校毕业证书看武汉聋教育历史",
+        "reason": "第1页为《特教文物背后的故事》栏目馆藏故事，由博物馆馆长讲述学校纪念活动、武汉聋校沿革及馆藏毕业证书。按栏目非学术纪事排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": null,
+            "supports": "第1页为《特教文物背后的故事》栏目馆藏故事，由博物馆馆长讲述学校纪念活动、武汉聋校沿革及馆藏毕业证书。按栏目非学术纪事排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "从聋生陈大和聋校毕业证书看武汉聋教育历史",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02305",
+      "before": {
+        "id": "CNKI-JNL-02305",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02305",
+        "title": "“师生互动”模式在特校教育教学中的运用",
+        "sequence": 201,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "“师生互动”模式在特校教育教学中的运用",
+        "reason": "第1页结合聋生课堂实践，说明教师如何用肢体示范、情境提问及道具制作开展语文和舞蹈教学。第三节具体描述聋生因听觉缺失难理解动作时如何示范表情和动作。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 173,
+            "supports": "第1页结合聋生课堂实践，说明教师如何用肢体示范、情境提问及道具制作开展语文和舞蹈教学。第三节具体描述聋生因听觉缺失难理解动作时如何示范表情和动作。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "“师生互动”模式在特校教育教学中的运用",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02371",
+      "before": {
+        "id": "CNKI-JNL-02371",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02371",
+        "title": "浅谈高校聋生思想政治教育",
+        "sequence": 209,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "浅谈高校聋生思想政治教育",
+        "reason": "第1页明确将高等特殊教育院校的聋人大学生作为对象，并分节讨论借助学生组织、校园文化活动及学校传统实施思想政治教育，联系其沟通状况和校园参与。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 106,
+            "supports": "第1页明确将高等特殊教育院校的聋人大学生作为对象，并分节讨论借助学生组织、校园文化活动及学校传统实施思想政治教育，联系其沟通状况和校园参与。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "浅谈高校聋生思想政治教育",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02458",
+      "before": {
+        "id": "CNKI-JNL-02458",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02458",
+        "title": "聋哑语文课堂教学有效性研究",
+        "sequence": 211,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01",
+          "D03"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "聋哑语文课堂教学有效性研究",
+        "reason": "第1页分析聋生在语言理解和表达方面的困难，提出营造学习环境、利用情感和生活情境、直观教学等具体方法，包括用信息技术在课堂呈现超市购物过程。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 168,
+            "supports": "第1页分析聋生在语言理解和表达方面的困难，提出营造学习环境、利用情感和生活情境、直观教学等具体方法，包括用信息技术在课堂呈现超市购物过程。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "聋哑语文课堂教学有效性研究",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02459",
+      "before": {
+        "id": "CNKI-JNL-02459",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U05"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02459",
+        "title": "刍议互联网技术同特教美术课堂教学的整合",
+        "sequence": 212,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01",
+          "D07"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "刍议互联网技术同特教美术课堂教学的整合",
+        "reason": "第1页独立讨论听障学生美术课堂教学，列出用多媒体呈现作品、用文字交流工具答疑、上传作品获得反馈和进行同伴互评等教学做法。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 174,
+            "supports": "第1页独立讨论听障学生美术课堂教学，列出用多媒体呈现作品、用文字交流工具答疑、上传作品获得反馈和进行同伴互评等教学做法。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "刍议互联网技术同特教美术课堂教学的整合",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02466",
+      "before": {
+        "id": "CNKI-JNL-02466",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U05"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02466",
+        "title": "论舞蹈教育对特殊儿童身心发展的影响",
+        "sequence": 214,
+        "I1": "是",
+        "I2": "否",
+        "I3": "是",
+        "I4": "否",
+        "D_codes": [],
+        "L_level": 2,
+        "decision": "EXCLUDE",
+        "primary_E": "E02",
+        "U_codes": [],
+        "study_content": "论舞蹈教育对特殊儿童身心发展的影响",
+        "reason": "第1页以聋人舞蹈节目为开篇例子，并将听力障碍与视力、肢体等障碍并列。后续舞蹈教育论证和建议均针对一般特殊儿童，未对听障儿童的教育需求或教学过程作独立分析。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 121,
+            "supports": "第1页以聋人舞蹈节目为开篇例子，并将听力障碍与视力、肢体等障碍并列。后续舞蹈教育论证和建议均针对一般特殊儿童，未对听障儿童的教育需求或教学过程作独立分析。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "论舞蹈教育对特殊儿童身心发展的影响",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02475",
+      "before": {
+        "id": "CNKI-JNL-02475",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U08",
+          "U10"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02475",
+        "title": "厦门市心欣幼儿园",
+        "sequence": 216,
+        "I1": "否",
+        "I2": "不明",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "厦门市心欣幼儿园",
+        "reason": "第1页为幼儿园图文宣传页，内容包括机构简介、活动照片、荣誉和教材展示，属于机构介绍，按非学术条目排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": null,
+            "supports": "第1页为幼儿园图文宣传页，内容包括机构简介、活动照片、荣誉和教材展示，属于机构介绍，按非学术条目排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "厦门市心欣幼儿园",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02527",
+      "before": {
+        "id": "CNKI-JNL-02527",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U10"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02527",
+        "title": "人人都有特殊需要,人人都需要特殊教育",
+        "sequence": 217,
+        "I1": "否",
+        "I2": "不明",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "人人都有特殊需要,人人都需要特殊教育",
+        "reason": "第1页为《中国特殊教育》期刊宣传页，内容是办刊宗旨、栏目、读者对象、订阅及投稿信息，按非学术条目排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": null,
+            "supports": "第1页为《中国特殊教育》期刊宣传页，内容是办刊宗旨、栏目、读者对象、订阅及投稿信息，按非学术条目排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "人人都有特殊需要,人人都需要特殊教育",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页全部内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:56:14.594620+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035614Z"
+      }
+    }
+  ]
+}
