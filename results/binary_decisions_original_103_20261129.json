@@ -46,7 +46,9 @@
     "title": "Best academic practices for inclusive classrooms",
     "decision": "排除",
     "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "source_url": "",
+    "latest_check": "期刊网站核实King-Sears及1997年第29卷第7期。扫描件下载不完整，公开索引仅证实一般融合课堂实践，尚未核实听障专项内容。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-A1992GY78700003",
@@ -89,7 +91,9 @@
     "decision": "排除",
     "reason": "已核实Newsham的2008年目标期刊论文DOI、卷期及页码。公开页面显示的调查摘要属于作者另一篇2006年文章，目标无可核读摘要和正文，按证据不足口径排除。",
     "source_url": "",
-    "candidate_source_url": "https://doi.org/10.1123/att.13.1.24"
+    "candidate_source_url": "https://doi.org/10.1123/att.13.1.24",
+    "latest_check": "已回查目标卷期或DOI；目前没有新增可用于改变纳排决定的目标正文证据。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000258013300001",
@@ -103,7 +107,9 @@
     "title": "EDUCATION OF INDIVIDUALS WITH SEVERE HEARING-LOSS",
     "decision": "排除",
     "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "source_url": "",
+    "latest_check": "按Ziegler、1979年、Gazette Médicale de France第86卷第10期及第1029页复查，未匹配到可读目标材料。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000279319800014",
@@ -124,7 +130,9 @@
     "title": "Deafness and education research group",
     "decision": "排除",
     "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "source_url": "",
+    "latest_check": "按三名作者及1997年第21卷第2期第77页复查，仅获得作者参与研究组的背景资料，未获得该页正文。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-A1971L138600007",
@@ -168,14 +176,18 @@
     "title": "The education of the deaf in the United States",
     "decision": "排除",
     "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "source_url": "",
+    "latest_check": "按《柳叶刀》1927年第1卷第298至299页核对；公开结果同名史料属于其他期刊或不同年份，未获得目标正文。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000188900700503",
     "title": "Remarks on the so-called re-education of the deaf.",
     "decision": "排除",
     "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "source_url": "",
+    "latest_check": "按Lake、《柳叶刀》1914年第1卷第1449至1450页核对，发现相关历史书目但尚无目标原文或原始摘要。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000200672800011",
@@ -183,7 +195,9 @@
     "decision": "排除",
     "reason": "定位到Sonnenschein于1930年发表的相关年度综述。期刊公开片段主要交代综述范围或听力功能测试，未读到具体的聋教育分析。按本轮二分类口径维持排除。尚未取得全文。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/546043"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/546043",
+    "latest_check": "回查期刊页面或DOI，未取得可逐页核读的全文和可确认具体聋教育分析的公开片段。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000207194900015",
@@ -191,7 +205,9 @@
     "decision": "排除",
     "reason": "定位到Sonnenschein于1931年发表的相关年度综述。期刊公开片段主要交代综述范围或听力功能测试，未读到具体的聋教育分析。按本轮二分类口径维持排除。尚未取得全文。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/548108"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/548108",
+    "latest_check": "回查期刊页面或DOI，未取得可逐页核读的全文和可确认具体聋教育分析的公开片段。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-001267526900008",
@@ -206,7 +222,9 @@
     "decision": "排除",
     "reason": "按1932年、作者、卷期和页码定位到相关出版记录；公开片段不足以证实有具体聋教育分析，尚未取得全文。按本轮二分类口径排除。",
     "source_url": "",
-    "candidate_source_url": "https://doi.org/10.1001/archotol.1932.03570030122007"
+    "candidate_source_url": "https://doi.org/10.1001/archotol.1932.03570030122007",
+    "latest_check": "回查期刊页面或DOI，未取得可逐页核读的全文和可确认具体聋教育分析的公开片段。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-A1986E303100004",
@@ -221,7 +239,9 @@
     "decision": "排除",
     "reason": "定位到Sonnenschein于1932年发表的相关年度综述。期刊公开片段主要交代综述范围或听力功能测试，未读到具体的聋教育分析。按本轮二分类口径维持排除。尚未取得全文。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/550131"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/550131",
+    "latest_check": "与WOS-000207240700007同作者、题名、年份、卷期及107至125页，疑为同一篇的不同索引记录。尚无目标全文。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000672754400005",
@@ -236,7 +256,9 @@
     "decision": "排除",
     "reason": "按1931年、作者、卷期和页码定位到相关出版记录；公开片段不足以证实有具体聋教育分析，尚未取得全文。按本轮二分类口径排除。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/548108"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/548108",
+    "latest_check": "与WOS-000207194900015同作者、题名、年份、卷期及98至132页，疑为同一篇历史索引的不同记录。仅取得JAMA公开开头，未核实教育正文。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000448636300004",
@@ -251,7 +273,9 @@
     "decision": "排除",
     "reason": "定位到Sonnenschein于1929年发表的相关年度综述。期刊公开片段主要交代综述范围或听力功能测试，未读到具体的聋教育分析。按本轮二分类口径维持排除。尚未取得全文。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/544274"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/544274",
+    "latest_check": "回查期刊页面或DOI，未取得可逐页核读的全文和可确认具体聋教育分析的公开片段。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000279319800016",
@@ -308,7 +332,9 @@
     "decision": "排除",
     "reason": "定位到Sonnenschein于1928年发表的相关年度综述。期刊公开片段主要交代综述范围或听力功能测试，未读到具体的聋教育分析。按本轮二分类口径维持排除。尚未取得全文。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/542598"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/542598",
+    "latest_check": "回查期刊页面或DOI，未取得可逐页核读的全文和可确认具体聋教育分析的公开片段。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000173894600006",
@@ -330,7 +356,9 @@
     "decision": "排除",
     "reason": "定位到Sonnenschein于1927年发表的相关年度综述。期刊公开片段主要交代综述范围或听力功能测试，未读到具体的聋教育分析。按本轮二分类口径维持排除。尚未取得全文。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/541322"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/541322",
+    "latest_check": "回查期刊页面或DOI，未取得可逐页核读的全文和可确认具体聋教育分析的公开片段。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000448636300006",
@@ -380,7 +408,9 @@
     "decision": "排除",
     "reason": "定位到Sonnenschein于1925年发表的相关年度综述。期刊公开片段主要交代综述范围或听力功能测试，未读到具体的聋教育分析。按本轮二分类口径维持排除。尚未取得全文。",
     "source_url": "",
-    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/538291"
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/538291",
+    "latest_check": "回查期刊页面或DOI，未取得可逐页核读的全文和可确认具体聋教育分析的公开片段。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "WOS-000318199200015",
@@ -619,7 +649,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》2000年第3期第16页的特教短波，篇号XDTS200003027。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200003027"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200003027",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04610",
@@ -627,7 +659,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》2000年第5期第27页的特教短波，篇号XDTS200005027。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200005027"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200005027",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04618",
@@ -642,7 +676,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》2000年第7期第21页的特教短波，篇号XDTS200007025。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200007025"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200007025",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04640",
@@ -650,7 +686,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》2000年第11期第12页的特教短波，篇号XDTS200011029。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200011029"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200011029",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04737",
@@ -658,7 +696,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》1999年第7期第16页的特教短波，篇号XDTS199907023。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199907023"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199907023",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04750",
@@ -687,7 +727,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》1994年第1期第17页的特教短波，篇号XDTS199401025。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199401025"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199401025",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04815",
@@ -695,7 +737,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》1994年第3期第16页的特教短波，篇号XDTS199403025。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199403025"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199403025",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04823",
@@ -703,7 +747,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》1994年第5期第19页的特教短波，篇号XDTS199405031。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199405031"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199405031",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04828",
@@ -711,7 +757,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》1994年第6期第30页的特教短波，篇号XDTS199406030。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199406030"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199406030",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04865",
@@ -719,7 +767,9 @@
     "decision": "排除",
     "reason": "知网原始导出确认为《现代特殊教育》1995年第3期第18页的特教短波，篇号XDTS199503032。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
     "source_url": "",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199503032"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199503032",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04960",
@@ -728,7 +778,9 @@
     "reason": "成功转换知网KDH附件并目视核读全部4页。文件为刘若曦撰写的《风光的人生，痛并快乐着》，刊于《风能》2025年第12期第24至27页，明确与郭俊峰2006年目标文献错配。尚未取得目标材料，按二分类口径维持排除。 本地知网原始导出已定位到《现代特殊教育》2006年第9期第47页，篇号XDTS200609008；该入口未返回可核读正文。",
     "source_url": "",
     "candidate_source_url": "https://github.com/CC19172/File/blob/main/review/CNKI/CNKI-JNL-04960/CNKI-JNL-04960.pdf",
-    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200609008"
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200609008",
+    "latest_check": "按原始篇号回查知网入口，未返回可核读的目标正文；仓库附件身份不符。",
+    "latest_check_date": "2026-11-29"
   },
   {
     "id": "CNKI-JNL-04982",
