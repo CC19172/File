@@ -1,0 +1,76 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040033Z-chat-713",
+  "records": [
+    {
+      "sequence": 713,
+      "id": "WOS-001456730800017",
+      "title": "Activity participation on executive functions and well- being of hearing impaired children",
+      "authors": "Ayşe Göktaş; Alev Üstündağ; Aslı Zeynep Şahin",
+      "year": "2025",
+      "doi": "10.1186/s12889-025-22146-z",
+      "assignment_group": "F",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:02:23.606Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040033Z-chat-713",
+      "pdf_url": "https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/s12889-025-22146-z",
+      "repository_pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001456730800017/WOS-001456730800017.pdf",
+      "repository_pdf_access": "FAILED: curl DNS resolution; web raw URL DisabledError; publisher version of record used; repository bytes not compared",
+      "pdf_page_count": 12,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "听障学生活动参与、学校教育安置与心理福祉及执行功能的横断面分析",
+      "reason": "正式期刊研究发表于2025年，纳入69名听障学生。正文表1具体比较融合教育、特殊教育中心与聋校学生心理福祉和执行功能；表3进一步分析学习和到校活动与执行功能的关联。存在独立具体教育分析而非仅描述学校样本或提出建议，符合D01、D04和L3。横断面关联不证明因果。",
+      "evidence_basis": "PDF_MIXED",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "出版社PDF题名、作者、DOI及2025年正式研究文章身份"
+        },
+        {
+          "source_id": "P0003",
+          "page": 3,
+          "supports": "研究设计及对象：69名听障学生，安卡拉七所学校"
+        },
+        {
+          "source_id": "P0005",
+          "page": 5,
+          "supports": "表1按教育机构比较心理福祉及执行功能，教育机构分组的心理福祉整体差异p=0.04"
+        },
+        {
+          "source_id": "P0006",
+          "page": 6,
+          "supports": "表3列学习活动、到校活动与执行功能的点二列相关结果"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Activity participation on executive functions and well- being of hearing impaired children",
+        "reason": "出版社正式PDF首页题名、作者、DOI与清单一致；未核实仓库PDF字节",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "review_status": "模型初筛，独立复核未完成；出版社正式PDF文本及第1、3–7页截图目视核读，核对表1–4；未逐页目视全部12页。仓库PDF未取得，未声明字节一致。"
+    }
+  ]
+}
