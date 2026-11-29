@@ -49,7 +49,16 @@
           "supports": "栏目、题名与署名，以及右栏听障相关见闻和全文结语"
         }
       ],
-      "review_status": "目视核读PDF第1–1页的全部目标正文，无不可读目标页。栏目装饰图已查看，无关键图表。模型初筛，独立复核未完成。"
+      "review_status": "目视核读PDF第1–1页的全部目标正文，无不可读目标页。栏目装饰图已查看，无关键图表。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T220655988Z-rus8go9a",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "sequence": 502,
@@ -100,7 +109,16 @@
           "supports": "分年级课时与内容、教材及评价方案和实践表现"
         }
       ],
-      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读目标页。题图已查看，无关键数据图表。模型初筛，独立复核未完成。"
+      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读目标页。题图已查看，无关键数据图表。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T220655988Z-rus8go9a",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "sequence": 501,
@@ -151,7 +169,16 @@
           "supports": "下半页目标续文的同伴互评、听力情况及教师观察"
         }
       ],
-      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读目标页。目标文章无关键图表，第二页上半页插图属另一篇文章。模型初筛，独立复核未完成。"
+      "review_status": "目视核读PDF第1–2页的全部目标正文，无不可读目标页。目标文章无关键图表，第二页上半页插图属另一篇文章。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T220655988Z-rus8go9a",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     }
   ]
 }
