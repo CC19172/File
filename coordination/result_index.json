@@ -10734,6 +10734,25 @@
         ]
       ],
       "unparsed": []
+    },
+    "results/batch_reverse_D-20261129T022459680Z-gfbznb2s_297-296.json": {
+      "sha": "0d0247e16f2e97bf8afb3cdfd1c047b10f589ab6",
+      "coverage_complete": true,
+      "records": [
+        [
+          "CNKI-JNL-03293",
+          "INCLUDE",
+          "INCLUDE",
+          "FULL_TEXT_SCREENING"
+        ],
+        [
+          "CNKI-JNL-03251",
+          "INCLUDE",
+          "INCLUDE",
+          "FULL_TEXT_SCREENING"
+        ]
+      ],
+      "unparsed": 0
     }
   },
   "updated_at_utc": "2026-11-29T01:47:29.941Z"
