@@ -1,0 +1,204 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T033304Z",
+  "records": [
+    {
+      "id": "CNKI-JNL-02307",
+      "before": {
+        "id": "CNKI-JNL-02307",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02307",
+        "title": "聋人大学生二维动画设计的教学方法研究",
+        "sequence": 202,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01",
+          "D09"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "聋人大学生二维动画设计的教学方法研究",
+        "reason": "苏力健以聋人大学生的动画学习特点为依据，提出调整文字脚本与角色设计课时、增加人体结构与动态速写练习，并把序列帧制作作为教学重点。正文有具体课程设计与实践观察，符合高等教育和职业技能培养。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 222,
+            "supports": "第二节学习特征与第三节教学方法"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "聋人大学生二维动画设计的教学方法研究",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名与作者均与目标元数据一致"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，独立人工复核未完成。已目视核读PDF全1页及存在的表格。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:33:04.515696+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T033304Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02455",
+      "before": {
+        "id": "CNKI-JNL-02455",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02455",
+        "title": "可视化技术在聋生教学中的应用研究",
+        "sequence": 210,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01",
+          "D07"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "可视化技术在聋生教学中的应用研究",
+        "reason": "丁颖用VisualEyes设计聋生教学资源，设置实验班与对照班各62人。第三节交代教学资源设计和分班实施，表1与表2比较期末成绩。原文提供具体教学设计与学习结果，符合教育技术纳入要求。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 123,
+            "supports": "第三节实验设计与表1、表2"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "可视化技术在聋生教学中的应用研究",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名与作者均与目标元数据一致"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，独立人工复核未完成。已目视核读PDF全1页及存在的表格。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:33:04.515696+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T033304Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02468",
+      "before": {
+        "id": "CNKI-JNL-02468",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U05"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02468",
+        "title": "乌鲁木齐市特殊体育教育的现状的调查与研究",
+        "sequence": 215,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01"
+        ],
+        "L_level": 5,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "乌鲁木齐市特殊体育教育的现状的调查与研究",
+        "reason": "刘跃峰和王丽娜调查乌鲁木齐聋哑学校及聋哑班的153名高年级学生、4名体育教师，报告学生运动项目选择、课堂参与动机和教师手语沟通问题，并提出具体课程改进。研究对象及结果直接对应听障学校体育教育。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": 184,
+            "supports": "研究对象、体育课调查表和影响因素分析"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "乌鲁木齐市特殊体育教育的现状的调查与研究",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名与作者均与目标元数据一致"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，独立人工复核未完成。已目视核读PDF全1页及存在的表格。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:33:04.515696+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T033304Z"
+      }
+    }
+  ]
+}
