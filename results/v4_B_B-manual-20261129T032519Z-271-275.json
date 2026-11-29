@@ -1,0 +1,250 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T032519Z-271-275",
+  "records": [
+    {
+      "id": "CNKI-JNL-03088",
+      "sequence": 271,
+      "title": "唯有牡丹真国色 花开时节动京城——江苏省溧水县特殊教育学校实验基地简介",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "溧水县特殊教育学校实验基地的办学宣传介绍。",
+      "reason": "单页彩色材料介绍牡丹种植实验基地的设施、经营及听障学生学习培训和毕业后就业安排，配基地参观、活动及荣誉图片。虽涉及听障职业教育，但目标材料是实验基地概况及成果宣传，不具备独立学术研究或教育分析的文献资格，故按E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "实验基地简介标题、培训及就业情况和宣传照片"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "唯有牡丹真国色 花开时节动京城——江苏省溧水县特殊教育学校实验基地简介",
+        "reason": "目视核对目标题名及有署名的作者；第275篇末页相邻新闻不属于目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "9cb8d0324710b11e4797699085432f6fdd7ceeae542a30fe94ebf5c02a446b18",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，所有页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:26:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032519Z-271-275",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03123",
+      "sequence": 272,
+      "title": "“心”教育,为残障孩子的幸福奠基——江苏省海门市特殊教育学校一瞥",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "海门市特殊教育学校办学理念与教育成果展示。",
+      "reason": "单页彩色图文介绍学校历史、听障及智障学生学部、师资、校园文化及课题获奖情况，配活动和荣誉图片，整体为学校一瞥宣传栏目。即使报告学校参与科研和教育实践，也不是本条目自身开展的独立学术研究，故先按资格E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "学校一瞥标题、学部及文化建设和荣誉展示"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "“心”教育,为残障孩子的幸福奠基——江苏省海门市特殊教育学校一瞥",
+        "reason": "目视核对目标题名及有署名的作者；第275篇末页相邻新闻不属于目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "85f20e7de637ac6a619d52390421085abe38a549491f3030b02c6f81da5c2747",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，所有页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:26:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032519Z-271-275",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03124",
+      "sequence": 273,
+      "title": "奉献大爱 追求卓越 江苏省镇江市特教中心",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "镇江市特教中心办学特色、艺术及职业课程成果介绍。",
+      "reason": "两页图文呈现听障及智障教育机构的办学概况、职教项目、艺术团、校本教材和技能活动照片，主要功能为学校宣传和成果展示。材料未形成独立教育研究问题或针对听障教学的学术分析，虽有教育实践信息仍按E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "学校概况、办学模式和职业技能介绍"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "艺术活动、校本教材及培训照片展示"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "奉献大爱 追求卓越 江苏省镇江市特教中心",
+        "reason": "目视核对目标题名及有署名的作者；第275篇末页相邻新闻不属于目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "87a7ae6dd5f5c68be99b9a209a59293f7d208b6ea0167b57f6c6fe8bdee5085d",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，所有页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:26:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032519Z-271-275",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03125",
+      "sequence": 274,
+      "title": "人人有技能 个个有特长——江苏省昆山市爱心学校特色教育扫描",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "昆山市爱心学校特色教育与书法技能培养成果展示。",
+      "reason": "单页介绍学校服务听障和智障儿童、教育阶段、写字教学、课程评价、师资培养及竞赛荣誉，配多张活动和成果图片。整体为学校特色教育扫描及机构宣传，未独立分析听障教育数据或教学过程，文献资格明确不符，按E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "特色教育扫描标题、学生类别、课程成果与宣传照片"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "人人有技能 个个有特长——江苏省昆山市爱心学校特色教育扫描",
+        "reason": "目视核对目标题名及有署名的作者；第275篇末页相邻新闻不属于目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "17234623c5686460aa722186c638fa7c39c0ff5d7c64d8f5721368307bd22e05",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，所有页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:26:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032519Z-271-275",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03141",
+      "sequence": 275,
+      "title": "学校发展规划:校长引领学校发展的行动纲领",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "特教学校发展规划与分类职业课程建设的实践分析。",
+      "reason": "文章以镇江市特教中心2009—2012年发展规划为对象，独立分析规划制定、实施和管理效能，并说明根据听障、智障两类学生需求构建职业高中课程框架、分别设置职业高中教育与技能训练课程、设立实训部门。属于具体分类教育资源和课程建设论述，达到L3；各专业科目归属不逐一推断，建议边界复核。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "规划对象、研究目的及制定意义"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "分类教育需求、职业高中课程框架及分别设置课程"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "规划实施、目标分解及职业课程改革"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "学校发展规划:校长引领学校发展的行动纲领",
+        "reason": "目视核对目标题名及有署名的作者；第275篇末页相邻新闻不属于目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "31b9cd3b1e9be80e74b057231a3a58a26c42211f88749766810f03c79753e47c",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，所有页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:26:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032519Z-271-275",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
