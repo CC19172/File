@@ -1,0 +1,102 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "assignment_groups": [
+    "D",
+    "I"
+  ],
+  "active_assignment_group": "I",
+  "run_token": "D-manual-20261129T033720093Z-900-904",
+  "started_at_utc": "2026-11-29T03:37:20.093Z",
+  "finished_at_utc": "2026-11-29T03:49:09.850Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "queue",
+      "status": "OK",
+      "blob_sha": "7ba917ad8c05c23d855889f323853ac11c80a990",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "commit_sha": "26bcf5da200f8813e28db229b4ea468facb83396",
+      "started_at_utc": "2026-11-29T03:37:20.093Z",
+      "finished_at_utc": null
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "BLOCKED",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "error_message": "5篇原始摘要替代，保留全文待核查。PDF本地解析及获取受限；901、902未取得可用PDF字节。"
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "BLOCKED",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "error_message": "5篇原始摘要替代，保留全文待核查。PDF本地解析及获取受限；901、902未取得可用PDF字节。"
+    },
+    {
+      "stage": "review",
+      "status": "OK",
+      "finished_at_utc": "2026-11-29T03:38:30.250Z",
+      "started_at_utc": null
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_D_D-manual-20261129T033720093Z-900-904.json",
+      "blob_sha": "be626a82a4eca554dc549c2557c99c61d4115793",
+      "commit_sha": "ca47e8234efdfa29bec4be3a38a89b34abf557c3",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "commit_sha": "26a6e42e6dfcda674bb5d84897d799416dcb67d1",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "verification": "本轮结束回读CSV，全部20个ID已审核且run_token匹配"
+    }
+  ],
+  "counts": {
+    "candidates": 5,
+    "claimed": 5,
+    "pdf_attempted": 5,
+    "substantive_review": 5,
+    "include": 2,
+    "exclude": 3,
+    "uncertain": 0,
+    "submitted": 5,
+    "synced": 5,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_D_D-manual-20261129T033720093Z-900-904.json"
+  ],
+  "final_status": "SUCCESS",
+  "limitations": "5篇原始摘要替代，保留全文待核查。PDF本地解析及获取受限；901、902未取得可用PDF字节。 阶段精确时间未记录者填null；模型初筛未独立复核。"
+}
