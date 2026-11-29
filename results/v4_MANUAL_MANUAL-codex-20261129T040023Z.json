@@ -1,0 +1,130 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T040023Z",
+  "records": [
+    {
+      "id": "CNKI-JNL-04759",
+      "before": {
+        "id": "CNKI-JNL-04759",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U10"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-04759",
+        "title": "教育短波",
+        "sequence": 677,
+        "I1": "否",
+        "I2": "是",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "教育短波",
+        "reason": "PDF第1页明确标为教育短波，汇编海南教师收入、教育发展项目与教材清理新闻，各条列明新闻来源。依据目标栏目首页可确认是新闻汇编，类型不符。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": null,
+            "supports": "PDF第1页明确标为教育短波，汇编海南教师收入、教育发展项目与教材清理新闻，各条列明新闻来源。依据目标栏目首页可确认是新闻汇编，类型不符。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "教育短波",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页用于文献类型认定的内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T04:00:23.380780+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T040023Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-04775",
+      "before": {
+        "id": "CNKI-JNL-04775",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U08"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-04775",
+        "title": "教师风采",
+        "sequence": 685,
+        "I1": "否",
+        "I2": "是",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "教师风采",
+        "reason": "PDF第1页题名为教师风采，主体是王泽宇个人简介、教学荣誉、班级管理特点和照片，属于人物介绍，按非学术条目排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": null,
+            "supports": "PDF第1页题名为教师风采，主体是王泽宇个人简介、教学荣誉、班级管理特点和照片，属于人物介绍，按非学术条目排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "教师风采",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，已目视核读第1页用于文献类型认定的内容，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T04:00:23.380780+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T040023Z"
+      }
+    }
+  ]
+}
