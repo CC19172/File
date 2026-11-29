@@ -31,6 +31,15 @@
     "decision_stage": "FULL_TEXT_SCREENING",
     "evidence_basis": "PDF_VISUAL",
     "review_status": "模型初筛；目视核读PDF唯一页内嵌彩色图像（倒置）；独立复核未完成。",
-    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT_TASK",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "B",
+    "reviewer_run_token": "B-20261128T193350Z-run3",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天B定时审核报告与第325篇批次匹配；具体模型未记录。"
   }
 ]
