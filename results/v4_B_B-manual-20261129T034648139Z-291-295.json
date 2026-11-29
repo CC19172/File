@@ -1,0 +1,276 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T034648139Z-291-295",
+  "records": [
+    {
+      "id": "CNKI-JNL-03198",
+      "sequence": 291,
+      "title": "听障儿童视觉阻断法的利弊分析及启示",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "听障儿童语言训练中不同视觉辅助使用模式的利弊分析。",
+      "reason": "正文比较不同语言训练模式的适用性及局限，结合机构观察与既往研究讨论听障儿童语言发展、沟通方式、个体差异及教学过程调整。其内容直接针对儿童语言教育方法，而非单纯听阈测量；文章为方法论述，不能据此证明某种训练模式优于其他模式。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "题名作者及儿童语言教育方法问题"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "不同训练模式的教育利弊分析"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "差异化选择、学习动机及教学调整论述"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听障儿童视觉阻断法的利弊分析及启示",
+        "reason": "目视核对题名作者与主清单对应",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "19a47fea6b613f4b8fd18a609b8c70e6fcf24ae0c73f227b10f6dd3baf8a5024",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:48:40.299Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034648139Z-291-295",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03207",
+      "sequence": 292,
+      "title": "听障儿童家庭教育研究述评",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "听障儿童家庭教育研究的叙述性综述。",
+      "reason": "文章归纳家庭教育理论、父母特征、家庭环境、亲子关系、教养方式及家庭参与研究，独立讨论亲子阅读、语言发展及家校合作，并评述研究方法与理论框架的不足。听障家庭教育是核心主题；未报告系统检索和质量评价流程，按叙述性综述纳入。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "题名作者、综述目标及家庭教育研究分类"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "亲子沟通、阅读、教养方式及家庭参与"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "家校合作及既有研究局限"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听障儿童家庭教育研究述评",
+        "reason": "目视核对题名作者与主清单对应",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "4f400abd45747c8931e3d00c26dedcf5a93fe80b4988707f9ebb127b64bc3f92",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:48:40.299Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034648139Z-291-295",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03208",
+      "sequence": 293,
+      "title": "试论聋校沟通与交往课程的实施原则",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D03",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校沟通与交往课程的实施原则及教学案例。",
+      "reason": "针对聋校新增沟通与交往课程，正文提出差异性、实践性、多元化、生活化和家校结合原则，具体分析个别化目标、阅读材料选择、生活读写、情境交流、手语与书面语运用及家长培训。具有明确专项课程论证和具体教学安排，符合纳入条件。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "课程设置目的、个别化目标及教学内容"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "实践、多元沟通、生活化及家校结合原则"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "试论聋校沟通与交往课程的实施原则",
+        "reason": "目视核对题名作者与主清单对应",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "39ec48de6d1259404aeff7c336bce1e161187d50bf48be6d4225342fbda2b761",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:48:40.299Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034648139Z-291-295",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03209",
+      "sequence": 294,
+      "title": "聋听人语言比较及对策研究",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D06"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋听人语言形式比较及聋校语文教学的独立论证。",
+      "reason": "文章前部比较自然手语、汉语手语、普通话及书面语，后部独立分析聋校语文教育任务、自然手语地位、教师手语能力及手语与书面语转换技能培养。并非仅有语言结构比较或笼统教育建议，具备具体教学论证，达到L3。未报告实证教学效果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "语言形式比较、摘要中的聋校书面语教育目标"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "独立聋教育建议及自然手语、书面语转换教学论证"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋听人语言比较及对策研究",
+        "reason": "目视核对题名作者与主清单对应",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "f7fb4eb5e02894733f6c3bbe27656f0790a74faeb44edf80411dd6c812d572ea",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:48:40.299Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034648139Z-291-295",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03210",
+      "sequence": 295,
+      "title": "聋人高中办学现状及规范化",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋人高中教育办学现状、课程制度及规范化政策分析。",
+      "reason": "正文分析聋人高中办学历史、课程与教材、普通高中和职业高中培养目标、应试化及招生制度，并报告截至2008年的学校与在校生统计，提出课程规划、免费教育、职普结合和考试规范化建议。具有直接的听障教育制度与课程分析，不将作者倡议当作已验证政策效果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "全国聋人高中现状、规模和教材学制问题"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "课程计划、教育机会、职业教育及招生制度建议"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋人高中办学现状及规范化",
+        "reason": "目视核对题名作者与主清单对应",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "6caabb2f8c208f19b381650ff509fbfefd81f3ee9a6d71bf6983e5753eecf120",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:48:40.299Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034648139Z-291-295",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
