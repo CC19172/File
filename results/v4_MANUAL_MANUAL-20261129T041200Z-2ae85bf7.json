@@ -1,0 +1,434 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T041200Z-2ae85bf7",
+  "records": [
+    {
+      "id": "WOS-001617687800001",
+      "sequence": 786,
+      "title": "Binaural beats for perioperative anxiety and pain: A systematic review and meta-analysis",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "综述双耳节拍在围手术期对焦虑、疼痛和生命体征的影响，研究对象为接受手术者，未针对听障人群、专业人员教育或学习活动",
+      "reason": "综述双耳节拍在围手术期对焦虑、疼痛和生命体征的影响，研究对象为接受手术者，未针对听障人群、专业人员教育或学习活动。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "xiety, pain, and he­ modynamic parameters in patients undergoing surgical procedures. Methods: Randomized controlled trials (RCTs) published from database inception to ",
+          "supports": "综述双耳节拍在围手术期对焦虑、疼痛和生命体征的影响，研究对象为接受手术者，未针对听障人群、专业人员教育或学习活动。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Binaural beats for perioperative anxiety and pain: A systematic review and meta-analysis",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页纳入标准及正文结局汇总。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001561883800022",
+      "sequence": 785,
+      "title": "Sociodemographic, health, and environmental determinants of speech delay in children: A case-control study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "儿童言语迟缓病例对照研究单独估计听损与言语发展迟缓的关系，报告听损病例数量及调整后效应，属于具体的儿童语言发展分析",
+      "reason": "儿童言语迟缓病例对照研究单独估计听损与言语发展迟缓的关系，报告听损病例数量及调整后效应，属于具体的儿童语言发展分析。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "reference: No) \u0007[Yes] 11.72 5.76–26.62 <.001 Hearing impairment (reference: No) \u0007[Yes] 8.31 2.50–37.57 .002 Gestational DM (reference: No) \u0007[Yes] 0.54 0.20–1.32 .1",
+          "supports": "儿童言语迟缓病例对照研究单独估计听损与言语发展迟缓的关系，报告听损病例数量及调整后效应，属于具体的儿童语言发展分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Sociodemographic, health, and environmental determinants of speech delay in children: A case-control study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、4–5、7–9页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001305883800013",
+      "sequence": 784,
+      "title": "Trajectories of Occupational Cognitive Demands and Risk of Mild Cognitive Impairment and Dementia in Later Life",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "职业认知需求轨迹用于预测老年认知障碍或痴呆，教育和听损纳入调整变量，未研究听障者受教育机会或职业训练",
+      "reason": "职业认知需求轨迹用于预测老年认知障碍或痴呆，教育和听损纳入调整变量，未研究听障者受教育机会或职业训练。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "tive risk ratios (RRRs) of MCI and dementia, after adjusting for age, sex, education, income, baseline hypertension, obesity, diabetes, psy- chiatric impairment, hearin",
+          "supports": "职业认知需求轨迹用于预测老年认知障碍或痴呆，教育和听损纳入调整变量，未研究听障者受教育机会或职业训练。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Trajectories of Occupational Cognitive Demands and Risk of Mild Cognitive Impairment and Dementia in Later Life",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究设计及正文模型。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001872776300001",
+      "sequence": 783,
+      "title": "Spatial mismatch and mobility barriers: A spatially matched case-control study of special education (SPED) school students",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对北京特殊教育学校学生进行按残障分组的通学距离及交通方式分析，单独呈现听障学生的学校可达性与通学限制",
+      "reason": "对北京特殊教育学校学生进行按残障分组的通学距离及交通方式分析，单独呈现听障学生的学校可达性与通学限制。",
+      "evidence": [
+        {
+          "source_id": "P10",
+          "page": 10,
+          "quote": "stment in caregiving resources. In contrast, students with hearing impairments demonstrate a Fig. 7. The interactive effects of distance and student subgroup on travel mode c",
+          "supports": "对北京特殊教育学校学生进行按残障分组的通学距离及交通方式分析，单独呈现听障学生的学校可达性与通学限制。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Spatial mismatch and mobility barriers: A spatially matched case-control study of special education (SPED) school students",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、4、7–11页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001109998300001",
+      "sequence": 782,
+      "title": "Association of Loneliness With Change in Physical and Emotional Health of Older Adults During the COVID-19 Shutdown",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "疫情老年队列研究孤独感及身心健康变化，教育和听觉状态为候选相关因素，未分析听障者教育或学习",
+      "reason": "疫情老年队列研究孤独感及身心健康变化，教育和听觉状态为候选相关因素，未分析听障者教育或学习。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "UCLA 3-item loneliness scale. Data including age, marriage, education, cognitive functioning, functional impairment, vision or hearing impairment, depres",
+          "supports": "疫情老年队列研究孤独感及身心健康变化，教育和听觉状态为候选相关因素，未分析听障者教育或学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Association of Loneliness With Change in Physical and Emotional Health of Older Adults During the COVID-19 Shutdown",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第3页研究设计及正文健康结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001810327600001",
+      "sequence": 781,
+      "title": "Proton Beam Therapy for Intracranial Germ Cell Tumors in Pediatric, Adolescent, and Young Adult Patients: A Single-Center Experience",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "质子放疗队列主要分析肿瘤生存率和治疗不良事件",
+      "reason": "质子放疗队列主要分析肿瘤生存率和治疗不良事件。仅在并发症讨论中推测个别听损者学业困难的成因，未进行独立的听障教育分析。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "y diagnosed with a learning disability; this raised the possibility that auditory dysfunction contributed to academic difﬁcu culties [27]. Thus, the mo",
+          "supports": "质子放疗队列主要分析肿瘤生存率和治疗不良事件。仅在并发症讨论中推测个别听损者学业困难的成因，未进行独立的听障教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Proton Beam Therapy for Intracranial Germ Cell Tumors in Pediatric, Adolescent, and Young Adult Patients: A Single-Center Experience",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、5–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001333448200001",
+      "sequence": 780,
+      "title": "The impact of hearing aids on cognitive function and quality of life in patients with hearing impairment: A cross-sectional study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "对比老年听损者佩戴助听器与否及其认知筛查和生活质量",
+      "reason": "对比老年听损者佩戴助听器与否及其认知筛查和生活质量。研究没有涉及助听器使用课程、沟通技能学习或教育安排。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " 2020 and 2021. Initially, associations with cognitive function, QOL, frailty, and mental state among patients with hearing loss were examined, irrespective of w",
+          "supports": "对比老年听损者佩戴助听器与否及其认知筛查和生活质量。研究没有涉及助听器使用课程、沟通技能学习或教育安排。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The impact of hearing aids on cognitive function and quality of life in patients with hearing impairment: A cross-sectional study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页设计及正文比较结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001001460300001",
+      "sequence": 779,
+      "title": "Prevalence of health literacy and its correlates from a national survey of older adults",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "新加坡老年健康素养调查单独估计听损与不足健康素养的关联，并区分边缘与不足层级，直接提供听障人群的健康素养结果",
+      "reason": "新加坡老年健康素养调查单独估计听损与不足健康素养的关联，并区分边缘与不足层级，直接提供听障人群的健康素养结果。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "tus. Both vision and hearing impairment were associated with marginal and limited health literacy. This finding was anticipated considering that the BRIEF screening tool primarily f",
+          "supports": "新加坡老年健康素养调查单独估计听损与不足健康素养的关联，并区分边缘与不足层级，直接提供听障人群的健康素养结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Prevalence of health literacy and its correlates from a national survey of older adults",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001399791300001",
+      "sequence": 778,
+      "title": "Age-Related Hearing Loss: A Cross-Sectional Study of Healthy Older Australians",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "澳大利亚老年听力调查分析听阈与人口及健康因素的关联，受教育年限为听力相关指标，没有评估听障对象的学习或教育经历",
+      "reason": "澳大利亚老年听力调查分析听阈与人口及健康因素的关联，受教育年限为听力相关指标，没有评估听障对象的学习或教育经历。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "s (Table 3), only older age, being male, and having lower education remained signiﬁcantly associated with hearing threshold (p values <0.001, <0.001 an",
+          "supports": "澳大利亚老年听力调查分析听阈与人口及健康因素的关联，受教育年限为听力相关指标，没有评估听障对象的学习或教育经历。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Age-Related Hearing Loss: A Cross-Sectional Study of Healthy Older Australians",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、7–9页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    },
+    {
+      "id": "WOS-001469384800001",
+      "sequence": 777,
+      "title": "Factors Influencing Quality of Life in Older Adults With Visual Impairments",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "研究以摩洛哥老年视障者为样本，使用视觉功能问卷评价生活质量",
+      "reason": "研究以摩洛哥老年视障者为样本，使用视觉功能问卷评价生活质量。主体与结果均针对视力障碍，未提供听障专项教育分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "tween September 2021 and November 2022 among 290 visually impaired persons aged 60 years and over who consulted with ophthalmology services in the Marrakech-S",
+          "supports": "研究以摩洛哥老年视障者为样本，使用视觉功能问卷评价生活质量。主体与结果均针对视力障碍，未提供听障专项教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Factors Influencing Quality of Life in Older Adults With Visual Impairments",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页样本与量表及正文模型。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:43.727705+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T041200Z-2ae85bf7"
+    }
+  ]
+}
