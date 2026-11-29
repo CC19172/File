@@ -1,0 +1,242 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T0405-g62-b3",
+  "records": [
+    {
+      "id": "WOS-001748886200001",
+      "sequence": 745,
+      "title": "Correlates of Hearing Impairments in Older Adults: Findings from the Health and Retirement Survey 2016-2018",
+      "doi": "10.1177/01455613261446896",
+      "publication_year": "2026",
+      "I1": "不明",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "老年人听力损失流行病学及相关因素研究，教育程度作为人口学风险因素分析；未研究听障者教育机会、学习或教育干预。2026年在线发表，正式卷期未核实，但明确不满足教育条件。",
+      "reason": "老年人听力损失流行病学及相关因素研究，教育程度作为人口学风险因素分析；未研究听障者教育机会、学习或教育干预。2026年在线发表，正式卷期未核实，但明确不满足教育条件。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "老年人听力损失流行病学及相关因素研究，教育程度作为人口学风险因素分析；未研究听障者教育机会、学习或教育干预。2026年在线发表，正式卷期未核实，但明确不满足教育条件。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42033745/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001748886200001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF返回空内容；核对原始摘要及出版方研究目的。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF返回空内容；核对原始摘要及出版方研究目的。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:18.252Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b3"
+    },
+    {
+      "id": "WOS-000578286500014",
+      "sequence": 746,
+      "title": "Clinician-judged hearing impairment and associations with neuropathologic burden",
+      "doi": "10.1212/WNL.0000000000010575",
+      "publication_year": "2020",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "基于老年人尸检样本考察临床评估听障与神经病理负担的关联，教育程度仅为统计调整变量，研究结局及讨论聚焦痴呆神经病理和听力功能，不涉及教育分析。",
+      "reason": "基于老年人尸检样本考察临床评估听障与神经病理负担的关联，教育程度仅为统计调整变量，研究结局及讨论聚焦痴呆神经病理和听力功能，不涉及教育分析。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "supports": "基于老年人尸检样本考察临床评估听障与神经病理负担的关联，教育程度仅为统计调整变量，研究结局及讨论聚焦痴呆神经病理和听力功能，不涉及教育分析。",
+          "source_url": "https://n.neurology.org/content/neurology/95/12/e1640.full.pdf"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Clinician-judged hearing impairment and associations with neuropathologic burden",
+        "source_id": "P2",
+        "reason": "公开目标论文题名、作者、DOI一致；非仓库字节核验"
+      },
+      "pdf_content_status": "TARGET_FULLTEXT_EXTERNAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "review_status": "模型初筛，独立复核未完成。目标全文PDF文本核读研究目的、方法、结果、讨论；含机构封面，正文始于PDF第2页；截图第2、4页403，未目视图表。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:18.253Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b3"
+    },
+    {
+      "id": "WOS-001106662400021",
+      "sequence": 747,
+      "title": "Elevated Pure Tone Thresholds Are Associated with Altered Microstructure in Cortical Areas Related to Auditory Processing and Attentional Allocation",
+      "doi": "10.3233/JAD-230767",
+      "publication_year": "2023",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "研究听阈与脑老化、皮层微结构的关系，MRI指标为结局，教育程度仅用于协变量调整；注意控制仅作为神经机制解释，无学习或教育研究。",
+      "reason": "研究听阈与脑老化、皮层微结构的关系，MRI指标为结局，教育程度仅用于协变量调整；注意控制仅作为神经机制解释，无学习或教育研究。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "supports": "研究听阈与脑老化、皮层微结构的关系，MRI指标为结局，教育程度仅用于协变量调整；注意控制仅作为神经机制解释，无学习或教育研究。",
+          "source_url": "https://www.statnews.com/wp-content/uploads/2024/02/madness-24-24.pdf"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Elevated Pure Tone Thresholds Are Associated with Altered Microstructure in Cortical Areas Related to Auditory Processing and Attentional Allocation",
+        "source_id": "P1",
+        "reason": "公开目标论文题名、作者、DOI一致；非仓库字节核验"
+      },
+      "pdf_content_status": "TARGET_FULLTEXT_EXTERNAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_MIXED",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "review_status": "模型初筛，独立复核未完成。核对公开目标PDF题名作者DOI，目视PDF第1、4页，结合正文文本核查方法与讨论，未逐页目视图表。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:18.253Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b3"
+    },
+    {
+      "id": "WOS-001539295300001",
+      "sequence": 748,
+      "title": "Navigating Cognitive Screening and Service Delivery for Sensory Impairment in Occupational Therapy",
+      "doi": "10.1177/00084174251361594",
+      "publication_year": "2026",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "虽然主研究为认知筛查服务，但全文另设继续教育需求结果小节，调查90名职业治疗师对双重感觉障碍客户的具体学习需求，单独说明未对听障客户调整评估的5名治疗师及相关学习偏好，实质分析听障相关专业人员继续教育需求，满足D09、L3。",
+      "reason": "虽然主研究为认知筛查服务，但全文另设继续教育需求结果小节，调查90名职业治疗师对双重感觉障碍客户的具体学习需求，单独说明未对听障客户调整评估的5名治疗师及相关学习偏好，实质分析听障相关专业人员继续教育需求，满足D09、L3。",
+      "evidence": [
+        {
+          "source_id": "P8",
+          "page": 8,
+          "supports": "虽然主研究为认知筛查服务，但全文另设继续教育需求结果小节，调查90名职业治疗师对双重感觉障碍客户的具体学习需求，单独说明未对听障客户调整评估的5名治疗师及相关学习偏好，实质分析听障相关专业人员继续教育需求，满足D09、L3。",
+          "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/00084174251361594"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Navigating Cognitive Screening and Service Delivery for Sensory Impairment in Occupational Therapy",
+        "source_id": "P1",
+        "reason": "公开目标论文题名、作者、DOI一致；非仓库字节核验"
+      },
+      "pdf_content_status": "TARGET_FULLTEXT_EXTERNAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_MIXED",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "review_status": "模型初筛，独立复核未完成。目视PDF第1、8页及表5，核读第8页独立继续教育需求结果及相关讨论；未将临床筛查本身视为教育。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:18.253Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b3"
+    },
+    {
+      "id": "WOS-001920532200001",
+      "sequence": 749,
+      "title": "Emotional regulation skills among deaf students: Challenges and effective interventions",
+      "doi": "10.4103/jehp.jehp_1669_25",
+      "publication_year": "2026",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D04",
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "文献计量研究聚焦听障学习者情绪调节、融合课堂、家长支持和教育干预，分析2012—2024年Scopus相关文献及主题聚类。教育策略、学校参与与听障对象有直接关联；不将计量结果解释为干预效果。",
+      "reason": "文献计量研究聚焦听障学习者情绪调节、融合课堂、家长支持和教育干预，分析2012—2024年Scopus相关文献及主题聚类。教育策略、学校参与与听障对象有直接关联；不将计量结果解释为干预效果。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "文献计量研究聚焦听障学习者情绪调节、融合课堂、家长支持和教育干预，分析2012—2024年Scopus相关文献及主题聚类。教育策略、学校参与与听障对象有直接关联；不将计量结果解释为干预效果。",
+          "source_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001920532200001/metadata.json",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001920532200001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库目标元数据摘要题名作者DOI一致，PDF返回空内容，外部搜索未找到可靠可读全文。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库目标元数据摘要题名作者DOI一致，PDF返回空内容，外部搜索未找到可靠可读全文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:18.253Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b3"
+    }
+  ]
+}
