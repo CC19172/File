@@ -1,0 +1,110 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "assignment_groups": [
+    "F"
+  ],
+  "run_token": "MANUAL-20261129T040200Z-chat-715-g62",
+  "started_at_utc": null,
+  "finished_at_utc": "2026-11-29T04:03:35.784Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "connect",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "tool": "GitHub fetch_file",
+      "path": "coordination/claims.json",
+      "blob_sha": "9a8f4af354689fbd5c57494ff28996c518c2e96a"
+    },
+    {
+      "stage": "queue",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T04:01:57.114Z",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/queues/AF.json",
+      "blob_sha": "c202d1463d399cb2e4d463c1c0d6d77b3c9f9387"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T04:02:09.580Z",
+      "path": "coordination/claims.json",
+      "blob_sha": "933f9952d33926b0e90d867f11e7072e1df6dc40",
+      "commit_sha": "62c9bd12bc96f4250607f279ba25fef495293e2e"
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "FAILED",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "tool": "GitHub fetch_file base64; web open; container download",
+      "blob_sha": "1a27e32c2be543274547ad9d555a0788329288b4",
+      "error_message": "Base64 content empty; web open DisabledError; container download rejected URL"
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "BLOCKED",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "error_message": "No renderable PDF obtained; no pages visually inspected"
+    },
+    {
+      "stage": "review",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T04:03:05.126Z",
+      "path": "supplements/pending-20261129-092640/materials/WOS-001017768500001/abstract.txt",
+      "blob_sha": "7f59a252533fd1221cb2ca4157b449c2fbbce398"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "path": "results/v4_MANUAL_MANUAL-20261129T040200Z-chat-715-g62.json",
+      "commit_sha": "bfd12b4b15a86c31465771989a13e0875b12be72",
+      "blob_sha": "20de534d187d17347fbcce0d5db3b6a2da19e5ab"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "path": "coordination/claims.json",
+      "commit_sha": "ff23eaabab75b20010b130285f8dad5fb7591cd0",
+      "blob_sha": "45c42a6e39d71b2cffdb66add2da7c1a590f2e7b"
+    },
+    {
+      "stage": "sync",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T04:03:13.514509Z",
+      "path": "coordination/v4_status.json",
+      "blob_sha": "1ef96ded073a7fe5decab962d636c2eb4a4e0f"
+    }
+  ],
+  "counts": {
+    "candidates": 1,
+    "claimed": 1,
+    "pdf_attempted": 1,
+    "substantive_review": 1,
+    "include": 1,
+    "exclude": 0,
+    "uncertain": 0,
+    "submitted": 1,
+    "synced": 1,
+    "incomplete": 0,
+    "abstract_fulltext_pending": 1
+  },
+  "result_paths": [
+    "results/v4_MANUAL_MANUAL-20261129T040200Z-chat-715-g62.json"
+  ],
+  "final_status": "PARTIAL"
+}
