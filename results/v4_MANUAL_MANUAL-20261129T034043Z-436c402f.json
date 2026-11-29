@@ -1,0 +1,684 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T034043Z-436c402f",
+  "records": [
+    {
+      "id": "WOS-A1997XG21800016",
+      "sequence": 980,
+      "title": "A time to listen",
+      "I1": "否",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "文献为外科教育协会主席演说，讨论医生沟通、倾听与非言语信号",
+      "reason": "文献为外科教育协会主席演说，讨论医生沟通、倾听与非言语信号。“社会性耳聋”指忽略倾听的隐喻，正文并未研究实际听障人群。按出版形式优先选类型代码。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ool of Medicine, Springfield, Massachusetts. Presidential address to the Association for Surgical Education Sixteenth Annual Meeting in Lexington, Ke",
+          "supports": "文献为外科教育协会主席演说，讨论医生沟通、倾听与非言语信号。“社会性耳聋”指忽略倾听的隐喻，正文并未研究实际听障人群。按出版形式优先选类型代码。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A time to listen",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2页演讲类型与主题。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001485916800001",
+      "sequence": 979,
+      "title": "Comparison of cortical auditory maturation between children with cochlear implants VS normal hearing children attending mainstream school",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对普通学校37名人工耳蜗儿童与37名健听儿童比较听觉成熟及教育表现，以教师量表和家长问卷独立考查学业、课堂参与等领域并报告组间结果",
+      "reason": "对普通学校37名人工耳蜗儿童与37名健听儿童比较听觉成熟及教育表现，以教师量表和家长问卷独立考查学业、课堂参与等领域并报告组间结果。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "d in the boxplot graph (Fig. 3). In terms of educational performance measured using SIFTER, scores of CI children were comparable to those of normal hearing children, with mo",
+          "supports": "对普通学校37名人工耳蜗儿童与37名健听儿童比较听觉成熟及教育表现，以教师量表和家长问卷独立考查学业、课堂参与等领域并报告组间结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Comparison of cortical auditory maturation between children with cochlear implants VS normal hearing children attending mainstream school",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、3–5页研究设计、结果和讨论。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001339549200001",
+      "sequence": 978,
+      "title": "The burden of sustaining communication: communication breakdowns experienced by deaf students and their communication support workers in a further education college",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聚焦继续教育学院聋生及沟通支持人员，分析课堂专业术语、感官取向和知识差异造成的沟通中断，并展示学生与支持人员如何修复交流以维持学习参与",
+      "reason": "聚焦继续教育学院聋生及沟通支持人员，分析课堂专业术语、感官取向和知识差异造成的沟通中断，并展示学生与支持人员如何修复交流以维持学习参与。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": " analytical themes (Braun & Clarke, 2022) on how actors managed communication breakdowns. NVivo 12 was used for text management, coding, and retrieval. Findings This sectio",
+          "supports": "聚焦继续教育学院聋生及沟通支持人员，分析课堂专业术语、感官取向和知识差异造成的沟通中断，并展示学生与支持人员如何修复交流以维持学习参与。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The burden of sustaining communication: communication breakdowns experienced by deaf students and their communication support workers in a further education college",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、7、9、11、13页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001668585700001",
+      "sequence": 977,
+      "title": "A project-based approach to teaching medical translation to deaf students: integrating the BabelDr corpus in a continuing education programme at the Faculty of translation and interpreting, University of Geneva",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "日内瓦大学继续教育项目将医疗语料工具用于聋生手语翻译训练，描述真实项目的任务安排、语料翻译及视频产出，教育对象与训练内容均明确",
+      "reason": "日内瓦大学继续教育项目将医疗语料工具用于聋生手语翻译训练，描述真实项目的任务安排、语料翻译及视频产出，教育对象与训练内容均明确。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": ". This study focuses on the human-translated version of BabelDr that was added to the platform in the form of pre-recorded videos. The first set of",
+          "supports": "日内瓦大学继续教育项目将医疗语料工具用于聋生手语翻译训练，描述真实项目的任务安排、语料翻译及视频产出，教育对象与训练内容均明确。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A project-based approach to teaching medical translation to deaf students: integrating the BabelDr corpus in a continuing education programme at the Faculty of translation and interpreting, University of Geneva",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、5、7页课程及项目关键文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001601794700001",
+      "sequence": 976,
+      "title": "Design, Disability, and Critical Pedagogy in STS",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以全国聋人技术学院与当代教学空间为专门案例，分析建筑与课堂设计预设的身体和感官条件，并讨论聋生课堂交流支持及可及教学设计",
+      "reason": "以全国聋人技术学院与当代教学空间为专门案例，分析建筑与课堂设计预设的身体和感官条件，并讨论聋生课堂交流支持及可及教学设计。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "gn of NTID on RIT’s campus in the 1960s with contemporary buildings and classroom spaces. The second explores classroom communication and approaches to mis- and dis-informa",
+          "supports": "以全国聋人技术学院与当代教学空间为专门案例，分析建筑与课堂设计预设的身体和感官条件，并讨论聋生课堂交流支持及可及教学设计。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Design, Disability, and Critical Pedagogy in STS",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、13页设计案例与教学论证。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001263823200001",
+      "sequence": 975,
+      "title": "Quality of Life of deaf adolescents in high school: A systematic literature review",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "系统综述综合高中阶段聋青少年生活质量研究，独立比较普通学校和聋校的结果，讨论教育安置与学生体验差异，提供实质的听障学校情境分析",
+      "reason": "系统综述综合高中阶段聋青少年生活质量研究，独立比较普通学校和聋校的结果，讨论教育安置与学生体验差异，提供实质的听障学校情境分析。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "y lower scores on the used scale compared to deaf students who study in special schools for the deaf. In addition, deaf students with hearing parents who attend special sc",
+          "supports": "系统综述综合高中阶段聋青少年生活质量研究，独立比较普通学校和聋校的结果，讨论教育安置与学生体验差异，提供实质的听障学校情境分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Quality of Life of deaf adolescents in high school: A systematic literature review",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、5页综述方法及教育安置比较。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001929643900001",
+      "sequence": 974,
+      "title": "Beyond Consulted but Not Counted: Nullclusion in Higher Education Decision-Making",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08",
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "高等教育治理理论文章将听障教育专业知识纳入具体的师资资质和培养管道分析，区分聋教育、手语教学、口译及相关认证，并论证不同决策需调用何种专业判断",
+      "reason": "高等教育治理理论文章将听障教育专业知识纳入具体的师资资质和培养管道分析，区分聋教育、手语教学、口译及相关认证，并论证不同决策需调用何种专业判断。",
+      "evidence": [
+        {
+          "source_id": "P21",
+          "page": 21,
+          "quote": "L interpreter specialty; Deaf education; and Deaf education with ASL proficiency. These distinctions do not establish a hierarchy among professions; they show that ",
+          "supports": "高等教育治理理论文章将听障教育专业知识纳入具体的师资资质和培养管道分析，区分聋教育、手语教学、口译及相关认证，并论证不同决策需调用何种专业判断。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Beyond Consulted but Not Counted: Nullclusion in Higher Education Decision-Making",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、18、21页理论定义与资质案例。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-000753652900007",
+      "sequence": 973,
+      "title": "Didactics of written Spanish as a second language for Deaf students: State of the Art",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "综述1990至2020年聋人手语使用者学习西班牙语书面语作为第二语言的教学研究，涵盖正式及非正式教育，分析教学法、识字与双语学习",
+      "reason": "综述1990至2020年聋人手语使用者学习西班牙语书面语作为第二语言的教学研究，涵盖正式及非正式教育，分析教学法、识字与双语学习。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "bjetivos están identificar su estado actual, explicar cómo aprenden los estudiantes sordos la lengua escrita y configurar una didáctica específica. Los documentos estudia- do",
+          "supports": "综述1990至2020年聋人手语使用者学习西班牙语书面语作为第二语言的教学研究，涵盖正式及非正式教育，分析教学法、识字与双语学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Didactics of written Spanish as a second language for Deaf students: State of the Art",
+        "source_id": "P2",
+        "reason": "第2页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、9页及教学法综述关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001881155500001",
+      "sequence": 972,
+      "title": "Bridging Silence With Support: Home and School Insights Into the Talents of Deaf Children",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以埃及聋生家长与教师访谈分析艺术、机械和学业才能的识别与培养，报告家校支持、教师鼓励和学校资源等具体主题",
+      "reason": "以埃及聋生家长与教师访谈分析艺术、机械和学业才能的识别与培养，报告家校支持、教师鼓励和学校资源等具体主题。",
+      "evidence": [
+        {
+          "source_id": "P13",
+          "page": 13,
+          "quote": "mpetitions, events, and recognition, and (d) resources and materials at school. Both groups agreed that schools play a pivotal role in identifying and nurturing t",
+          "supports": "以埃及聋生家长与教师访谈分析艺术、机械和学业才能的识别与培养，报告家校支持、教师鼓励和学校资源等具体主题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Bridging Silence With Support: Home and School Insights Into the Talents of Deaf Children",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、7、9、11、13页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001764438900001",
+      "sequence": 971,
+      "title": "Teaching Colombian sign language - Spanish interpretation and translation online: challenges",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D07",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "论述哥伦比亚手语与西班牙语口笔译线上专业课程的建设，结合需求分析讨论课程架构及线上形式面临的实际挑战，属于手语翻译职业教育",
+      "reason": "论述哥伦比亚手语与西班牙语口笔译线上专业课程的建设，结合需求分析讨论课程架构及线上形式面临的实际挑战，属于手语翻译职业教育。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "ge – Spanish Interpretation and Translation. A comprehensive market study was conducted to assess the demand and identify the barriers to effectively structu",
+          "supports": "论述哥伦比亚手语与西班牙语口笔译线上专业课程的建设，结合需求分析讨论课程架构及线上形式面临的实际挑战，属于手语翻译职业教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Teaching Colombian sign language - Spanish interpretation and translation online: challenges",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–3、7、11、13页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001787683500005",
+      "sequence": 970,
+      "title": "Culture as consumption in the context of Libras and teacher training",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D06",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以巴西手语及聋人教师培养为核心，通过受访者经历和培养课程分析手语教学所需的文化、历史及语言知识，讨论巴西手语进入专业教育的过程",
+      "reason": "以巴西手语及聋人教师培养为核心，通过受访者经历和培养课程分析手语教学所需的文化、历史及语言知识，讨论巴西手语进入专业教育的过程。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "her training mark, in which the formation is directed to teaching LIBRAS, considering the historical, cultural, sociolinguistic, psycholinguistic and langua",
+          "supports": "以巴西手语及聋人教师培养为核心，通过受访者经历和培养课程分析手语教学所需的文化、历史及语言知识，讨论巴西手语进入专业教育的过程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Culture as consumption in the context of Libras and teacher training",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、5、7、9、11、13页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001511140700009",
+      "sequence": 969,
+      "title": "Didactic resources for the education of the blind at the institute for the blind, the deaf and dumb and the abnormal of Málaga",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "研究对象为马拉加机构中的盲生教学资源，具体梳理盲文、凸点文字、触觉和算术教具",
+      "reason": "研究对象为马拉加机构中的盲生教学资源，具体梳理盲文、凸点文字、触觉和算术教具。机构名称同时包含聋生，但本文的实质材料及分析以盲教育为对象。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "to de la lectura se consolidó gracias a Luis Braille, quien perfeccionó el sistema de puntos en relieve. Braille, inspirado en el trabaj",
+          "supports": "研究对象为马拉加机构中的盲生教学资源，具体梳理盲文、凸点文字、触觉和算术教具。机构名称同时包含聋生，但本文的实质材料及分析以盲教育为对象。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Didactic resources for the education of the blind at the institute for the blind, the deaf and dumb and the abnormal of Málaga",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、7、9、11、13、19–21页相关正文与来源范围。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001293955200001",
+      "sequence": 968,
+      "title": "Language learning challenges for adult deaf migrants in Sweden: experiences from a four-year project",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D08",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "四年项目分析瑞典成年聋人移民学习瑞典语和瑞典手语遇到的困难，包括成人学校课程、资助、教师培养和系统教学不足，是直接的成人教育分析",
+      "reason": "四年项目分析瑞典成年聋人移民学习瑞典语和瑞典手语遇到的困难，包括成人学校课程、资助、教师培养和系统教学不足，是直接的成人教育分析。",
+      "evidence": [
+        {
+          "source_id": "P13",
+          "page": 13,
+          "quote": "ent in the folk high schools themselves, the lack of curricula and systematic training make the learning process difficult for deaf migrants. The unique language situatio",
+          "supports": "四年项目分析瑞典成年聋人移民学习瑞典语和瑞典手语遇到的困难，包括成人学校课程、资助、教师培养和系统教学不足，是直接的成人教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Language learning challenges for adult deaf migrants in Sweden: experiences from a four-year project",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–3、5、7、9、13页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001162269800001",
+      "sequence": 967,
+      "title": "Educators of deaf and hearing interpreting students as agents of change: challenging the curriculum",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D06",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究分析聋人与健听手语口译学生的培养者如何协作调整课程，涉及根据学生已有知识适配课程以及教学团队推动制度变化，研究聚焦职业教育实践",
+      "reason": "研究分析聋人与健听手语口译学生的培养者如何协作调整课程，涉及根据学生已有知识适配课程以及教学团队推动制度变化，研究聚焦职业教育实践。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "ng a course. As Educator 4 puts it, ‘We have a basic curriculum that we can adapt. We have a discussion with the student and find out what knowledge she already has’",
+          "supports": "研究分析聋人与健听手语口译学生的培养者如何协作调整课程，涉及根据学生已有知识适配课程以及教学团队推动制度变化，研究聚焦职业教育实践。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Educators of deaf and hearing interpreting students as agents of change: challenging the curriculum",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–3、5、11、13页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    },
+    {
+      "id": "WOS-001874249000001",
+      "sequence": 966,
+      "title": "Negotiating standard Chinese sign language: Ideology, education, and metalinguistic awareness among deaf signers in contemporary China",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "通过聋人签者的访谈与教育经历，考察中国标准手语在学校、考试、教师评估及口译认证中的作用，分析标准化、语言意识与听障教育制度的交互",
+      "reason": "通过聋人签者的访谈与教育经历，考察中国标准手语在学校、考试、教师评估及口译认证中的作用，分析标准化、语言意识与听障教育制度的交互。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "nts described evaluation contexts, including school examinations, interpreter cer- tiﬁcation, and informal teacher assessment, in which Mandarin- al",
+          "supports": "通过聋人签者的访谈与教育经历，考察中国标准手语在学校、考试、教师评估及口译认证中的作用，分析标准化、语言意识与听障教育制度的交互。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Negotiating standard Chinese sign language: Ideology, education, and metalinguistic awareness among deaf signers in contemporary China",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、5、7、9、11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:41:57.208704+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034043Z-436c402f"
+    }
+  ]
+}
