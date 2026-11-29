@@ -1,62 +1,6 @@
 {
   "schema_version": 1,
   "claims": {
-    "WOS-001530017000001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 954,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
-    "WOS-000491242600013": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 953,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
-    "WOS-001782987500001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 952,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
-    "WOS-001091510300001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 951,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
-    "WOS-001246360200001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 950,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
-    "WOS-001428480600001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 949,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
-    "WOS-001519811900018": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 948,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
-    "WOS-001105670600001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T034821Z-1a13d548",
-      "sequence": 947,
-      "claimed_at": "2026-11-29T03:48:21.844791+00:00",
-      "expires_at": "2026-11-29T05:48:21.844791+00:00"
-    },
     "CNKI-JNL-03421": {
       "worker": "B",
       "run_token": "B-manual-20261129T034909629Z-322-327",
