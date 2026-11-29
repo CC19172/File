@@ -711,8 +711,9 @@
     "id": "CNKI-JNL-04960",
     "title": "痛并快乐着",
     "decision": "排除",
-    "reason": "仓库及本地存档的PDF和CAJ均为同一知网KDH文件，未获得可读正文；公开检索未匹配到郭俊峰2006年的目标文章。按证据不足口径排除。",
-    "source_url": ""
+    "reason": "成功转换知网KDH附件并目视核读全部4页。文件为刘若曦撰写的《风光的人生，痛并快乐着》，刊于《风能》2025年第12期第24至27页，明确与郭俊峰2006年目标文献错配。尚未取得目标材料，按二分类口径维持排除。",
+    "source_url": "",
+    "candidate_source_url": "https://github.com/CC19172/File/blob/main/review/CNKI/CNKI-JNL-04960/CNKI-JNL-04960.pdf"
   },
   {
     "id": "CNKI-JNL-04982",
