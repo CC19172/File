@@ -1,0 +1,539 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040442Z-40d44f57",
+  "records": [
+    {
+      "id": "WOS-000763469700014",
+      "sequence": 832,
+      "title": "Sign Language Incorporation in Chemistry Education (SLICE): Building a Lexicon to Support the Understanding of Organic Chemistry",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D06",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "针对聋及重听学生开发有机化学手语术语及概念表征，并在实际课堂使用，比较涉及反应机理的考试结果",
+      "reason": "针对聋及重听学生开发有机化学手语术语及概念表征，并在实际课堂使用，比较涉及反应机理的考试结果。研究直接处理聋生学科学习和专业词汇通达。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "ely. Most striking was the comparison of the exam 4 scores in that semester. This exam was singled out because it is traditionally the lowest ",
+          "supports": "针对聋及重听学生开发有机化学手语术语及概念表征，并在实际课堂使用，比较涉及反应机理的考试结果。研究直接处理聋生学科学习和专业词汇通达。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Sign Language Incorporation in Chemistry Education (SLICE): Building a Lexicon to Support the Understanding of Organic Chemistry",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页术语设计、实施和成绩。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001378941800001",
+      "sequence": 831,
+      "title": "Hearing Loss and Annual Earnings Over a 20-Year Period: The HUNT Cohort Study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "挪威队列以二十年年收入为结果，考察听损与收入轨迹的关联，受教育程度仅用于调整",
+      "reason": "挪威队列以二十年年收入为结果，考察听损与收入轨迹的关联，受教育程度仅用于调整。未开展职业技能培养、教育转衔或教育机会分析。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "sured at baseline was somewhat smaller after adjusting for education (Table 3). Occupational noise exposure could be a confounder: cer- tain lower payin",
+          "supports": "挪威队列以二十年年收入为结果，考察听损与收入轨迹的关联，受教育程度仅用于调整。未开展职业技能培养、教育转衔或教育机会分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing Loss and Annual Earnings Over a 20-Year Period: The HUNT Cohort Study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001030541300003",
+      "sequence": 830,
+      "title": "Didactic audiovisual translation Interlingual SDH in the foreign language classroom",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "研究以普通高校翻译与影视专业学生为对象，用制作无障碍字幕练习外语",
+      "reason": "研究以普通高校翻译与影视专业学生为对象，用制作无障碍字幕练习外语。学习结果针对制作者的外语学习，并无聋及重听学习者或其教学情境的专项评估。",
+      "evidence": [
+        {
+          "source_id": "P12",
+          "page": 12,
+          "quote": "ity, which took place in December 2021, were 104 undergraduate students from two separate groups, namely 87 final-year students of Translation and Interpre",
+          "supports": "研究以普通高校翻译与影视专业学生为对象，用制作无障碍字幕练习外语。学习结果针对制作者的外语学习，并无聋及重听学习者或其教学情境的专项评估。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Didactic audiovisual translation Interlingual SDH in the foreign language classroom",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、9、12–13页设计、样本及结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001331515600001",
+      "sequence": 829,
+      "title": "Nursing students' knowledge of working with D/deaf and hard of hearing patients: Evaluation of a deaf awareness elearning package",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "威尔士高校为护理学生提供与聋人社区共创的线上聋人意识课程，跟踪参与、完成和反馈，直接评价针对听障患者沟通的专业教育",
+      "reason": "威尔士高校为护理学生提供与聋人社区共创的线上聋人意识课程，跟踪参与、完成和反馈，直接评价针对听障患者沟通的专业教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "nt and course completion were monitored, and evaluation survey ques­ tionnaires were implemented. Results: The Deaf awareness eLearning package evaluat",
+          "supports": "威尔士高校为护理学生提供与聋人社区共创的线上聋人意识课程，跟踪参与、完成和反馈，直接评价针对听障患者沟通的专业教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Nursing students' knowledge of working with D/deaf and hard of hearing patients: Evaluation of a deaf awareness elearning package",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页样本与评价设计及正文课程内容。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001848542400001",
+      "sequence": 828,
+      "title": "Lived Experiences of Deaf Teachers in a Special Primary School in Borama, Somaliland: A Phenomenological Study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈索马里兰聋校六名聋人教师，分析教师作为聋生榜样及教师专业发展机会、机构会议口译等障碍，涵盖实质听障师资与学校资源",
+      "reason": "访谈索马里兰聋校六名聋人教师，分析教师作为聋生榜样及教师专业发展机会、机构会议口译等障碍，涵盖实质听障师资与学校资源。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "eagues and community members, exclusion from professional development opportunities, and severely constrained employment prospects. Participants consistently positione",
+          "supports": "访谈索马里兰聋校六名聋人教师，分析教师作为聋生榜样及教师专业发展机会、机构会议口译等障碍，涵盖实质听障师资与学校资源。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Lived Experiences of Deaf Teachers in a Special Primary School in Borama, Somaliland: A Phenomenological Study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页主题概述及正文教师经验分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001737829700001",
+      "sequence": 827,
+      "title": "Understanding future anxiety and adaptive coping through a mixed-methods lens: experiences of female hard of hearing students in Saudi Arabia",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D04",
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "混合研究分析沙特重听高中女生未来焦虑的各维度，并通过访谈独立说明学业压力、大学选择和能力准备等学习及升学相关因素",
+      "reason": "混合研究分析沙特重听高中女生未来焦虑的各维度，并通过访谈独立说明学业压力、大学选择和能力准备等学习及升学相关因素。",
+      "evidence": [
+        {
+          "source_id": "P12",
+          "page": 12,
+          "quote": "a high overall level of future anxiety, with academic future anxiety emerging as the most dominant dimension. The qualitative findings extend and contex",
+          "supports": "混合研究分析沙特重听高中女生未来焦虑的各维度，并通过访谈独立说明学业压力、大学选择和能力准备等学习及升学相关因素。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Understanding future anxiety and adaptive coping through a mixed-methods lens: experiences of female hard of hearing students in Saudi Arabia",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、7、9–14页量表与访谈结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001809329900001",
+      "sequence": 826,
+      "title": "Educators' Perspectives on the Ecological Determinants of Well-Being Among Iranian Deaf and Hard-of-Hearing University Students: A Qualitative Multiple-Case Study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈有听障学生授课经验的18名大学教师，分析教学方法、课堂责任和学校支持对伊朗聋及重听大学生福祉的影响，教育实践作为独立主题",
+      "reason": "访谈有听障学生授课经验的18名大学教师，分析教学方法、课堂责任和学校支持对伊朗聋及重听大学生福祉的影响，教育实践作为独立主题。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "at, at the micro-level, empowering students, optimizing teaching methods, and ensuring instructional accountability significantly enhance DHH student well-b",
+          "supports": "访谈有听障学生授课经验的18名大学教师，分析教学方法、课堂责任和学校支持对伊朗聋及重听大学生福祉的影响，教育实践作为独立主题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Educators' Perspectives on the Ecological Determinants of Well-Being Among Iranian Deaf and Hard-of-Hearing University Students: A Qualitative Multiple-Case Study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究设计与主题以及正文分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001656207800001",
+      "sequence": 825,
+      "title": "Educational Services and Language Congruency in Low-Income Children Who Are Deaf or Hard-of-Hearing",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "前瞻队列评估听障幼儿早期教育服务，统计服务提供者语言能力和家庭语言匹配，并比较不同收入家庭获取服务的差异",
+      "reason": "前瞻队列评估听障幼儿早期教育服务，统计服务提供者语言能力和家庭语言匹配，并比较不同收入家庭获取服务的差异。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " in Education Act (IDEA). However, access to language-congruent providers varies considerably. Sociodemographic factors are associated with poorer hearing ca",
+          "supports": "前瞻队列评估听障幼儿早期教育服务，统计服务提供者语言能力和家庭语言匹配，并比较不同收入家庭获取服务的差异。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Educational Services and Language Congruency in Low-Income Children Who Are Deaf or Hard-of-Hearing",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页目标、样本及结果及正文服务分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001292093200001",
+      "sequence": 824,
+      "title": "A Perspective on Auditory Wellness: What It Is, Why It Is Important, and How It Can Be Managed",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10",
+        "D11"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "听觉健康框架独立讨论根据筛查和主观困难分流到知识材料、设备和沟通训练，列出主动沟通教育等资源，提供面向成人听损者的具体自我管理教育方案",
+      "reason": "听觉健康框架独立讨论根据筛查和主观困难分流到知识材料、设备和沟通训练，列出主动沟通教育等资源，提供面向成人听损者的具体自我管理教育方案。",
+      "evidence": [
+        {
+          "source_id": "P16",
+          "page": 16,
+          "quote": "ventions such as hearing health education or communication training. Individuals are also free to pursue both device and non- device interventions and ",
+          "supports": "听觉健康框架独立讨论根据筛查和主观困难分流到知识材料、设备和沟通训练，列出主动沟通教育等资源，提供面向成人听损者的具体自我管理教育方案。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A Perspective on Auditory Wellness: What It Is, Why It Is Important, and How It Can Be Managed",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、12–16、18页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001535081900001",
+      "sequence": 823,
+      "title": "Characteristics of Hearing Aid Use in Adolescents Who Are Deaf and Hard of Hearing",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "除助听设备佩戴量外，独立分析聋及重听青少年在具体场景中的使用障碍与应对，记录学生因校园欺凌而摘除助听器，并讨论学校情境中的支持需求",
+      "reason": "除助听设备佩戴量外，独立分析聋及重听青少年在具体场景中的使用障碍与应对，记录学生因校园欺凌而摘除助听器，并讨论学校情境中的支持需求。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "ommented that they did not wear hearing aids at school due to bullying. When asked how they deal with challenging situations, 98 adolescents provided a re",
+          "supports": "除助听设备佩戴量外，独立分析聋及重听青少年在具体场景中的使用障碍与应对，记录学生因校园欺凌而摘除助听器，并讨论学校情境中的支持需求。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Characteristics of Hearing Aid Use in Adolescents Who Are Deaf and Hard of Hearing",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7、9、11–14页研究设计与场景分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001344603800001",
+      "sequence": 822,
+      "title": "Enhancing nursing students' communication skills with deaf patients: Workshop impact on nursing education programs",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09",
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋人讲师为护理学生开展与听障患者沟通的工作坊，以前后问卷评估沟通能力及采用专业口译等策略的变化，属于明确的职业教育",
+      "reason": "聋人讲师为护理学生开展与听障患者沟通的工作坊，以前后问卷评估沟通能力及采用专业口译等策略的变化，属于明确的职业教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "g students before and after participating in workshops conducted by Deaf instructors from the non-profit association Maagalei Shema. Data was col­ lected from January 2",
+          "supports": "聋人讲师为护理学生开展与听障患者沟通的工作坊，以前后问卷评估沟通能力及采用专业口译等策略的变化，属于明确的职业教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Enhancing nursing students' communication skills with deaf patients: Workshop impact on nursing education programs",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页干预与结果及正文课程说明。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    },
+    {
+      "id": "WOS-001786389700002",
+      "sequence": 821,
+      "title": "Personal audio devices and hearing health as a growing global public health concern a mini literature review",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E07",
+      "U_codes": [],
+      "study_content": "小型叙述综述汇总个人音频设备使用与噪声性听损、耳鸣及其他健康风险，主要面对青少年与年轻成人的一般预防，未独立分析既有听障者的学习或教育资源",
+      "reason": "小型叙述综述汇总个人音频设备使用与噪声性听损、耳鸣及其他健康风险，主要面对青少年与年轻成人的一般预防，未独立分析既有听障者的学习或教育资源。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "9 https://doi.org/10.1186/s12982-026-02226-0 Personal audio devices and hearing health as a growing global public health concern a mini literature revi",
+          "supports": "小型叙述综述汇总个人音频设备使用与噪声性听损、耳鸣及其他健康风险，主要面对青少年与年轻成人的一般预防，未独立分析既有听障者的学习或教育资源。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Personal audio devices and hearing health as a growing global public health concern a mini literature review",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页目的、检索范围及正文健康结局。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:05:37.506048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040442Z-40d44f57"
+    }
+  ]
+}
