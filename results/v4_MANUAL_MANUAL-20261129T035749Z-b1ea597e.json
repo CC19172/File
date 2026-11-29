@@ -1,0 +1,526 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T035749Z-b1ea597e",
+  "records": [
+    {
+      "id": "WOS-001735168800001",
+      "sequence": 906,
+      "title": "Impact of cisplatin dose, renal function, and other factors on audiometrically-assessed ototoxicity in more than 1400 adult-onset cancer survivors from The Platinum Study: a multicentre cohort study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "成人癌症幸存者队列评价顺铂剂量、肾功能和听力学耳毒性",
+      "reason": "成人癌症幸存者队列评价顺铂剂量、肾功能和听力学耳毒性。教育程度为回归协变量，未研究听障对象的教育机会或学习。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ction, audiometrically-assessed hearing, and education as covariates, 2 all at TPS-2. The third multivariable longitudinal analyses evaluated audiometri",
+          "supports": "成人癌症幸存者队列评价顺铂剂量、肾功能和听力学耳毒性。教育程度为回归协变量，未研究听障对象的教育机会或学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Impact of cisplatin dose, renal function, and other factors on audiometrically-assessed ototoxicity in more than 1400 adult-onset cancer survivors from The Platinum Study: a multicentre cohort study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-001734824800001",
+      "sequence": 905,
+      "title": "Listening and spoken language development in children with cochlear implants in the Gulf Cooperation Council countries: A 24-month follow-up study and influencing factors",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "海湾地区人工耳蜗儿童24个月随访以多维发展量表重复评估口语发展，报告各发展领域结果并分析家庭等相关因素，包含实质儿童语言发展内容",
+      "reason": "海湾地区人工耳蜗儿童24个月随访以多维发展量表重复评估口语发展，报告各发展领域结果并分析家庭等相关因素，包含实质儿童语言发展内容。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "ine care in the hospitals. Participants were assessed at five timepoints using the ISD. Not all children contributed data at every timepoint due to follow-u",
+          "supports": "海湾地区人工耳蜗儿童24个月随访以多维发展量表重复评估口语发展，报告各发展领域结果并分析家庭等相关因素，包含实质儿童语言发展内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Listening and spoken language development in children with cochlear implants in the Gulf Cooperation Council countries: A 24-month follow-up study and influencing factors",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–10页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-001510730500013",
+      "sequence": 893,
+      "title": "Exploring DHHers experience influencing factors in multimedia-based driving training through a service design study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "通过聋及重听学员访谈、服务旅程及模型分析驾驶培训中的具体障碍，提出与培训步骤对应的多媒体教学设计及沟通适配",
+      "reason": "通过聋及重听学员访谈、服务旅程及模型分析驾驶培训中的具体障碍，提出与培训步骤对应的多媒体教学设计及沟通适配。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "ticipants In this study, We recruited DHHers students with driver training experience in Zhejiang Vocational College of Special Education, and 49 DHHers students were re",
+          "supports": "通过聋及重听学员访谈、服务旅程及模型分析驾驶培训中的具体障碍，提出与培训步骤对应的多媒体教学设计及沟通适配。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Exploring DHHers experience influencing factors in multimedia-based driving training through a service design study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–10页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-000885459800002",
+      "sequence": 892,
+      "title": "Exploring deaf students' disaster awareness and preparedness in US higher education settings: Implications for university-level DRR policy and programming",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08",
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究205名高校聋及重听学生的灾害知识与准备，独立检视其知识来源及可及障碍，并讨论高校教育与应急培训方案",
+      "reason": "研究205名高校聋及重听学生的灾害知识与准备，独立检视其知识来源及可及障碍，并讨论高校教育与应急培训方案。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "ents’ disaster experiences and self-reported disaster awareness scores (N = 205). Types of Disasters Experience Yes n (%) Experience No n (%) Self-reporte",
+          "supports": "研究205名高校聋及重听学生的灾害知识与准备，独立检视其知识来源及可及障碍，并讨论高校教育与应急培训方案。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Exploring deaf students' disaster awareness and preparedness in US higher education settings: Implications for university-level DRR policy and programming",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–9页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-001339889900001",
+      "sequence": 891,
+      "title": "Noise Exposure and Hearing Loss Among Landscape and Groundskeepers",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "面向园林及场地维护人员介绍工作场所噪声防控，内容为通用预防和暴露监测，未对已有听障者或其教育人员开展专项分析",
+      "reason": "面向园林及场地维护人员介绍工作场所噪声防控，内容为通用预防和暴露监测，未对已有听障者或其教育人员开展专项分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ure, but many kinds of equipment used in the landscaping and groundskeeper industries still exceed them. While noise risks are often long-term in nature and o",
+          "supports": "面向园林及场地维护人员介绍工作场所噪声防控，内容为通用预防和暴露监测，未对已有听障者或其教育人员开展专项分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Noise Exposure and Hearing Loss Among Landscape and Groundskeepers",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页全文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-001286704000001",
+      "sequence": 890,
+      "title": "Walking and balance in older adults with age-related hearing loss: A cross-sectional study of cases and matched controls",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "病例与匹配对照研究的结果为步态和平衡",
+      "reason": "病例与匹配对照研究的结果为步态和平衡。教育程度作为模型中的人口学协变量，未研究听障者教育、运动学习或技能训练。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": " and adjusted for the following co-variates: age, sex, education (Model 1), Model 1 + diabetes and cardiovascular dis- eases (Model 2) as independen",
+          "supports": "病例与匹配对照研究的结果为步态和平衡。教育程度作为模型中的人口学协变量，未研究听障者教育、运动学习或技能训练。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Walking and balance in older adults with age-related hearing loss: A cross-sectional study of cases and matched controls",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-000878664400001",
+      "sequence": 889,
+      "title": "Effectiveness and cost effectiveness of digital hearing aids in patients with tinnitus and hearing loss: a randomised feasibility trial (THE HUSH Trial)",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "成人耳鸣及听损试验比较常规告知支持与加配助听器，主要评价试验可行性和症状结局",
+      "reason": "成人耳鸣及听损试验比较常规告知支持与加配助听器，主要评价试验可行性和症状结局。共同常规照护中的教育没有独立学习任务或教育结果。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "on After randomisation, both groups received education and support (TAU) according to local practice. TAU could not include any ear-level device such as an ",
+          "supports": "成人耳鸣及听损试验比较常规告知支持与加配助听器，主要评价试验可行性和症状结局。共同常规照护中的教育没有独立学习任务或教育结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Effectiveness and cost effectiveness of digital hearing aids in patients with tinnitus and hearing loss: a randomised feasibility trial (THE HUSH Trial)",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–10页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-001441612300001",
+      "sequence": 888,
+      "title": "Mutation spectrum of GJB2, SLC26A4 and mtDNA12SrRNA genes in non-syndromic hearing loss patients from Gansu, China",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "研究从特殊教育学校招募非综合征听损者进行变异谱检测",
+      "reason": "研究从特殊教育学校招募非综合征听损者进行变异谱检测。学校仅为病例招募地点，分析与结果均为听损遗传病因和分布。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ools across several cities in Gansu Province using SNPscan technology to determine the mutation spectrum of mtDNA 12S rRNA, GJB2, and SLC26A4 genes. Resu",
+          "supports": "研究从特殊教育学校招募非综合征听损者进行变异谱检测。学校仅为病例招募地点，分析与结果均为听损遗传病因和分布。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Mutation spectrum of GJB2, SLC26A4 and mtDNA12SrRNA genes in non-syndromic hearing loss patients from Gansu, China",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-001791980400001",
+      "sequence": 887,
+      "title": "Vocal emotion perception in hearing loss - feasibility of an online training program to improve emotion perception in older adults",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D11"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "老年听损参与者接受30次居家语音情绪识别训练",
+      "reason": "老年听损参与者接受30次居家语音情绪识别训练。训练聚焦从语调判断情绪这一具体沟通技能，报告训练前后表现及使用反馈。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": " pre-training test, participants un­ derwent 30 daily training sessions of 10–15 min on their home computer or laptop. Training times were flexible but par",
+          "supports": "老年听损参与者接受30次居家语音情绪识别训练。训练聚焦从语调判断情绪这一具体沟通技能，报告训练前后表现及使用反馈。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Vocal emotion perception in hearing loss - feasibility of an online training program to improve emotion perception in older adults",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–10页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-000834369500001",
+      "sequence": 886,
+      "title": "Turkish Sign Language Adaptation of the Turkish Health Literacy Scale-32",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "将健康素养量表翻译为土耳其手语视频，并在聋及重听者中验证，独立报告其健康知识获取和应用能力水平",
+      "reason": "将健康素养量表翻译为土耳其手语视频，并在聋及重听者中验证，独立报告其健康知识获取和应用能力水平。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "e the literature with a tool that allows the measurement of health literacy among DHH individuals. The Turkish Health Literacy Scale (THLS)-32 was translated into Turkis",
+          "supports": "将健康素养量表翻译为土耳其手语视频，并在聋及重听者中验证，独立报告其健康知识获取和应用能力水平。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Turkish Sign Language Adaptation of the Turkish Health Literacy Scale-32",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-000988735900001",
+      "sequence": 885,
+      "title": "Protecting cognitive function in older adults with age-related hearing loss: Insights from The Irish Longitudinal Study on Ageing (TILDA) and the role of hearing aids",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "爱尔兰老龄队列分析听力与助听器使用对认知错误数的关联，受教育程度作为解释变量，研究没有教育活动或技能培养结果",
+      "reason": "爱尔兰老龄队列分析听力与助听器使用对认知错误数的关联，受教育程度作为解释变量，研究没有教育活动或技能培养结果。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ts. Results: Our analysis revealed that age, education, use of aids to help with hearing, and history of stroke were significantly associated with erro",
+          "supports": "爱尔兰老龄队列分析听力与助听器使用对认知错误数的关联，受教育程度作为解释变量，研究没有教育活动或技能培养结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Protecting cognitive function in older adults with age-related hearing loss: Insights from The Irish Longitudinal Study on Ageing (TILDA) and the role of hearing aids",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    },
+    {
+      "id": "WOS-001417142400001",
+      "sequence": 884,
+      "title": "Predictors of hearing loss disability: a multinational study using the ICF core set",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "使用ICF访谈研究成人听损功能与参与限制，以受教育程度等预测沟通和身体功能",
+      "reason": "使用ICF访谈研究成人听损功能与参与限制，以受教育程度等预测沟通和身体功能。没有独立分析教育机会、教育参与或培训。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "no hear­ ing loss to complete hearing loss), education level (three catego­ ries from low to high), gender (male vs. female), and hearing aid use (user",
+          "supports": "使用ICF访谈研究成人听损功能与参与限制，以受教育程度等预测沟通和身体功能。没有独立分析教育机会、教育参与或培训。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Predictors of hearing loss disability: a multinational study using the ICF core set",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:58:19.379690+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035749Z-b1ea597e"
+    }
+  ]
+}
