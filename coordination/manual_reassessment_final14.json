@@ -1,0 +1,432 @@
+{
+  "source_commit": "4e8e73cafcb499a0f1af2a0bb9c3b91e6b1542ff",
+  "records": [
+    {
+      "id": "CNKI-JNL-03160",
+      "sequence": 279,
+      "title": "特殊教育教学实践形式与理论探讨",
+      "prior_decision": "UNCERTAIN",
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "D_codes": [],
+      "evidence_basis": "PDF_VISUAL",
+      "reason": "该题名是九页学生短文合集的总题，首页编者按明确为集体展示。聋儿语言交往、盲文及孤独症等小文各有署名，不能将合集当作单篇研究。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "supports": "该题名是九页学生短文合集的总题，首页编者按明确为集体展示。聋儿语言交往、盲文及孤独症等小文各有署名，不能将合集当作单篇研究。",
+          "page": 1,
+          "quote": "编者按"
+        }
+      ],
+      "review_status": "第1至9页目视",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "CNKI-JNL-04116",
+      "sequence": 400,
+      "title": "待到山花烂漫时——苏州市特殊教育现代化建设巡礼(下)",
+      "prior_decision": "UNREVIEWED",
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "D_codes": [],
+      "evidence_basis": "PDF_VISUAL",
+      "reason": "题名署名明确为记者与通讯员撰写的建设巡礼，正文是学校采访、照片和经验报道。第6页另有题名和署名的链接短文。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "supports": "题名署名明确为记者与通讯员撰写的建设巡礼，正文是学校采访、照片和经验报道。第6页另有题名和署名的链接短文。",
+          "page": 1,
+          "quote": "本刊记者"
+        }
+      ],
+      "review_status": "第1至6页目视",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-A1973R361000004",
+      "sequence": 718,
+      "title": "HEARING IMPAIRED CEREBRAL PALSIED CHILDREN AND THEIR EDUCATION",
+      "prior_decision": "UNCERTAIN",
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "单设聋与脑瘫儿童教育章节，比较学校类型、教育供给及安置，提供独立听障专项分析。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "supports": "单设聋与脑瘫儿童教育章节，比较学校类型、教育供给及安置，提供独立听障专项分析。",
+          "page": 5,
+          "quote": "The Education of Deaf Cerebral Palsied Children"
+        }
+      ],
+      "review_status": "第1至7页关键文本，证据第5至7页",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001915753900001",
+      "sequence": 720,
+      "title": "Cross-seasonal thermal comfort and indoor environmental perception of hearing-impaired students in a cold-region special education school",
+      "prior_decision": "UNCERTAIN",
+      "decision": "EXCLUDE",
+      "primary_E": "E08",
+      "U_codes": [],
+      "D_codes": [],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "测量聋校室内环境及学生热、光、空气和声环境感受，结果变量为环境舒适及满意度。讨论视觉交流需求，但未独立评价教学可及性、学习或课堂参与。",
+      "evidence": [
+        {
+          "source_id": "P14",
+          "supports": "测量聋校室内环境及学生热、光、空气和声环境感受，结果变量为环境舒适及满意度。讨论视觉交流需求，但未独立评价教学可及性、学习或课堂参与。",
+          "page": 14,
+          "quote": "more than thermal conditions alone"
+        }
+      ],
+      "review_status": "第1至6、9至10、13至18页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001577719900029",
+      "sequence": 721,
+      "title": "ChatGPT's Role in Addressing the Real-World Concerns of Adolescents With Hearing Loss: Insights From Otolaryngologists With Lived Experience",
+      "prior_decision": "UNCERTAIN",
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "D_codes": [
+        "D07",
+        "D08"
+      ],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "听障青少年AI答复评价单列教育类问题，独立分析考试合理便利、升学和学业规划建议的质量，教育与技术支持均有实质内容。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "supports": "听障青少年AI答复评价单列教育类问题，独立分析考试合理便利、升学和学业规划建议的质量，教育与技术支持均有实质内容。",
+          "page": 7,
+          "quote": "educational accommodations for adolescents"
+        }
+      ],
+      "review_status": "第1至7页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001043189100084",
+      "sequence": 723,
+      "title": "Parent Awareness and Perceived Barriers Regarding Hearing Impairment among School Age Children in Taif Region of Saudi Arabia",
+      "prior_decision": "UNCERTAIN",
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "D_codes": [
+        "D05",
+        "D10"
+      ],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "调查按儿童听力状况记录家长意识与感知障碍，直接测量听损健康知识，并比较相关因素与听损儿童家庭遇到的困难。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "supports": "调查按儿童听力状况记录家长意识与感知障碍，直接测量听损健康知识，并比较相关因素与听损儿童家庭遇到的困难。",
+          "page": 2,
+          "quote": "had good awareness"
+        }
+      ],
+      "review_status": "第1至5页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-000700363700001",
+      "sequence": 737,
+      "title": "Knowledge and attitudes of schoolteachers in the Pacific Islands to childhood hearing loss and hearing services: A national survey protocol for Samoa",
+      "prior_decision": "UNCERTAIN",
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "期刊调查方案给出针对教师的双语问卷，直接测量对听损学生阅读、课堂聆听及教育机会的认识。纳入其具体研究设计，未将方案当作调查结果。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "supports": "期刊调查方案给出针对教师的双语问卷，直接测量对听损学生阅读、课堂聆听及教育机会的认识。纳入其具体研究设计，未将方案当作调查结果。",
+          "page": 4,
+          "quote": "Hearing loss impacts reading"
+        }
+      ],
+      "review_status": "第1至6页关键文本和问卷文字",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001649476000001",
+      "sequence": 738,
+      "title": "Design and implementation of a VR-based evacuation simulation system: A case study with impaired people",
+      "prior_decision": "UNCERTAIN",
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "D_codes": [
+        "D07",
+        "D10"
+      ],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "VR安全训练和撤离演练独立分析听障参与者对视觉标识的依赖与导航差异，提供适配听障者的安全学习与模拟训练设计。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "supports": "VR安全训练和撤离演练独立分析听障参与者对视觉标识的依赖与导航差异，提供适配听障者的安全学习与模拟训练设计。",
+          "page": 6,
+          "quote": "training session"
+        }
+      ],
+      "review_status": "第1至2、4、6至10页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-A19636371B00022",
+      "sequence": 741,
+      "title": "EDUCATION OF CHILDREN WITH HEARING IMPAIRMENTS",
+      "prior_decision": "UNCERTAIN",
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "D_codes": [
+        "D01",
+        "D02",
+        "D06"
+      ],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "期刊学术论述独立分析听障儿童的教育安置和口语、读唇、手指字母及手语教学，提供具体教学途径。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "supports": "期刊学术论述独立分析听障儿童的教育安置和口语、读唇、手指字母及手语教学，提供具体教学途径。",
+          "page": 5,
+          "quote": "manual alphabet or the language of signs"
+        }
+      ],
+      "review_status": "第1至7页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001576042800001",
+      "sequence": 751,
+      "title": "Hearing Aid Use is Associated with Faster Visual Lexical Decision",
+      "prior_decision": "UNCERTAIN",
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "D_codes": [],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "成人助听器分组比较视觉词汇决策速度及正确率，阅读广度和教育年数用于控制，未独立测量阅读学习、教育经验或技能训练。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "supports": "成人助听器分组比较视觉词汇决策速度及正确率，阅读广度和教育年数用于控制，未独立测量阅读学习、教育经验或技能训练。",
+          "page": 6,
+          "quote": "WMC (Reading Span)"
+        }
+      ],
+      "review_status": "第1至7页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001001162300001",
+      "sequence": 755,
+      "title": "Literacy, numeracy, and problem-solving skills of adults with disabilities in STEM fields",
+      "prior_decision": "UNCERTAIN",
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U05"
+      ],
+      "D_codes": [],
+      "evidence_basis": "ABSTRACT_MISMATCH",
+      "reason": "仓库PDF为OECD政策册。期刊官网摘要确认将视觉及／或听力障碍并列为结果群体，公开信息不足以判断是否单列听障结果。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "仓库PDF为OECD政策册。期刊官网摘要确认将视觉及／或听力障碍并列为结果群体，公开信息不足以判断是否单列听障结果。",
+          "quote": "visual and/or hearing impairments",
+          "source_url": "https://journals.sagepub.com/doi/abs/10.1177/14782103231177107"
+        }
+      ],
+      "review_status": "DOI对应期刊原始摘要及本地PDF第1页身份",
+      "pdf_identity": "MISMATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001429958300001",
+      "sequence": 773,
+      "title": "Consensus on topics related to defining the functional definition of deafblindness in the Netherlands: A Delphi study",
+      "prior_decision": "UNCERTAIN",
+      "decision": "EXCLUDE",
+      "primary_E": "E11",
+      "U_codes": [],
+      "D_codes": [],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "德尔菲研究围绕聋盲功能定义及跨部门资格判断。教育机构属于可能使用定义的机构，正文没有独立教育政策、学习或教学分析。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "supports": "德尔菲研究围绕聋盲功能定义及跨部门资格判断。教育机构属于可能使用定义的机构，正文没有独立教育政策、学习或教学分析。",
+          "page": 3,
+          "quote": "assess eligibility for DB-specific support"
+        }
+      ],
+      "review_status": "第2至7、14至18页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001472198000001",
+      "sequence": 896,
+      "title": "Brown Noise and the Propagation of Expressivist Audist Attitudes",
+      "prior_decision": "UNCERTAIN",
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "D_codes": [],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "以电影和课堂对话回应同一期的生物伦理论文，实质为期刊回应与个人反思，课堂故事用于引出表达主义争议。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "supports": "以电影和课堂对话回应同一期的生物伦理论文，实质为期刊回应与个人反思，课堂故事用于引出表达主义争议。",
+          "page": 3,
+          "quote": "After I have given my students"
+        }
+      ],
+      "review_status": "第1至3页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    },
+    {
+      "id": "WOS-001410103300001",
+      "sequence": 897,
+      "title": "Learning About Classroom Accessibility From a Student-Instructor Partnership",
+      "prior_decision": "UNCERTAIN",
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "D_codes": [],
+      "evidence_basis": "PDF_TEXT",
+      "reason": "有具体听损学生课程案例及实时字幕适配，但作者明确将文章标为评论，文本为学生与教师的共同反思。按类型边界排除。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "supports": "有具体听损学生课程案例及实时字幕适配，但作者明确将文章标为评论，文本为学生与教师的共同反思。按类型边界排除。",
+          "page": 1,
+          "quote": "In this commentary"
+        }
+      ],
+      "review_status": "第1至5页关键文本",
+      "pdf_identity": "MATCH",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "FINAL14-LOCAL"
+    }
+  ]
+}
