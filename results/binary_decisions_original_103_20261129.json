@@ -143,9 +143,10 @@
   {
     "id": "WOS-000206699200001",
     "title": "HISTORY OF THE EDUCATION OF THE DEAF",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "WOS的作者、年份、丛刊卷期及1至130页与图书馆目录中的Reamer聋人心理与教育测量专号相吻合。马里兰大学学位论文具体引述此专号第127及129至130页的聋童教育测验，以及口语教学组和手语教学组的教育指标比较。按书目匹配及具页码的间接证据纳入，未取得目标扫描正文。",
+    "source_url": "https://openlibrary.org/works/OL211210W/Mental_and_educational_measurements_of_the_deaf",
+    "supporting_source_url": "https://api.drum.lib.umd.edu/server/api/core/bitstreams/fc2d7098-8cb3-40db-a7bc-f2a4022623c8/content"
   },
   {
     "id": "WOS-A1986E303100003",
@@ -202,8 +203,9 @@
     "id": "WOS-000207240700007",
     "title": "FUNCTIONAL EXAMINATION OF HEARING; DEAF-MUTISM AND EDUCATION OF THE DEAF",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "按1932年、作者、卷期和页码定位到相关出版记录；公开片段不足以证实有具体聋教育分析，尚未取得全文。按本轮二分类口径排除。",
+    "source_url": "",
+    "candidate_source_url": "https://doi.org/10.1001/archotol.1932.03570030122007"
   },
   {
     "id": "WOS-A1986E303100004",
@@ -231,8 +233,9 @@
     "id": "WOS-000200674000015",
     "title": "Functional examination of hearing; Deaf-mutism and education of the deaf",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "按1931年、作者、卷期和页码定位到相关出版记录；公开片段不足以证实有具体聋教育分析，尚未取得全文。按本轮二分类口径排除。",
+    "source_url": "",
+    "candidate_source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/548108"
   },
   {
     "id": "WOS-000448636300004",
@@ -711,9 +714,10 @@
     "id": "CNKI-JNL-04960",
     "title": "痛并快乐着",
     "decision": "排除",
-    "reason": "成功转换知网KDH附件并目视核读全部4页。文件为刘若曦撰写的《风光的人生，痛并快乐着》，刊于《风能》2025年第12期第24至27页，明确与郭俊峰2006年目标文献错配。尚未取得目标材料，按二分类口径维持排除。",
+    "reason": "成功转换知网KDH附件并目视核读全部4页。文件为刘若曦撰写的《风光的人生，痛并快乐着》，刊于《风能》2025年第12期第24至27页，明确与郭俊峰2006年目标文献错配。尚未取得目标材料，按二分类口径维持排除。 本地知网原始导出已定位到《现代特殊教育》2006年第9期第47页，篇号XDTS200609008；该入口未返回可核读正文。",
     "source_url": "",
-    "candidate_source_url": "https://github.com/CC19172/File/blob/main/review/CNKI/CNKI-JNL-04960/CNKI-JNL-04960.pdf"
+    "candidate_source_url": "https://github.com/CC19172/File/blob/main/review/CNKI/CNKI-JNL-04960/CNKI-JNL-04960.pdf",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200609008"
   },
   {
     "id": "CNKI-JNL-04982",
