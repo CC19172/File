@@ -15,7 +15,7 @@
 14,WOS,WOS-000923081300002,Association of Aging and Cognition With Complex Speech Understanding in Cochlear-Implanted Adults Use of a Modified National Institutes of Health (NIH) Toolbox Cognitive Assessment,已审核,EXCLUDE,E06,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 15,WOS,WOS-000936036900001,Evaluation of Cognitive Functioning Before and After Cochlear Implantation in Adults Aged 55 Years and Older at Risk for Mild Cognitive Impairment,已审核,EXCLUDE,E09,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 16,WOS,WOS-000973373100001,Impact of Teeth on Social Participation: Modified Treatment Policy Approach,已审核,EXCLUDE,E01,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-17,WOS,WOS-001063585400001,Psychosomatic aspects in otorhinolaryngology-historical milestones,已审核,UNCERTAIN,,U04,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+17,WOS,WOS-001063585400001,Psychosomatic aspects in otorhinolaryngology-historical milestones,已审核,EXCLUDE,E03,,OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 18,WOS,WOS-001087416500001,Does newborn hearing screening cause anxiety among mothers? A cross-sectional study from a tertiary hospital in Malaysia,已审核,EXCLUDE,E09,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 19,WOS,WOS-001087923800002,Underrepresentation of blind and deaf participants in the All of Us Research Program,已审核,EXCLUDE,E09,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 20,WOS,WOS-001158402400014,Mobile and collaborative application to teach lip reading to deaf children,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
@@ -33,7 +33,7 @@
 32,WOS,WOS-001692618700001,"Description and implementation of primary, secondary, and tertiary preventive strategies in otorhinolaryngology",已审核,EXCLUDE,E03,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 33,WOS,WOS-001694667700001,Avoiding unintended consequences: science of reading policies may harm deaf children,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 34,WOS,WOS-001742110100001,Supporting communication and learning of deaf and hard-of-hearing students in secondary schools: Perspectives of health and education professionals,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-35,WOS,WOS-001750090600001,Educational Strategies in Children's Oral Health: A Critical Integrative Review on Pedagogical Foundations,已审核,UNCERTAIN,,"U01,U03,U04,U10",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+35,WOS,WOS-001750090600001,Educational Strategies in Children's Oral Health: A Critical Integrative Review on Pedagogical Foundations,已审核,UNCERTAIN,,"U03,U05",OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 36,WOS,WOS-001766023000001,Health literacy of the Deaf community: a scoping review,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 37,WOS,WOS-001767048600013,A Survey of Teachers' Knowledge of Audiology in an Educational Setting,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 38,WOS,WOS-001769684400001,Do I belong?: implications of the ASLPI,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
@@ -41,7 +41,7 @@
 40,WOS,WOS-001780184900001,Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts,已审核,EXCLUDE,E09,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 41,WOS,WOS-001787211800002,Conducting reviews of amateur artistic performances of the deaf in the Kalinin region in 1949-1952,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 42,WOS,WOS-001812729200007,Perceptions of Over-the-Counter Hearing Aids: A Qualitative Study Informed by the Technology Acceptance Model,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-43,WOS,WOS-001814545000003,Exploring British Sign Language (BSL) Terminology in Animation and Games,已审核,UNCERTAIN,,"U01,U04,U10",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+43,WOS,WOS-001814545000003,Exploring British Sign Language (BSL) Terminology in Animation and Games,已审核,UNCERTAIN,,U04,OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 44,WOS,WOS-001822901900001,Knowledge Gaps and Barriers to Inclusive Practice: A Cross-Sectional Study of Primary School Teachers on Supporting Verbal Deaf and Hard-of-Hearing Students in an Urban Malaysian Context,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 45,WOS,WOS-001845235500001,Speech-language pathologists' perceptions of common myths related to deaf and hard of hearing children who use signed language,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 46,WOS,WOS-001852002900001,Hearing loss and tympanostomy tube outcomes in primary ciliary dyskinesia,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
@@ -51,9 +51,9 @@
 50,WOS,WOS-001890001300001,Oral Health in Deaf and Hard-of-Hearing Individuals: Addressing Widespread Global Health Barriers Through Emerging Digital Technologies-A Comprehensive Review,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 51,WOS,WOS-001897222500044,Agreement Between a Mobile Self-Administered Comprehensive Geriatric Assessment Screening Tool and Geriatrician-Administered Assessment: Cross-Sectional Feasibility Study,已审核,EXCLUDE,E09,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 52,WOS,WOS-001901758200001,Thirty years of scholarship in JDSDE: a systematic mapping review,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-53,WOS,WOS-001906185400001,Hearing Intervention for Older Adults With Mild Cognitive Impairment,已审核,UNCERTAIN,,"U01,U04,U06",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+53,WOS,WOS-001906185400001,Hearing Intervention for Older Adults With Mild Cognitive Impairment,已审核,UNCERTAIN,,"U04,U06",OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 54,WOS,WOS-001908265000001,Environmental underreporting in deaf education: a scoping review and proposal,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-55,WOS,WOS-001920597200001,Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study,已审核,UNCERTAIN,,"U01,U03,U04,U10",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+55,WOS,WOS-001920597200001,Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study,已审核,UNCERTAIN,,"U03,U05",OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 56,WOS,WOS-001924086100001,Does automatic captioning provide the same access as an interpreter?,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 57,WOS,WOS-A1983QR25200005,EARLY-CHILDHOOD EDUCATION - A MEANS TO EARLIER DIAGNOSIS OF HEARING IMPAIRMENT IN THE MULTIHANDICAPPED,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 58,WOS,WOS-A1983RV48300005,MANAGING THE COMMUNICATION AND EDUCATION NEEDS OF CONGENITALLY HEARING-IMPAIRED PATIENTS,已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
@@ -62,7 +62,7 @@
 61,WOS,WOS-000279319800015,The University of Hartford and CREC Soundbridge: A New Master's of Education in Aural Habilitation and Education of Hearing Impaired Children,已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 62,WOS,WOS-A1982PK46800007,AUDIOLOGY IN HEARING EDUCATION - TEMPORAL INTEGRATION FUNCTIONS IN HEARING-IMPAIRED CHILDREN,已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 63,WOS,WOS-A1982PK46800008,AUDIOLOGY IN HEARING EDUCATION - REVISION BEHAVIORS OF NORMAL AND HEARING-IMPAIRED CHILDREN,已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-64,WOS,WOS-001695923400001,"Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",已审核,UNCERTAIN,,"U01,U03,U04,U05",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+64,WOS,WOS-001695923400001,"Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",已审核,UNCERTAIN,,"U03,U05",OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 65,WOS,WOS-000886782000001,A Scoping Review of School-Based Sexuality Education for Children With Disabilities,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 66,WOS,WOS-000252300600008,Accomodations for athletic training students with hearing loss,已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 67,WOS,WOS-000258013300001,Issues and Trends in American Annals of the Deaf Publications 2001 to 2007,已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
@@ -107,7 +107,7 @@
 106,WOS,WOS-001121313500001,An Examination of the Social Skills of Preschool-Age Children with Cochlear Implants,已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 107,WOS,WOS-000200514300010,"The functional examination of hearing - Annual summary on the problems of the deaf, papers relating to deaf-mutism and education of deaf children, mechanical devices for hearing, lip reading, and so forth",已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 108,WOS,WOS-000318199200015,HISTORY AND THEORY OF EXPERIMENT IN ZAGORSK. BEGINNING (I),已审核,UNCERTAIN,,"U01,U03,U04,U08",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-109,WOS,WOS-000760944900005,Transitions Out of Early Intervention A Qualitative Investigation of Families' Experiences,已审核,UNCERTAIN,,"U01,U03,U04,U05",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+109,WOS,WOS-000760944900005,Transitions Out of Early Intervention A Qualitative Investigation of Families' Experiences,已审核,UNCERTAIN,,"U03,U05",OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 110,WOS,WOS-000304348800002,"Mosuos' awareness of taxonomic relations in word associations, lexicon decisions and semantic categorizations",已审核,EXCLUDE,E01,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 111,WOS,WOS-000892611500011,Questionnaire on the linguistic knowledge and academic training of deaf people in the Balearic Islands (2018),已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 112,WOS,WOS-A1993MD01900003,LANGUAGE DISTURBANCES IN CEREBRAL-PALSY WITH MUTISM,已审核,EXCLUDE,E01,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
@@ -708,7 +708,7 @@
 707,知网,CNKI-JNL-04928,谈聋生班班主任工作的体会,已审核,INCLUDE,,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 708,知网,CNKI-JNL-04938,全国聋人大学生汉语教学研讨会掠影,已审核,EXCLUDE,E12,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 709,知网,CNKI-JNL-04960,痛并快乐着,已审核,UNCERTAIN,,"U01,U10",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-710,知网,CNKI-JNL-04982,大前庭水管综合征的相关因素分析及健康教育,已审核,UNCERTAIN,,"U01,U04",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+710,知网,CNKI-JNL-04982,大前庭水管综合征的相关因素分析及健康教育,已审核,UNCERTAIN,,"U01,U04,U08",OpenAI,API,UNKNOWN,UNKNOWN,2026-11-29T03:27:07.169397+00:00,MANUAL,MANUAL-codex-20261129T032707Z
 711,知网,CNKI-JNL-04985,太原市高校护生预防突发性耳聋知识、态度、行为水平及影响因素分析,已审核,EXCLUDE,E01,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 712,WOS,WOS-001369412300001,"Awareness, knowledge, and practice among regular primary school teachers about hearing impairment",已审核,INCLUDE,,,OpenAI,ChatGPT_TASK_INLINE,GPT-6.2,UNKNOWN,2026-11-29T03:05:45.204Z,A,A-v4-inline-20261129T030336616Z
 713,WOS,WOS-001456730800017,Activity participation on executive functions and well- being of hearing impaired children,未审核,,,,,,,,,,
