@@ -1,0 +1,89 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-v4-inline-20261129T030336616Z",
+  "execution_context": "manual run_now inline in coordinator chat, not independent scheduled worker",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "id": "WOS-001245438000003",
+      "sequence": 894,
+      "title": "Characterization of cognitive processes in chilean and colombian deaf students",
+      "authors": "Muñoz-Vilugrón, K; Hernández, YR; Bravo, AS; Sastre-González, C",
+      "doi": "10.5209/rlog.90366",
+      "year": "2024",
+      "assignment_group": "I",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D04",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "PUBLISHER_TARGET_FULL_TEXT",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001245438000003/WOS-001245438000003.pdf",
+      "pdf_blob_sha": "4bba333084e736ec68c711a154bc8bf1f70e23f6",
+      "evidence_url": "https://revistas.ucm.es/index.php/RLOG/article/download/90366/4564456569435/4564456713118",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001245438000003/metadata.json",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Characterization of cognitive processes in chilean and colombian deaf students",
+        "reason": "出版方主文题名、署名及DOI匹配；仓库PDF未核对",
+        "source_id": "P1"
+      },
+      "reason": "出版方PDF题名、作者和DOI吻合。多案例质性研究通过课堂观察及访谈分析智利融合班和哥伦比亚聋生班的认知与元认知学习策略，表1至3及结论呈现实质课堂教学、数学学习策略和手语双语支持。直接满足听障与教育关联，纳入。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "目标身份、研究目的、对象与摘要",
+          "source_url": "https://revistas.ucm.es/index.php/RLOG/article/download/90366/4564456569435/4564456713118"
+        },
+        {
+          "source_id": "P3",
+          "pdf_page": 3,
+          "supports": "方法、参与者及观察工具",
+          "source_url": "https://revistas.ucm.es/index.php/RLOG/article/download/90366/4564456569435/4564456713118"
+        },
+        {
+          "source_id": "P4-5",
+          "pdf_pages": [
+            4,
+            5
+          ],
+          "supports": "表1与表2，课堂认知与元认知教学策略",
+          "source_url": "https://revistas.ucm.es/index.php/RLOG/article/download/90366/4564456569435/4564456713118"
+        },
+        {
+          "source_id": "P7-8",
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "supports": "表3，哥伦比亚聋生课堂的具体学习策略",
+          "source_url": "https://revistas.ucm.es/index.php/RLOG/article/download/90366/4564456569435/4564456713118"
+        }
+      ],
+      "review_status": "出版方PDF目视核读第1、3、4、5、7、8、10页，实际查看表1及表2、表3的核心页和结论；未声称逐页读完。仓库PDF字节取得但未独立目视核对，不宣称二者字节相同。独立复核未完成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK_INLINE",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:05:59.807Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-v4-inline-20261129T030336616Z"
+    }
+  ]
+}
