@@ -1,0 +1,132 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T040448Z",
+  "records": [
+    {
+      "id": "WOS-001121313500001",
+      "before": {
+        "id": "WOS-001121313500001",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U03",
+          "U04",
+          "U08"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001121313500001",
+        "title": "An Examination of the Social Skills of Preschool-Age Children with Cochlear Implants",
+        "sequence": 106,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D01",
+          "D03"
+        ],
+        "L_level": 4,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "An Examination of the Social Skills of Preschool-Age Children with Cochlear Implants",
+        "reason": "土耳其期刊正文报告34名人工耳蜗儿童和36名有听力同龄儿童的对照，并在人工耳蜗组内比较入园与未入园儿童。学业支持技能包括回答问题、遵循指令和完成活动，研究单独报告入园组在该维度上的优势。",
+        "evidence": [
+          {
+            "source_id": "P-PUBLISHER-RESULTS",
+            "source_url": "https://dergipark.org.tr/en/download/article-file/3060944",
+            "supports": "土耳其期刊正文报告34名人工耳蜗儿童和36名有听力同龄儿童的对照，并在人工耳蜗组内比较入园与未入园儿童。学业支持技能包括回答问题、遵循指令和完成活动，研究单独报告入园组在该维度上的优势。",
+            "printed_pages": [
+              547,
+              548,
+              549
+            ]
+          }
+        ],
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_TEXT",
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "已查核出版者正文方法、结果与表格文本，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T04:04:48.950241+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T040448Z"
+      }
+    },
+    {
+      "id": "WOS-001267526900008",
+      "before": {
+        "id": "WOS-001267526900008",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U03",
+          "U04",
+          "U08"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001267526900008",
+        "title": "Deaf Literature: Balancing Authenticity, Representation, and Education in True Biz",
+        "sequence": 82,
+        "I1": "否",
+        "I2": "不明",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "Deaf Literature: Balancing Authenticity, Representation, and Education in True Biz",
+        "reason": "期刊目录将目标条目列在书评栏目，期刊电子刊载题名和作者对应，正文性质是评论 Sara Nović 的小说 True Biz。按不符合筛选所需文献类型排除。",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "source_url": "https://muse.jhu.edu/issue/52745",
+            "supports": "期刊目录将目标条目列在书评栏目，期刊电子刊载题名和作者对应，正文性质是评论 Sara Nović 的小说 True Biz。按不符合筛选所需文献类型排除。",
+            "source_section": "Book Reviews"
+          }
+        ],
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_PUBLISHER_METADATA",
+        "pdf_content_status": "PDF_MISSING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "review_status": "本条直接依据出版社的文章类型与期刊目录确认资格，尚无目标全文。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T04:04:48.950241+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T040448Z"
+      }
+    }
+  ]
+}
