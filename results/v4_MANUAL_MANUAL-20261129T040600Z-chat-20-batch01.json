@@ -1,0 +1,252 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040600Z-chat-20",
+  "records": [
+    {
+      "id": "WOS-001577719900029",
+      "sequence": 721,
+      "title": "ChatGPT's Role in Addressing the Real-World Concerns of Adolescents With Hearing Loss: Insights From Otolaryngologists With Lived Experience",
+      "doi": "10.1016/j.jadohealth.2025.06.018",
+      "I1": "是",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U04"
+      ],
+      "study_content": "评估听障青少年现实困扰的AI回复，20个情景问题包括教育等五个领域，六名有亲历经验的耳鼻喉科医生评分。",
+      "reason": "摘要确认教育是情景领域之一，但未描述具体教育问题或其独立教育分析；报告的领域间差异主要涉及医学一致性。不能确认是否达到L3，也不能因总体目标为心理社会支持直接排除。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "评估听障青少年现实困扰的AI回复，20个情景问题包括教育等五个领域，六名有亲历经验的耳鼻喉科医生评分。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001577719900029/metadata.json",
+          "source_sha": "e0db41ab29b816d083bff7b9db5338d79da7db34"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "ac1695358c29e2fdda22dce0227d8e04e90b2b7c",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:20.108Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001649448000001",
+      "sequence": 722,
+      "title": "Hearing impairment detected by the whisper test is associated with physio-cognitive decline syndrome in community-dwelling older adults",
+      "doi": "10.1016/j.jnha.2025.100758",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "1117名社区老年人横断面调查，研究耳语试验识别听损与躯体认知衰退综合征关系。",
+      "reason": "教育程度用于认知测量调整及群体特征比较，研究终点为衰退综合征及移动、认知功能，并非教育机会、学习或教育干预。摘要的研究设计与结果支持教育仅作为背景变量。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "1117名社区老年人横断面调查，研究耳语试验识别听损与躯体认知衰退综合征关系。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001649448000001/metadata.json",
+          "source_sha": "a9c89d91e80140b21f24fb88331b4d48f3d3258b"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "a8584e9e07904ff44db0f41afd58dfd7c2686095",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:20.108Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001043189100084",
+      "sequence": 723,
+      "title": "Parent Awareness and Perceived Barriers Regarding Hearing Impairment among School Age Children in Taif Region of Saudi Arabia",
+      "doi": "10.4103/jpbs.jpbs_527_22",
+      "I1": "是",
+      "I2": "不明",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U03",
+        "U04"
+      ],
+      "study_content": "268名学龄儿童相关问卷调查，报告家长听损认知，以及儿童沟通语言问题与学业表现关系。",
+      "reason": "研究涉及听损知识与学业表现，但摘要未确认儿童听障诊断或听障专项学业分析，语言问题不能等同听障。家长知晓情况可能涉及健康素养，但尚不能核实面向听障群体的实质教育联系，保留待核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "268名学龄儿童相关问卷调查，报告家长听损认知，以及儿童沟通语言问题与学业表现关系。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001043189100084/metadata.json",
+          "source_sha": "9077ac3b7324ffb88ad6b7eefa3560cefde239d7"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "976b28308f0d1e44607bb3f59e85956af836d03e",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:20.108Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001265829800001",
+      "sequence": 724,
+      "title": "Hearing impairment increases the risk of hip fracture-related mortality and recurrent hip fractures: A propensity score matching analysis",
+      "doi": "10.1016/j.archger.2024.105548",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "髋部骨折患者回顾性倾向评分匹配，比较听损与非听损患者死亡率及术后并发症。",
+      "reason": "研究直接测量临床死亡及并发症，防跌倒教育仅为结论建议而非实证教育分析或干预，摘要有明确临床目标和结局，未提供合格教育内容。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "髋部骨折患者回顾性倾向评分匹配，比较听损与非听损患者死亡率及术后并发症。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001265829800001/metadata.json",
+          "source_sha": "f8a9fb671c80c59e18f8d1db6551ad2c4a697c7c"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "直接URL失败，GitHub base64内容为空，未取得可读PDF。"
+      },
+      "pdf_content_status": "PDF_UNAVAILABLE",
+      "pdf_blob_sha": "3ea512eac7d63bf7159e8d72a17b25626baacfd2",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_UNAVAILABLE",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:20.108Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001654548400002",
+      "sequence": 725,
+      "title": "Cognitive function trajectories and influencing factors in Chinese older adults with self-reported hearing impairment: findings from CHARLS 2013-2020",
+      "doi": "10.1186/s12877-025-06795-8",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "CHARLS纵向数据分析听损老年人认知轨迹及人口学和健康相关预测因素。",
+      "reason": "教育及文盲状态用于预测认知轨迹，而非教育机会、教育完成、学习过程或教育干预的实质分析。研究目标和测量为一般认知衰退；教育仅为预测因素，符合E09。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "CHARLS纵向数据分析听损老年人认知轨迹及人口学和健康相关预测因素。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001654548400002/metadata.json",
+          "source_sha": "20fa56227a49ea603c53384be84f12bcf0260648"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "直接URL失败，GitHub base64内容为空，未取得可读PDF。"
+      },
+      "pdf_content_status": "PDF_UNAVAILABLE",
+      "pdf_blob_sha": "daa2e45a66b76e04f22d6eb06f95b717c61faac5",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_UNAVAILABLE",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:20.108Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    }
+  ]
+}
