@@ -1,0 +1,45 @@
+[
+  {
+    "worker": "D",
+    "sequence": 300,
+    "id": "CNKI-JNL-03296",
+    "title": "语文教学要培养聋生的交往能力",
+    "author": "郭庆",
+    "run_token": "D-manual-20261129T013055243Z",
+    "rule_blob_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "I1": "不明",
+    "I2": "不明",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U02",
+      "U03",
+      "U04",
+      "U08"
+    ],
+    "study_content": "正文尚不可读，未取得可核实原始摘要。",
+    "reason": "已通过GitHub接口取得三页PDF字节，检测到CCITTFaxDecode扫描图层。原始地址下载失败，JPEG提取未得到可读页，未能渲染黑白扫描正文；以精确题名与作者检索未发现可验证的目标原始摘要。无法确认PDF身份及资格、对象和教育关联；技术障碍不作为排除依据。",
+    "evidence": [],
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "扫描正文未能解码核读。",
+      "source_id": null
+    },
+    "decision_stage": "ACCESS_ATTEMPT",
+    "evidence_basis": "PDF_UNREADABLE",
+    "pdf_content_status": "UNREADABLE_PDF",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U02"
+    ],
+    "review_status": "模型初筛访问尝试；实际核读页数0；未取得原始摘要；独立复核未完成。",
+    "pdf_pages": 3,
+    "read_pages": [],
+    "search_attempt": "精确题名+作者网页检索，未取得经身份确认的原始摘要"
+  }
+]
