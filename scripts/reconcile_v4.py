@@ -11,6 +11,7 @@ from collections import defaultdict, Counter
 MASTER=Path("coordination/master_manifest.json")
 INDEX=Path("coordination/result_index.json")
 PROGRESS=Path("results/progress_711.csv")
+BINARY=Path("results/binary_decisions_original_103_20261129.json")
 CLAIMS=Path("coordination/claims.json")
 OUT=Path("coordination/queues")
 PROVENANCE=["reviewer_provider","reviewer_platform","reviewer_model","reviewer_model_version","reviewer_at_utc","reviewer_worker","reviewer_run_token"]
@@ -93,6 +94,35 @@ def valid_v4(r):
     except Exception: return False
     return True
 
+def binary_records(obj):
+    if not isinstance(obj,list) or len(obj)!=103:
+        raise ValueError("expected 103 user-confirmed binary decisions")
+    decisions={"纳入":"INCLUDE","排除":"EXCLUDE"}
+    records=[]
+    for row in obj:
+        if row.get("decision") not in decisions or not row.get("reason") or not row.get("title"):
+            raise ValueError("invalid binary decision")
+        records.append({**row,"decision":decisions[row["decision"]]})
+    if len({row["id"] for row in records})!=len(records):
+        raise ValueError("duplicate binary decision ID")
+    return extract(records)
+
+def sync_binary(rowmap, records):
+    for id,result,_ in records:
+        if id not in rowmap or rowmap[id]["标题"]!=result["title"]:
+            raise ValueError("binary decision identity mismatch: "+id)
+    changed=[]
+    for id,result,_ in records:
+        row=rowmap[id]
+        if row["决定"]!=result["decision"]:
+            apply(row,{**result,"reviewer_worker":"MANUAL","reviewer_run_token":"USER_BINARY_20261129"})
+            changed.append(id)
+        elif row["审核状态"]!="已审核" or row["待核查代码"]:
+            row["审核状态"]="已审核"
+            row["待核查代码"]=""
+            changed.append(id)
+    return changed
+
 def sources(master):
     paths=[Path("manifest.json"),*sorted(Path("supplements").glob("*/manifest.csv"))]
     prior={x["path"]:x["sha"] for x in master.get("source_snapshots",[])}
@@ -150,7 +180,7 @@ def reconcile():
             entries[name]=v;continue
         changed.append(name)
         try:
-            rec=extract(load(p));cache[name]=rec
+            rec=(binary_records if p==BINARY else extract)(load(p));cache[name]=rec
             entries[name]={"sha":h,"coverage_complete":True,"unparsed":0,"records":[[id,r["decision"],r.get("fulltext_decision"),r.get("decision_stage")] for id,r,_ in rec]}
         except Exception as e:
             errors[name]=str(e);entries[name]={"sha":h,"coverage_complete":False,"unparsed":1,"records":[]}
@@ -202,6 +232,11 @@ def reconcile():
             if len({json.dumps(projection(r),ensure_ascii=False,sort_keys=True) for _,r in rs})!=1:
                 conflicts[id]="competing explicit revisions";continue
             apply(rowmap[id],rs[0][1]);sync.append(id)
+    if BINARY.exists():
+        authorized = binary_records(load(BINARY))
+        sync.extend(sync_binary(rowmap,authorized))
+        for id,_,_ in authorized:
+            conflicts.pop(id,None)
     # Preserve legacy current decisions and provenance. Flag unmatched CSV, not all historical variations.
     for id,row in rowmap.items():
         d=row["决定"]
