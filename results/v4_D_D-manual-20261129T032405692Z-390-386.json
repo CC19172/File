@@ -1,0 +1,287 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-manual-20261129T032405692Z-390-386",
+  "records": [
+    {
+      "sequence": 386,
+      "id": "CNKI-JNL-03897",
+      "title": "对美术专业聋人大学生的特殊教育之浅见",
+      "authors": "张婷",
+      "year": "2006",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03897/CNKI-JNL-03897.pdf",
+      "pdf_blob_sha": "cd2940387ae3963312964091847f5e8dfbfb77a1",
+      "pdf_page_count": 1,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋人大学生美术专业教学与支持",
+      "reason": "针对美术专业聋人大学生的学习特点，提出师生沟通、教学方法调整、同伴交流及适应性支持。正文图片核读，PDF原生文字标题经GBK编码核对；作者依据元数据，未在图层中独立核实。",
+      "evidence_basis": "PDF_MIXED",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：学习特点与师生关系、教学方法及学习交流等具体建议"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "对美术专业聋人大学生的特殊教育之浅见",
+        "reason": "PDF原生文字标题与清单GBK编码完全相同；作者未独立核对",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；PDF原始正文图层及主要JPEG图层视觉核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:54.576Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032405692Z-390-386"
+    },
+    {
+      "sequence": 387,
+      "id": "CNKI-JNL-03972",
+      "title": "墙角的小婷婷",
+      "authors": "周婷婷",
+      "year": "",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03972/CNKI-JNL-03972.pdf",
+      "pdf_blob_sha": "29a94dad13c15e4d1bd2430fa1f03bf300a53d0a",
+      "pdf_page_count": 5,
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "自传性书籍节选及图书推荐",
+      "reason": "首页为图书推荐，明确标注书名、作者、出版机构和出版时间；后续正文为第一人称成长与大学生活叙事，末页注明节选部分略有改动。属于自传性节选，而非独立教育学术文章。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "图书推荐及出版信息"
+        },
+        {
+          "source_id": "P0005",
+          "page": 5,
+          "supports": "自传性节选说明"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "墙角的小婷婷",
+        "reason": "图书推荐栏中书名和作者一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；PDF原始正文图层及主要JPEG图层视觉核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:54.576Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032405692Z-390-386"
+    },
+    {
+      "sequence": 388,
+      "id": "CNKI-JNL-04010",
+      "title": "从未成年聋人犯罪上升的趋势谈加强思想道德建设的构想",
+      "authors": "钟平云",
+      "year": "2006",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04010/CNKI-JNL-04010.pdf",
+      "pdf_blob_sha": "c0fbbc6ea02475d1ab79f965ff43161212cf696d",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋人未成年人思想道德与法治教育",
+      "reason": "针对聋人未成年人，分析教育支持不足，提出分阶段德育课程、法治教育及家校社区合作，存在明确独立教育分析。非仅社会现象报道。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页（印刷42页）：摘要、学校教育因素和课程建议"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2页（印刷37页下部）：法治教育、家校社区合作"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "从未成年聋人犯罪上升的趋势谈加强思想道德建设的构想",
+        "reason": "可见题名及署名与清单吻合",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；PDF原始正文图层及主要JPEG图层视觉核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:54.576Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032405692Z-390-386"
+    },
+    {
+      "sequence": 389,
+      "id": "CNKI-JNL-04018",
+      "title": "加强和改进未成年人思想道德建设讨论④ 构建教育网络 引进社会资源",
+      "authors": "裴莹",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04018/CNKI-JNL-04018.pdf",
+      "pdf_blob_sha": "485e29c989cb4e75bc26a2e5dce7f0dc91da07ae",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校德育教育网络和家校合作",
+      "reason": "文章介绍聋校分年龄组德育、学生会培训、学校交流和语言训练，并提出家庭委员会、家长手语学习及心理教育等具体支持。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页（印刷16页）：德育网络及学生分组培训"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2页（印刷17页）：家校委员会、语言和心理教育"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "构建教育网络 引进社会资源",
+        "reason": "清单附栏目名，实际题名作者刊期一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；PDF原始正文图层及主要JPEG图层视觉核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:54.576Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032405692Z-390-386"
+    },
+    {
+      "sequence": 390,
+      "id": "CNKI-JNL-04019",
+      "title": "加强家校配合教育 纠正未成年聋生不良行为",
+      "authors": "龙绍兰",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04019/CNKI-JNL-04019.pdf",
+      "pdf_blob_sha": "190675eb5ea44d4fa74aef06e68fc85d8822d05c",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生家庭学校教育合作",
+      "reason": "报告对五县农村聋童家长的访谈调查，分析家庭沟通、学校及家庭教育因素，提出家长培训、家访、班级支持及活动教育。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页（印刷18页）：家长访谈及教育因素"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2页（印刷19页）：家长课程与家校合作"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "加强家校配合教育 纠正未成年聋生不良行为",
+        "reason": "可见题名及署名与清单吻合",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；PDF原始正文图层及主要JPEG图层视觉核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:54.576Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032405692Z-390-386"
+    }
+  ]
+}
