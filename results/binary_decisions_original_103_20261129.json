@@ -158,9 +158,10 @@
   {
     "id": "WOS-000201489000203",
     "title": "Deaf mutism and the education of affected people.",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "WOS作者、年份、期刊、卷和页码与德文题名Taubstummheit und Taubstummenunterricht相吻合。慕尼黑大学同期校史材料记载Bezold以聋童残余听觉为基础开展听觉教学。按已核实的题名和同期教育活动记载纳入，目标正文尚未取得。",
+    "source_url": "https://secure.eurekamag.com/research/092/769/092769000.php",
+    "supporting_source_url": "https://epub.ub.uni-muenchen.de/13632/1/lmu_chronik_1908_09.pdf"
   },
   {
     "id": "WOS-000188726000133",
@@ -342,21 +343,21 @@
     "id": "WOS-000188900200197",
     "title": "The education of the deaf - Its present state in England, with suggestions as to its future modifications and development.",
     "decision": "纳入",
-    "reason": "1912年同期刊物的书目评述（印刷页68至69）明确列出Yearsley的1911年Lancet三篇系列，说明前两篇分析聋童唇读、发音、教育分类和入学问题，第三篇讨论起学年龄和早期发音教学。按当时刊物的逐篇内容摘要纳入；目标原刊尚未获取，单个WOS号与具体刊期的对应尚未独立确认。",
+    "reason": "WOS原始卷页记录与1912年评述的发表顺序相互核对：这是1911年《柳叶刀》2月25日连载第一篇，原刊第495–499页。评述第68至69页确认系列讨论聋童唇读、发音、教育分类和入学年龄。此判定依据同期评述，原刊未取得。",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/The_Journal_of_laryngology_and_otology_%28IA_journaloflaryngo27londuoft%29.pdf"
   },
   {
     "id": "WOS-000188900200256",
     "title": "The education of the deaf: Its present state in England, with suggestions as to its future modifications and development.",
     "decision": "纳入",
-    "reason": "1912年同期刊物的书目评述（印刷页68至69）明确列出Yearsley的1911年Lancet三篇系列，说明前两篇分析聋童唇读、发音、教育分类和入学问题，第三篇讨论起学年龄和早期发音教学。按当时刊物的逐篇内容摘要纳入；目标原刊尚未获取，单个WOS号与具体刊期的对应尚未独立确认。",
+    "reason": "WOS原始卷页记录与1912年评述的发表顺序相互核对：这是1911年《柳叶刀》3月11日连载第三篇，原刊第652–657页。评述第68至69页确认系列讨论聋童唇读、发音、教育分类和入学年龄。此判定依据同期评述，原刊未取得。",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/The_Journal_of_laryngology_and_otology_%28IA_journaloflaryngo27londuoft%29.pdf"
   },
   {
     "id": "WOS-000188900200226",
     "title": "The education of the deaf: Its present state in England, with suggestions as to its future modifications and development.",
     "decision": "纳入",
-    "reason": "1912年同期刊物的书目评述（印刷页68至69）明确列出Yearsley的1911年Lancet三篇系列，说明前两篇分析聋童唇读、发音、教育分类和入学问题，第三篇讨论起学年龄和早期发音教学。按当时刊物的逐篇内容摘要纳入；目标原刊尚未获取，单个WOS号与具体刊期的对应尚未独立确认。",
+    "reason": "WOS原始卷页记录与1912年评述的发表顺序相互核对：这是1911年《柳叶刀》3月4日连载第二篇，原刊第574–577页。评述第68至69页确认系列讨论聋童唇读、发音、教育分类和入学年龄。此判定依据同期评述，原刊未取得。",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/The_Journal_of_laryngology_and_otology_%28IA_journaloflaryngo27londuoft%29.pdf"
   },
   {
@@ -616,15 +617,17 @@
     "id": "CNKI-JNL-04599",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》2000年第3期第16页的特教短波，篇号XDTS200003027。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200003027"
   },
   {
     "id": "CNKI-JNL-04610",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》2000年第5期第27页的特教短波，篇号XDTS200005027。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200005027"
   },
   {
     "id": "CNKI-JNL-04618",
@@ -637,22 +640,25 @@
     "id": "CNKI-JNL-04619",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》2000年第7期第21页的特教短波，篇号XDTS200007025。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200007025"
   },
   {
     "id": "CNKI-JNL-04640",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》2000年第11期第12页的特教短波，篇号XDTS200011029。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS200011029"
   },
   {
     "id": "CNKI-JNL-04737",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》1999年第7期第16页的特教短波，篇号XDTS199907023。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199907023"
   },
   {
     "id": "CNKI-JNL-04750",
@@ -679,36 +685,41 @@
     "id": "CNKI-JNL-04806",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》1994年第1期第17页的特教短波，篇号XDTS199401025。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199401025"
   },
   {
     "id": "CNKI-JNL-04815",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》1994年第3期第16页的特教短波，篇号XDTS199403025。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199403025"
   },
   {
     "id": "CNKI-JNL-04823",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》1994年第5期第19页的特教短波，篇号XDTS199405031。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199405031"
   },
   {
     "id": "CNKI-JNL-04828",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》1994年第6期第30页的特教短波，篇号XDTS199406030。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199406030"
   },
   {
     "id": "CNKI-JNL-04865",
     "title": "特教短波",
     "decision": "排除",
-    "reason": "仓库附件目视呈现同一张特教短波版面，与其他年份、期次的条目交叉重复，无法核实该版面属于本条。按证据不足时排除的二分类口径维持排除。",
-    "source_url": ""
+    "reason": "知网原始导出确认为《现代特殊教育》1995年第3期第18页的特教短波，篇号XDTS199503032。仓库附件跨刊期重复展示第39页，与本条页码不符。原刊正文未取得，按证据不足口径维持排除。",
+    "source_url": "",
+    "target_catalog_url": "https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=XDTS199503032"
   },
   {
     "id": "CNKI-JNL-04960",
