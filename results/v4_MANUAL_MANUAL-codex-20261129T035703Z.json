@@ -1,0 +1,197 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T035703Z",
+  "records": [
+    {
+      "id": "CNKI-JNL-02356",
+      "before": {
+        "id": "CNKI-JNL-02356",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02356",
+        "title": "听障人群信息感知特征的分析",
+        "sequence": 206,
+        "I1": "是",
+        "I2": "是",
+        "I3": "是",
+        "I4": "是",
+        "D_codes": [
+          "D04",
+          "D03"
+        ],
+        "L_level": 3,
+        "decision": "INCLUDE",
+        "primary_E": null,
+        "U_codes": [],
+        "study_content": "听障人群信息感知特征的分析",
+        "reason": "第2页第三节分析听障学生阅读理解、词汇和语法困难、机械记忆策略和课外语言强化机会，联系听障学习者的语言经验及学习过程。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0002-IMAGE",
+            "pdf_page": 2,
+            "printed_page": 50,
+            "supports": "第2页第三节分析听障学生阅读理解、词汇和语法困难、机械记忆策略和课外语言强化机会，联系听障学习者的语言经验及学习过程。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "听障人群信息感知特征的分析",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "INCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "已目视核读全部目标正文页面及该文表格，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:57:03.694441+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035703Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02464",
+      "before": {
+        "id": "CNKI-JNL-02464",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U02",
+          "U03",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-02464",
+        "title": "新生儿听力障碍早期筛查的临床分析",
+        "sequence": 213,
+        "I1": "是",
+        "I2": "是",
+        "I3": "否",
+        "I4": "否",
+        "D_codes": [],
+        "L_level": 1,
+        "decision": "EXCLUDE",
+        "primary_E": "E04",
+        "U_codes": [],
+        "study_content": "新生儿听力障碍早期筛查的临床分析",
+        "reason": "第1至3页目标正文为新生儿听力筛查临床分析。第2页所列主要指标为初筛、复筛、转诊及确诊，健康教育主要向家长说明筛查与复查的重要性，以提高筛查率。语训仅简述去向与结局，未给出独立教育分析。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0002-IMAGE",
+            "pdf_page": 2,
+            "printed_page": 4081,
+            "supports": "第1至3页目标正文为新生儿听力筛查临床分析。第2页所列主要指标为初筛、复筛、转诊及确诊，健康教育主要向家长说明筛查与复查的重要性，以提高筛查率。语训仅简述去向与结局，未给出独立教育分析。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "新生儿听力障碍早期筛查的临床分析",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "已目视核读全部目标正文页面及该文表格，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:57:03.694441+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035703Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-02639",
+      "before": {
+        "id": "CNKI-JNL-02639",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U10"
+        ],
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "GPT-6.2",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T01:43:21Z",
+        "reviewer_worker": "A",
+        "reviewer_run_token": "A-manual-20261129T014031Z-186-200_221-225"
+      },
+      "after": {
+        "id": "CNKI-JNL-02639",
+        "title": "人人都有特殊需要,人人都需要特殊教育",
+        "sequence": 223,
+        "I1": "否",
+        "I2": "是",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "人人都有特殊需要,人人都需要特殊教育",
+        "reason": "第1页展示期刊封面、栏目介绍、订阅及投稿方式，全文是期刊广告。听力障碍研究仅为栏目名，按类型不符排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "printed_page": null,
+            "supports": "第1页展示期刊封面、栏目介绍、订阅及投稿方式，全文是期刊广告。听力障碍研究仅为栏目名，按类型不符排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "人人都有特殊需要,人人都需要特殊教育",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面题名或宣传主体匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "已目视核读全部目标正文页面及该文表格，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:57:03.694441+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035703Z"
+      }
+    }
+  ]
+}
