@@ -1,0 +1,247 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T0405-g62-b1",
+  "records": [
+    {
+      "id": "WOS-001645925200001",
+      "sequence": 726,
+      "title": "The effect of web-based cope healthy lifestyles TEEN program on hearing-impaired adolescents: A randomized controlled trial",
+      "doi": "10.1016/j.pedn.2025.12.006",
+      "publication_year": "2026",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "针对72名听障青少年随机分组，通过手语支持的网络健康教育课程开展干预，并测量健康知识和相关行为；教育内容及听障对象直接关联，符合D10及D07。",
+      "reason": "摘要明确报告研究设计、对象、健康教育干预及知识结果，符合WOS研究论文的结构；纳入依据为目标摘要，全文待核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "针对72名听障青少年随机分组，通过手语支持的网络健康教育课程开展干预，并测量健康知识和相关行为；教育内容及听障对象直接关联，符合D10及D07。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41418421/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001645925200001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF接口返回空内容"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF接口返回空内容",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:46.546Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b1"
+    },
+    {
+      "id": "WOS-001449530200011",
+      "sequence": 727,
+      "title": "Assessment of hearing screening outcomes and risk factors among first grade students in the Umraniye district of Istanbul, Turkiye: a cross-sectional study",
+      "doi": "10.1186/s12889-025-22235-z",
+      "publication_year": "2025",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E04",
+      "U_codes": [],
+      "study_content": "研究以一年级儿童听力筛查及失败风险因素为目的；学习困难诊断作为筛查失败预测变量，未开展独立学习能力、教育干预或教学分析。",
+      "reason": "公开全文第4—5页表2、表4及讨论显示学习困难仅作为听筛风险因素；研究结局为听力筛查结果，而非教育结果。学校场景不构成独立教育研究。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "supports": "研究以一年级儿童听力筛查及失败风险因素为目的；学习困难诊断作为筛查失败预测变量，未开展独立学习能力、教育干预或教学分析。",
+          "source_url": "https://rcastoragev2.blob.core.windows.net/5a4c45cdb5a21e338bc475a1f60c2e6d/12889_2025_Article_22235.PMC11921739.pdf"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Assessment of hearing screening outcomes and risk factors among first grade students in the Umraniye district of Istanbul, Turkiye: a cross-sectional study",
+        "source_id": "P1",
+        "reason": "公开目标论文题名、作者、DOI一致；非仓库字节核验"
+      },
+      "pdf_content_status": "TARGET_FULLTEXT_EXTERNAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_MIXED",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "review_status": "模型初筛，独立复核未完成。公开目标PDF核实题名作者DOI，目视第1、4、5页及表2—4；其余正文据可读文本核查，未逐页目视",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:46.547Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b1"
+    },
+    {
+      "id": "WOS-A1995TM74800005",
+      "sequence": 728,
+      "title": "The implementation and evaluation of a hypertext system for teaching employment-related language to hearing-impaired school leavers",
+      "doi": "10.1016/S0745-7138(05)80031-4",
+      "publication_year": "1995",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "开发面向听障离校学生的就业语言计算机辅助教学材料，教师参与内容选择，分级教程和阅读能力评估支持教学，报告学生及教师评价。",
+      "reason": "摘要报告针对听障学生的实质职业语言教育及教学系统评价，符合教育技术与职业转衔主题；不是单纯软件性能研究。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "开发面向听障离校学生的就业语言计算机辅助教学材料，教师参与内容选择，分级教程和阅读能力评估支持教学，报告学生及教师评价。",
+          "source_url": "https://www.booksci.cn/literature/71786167.htm",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1995TM74800005/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "GitHub返回base64数据但当前工具不能将其传入可渲染环境，公开检索仅找到摘要"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。GitHub返回base64数据但当前工具不能将其传入可渲染环境，公开检索仅找到摘要",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:46.547Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b1"
+    },
+    {
+      "id": "WOS-001424645300001",
+      "sequence": 729,
+      "title": "Exploring teacher knowledge and attitudes towards the inclusion of children with hearing impairment in mainstream education- A systematic review",
+      "doi": "10.1016/j.ijporl.2025.112255",
+      "publication_year": "2025",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "系统综述分析普通学校教师对听障儿童融合教育的知识和态度，纳入七项研究，讨论教师培训、资源和支持条件。",
+      "reason": "综述对象、目的和结果均直接聚焦听障儿童融合教育及教师支持，符合D01、D05；原始摘要和机构记录一致。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "系统综述分析普通学校教师对听障儿童融合教育的知识和态度，纳入七项研究，讨论教师培训、资源和支持条件。",
+          "source_url": "https://researcher.manipal.edu/en/publications/exploring-teacher-knowledge-and-attitudes-towards-the-inclusion-o/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001424645300001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "GitHub返回base64数据但当前工具不能将其传入可渲染环境，公开检索未取得可渲染全文"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。GitHub返回base64数据但当前工具不能将其传入可渲染环境，公开检索未取得可渲染全文",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:46.547Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b1"
+    },
+    {
+      "id": "WOS-001008065300004",
+      "sequence": 730,
+      "title": "Accelerated Cognitive Decline Associated With Hearing Loss and Bilateral Vestibulopathy: Insights From a Prospective Cross-Sectional Study Using the Repeatable Battery for the Assessment of Neuropsychological Status Adjusted for the Hearing Impaired in the DFNA9 Population",
+      "doi": "10.1097/AUD.0000000000001315",
+      "publication_year": "2023",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "比较DFNA9遗传性听觉及前庭障碍患者与匹配对照的神经心理测验成绩；教育程度用于匹配，研究聚焦疾病相关认知下降。",
+      "reason": "公开目标论文的目的、方法、结果与讨论聚焦临床认知缺损、感官功能及疾病机制；教育程度仅匹配，学习记忆机制讨论不构成独立教育分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "比较DFNA9遗传性听觉及前庭障碍患者与匹配对照的神经心理测验成绩；教育程度用于匹配，研究聚焦疾病相关认知下降。",
+          "source_url": "https://repository.uantwerpen.be/docman/irua/09464f/accelerated_cognitive_decline_associated_with_90.pdf"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Accelerated Cognitive Decline Associated With Hearing Loss and Bilateral Vestibulopathy: Insights From a Prospective Cross-Sectional Study Using the Repeatable Battery for the Assessment of Neuropsychological Status Adjusted for the Hearing Impaired in the DFNA9 Population",
+        "source_id": "P1",
+        "reason": "公开目标论文题名、作者、DOI一致；非仓库字节核验"
+      },
+      "pdf_content_status": "TARGET_FULLTEXT_EXTERNAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "review_status": "模型初筛，独立复核未完成。公开PDF文本可读，截图第1、3、7页均返回restricted URL；结合PMC全文文本核查，未完成图表目视",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:07:46.547Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b1"
+    }
+  ]
+}
