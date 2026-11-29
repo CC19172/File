@@ -1,0 +1,80 @@
+{
+  "schema_version": 4,
+  "worker": "E",
+  "run_token": "E-v4-inline-20261129T030336616Z",
+  "execution_context": "manual run_now inline in coordinator chat, not independent scheduled worker",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "id": "WOS-001754090400001",
+      "sequence": 955,
+      "title": "Toward effective deaf inclusion: exploring general education teachers' needs in saudi inclusive schools",
+      "authors": "Alanazi, MG",
+      "doi": "10.1080/02673843.2026.2666639",
+      "year": "2026",
+      "assignment_group": "J",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "PUBLISHER_TARGET_FULL_TEXT_TEXT_ONLY",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001754090400001/WOS-001754090400001.pdf",
+      "pdf_blob_sha": "e59153eb7ed487d42bef59b31cfab700997fd887",
+      "evidence_url": "https://www.tandfonline.com/doi/pdf/10.1080/02673843.2026.2666639",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001754090400001/metadata.json",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Toward effective deaf inclusion: exploring general education teachers' needs in saudi inclusive schools",
+        "reason": "出版方主文题名、署名及DOI匹配；仓库PDF未核对",
+        "source_id": "P2"
+      },
+      "reason": "出版方PDF文本核对题名作者DOI及研究类型，研究访谈8名有聋生融合教育情境的普通教师，结果明确归纳教师培训、教学环境与支持服务、课程和制度需求。听障教育是核心研究主题，满足D01、D05和D08。页面截图返回403，但可读正文及表格文本足以支持纳入。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "题名、作者、DOI及研究摘要（出版方PDF含封面）",
+          "source_url": "https://www.tandfonline.com/doi/pdf/10.1080/02673843.2026.2666639"
+        },
+        {
+          "source_id": "P5-7",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ],
+          "supports": "参与者、访谈与主题分析方法",
+          "source_url": "https://www.tandfonline.com/doi/pdf/10.1080/02673843.2026.2666639"
+        },
+        {
+          "source_id": "P8",
+          "pdf_page": 8,
+          "supports": "结果三主题和表2文本，含培训、教学资源和制度支持",
+          "source_url": "https://www.tandfonline.com/doi/pdf/10.1080/02673843.2026.2666639"
+        }
+      ],
+      "review_status": "出版方PDF文本阅读身份、方法、结果、表1和表2文本以及结论部分；4次页面截图请求均返回403，未目视核查表格。正文文字已提供决定性纳入证据。仓库PDF未独立目视核对。独立复核未完成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK_INLINE",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:06:02.566Z",
+      "reviewer_worker": "E",
+      "reviewer_run_token": "E-v4-inline-20261129T030336616Z"
+    }
+  ]
+}
