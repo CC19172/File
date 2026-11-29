@@ -1,0 +1,544 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T032707Z",
+  "records": [
+    {
+      "id": "WOS-001063585400001",
+      "before": {
+        "id": "WOS-001063585400001",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001063585400001",
+        "title": "Psychosomatic aspects in otorhinolaryngology-historical milestones",
+        "sequence": 17,
+        "I1": "是",
+        "I2": "是",
+        "I3": "否",
+        "I4": "否",
+        "D_codes": [],
+        "L_level": 2,
+        "decision": "EXCLUDE",
+        "primary_E": "E03",
+        "U_codes": [],
+        "study_content": "耳鼻喉心身医学史综述",
+        "reason": "第5页将学校与家庭冲突作为心因性听力障碍的临床背景，第6页的咨询服务于耳鸣治疗，第7页详述的是耳鼻喉医师的通用心身医学课程，涵盖鉴别诊断与患者沟通。对应段落未建立面向听障者的独立教育分析。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_TEXT",
+        "evidence": [
+          {
+            "source_id": "P5",
+            "pdf_page": 5,
+            "supports": "学校和家庭冲突作为临床背景"
+          },
+          {
+            "source_id": "P6",
+            "pdf_page": 6,
+            "supports": "耳鸣咨询服务于临床治疗"
+          },
+          {
+            "source_id": "P7",
+            "pdf_page": 7,
+            "supports": "通用耳鼻喉心身医学继续教育内容"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "source_id": "P1",
+          "reason": "题名英德对应，DOI与作者相符"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "模型复审，独立复核未完成。已提取第1至10页正文文本，重点核读第5至7页，图表未目视核验。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    },
+    {
+      "id": "WOS-001750090600001",
+      "before": {
+        "id": "WOS-001750090600001",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U03",
+          "U04",
+          "U10"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001750090600001",
+        "title": "Educational Strategies in Children's Oral Health: A Critical Integrative Review on Pedagogical Foundations",
+        "sequence": 35,
+        "I1": "是",
+        "I2": "不明",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U03",
+          "U05"
+        ],
+        "study_content": "儿童口腔健康教育的整合综述",
+        "reason": "摘要报告综述纳入76项儿童口腔健康教育研究，并按五种教学取向归类。该摘要没有逐类报告受教育者或听障分组，无法确认研究中是否另有听障专项证据。仓库PDF题名为 Bangkok Declaration No Health Without Oral Health。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISMATCH",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要报告综述纳入76项儿童口腔健康教育研究，并按五种教学取向归类",
+            "repository_path": "review/WOS/WOS-001750090600001/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MISMATCH",
+          "source_id": "P1",
+          "reason": "仓库PDF题名为 Bangkok Declaration No Health Without Oral Health"
+        },
+        "pdf_content_status": "PDF_MISMATCH",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01",
+          "U10"
+        ],
+        "review_status": "模型复审，独立复核未完成。以仓库按目标ID保存并与元数据对应的摘要审查。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    },
+    {
+      "id": "WOS-001814545000003",
+      "before": {
+        "id": "WOS-001814545000003",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04",
+          "U10"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001814545000003",
+        "title": "Exploring British Sign Language (BSL) Terminology in Animation and Games",
+        "sequence": 43,
+        "I1": "是",
+        "I2": "是",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U04"
+        ],
+        "study_content": "动画与游戏英国手语术语研究",
+        "reason": "摘要报告译员提交122个术语，并由聋人社区成员参与核查。另有动画短片案例讨论教育及职业环境中的语言可及性，但摘要不足以区分该案例是否对听障学习者的教育障碍有独立分析。仓库PDF为动画行业技能报告。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISMATCH",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要报告译员提交122个术语，并由聋人社区成员参与核查",
+            "repository_path": "review/WOS/WOS-001814545000003/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MISMATCH",
+          "source_id": "P1",
+          "reason": "仓库PDF为动画行业技能报告"
+        },
+        "pdf_content_status": "PDF_MISMATCH",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01",
+          "U10"
+        ],
+        "review_status": "模型复审，独立复核未完成。以仓库按目标ID保存并与元数据对应的摘要审查。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    },
+    {
+      "id": "WOS-001906185400001",
+      "before": {
+        "id": "WOS-001906185400001",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04",
+          "U06"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001906185400001",
+        "title": "Hearing Intervention for Older Adults With Mild Cognitive Impairment",
+        "sequence": 53,
+        "I1": "是",
+        "I2": "是",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U04",
+          "U06"
+        ],
+        "study_content": "老年听损合并轻度认知障碍随机试验",
+        "reason": "摘要报告助听器干预与 hearing care education 对照，结局为痴呆转归及认知评分。摘要未说明教育组具体实施，无法核实其属于常规告知还是实质性学习或技能训练。仓库PDF首页明确标为试验方案。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_SUPPLEMENT",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要报告助听器干预与 hearing care education 对照，结局为痴呆转归及认知评分",
+            "repository_path": "review/WOS/WOS-001906185400001/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MISMATCH",
+          "source_id": "P1",
+          "reason": "仓库PDF首页明确标为试验方案"
+        },
+        "pdf_content_status": "SUPPLEMENT_ONLY",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "review_status": "模型复审，独立复核未完成。以仓库按目标ID保存并与元数据对应的摘要审查。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    },
+    {
+      "id": "WOS-001920597200001",
+      "before": {
+        "id": "WOS-001920597200001",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U03",
+          "U04",
+          "U10"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001920597200001",
+        "title": "Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study",
+        "sequence": 55,
+        "I1": "是",
+        "I2": "不明",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U03",
+          "U05"
+        ],
+        "study_content": "辅导员教育中的图像回忆录试点研究",
+        "reason": "摘要报告用图像回忆录改善受训辅导员对能力歧视的认识，并比较实验组和对照组。摘要未交代回忆录内容和听障分项分析，无法核实是否存在实质的听障教育联系。仓库PDF首页为 Margaret Robbins 的另一篇文章。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISMATCH",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要报告用图像回忆录改善受训辅导员对能力歧视的认识，并比较实验组和对照组",
+            "repository_path": "review/WOS/WOS-001920597200001/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MISMATCH",
+          "source_id": "P1",
+          "reason": "仓库PDF首页为 Margaret Robbins 的另一篇文章"
+        },
+        "pdf_content_status": "PDF_MISMATCH",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01",
+          "U10"
+        ],
+        "review_status": "模型复审，独立复核未完成。以仓库按目标ID保存并与元数据对应的摘要审查。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    },
+    {
+      "id": "WOS-001695923400001",
+      "before": {
+        "id": "WOS-001695923400001",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U03",
+          "U04",
+          "U05"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-001695923400001",
+        "title": "Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",
+        "sequence": 64,
+        "I1": "是",
+        "I2": "不明",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U03",
+          "U05"
+        ],
+        "study_content": "坦桑尼亚学校辅助技术和学业表现调查",
+        "reason": "摘要基于访谈和问卷报告残障学生的辅助技术使用与总体学业表现关联。摘要未交代听障学生的设备使用、教学案例或学业分项结果，尚无法判定是否具备听障专项教育分析。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISSING_PDF",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要基于访谈和问卷报告残障学生的辅助技术使用与总体学业表现关联",
+            "repository_path": "review/WOS/WOS-001695923400001/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "source_id": null,
+          "reason": "仓库未见PDF"
+        },
+        "pdf_content_status": "PDF_MISSING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "review_status": "模型复审，独立复核未完成。以仓库按目标ID保存并与元数据对应的摘要审查。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    },
+    {
+      "id": "WOS-000760944900005",
+      "before": {
+        "id": "WOS-000760944900005",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U03",
+          "U04",
+          "U05"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "WOS-000760944900005",
+        "title": "Transitions Out of Early Intervention A Qualitative Investigation of Families' Experiences",
+        "sequence": 109,
+        "I1": "是",
+        "I2": "不明",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U03",
+          "U05"
+        ],
+        "study_content": "早期干预向学前特殊教育转衔的家庭访谈",
+        "reason": "摘要明确访谈八名母亲，分析家庭转衔焦虑、工作人员支持和结构化转衔课程。摘要未报告儿童障碍类型及听障家庭的独立经历，尚无法确认是否包含符合规则的听障教育分析。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISSING_PDF",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "摘要明确访谈八名母亲，分析家庭转衔焦虑、工作人员支持和结构化转衔课程",
+            "repository_path": "review/WOS/WOS-000760944900005/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "source_id": null,
+          "reason": "仓库未见PDF"
+        },
+        "pdf_content_status": "PDF_MISSING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "review_status": "模型复审，独立复核未完成。以仓库按目标ID保存并与元数据对应的摘要审查。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-04982",
+      "before": {
+        "id": "CNKI-JNL-04982",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-04982",
+        "title": "大前庭水管综合征的相关因素分析及健康教育",
+        "sequence": 710,
+        "I1": "不明",
+        "I2": "是",
+        "I3": "不明",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U04",
+          "U08"
+        ],
+        "study_content": "大前庭水管综合征与健康教育",
+        "reason": "仓库中被标为摘要的知网文本在句中截断，仅交代疾病背景、影像学和听力下降表现。现有片段不足以确认文章类型、健康教育对象、学习内容或实施过程，无法判定是否符合D10。",
+        "decision_stage": "ABSTRACT_SCREENING",
+        "evidence_basis": "ABSTRACT_MISSING_PDF",
+        "evidence": [
+          {
+            "source_id": "ABSTRACT",
+            "supports": "仓库中被标为摘要的知网文本在句中截断，仅交代疾病背景、影像学和听力下降表现",
+            "repository_path": "review/CNKI/CNKI-JNL-04982/abstract.txt"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "UNCERTAIN",
+          "source_id": null,
+          "reason": "仓库未见PDF"
+        },
+        "pdf_content_status": "PDF_MISSING",
+        "fulltext_decision": "UNCERTAIN",
+        "fulltext_U_codes": [
+          "U01"
+        ],
+        "review_status": "模型复审，独立复核未完成。以仓库按目标ID保存并与元数据对应的摘要审查。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:27:07.169397+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T032707Z"
+      }
+    }
+  ]
+}
