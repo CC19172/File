@@ -41,6 +41,15 @@
     "read_pages": [
       1
     ],
-    "search_attempt": null
+    "search_attempt": null,
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT_TASK_INLINE",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "C",
+    "reviewer_run_token": "C-manual-20261129T013055243Z",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天立即触发任务、实际审核及GitHub逐篇上传记录；具体模型版本及客户端未记录。"
   }
 ]
