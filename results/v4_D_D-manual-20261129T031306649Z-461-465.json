@@ -1,0 +1,309 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-manual-20261129T031306649Z-461-465",
+  "records": [
+    {
+      "sequence": 461,
+      "id": "CNKI-JNL-04288",
+      "title": "以信息化推动聋教育的现代化",
+      "authors": "顾瑞华",
+      "year": "2004",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04288/CNKI-JNL-04288.pdf",
+      "pdf_blob_sha": "a2bbe6a2a5a913372a6b82341ce3fb43ec7fa87f",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D07",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校信息化课程、教学资源和师资培训",
+      "reason": "正文介绍聋校各年级的信息技术课程、教师分层培训、电子教学资源共享及网络支持课堂学习。第二页报告校内资源平台与学生电脑绘画、网页制作实践，明确涉及课程教学和师资建设，不仅是网络设备配置。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷50页：题名作者、分年级信息技术课程与师资培训"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷51页：资源中心、学生信息技术学习及学科整合"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "以信息化推动聋教育的现代化",
+        "reason": "可见题名作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层逐页目视核读，主要JPEG图层可见；未整页合成，页码为正文连续页序并注明印刷页。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:17.198Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031306649Z-461-465"
+    },
+    {
+      "sequence": 462,
+      "id": "CNKI-JNL-04289",
+      "title": "聋童个别化教育方案之我见",
+      "authors": "郭俊峰",
+      "year": "2004",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04289/CNKI-JNL-04289.pdf",
+      "pdf_blob_sha": "031677ab14a21c239cb31fca3687c4ceb59bc7a3",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋童个别化教育方案",
+      "reason": "以听力残疾儿童为对象，从个案选择及初步评估制定听力与语言训练计划，结合主题课程、阶段评价、教育方法调整及家长参与形成个别化教育流程。包含具体教育个案及学习评估，不是纯临床功能检测。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷56页：题名作者、个案选择与评估、教育训练计划"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷57页：语言主题学习评估、计划调整与家校合作"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋童个别化教育方案之我见",
+        "reason": "可见题名作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层逐页目视核读，主要JPEG图层可见；未整页合成，页码为正文连续页序并注明印刷页。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:17.198Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031306649Z-461-465"
+    },
+    {
+      "sequence": 463,
+      "id": "CNKI-JNL-04290",
+      "title": "随班就读聋童与聋校聋童心理行为的调查分析",
+      "authors": "阮明慧;连勇",
+      "year": "2004",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04290/CNKI-JNL-04290.pdf",
+      "pdf_blob_sha": "b81f0e25e5fb2aeacf97188f39a7091a8f472e92",
+      "pdf_page_count": 3,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "不同教育安置下聋童心理行为与学习比较",
+      "reason": "调查比较合肥市普通小学随班就读聋童与聋校聋童各20名，年龄8至13岁，自编问卷覆盖情感意志、社会交往与学习。结果图涉及课堂发言、向教师提问与功课担忧，讨论不同教育安置下的学习支持及家校心理教育。描述性比较不等于因果证明。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷59页：题名作者、两组各20名、自编问卷及结果图"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷60页：课堂参与、社会交往等图及分析"
+        },
+        {
+          "source_id": "P0003",
+          "page": 3,
+          "supports": "印刷61页：教育安置、心理教育和家校支持讨论"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "随班就读聋童与聋校聋童心理行为的调查分析",
+        "reason": "可见题名作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层逐页目视核读，主要JPEG图层可见；未整页合成，页码为正文连续页序并注明印刷页。关键统计图已目视检查。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:17.198Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031306649Z-461-465"
+    },
+    {
+      "sequence": 464,
+      "id": "CNKI-JNL-04291",
+      "title": "论全纳性课堂教学资源的有效利用",
+      "authors": "刘秋芳",
+      "year": "2004",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04291/CNKI-JNL-04291.pdf",
+      "pdf_blob_sha": "7380887464764b4e05fe3c6094c36cf948b43524",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "全纳课堂资源中的听障专项教学支持",
+      "reason": "文章主要讨论混合特殊教育需求学生的课堂资源，但具体分析听障学生看口型的座位安排、课堂噪声和回声控制、手语板书口语结合，以及借助多媒体同时呈现实物形象、文字和语音帮助听障儿童语言学习。具有听障专项教学论证，达到L3。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷62页：题名作者、座位安排与听障学生看口型需要"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷63页：听障课堂环境适配及具体多媒体词汇教学"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "论全纳性课堂教学资源的有效利用",
+        "reason": "可见题名作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层逐页目视核读，主要JPEG图层可见；未整页合成，页码为正文连续页序并注明印刷页。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:17.198Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031306649Z-461-465"
+    },
+    {
+      "sequence": 465,
+      "id": "CNKI-JNL-04292",
+      "title": "聋生学习困难形成的外部因素及对策研究",
+      "authors": "郑芳",
+      "year": "2004",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04292/CNKI-JNL-04292.pdf",
+      "pdf_blob_sha": "0d9dbbb3b6773261df239bb552de0831a7241725",
+      "pdf_page_count": 3,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生学习困难的外部因素及教育对策",
+      "reason": "作者报告青岛中心聋校二至九年级28名学习困难聋生的调查，并讨论家庭教育、教学方法及同伴关系与学业的联系。提出个别化教育计划、教师专业能力、家长学校和学习环境支持等具体措施。对象及教育联系明确；调查描述不视为因果证据。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷66页：题名作者、学习困难定义及28名聋生调查"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷67页：家庭教师及同伴因素分析"
+        },
+        {
+          "source_id": "P0003",
+          "page": 3,
+          "supports": "印刷68页：个别化教育、家长工作及情感教育"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋生学习困难形成的外部因素及对策研究",
+        "reason": "可见题名作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层逐页目视核读，主要JPEG图层可见；未整页合成，页码为正文连续页序并注明印刷页。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:17.198Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031306649Z-461-465"
+    }
+  ]
+}
