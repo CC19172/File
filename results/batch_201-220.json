@@ -39,7 +39,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 202,
@@ -87,7 +96,16 @@
         "type": "目录二手转列"
       }
     ],
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 203,
@@ -142,7 +160,16 @@
         "type": "题名作者期刊相符的原始摘要及截断正文"
       }
     ],
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 204,
@@ -189,7 +216,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "search_date": "2026-11-28",
-    "visual_reassessment_date": "2026-11-28"
+    "visual_reassessment_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 205,
@@ -231,7 +267,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 206,
@@ -279,7 +324,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 207,
@@ -335,7 +389,16 @@
     "pdf_content_status": "TARGET_ARTICLE",
     "search_date": "2026-11-28",
     "visual_reassessment_date": "2026-11-28",
-    "verified_doi": "10.3969/j.issn.1008-9640.2015.03.091"
+    "verified_doi": "10.3969/j.issn.1008-9640.2015.03.091",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 208,
@@ -397,7 +460,16 @@
     ],
     "search_date": "2026-11-28",
     "visual_reassessment_date": "2026-11-28",
-    "verified_doi": "10.3969/j.issn.1008-9640.2015.03.082"
+    "verified_doi": "10.3969/j.issn.1008-9640.2015.03.082",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 209,
@@ -439,7 +511,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 210,
@@ -487,7 +568,16 @@
         "type": "未核实同题网页"
       }
     ],
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 211,
@@ -529,7 +619,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 212,
@@ -571,7 +670,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 213,
@@ -613,7 +721,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 214,
@@ -661,7 +778,16 @@
         "type": "他文参考文献线索"
       }
     ],
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 215,
@@ -703,7 +829,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_SCAN",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 216,
@@ -746,7 +881,16 @@
       "source_id": null
     },
     "pdf_content_status": "UNREADABLE_POSSIBLE_IDENTITY_CONFLICT",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 217,
@@ -794,7 +938,16 @@
       "source_id": "P0001"
     },
     "pdf_content_status": "POSSIBLE_MISMATCH_PROMOTION",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 218,
@@ -836,7 +989,16 @@
       "source_id": "P0001"
     },
     "pdf_content_status": "TARGET_NONACADEMIC",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 219,
@@ -896,7 +1058,16 @@
       }
     ],
     "search_date": "2026-11-28",
-    "visual_reassessment_date": "2026-11-28"
+    "visual_reassessment_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 220,
@@ -938,6 +1109,15 @@
       "source_id": "P0001"
     },
     "pdf_content_status": "TARGET_NONACADEMIC",
-    "search_date": "2026-11-28"
+    "search_date": "2026-11-28",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   }
 ]
