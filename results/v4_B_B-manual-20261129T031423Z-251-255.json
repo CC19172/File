@@ -1,0 +1,265 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T031423Z-251-255",
+  "records": [
+    {
+      "id": "CNKI-JNL-03003",
+      "sequence": 251,
+      "title": "东瀛之窗看特教——赴日访学纪闻",
+      "assignment_group": "B",
+      "I1": "不明",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06",
+        "D05",
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U08"
+      ],
+      "study_content": "日本聋教育学校及随班就读教学的短期访问观察。",
+      "reason": "正文报告八天赴日访学，具体比较聋校教育阶段、职业课程、个别化教学、手语资源与随班就读支持，具有独立的听障教育观察与分析。文章刊于博览栏目，定位为访学纪闻，学术论文与教育考察随笔之间的资格仍待确认。按既往第242篇相同口径保留U08。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "访学方法、聋校师资与课程及个别化教学观察"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "融合课堂资源、手语教学及聋人参与教育的观察"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U08"
+      ],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "东瀛之窗看特教——赴日访学纪闻",
+        "reason": "目视核对题名和署名，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "b88196196867c3ec67f4f7d9c4a3e4b80aee2f5d08c052a37c83f5f017c5e326",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:15:30Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031423Z-251-255",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03016",
+      "sequence": 252,
+      "title": "邯郸特校免费为聋儿开展基因筛查",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "聋儿基因筛查及专家咨询活动新闻。",
+      "reason": "目标位于单页右下部，标明本刊讯，记载基因筛查反馈、公益检测及专家讲座和咨询活动。内容为助残日医疗服务新闻，并非独立学术研究；预防耳聋的咨询不是听障教育分析。页面上方及左栏其他条目不作为目标证据，按文献类型E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "右下部目标新闻题名、署名、基因筛查与咨询报道"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "邯郸特校免费为聋儿开展基因筛查",
+        "reason": "目视核对题名和署名，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "ead8fdcb3e29b6a4e4eabaf2afd9ad6777357e91c6799dceb3a6488ce7f46d95",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:15:30Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031423Z-251-255",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03017",
+      "sequence": 253,
+      "title": "相谐相融 且歌且行——江苏省徐州市特殊教育发展掠影",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "徐州市特殊教育发展专题记者报道。",
+      "reason": "PDF首页明确署名本刊记者，题记交代助残日前赴徐州采访的背景，正文以地区特殊教育发展成果和人物学校报道为主体。首页已经提供明确新闻专题资格反证，虽涉及聋健合一语言康复中心和教育公平，材料仍为发展掠影新闻而非独立学术论文。按E12排除，未进一步逐页核读。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "本刊记者署名、采访题记与地区发展成果介绍"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "相谐相融 且歌且行——江苏省徐州市特殊教育发展掠影",
+        "reason": "目视核对题名和署名，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "b235ac88b1e12c299106e642d6cd0fad4d7f397dc67652032a358ac6049cef24",
+      "review_status": "模型初筛；第1页目视确认记者新闻体裁，资格反证后提前停止；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:15:30Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031423Z-251-255",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03018",
+      "sequence": 254,
+      "title": "对症下药,让聋生走出猜疑的阴霾",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生社会情绪与猜疑心理的学校教育策略。",
+      "reason": "文章针对聋生课堂及人际交流的猜疑心理，分析语言理解、沟通与知识经验等因素，并结合班级案例提出师生信任、语言知识学习、交流训练与心理健康教育策略。具有实质学校教育联系，不是单纯一般心理症状调查。以教师实践论述纳入，不据此推断干预因果效果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "聋生教育心理问题及原因分析"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "班级沟通、语言知识学习和具体教学案例"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "目标上部续文及心理教育策略总结"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "对症下药,让聋生走出猜疑的阴霾",
+        "reason": "目视核对题名和署名，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "53ead469e7208a0a3a260afef31bc97aea93692fb2edb6597545c9654dddca10",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:15:30Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031423Z-251-255",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03019",
+      "sequence": 255,
+      "title": "用新闻教学提升聋生的媒介素养",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "高职聋生新闻教学与媒介素养培养。",
+      "reason": "文章报告对本校120名高职聋生进行媒介接触、知识、能力与制作方面的调查，围绕新闻阅读、辨析、制作及评价设计语文教学策略，讨论批判思维、信息理解与社会化学习。听障教育为核心，具有具体学习任务及课程设计；不将作者的教学意义论述等同于实测学习增益。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "调查对象、媒介素养问题及新闻教学目标"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "认知与甄选、询问和质疑、新闻制作策略"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "目标上部评价、课程融合与项目说明"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "用新闻教学提升聋生的媒介素养",
+        "reason": "目视核对题名和署名，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "75c650576bb8c9203a2e819e26fdf3fc896ccdb4fd02d3a422a41b86345921c2",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:15:30Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031423Z-251-255",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
