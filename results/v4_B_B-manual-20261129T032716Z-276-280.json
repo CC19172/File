@@ -1,0 +1,271 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T032716Z-276-280",
+  "records": [
+    {
+      "id": "CNKI-JNL-03142",
+      "sequence": 276,
+      "title": "语文教学应提高聋生搜集和处理信息的能力",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校语文教学中的信息搜集、处理和网络学习能力培养。",
+      "reason": "文章从聋校语文教学实践分析信息技术课程薄弱及多媒体使用偏差，提出课前查找保存资料、课中交流筛选、课后实践、博客平台教学和多学科协作等具体安排。听障学生的信息素养和语文学习是核心教育目标，符合D01、D03、D07；未报告严格效果评价。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "目标题名作者及信息素养教育问题"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "课前、课中、课后任务及网络平台教学策略"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "语文教学应提高聋生搜集和处理信息的能力",
+        "reason": "目视核对目标题名及有署名的作者；定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "c6f2cf150558ad358c8ab0b1d66bb5c119a4ce4e201b19fea5c68ac22fac9915",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:50Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032716Z-276-280",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03148",
+      "sequence": 277,
+      "title": "聋生家庭教育问题的探讨",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生家庭教育现状的家长问卷调查及教育支持策略。",
+      "reason": "文章报告南京聋校家长调查，发放416份问卷并获得396份有效问卷，分析早期教育、教育期待、亲子沟通及家庭教育方法等问题，提出家长学校、家庭语言康复指导、心理支持和社区家校协作。教育过程和家长需求是直接研究内容；问卷自报结果不支持因果推断。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "调查对象、有效问卷及早期教育问题"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "沟通及家长教育需求与家庭康复指导"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "下部目标续文：家校社区支持机制"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋生家庭教育问题的探讨",
+        "reason": "目视核对目标题名及有署名的作者；定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "4e4d585afd4a44848f3e4b60e8200b57e9072a0b99d5f2e342ea38244470e877",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:50Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032716Z-276-280",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03152",
+      "sequence": 278,
+      "title": "上海寿险为第一聋校设立“平安爱心基金”",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "保险企业资助上海第一聋校师生的公益宣传。",
+      "reason": "单页下方目标条目报道爱心基金、教师及学生资助和参观活动，配合企业公益项目的宣传图片及叙述。内容虽涉及聋校教育资源支持，但为企业公益活动报道，无独立学术研究或教育政策分析。按明确文献资格反证E12排除，上部其他新闻不作证据。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "下方目标标题、资助项目和公益活动照片"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "上海寿险为第一聋校设立“平安爱心基金”",
+        "reason": "目视核对目标题名及有署名的作者；定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "fb789d74f6a39afb8f00b964c11656259a95d0ffad0220318f5cd16d3fb252f7",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:50Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032716Z-276-280",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03160",
+      "sequence": 279,
+      "title": "特殊教育教学实践形式与理论探讨",
+      "assignment_group": "C",
+      "I1": "不明",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U08"
+      ],
+      "study_content": "绥化学院特殊教育专业学生多篇教学实践和理论短文的集合。",
+      "reason": "清单将该组材料作为一个多作者记录。PDF首页编者按明确说明为学生创新成果的集体展示，之后各短文有独立题名和作者；其中有聋儿游戏化语言训练及听障儿童语言交往培养等具体教育内容。目标主题成立，但整组材料是否符合单篇独立学术论文资格及如何计数尚需核实，故U08，不拆分清单或将多项成果合为一项研究。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "编者按、合集标题及首篇聋儿教学短文"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "独立署名的听障儿童语言交往培养短文"
+        },
+        {
+          "source_id": "P0009",
+          "supports": "末页多篇不同署名短文及编辑信息"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U08"
+      ],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "特殊教育教学实践形式与理论探讨",
+        "reason": "PDF首页合集总题名与清单一致，短文分别署名；文献资格另行待核",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "1ecd4fa7f9130f4dff5ba5f1c387ec956939ed57183ee97db0438f5f0f1ab9aa",
+      "review_status": "模型初筛；PDF哈希与补充清单一致；视觉核读第1、2、9页确认合集性质及专项教育内容，未逐页核读全部短文；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:50Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032716Z-276-280",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03165",
+      "sequence": 280,
+      "title": "加强0——3岁儿童的早期听力检测、诊断、康复与教育",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "0—3岁听损儿童早期检测、语言康复教育及服务体系分析。",
+      "reason": "正文不局限于筛查和诊断，独立讨论学前教育与康复机构不足、早期语言学习、南京聋校康复中心的沟通及语言教育实践、亲子同训和回归普通学校学习，并提出跨专业服务政策及教育资源建设。符合早期语言教育和制度分析；作者报告的实践比例不能解释为控制性效果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "早期语言教育需求、康复教育服务缺口及国内外政策"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "实践中心的语言教育、亲子同训、融合学习和服务体系建议"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "加强0——3岁儿童的早期听力检测、诊断、康复与教育",
+        "reason": "目视核对目标题名及有署名的作者；定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "c206ae423b3b0b9cfa73c4429bfcccfdfc935a11479d6072948c032d738720a4",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:28:50Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032716Z-276-280",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
