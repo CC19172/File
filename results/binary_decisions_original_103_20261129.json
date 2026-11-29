@@ -128,16 +128,16 @@
   {
     "id": "WOS-A1971L138600007",
     "title": "EDUCATION OF DEAF IN CANADA",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "1971年论文的作者、卷期、页码及DOI与目标匹配。作者在1979年续篇明确回顾其1971年论文针对加拿大聋童教育问题，并将其中的口语、唇读和残余听力使用作为聋教育教学法讨论。按现有作者自述纳入，未取得1971年原文。",
+    "source_url": "https://www.researchgate.net/publication/232515530_The_education_of_the_deaf_in_Canada_An_update"
   },
   {
     "id": "WOS-A1956XE99000013",
     "title": "TRENDS IN EDUCATION OF THE DEAF",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "JAMA期刊展示的原文引言专门讨论重度听障儿童的连续教育方案，明确涉及早期家庭训练、后续学校教育和全日制专业教学。按可见原文纳入，未取得全部正文。",
+    "source_url": "https://jamanetwork.com/journals/jamaotolaryngology/article-abstract/597955"
   },
   {
     "id": "WOS-000206699200001",
