@@ -1,4 +1,40 @@
 {
   "schema_version": 1,
-  "claims": {}
+  "claims": {
+    "WOS-000466345600018": {
+      "worker": "D",
+      "run_token": "D-manual-20261129T033214894Z-895-899",
+      "sequence": 895,
+      "claimed_at": "2026-11-29T03:32:14.894Z",
+      "expires_at": "2026-11-29T05:32:14.894Z"
+    },
+    "WOS-001472198000001": {
+      "worker": "D",
+      "run_token": "D-manual-20261129T033214894Z-895-899",
+      "sequence": 896,
+      "claimed_at": "2026-11-29T03:32:14.894Z",
+      "expires_at": "2026-11-29T05:32:14.894Z"
+    },
+    "WOS-001410103300001": {
+      "worker": "D",
+      "run_token": "D-manual-20261129T033214894Z-895-899",
+      "sequence": 897,
+      "claimed_at": "2026-11-29T03:32:14.894Z",
+      "expires_at": "2026-11-29T05:32:14.894Z"
+    },
+    "WOS-001736823600010": {
+      "worker": "D",
+      "run_token": "D-manual-20261129T033214894Z-895-899",
+      "sequence": 898,
+      "claimed_at": "2026-11-29T03:32:14.894Z",
+      "expires_at": "2026-11-29T05:32:14.894Z"
+    },
+    "WOS-001345427400001": {
+      "worker": "D",
+      "run_token": "D-manual-20261129T033214894Z-895-899",
+      "sequence": 899,
+      "claimed_at": "2026-11-29T03:32:14.894Z",
+      "expires_at": "2026-11-29T05:32:14.894Z"
+    }
+  }
 }
