@@ -7,6 +7,13 @@
       "sequence": 713,
       "claimed_at": "2026-11-29T04:01:19.413Z",
       "expires_at": "2026-11-29T06:01:19.413Z"
+    },
+    "WOS-001926102000001": {
+      "worker": "MANUAL",
+      "run_token": "MANUAL-20261129T0401-chat-714-review",
+      "sequence": 714,
+      "claimed_at": "2026-11-29T04:02:00.669Z",
+      "expires_at": "2026-11-29T06:02:00.669Z"
     }
   }
 }
