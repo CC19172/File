@@ -1,0 +1,26 @@
+{
+  "id": "WOS-001001162300001",
+  "sequence": 755,
+  "before": {
+    "原始序号": "755",
+    "数据库": "WOS",
+    "ID": "WOS-001001162300001",
+    "标题": "Literacy, numeracy, and problem-solving skills of adults with disabilities in STEM fields",
+    "审核状态": "待核查",
+    "决定": "UNCERTAIN",
+    "主排除代码": "",
+    "待核查代码": "U05",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "CHATGPT_APP",
+    "reviewer_model": "GPT-6",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "2026-11-29T06:01:14.295107+00:00",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "FINAL14-LOCAL"
+  },
+  "decision": "INCLUDE",
+  "decision_authority": "USER",
+  "decision_at_utc": "2026-11-29T06:19:44.036843+00:00",
+  "reason": "用户明确裁定纳入。现有期刊摘要未证实是否单列听障群体结果；目标期刊全文待核。",
+  "source_url": "https://journals.sagepub.com/doi/abs/10.1177/14782103231177107"
+}
