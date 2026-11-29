@@ -1,3 +1,7 @@
 请逐篇按全文筛选规则审核，输出ID、题名、决定INCLUDE/EXCLUDE/UNCERTAIN、理由和原文证据页码。用户补充：人物传记类不纳入。PDF错配、仅有补充材料或数据共享声明、或无法取得目标主文时，优先使用已确认属于目标文献的原始摘要筛选；证据足以支持则作摘要层面纳排，只有摘要也无法支持明确判断才保留UNCERTAIN。分别记录摘要决定和全文待核查状态，不虚构正文页码；无PDF及摘要不得凭题名猜测。PDF可能存在身份错配，先核对题名作者，再审内容。历史结果供追溯，不作为结论依据。每个ID独立文件夹，PDF保持原字节，仅以ID重命名。此为导出时间快照，后续运行结果可能变化。
 
 PDF多模态审核：扫描版、图片型正文、乱码或文本提取失败时，须优先渲染并目视核读必要页面及图表；如证据充分，按全文标准审核，标记PDF_VISUAL或PDF_MIXED并记录实际页码和核读范围。仅当正确PDF的文本与图像均无法提供充分证据时，才改用已确认的原始摘要；错配、仅补充材料或缺失仍按摘要替代规则执行。不得因解析异常直接排除或待核查，也不得声称已查看实际未查看的页面。详见screening_rules.txt。
+
+
+## 审核模型与执行来源追溯（必填）
+从本规则生效起，每条新审核、补审和修订JSON记录必须添加 reviewer_provider（实际模型提供方，如 OpenAI、Alibaba；未知填 UNKNOWN）、reviewer_platform（实际入口/环境，如 ChatGPT_WEB、ChatGPT_TASK、ChatGPT_APP、API、LOCAL、OTHER；不明填 UNKNOWN）、reviewer_model（实际审核模型公开名称或运行环境明确提供的模型ID；不明填 UNKNOWN）、reviewer_model_version（可核实的版本/快照ID，否则 UNKNOWN）、reviewer_at_utc（实际审核时间，ISO 8601 UTC）、reviewer_worker（协作任务代号，非协作任务可填 MANUAL 或 UNKNOWN）、reviewer_run_token（实际运行标识，如无填 UNKNOWN）。区分作出纳排决定的模型与仅负责上传或同步的工具；多模型协作另以 reviewer_contributors 数组如实记录角色和来源。不得根据任务名、产品名、计划、旧记录猜测模型版本；ChatGPT 定时任务不能自动标为网页版手动审核，无法确定入口则使用 UNKNOWN 或准确的 ChatGPT_TASK。平台及模型信息仅用于追溯，不改变纳排标准或证据等级。修订保留原决定及原审核者信息，不用新模型覆盖历史来源。上传、同步历史结果不等于重新审核；未知历史字段保留缺失或 UNKNOWN，不回填猜测。独立批次和累计 JSON 保留逐条字段；全量进度 CSV 可在兼容现有列的前提下追加 reviewer_provider,reviewer_platform,reviewer_model,reviewer_model_version,reviewer_at_utc,reviewer_worker,reviewer_run_token 列，按ID同步对应实际决定的来源，禁止给未审核条目填写审核模型，保留其他任务字段及最新SHA，禁止改变既有前8列顺序。每轮汇报实际审核模型及入口，无法核实则标记 UNKNOWN。提交后回读验证新增记录的来源字段；若历史结果无来源，不得以当前上传模型代替。
