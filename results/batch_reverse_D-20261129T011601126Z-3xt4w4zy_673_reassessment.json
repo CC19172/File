@@ -53,7 +53,16 @@
         "path": "results/batch_reverse_681-662.json",
         "blob_sha": "ad78a5893671138f13b311267bec9551f7586afd",
         "decision": "UNCERTAIN"
-      }
+      },
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261129T011601126Z-3xt4w4zy",
+      "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+      "reviewer_provenance_basis": "ChatGPT定时任务D实际执行报告与该复审批次、文献ID匹配；具体模型未记录。"
     }
   ]
 }
