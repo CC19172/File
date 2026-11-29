@@ -1,0 +1,878 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T035442Z-2c542bbe",
+  "records": [
+    {
+      "id": "WOS-001784266000001",
+      "sequence": 926,
+      "title": "The absent mirror: Deaf adults' retrospective accounts of growing up without Deaf role models",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋人成年参与者回顾童年家庭语言输入、聋人榜样与教育安置",
+      "reason": "聋人成年参与者回顾童年家庭语言输入、聋人榜样与教育安置。双语聋校和主流学校的对照叙事显示，接触手语及同辈榜样实质影响学校体验。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "unit within a mainstream hearing school to a bilingual Deaf school. “If I hadn’t gone to that Deaf school, honestly, I wouldn’t be here today … my mum",
+          "supports": "聋人成年参与者回顾童年家庭语言输入、聋人榜样与教育安置。双语聋校和主流学校的对照叙事显示，接触手语及同辈榜样实质影响学校体验。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The absent mirror: Deaf adults' retrospective accounts of growing up without Deaf role models",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–7、10–13页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001193655300001",
+      "sequence": 925,
+      "title": "Vitamin D Deficiency as a Risk Factor of Tinnitus: An Epidemiological Study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "比较耳鸣组与对照组的维生素D及人口学指标",
+      "reason": "比较耳鸣组与对照组的维生素D及人口学指标。教育程度为背景及风险变量，未分析听障者学习或健康教育。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "come category and 36.5% (1656 subjects) with low education in the tinnitus group, compared to 40.9% (5449 subjects) and 26.4% (4264 sub- jects) respectively in the ",
+          "supports": "比较耳鸣组与对照组的维生素D及人口学指标。教育程度为背景及风险变量，未分析听障者学习或健康教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Vitamin D Deficiency as a Risk Factor of Tinnitus: An Epidemiological Study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001556634100001",
+      "sequence": 924,
+      "title": "Evaluating United States Air Force hearing conservation educational materials for compliance, readability, understandability, and actionability",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "评估美国空军面向受噪声暴露人员的普遍性听力防护教材，按可读性和行动性评估",
+      "reason": "评估美国空军面向受噪声暴露人员的普遍性听力防护教材，按可读性和行动性评估。未单独分析现有听损人员的教育需求或资源效果。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ls were cre­ ated, tailored, and provided by preventive medicine personnel, in conjunction with supervisors, within the USAF; therefore, these educational mat",
+          "supports": "评估美国空军面向受噪声暴露人员的普遍性听力防护教材，按可读性和行动性评估。未单独分析现有听损人员的教育需求或资源效果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Evaluating United States Air Force hearing conservation educational materials for compliance, readability, understandability, and actionability",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–6页及结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001298572700001",
+      "sequence": 923,
+      "title": "Over-the-Counter Hearing Aids: A Nationwide Survey Study to Understand Perspectives in Primary Care",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09",
+        "D10"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "初级保健医生调查独立测量住院医师阶段与在职的听损诊疗培训，以及非处方助听器知识和转诊信心，具有明确的听障相关专业人员培训结果",
+      "reason": "初级保健医生调查独立测量住院医师阶段与在职的听损诊疗培训，以及非处方助听器知识和转诊信心，具有明确的听障相关专业人员培训结果。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " often exposed to the diagnosis, workup, and management of hearing loss in residency (n = 80, 72.07%), their current practice (n = 62, 55.86%), and medical school (n = ",
+          "supports": "初级保健医生调查独立测量住院医师阶段与在职的听损诊疗培训，以及非处方助听器知识和转诊信心，具有明确的听障相关专业人员培训结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Over-the-Counter Hearing Aids: A Nationwide Survey Study to Understand Perspectives in Primary Care",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4、6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001205370900001",
+      "sequence": 922,
+      "title": "A scoping review of occupational health education programs for music students and teachers",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "综述面向音乐学生及教师的职业健康课程，其中部分课程聚焦听力保护，但纳入与结果未独立针对既有听障者或其教育人员",
+      "reason": "综述面向音乐学生及教师的职业健康课程，其中部分课程聚焦听力保护，但纳入与结果未独立针对既有听障者或其教育人员。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "ent Analysis), and three programs focused on hearing health only. The 44 primary research studies by program type and cohort are summarized in Table",
+          "supports": "综述面向音乐学生及教师的职业健康课程，其中部分课程聚焦听力保护，但纳入与结果未独立针对既有听障者或其教育人员。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A scoping review of occupational health education programs for music students and teachers",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、7–12页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001484880200003",
+      "sequence": 921,
+      "title": "The Analysis of Sociodemographic Modulators of Early Pediatric Cochlear Implantation: The Truth and Myths",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "研究母亲教育程度等社会人口变量与儿童人工耳蜗手术时点的关联，教育程度作为临床时点的预测因素，未报告听障教育结果",
+      "reason": "研究母亲教育程度等社会人口变量与儿童人工耳蜗手术时点的关联，教育程度作为临床时点的预测因素，未报告听障教育结果。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "sociation between maternal education and the timing of cochlear implantation. Children with better‑educated mothers did not show a statistical",
+          "supports": "研究母亲教育程度等社会人口变量与儿童人工耳蜗手术时点的关联，教育程度作为临床时点的预测因素，未报告听障教育结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The Analysis of Sociodemographic Modulators of Early Pediatric Cochlear Implantation: The Truth and Myths",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001799808200001",
+      "sequence": 920,
+      "title": "Occupational Noise in Healthcare Settings: Health Effects on Healthcare Workers and Strategies for Prevention and Management",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "讨论医疗工作者的普遍职业噪声暴露及防控，培训面向防患人群，未分析听障员工专项学习需求或教育资源",
+      "reason": "讨论医疗工作者的普遍职业噪声暴露及防控，培训面向防患人群，未分析听障员工专项学习需求或教育资源。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "d engagement by sharing noise level data and training healthcare workers on noise reduction strategies (Terzi et al., 2019). Occupational Health Nursing Str",
+          "supports": "讨论医疗工作者的普遍职业噪声暴露及防控，培训面向防患人群，未分析听障员工专项学习需求或教育资源。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Occupational Noise in Healthcare Settings: Health Effects on Healthcare Workers and Strategies for Prevention and Management",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-000493046400005",
+      "sequence": 919,
+      "title": "Signing Exact English Transliteration: Effects of Speaking Rate and Lag Time on Production Accuracy",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "由12名实际任职的课堂英语手势转译员完成速度和延迟条件测试，独立分析影响聋生获得课堂信息的转译准确性，是具体课堂翻译研究",
+      "reason": "由12名实际任职的课堂英语手势转译员完成速度和延迟条件测试，独立分析影响聋生获得课堂信息的转译准确性，是具体课堂翻译研究。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": "ehensive sample, they were all em- ployed as classroom interpreters at the time of the study and came from multiple school districts in two separate st",
+          "supports": "由12名实际任职的课堂英语手势转译员完成速度和延迟条件测试，独立分析影响聋生获得课堂信息的转译准确性，是具体课堂翻译研究。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Signing Exact English Transliteration: Effects of Speaking Rate and Lag Time on Production Accuracy",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、9–10页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001201342800001",
+      "sequence": 918,
+      "title": "Impact of paediatric cochlear implantation on family life: a conceptual framework informed by parents",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以家长资料建立儿童人工耳蜗家庭影响框架，结果单设教育与治疗主题，分析教育支持、家庭决策与学校安排方面的具体困难",
+      "reason": "以家长资料建立儿童人工耳蜗家庭影响框架，结果单设教育与治疗主题，分析教育支持、家庭决策与学校安排方面的具体困难。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "namely i) Financial Outlay and Supports, ii) Education and Therapy, iii) Responsibilities and Sacrifices, iv) Extended Family and Community, v) Spouse",
+          "supports": "以家长资料建立儿童人工耳蜗家庭影响框架，结果单设教育与治疗主题，分析教育支持、家庭决策与学校安排方面的具体困难。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Impact of paediatric cochlear implantation on family life: a conceptual framework informed by parents",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–7、9–12页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001628338700002",
+      "sequence": 917,
+      "title": "Body Image Perceptions and Influencing Factors in Adolescent Cochlear Implant Recipients",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "研究人工耳蜗青少年的身体意象与自尊等心理指标，照护者教育程度作为回归因素，未实质分析学习、教学或认知发展",
+      "reason": "研究人工耳蜗青少年的身体意象与自尊等心理指标，照护者教育程度作为回归因素，未实质分析学习、教学或认知发展。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "Gender 7.465 1.409 0.346 2.115 0.002 Primary caregiver’s education level -2.078 0.768 -0.187 -2.476 0.024 Self-esteem -7.266 1.034 -0.354 -1.937 0.007 Socia",
+          "supports": "研究人工耳蜗青少年的身体意象与自尊等心理指标，照护者教育程度作为回归因素，未实质分析学习、教学或认知发展。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Body Image Perceptions and Influencing Factors in Adolescent Cochlear Implant Recipients",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001299421700001",
+      "sequence": 916,
+      "title": "Analyzing the Prevalence of Depression and Its Influencing Factors in Elderly Patients With Obstructive Sleep Apnea: A Machine Learning Approach",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "以老年阻塞性睡眠呼吸暂停人群抑郁为结局，听损与教育程度为模型候选预测变量，未报告针对听障者的教育或学习结果",
+      "reason": "以老年阻塞性睡眠呼吸暂停人群抑郁为结局，听损与教育程度为模型候选预测变量，未报告针对听障者的教育或学习结果。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "iver disease, physical activity limitations, education, moisture, eosinophils, erythrocyte distribution width, and hearing loss (Figure 2). Discussi",
+          "supports": "以老年阻塞性睡眠呼吸暂停人群抑郁为结局，听损与教育程度为模型候选预测变量，未报告针对听障者的教育或学习结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Analyzing the Prevalence of Depression and Its Influencing Factors in Elderly Patients With Obstructive Sleep Apnea: A Machine Learning Approach",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-000904629900018",
+      "sequence": 915,
+      "title": "Preventable risk factors of dementia: Population attributable fractions in a Brazilian population-based study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "巴西成人调查分别估计教育程度及听损等因素对痴呆负担的归因分值，未开展听障对象教育活动或教育机会的分析",
+      "reason": "巴西成人调查分别估计教育程度及听损等因素对痴呆负担的归因分值，未开展听障对象教育活动或教育机会的分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "action (PAF) for ten risk factors, including education level, hearing loss, hypertension, alcohol consumption, obesity, active smoking, depression, social iso",
+          "supports": "巴西成人调查分别估计教育程度及听损等因素对痴呆负担的归因分值，未开展听障对象教育活动或教育机会的分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Preventable risk factors of dementia: Population attributable fractions in a Brazilian population-based study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001133790400001",
+      "sequence": 914,
+      "title": "Deaf children, home language environments, and reciprocal-contingent family interactions",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "招募五个在家使用美国手语的聋童家庭，具体分析亲子对话中的相互回应和语言通达性，以及儿童如何练习持续对话",
+      "reason": "招募五个在家使用美国手语的聋童家庭，具体分析亲子对话中的相互回应和语言通达性，以及儿童如何练习持续对话。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": " there were reciprocal utterances. Procedure Five families of deaf children who used ASL at home were recruited using social media outlets, distribution of fly",
+          "supports": "招募五个在家使用美国手语的聋童家庭，具体分析亲子对话中的相互回应和语言通达性，以及儿童如何练习持续对话。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Deaf children, home language environments, and reciprocal-contingent family interactions",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–10页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001824139400001",
+      "sequence": 913,
+      "title": "Incidence of symptomatic Lassa virus infection in West African countries (Enable 1.0 Lassa Research Study) : a prospective, multisite, cohort study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "多国队列估计有症状拉沙热发病并监测幸存者听损",
+      "reason": "多国队列估计有症状拉沙热发病并监测幸存者听损。听损是临床后遗症指标，研究未涉及听障人群的学习、教育或健康知识活动。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "e fatality risk (CFR), malaria co-infection, hearing loss in survivors, and household risk factors. Methods The Enable 1.0 Lassa Research Study was a pros",
+          "supports": "多国队列估计有症状拉沙热发病并监测幸存者听损。听损是临床后遗症指标，研究未涉及听障人群的学习、教育或健康知识活动。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Incidence of symptomatic Lassa virus infection in West African countries (Enable 1.0 Lassa Research Study) : a prospective, multisite, cohort study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001065828200001",
+      "sequence": 912,
+      "title": "Hearing aids utilization, effect factors, and its benefit in the association between hearing and cognition decline: A longitudinal follow-up in Shanghai, China",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "上海老年随访考察助听器使用与认知下降，主要问题是听力及健康结局，未独立测试助听器学习、沟通训练或教育机会",
+      "reason": "上海老年随访考察助听器使用与认知下降，主要问题是听力及健康结局，未独立测试助听器学习、沟通训练或教育机会。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "nefit in the association between hearing and cognition decline: A longitudinal follow-up in Shanghai, China Yunwei Zhang a, Hua Wang b, Lihua Wang",
+          "supports": "上海老年随访考察助听器使用与认知下降，主要问题是听力及健康结局，未独立测试助听器学习、沟通训练或教育机会。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing aids utilization, effect factors, and its benefit in the association between hearing and cognition decline: A longitudinal follow-up in Shanghai, China",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001124812800002",
+      "sequence": 911,
+      "title": "Online Language Teacher Training Using Audiovisual Translation",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "线上语言教师培训考察通过视听翻译和字幕活动教授外语的一般教学设计，研究对象及课程并无听障专项内容",
+      "reason": "线上语言教师培训考察通过视听翻译和字幕活动教授外语的一般教学设计，研究对象及课程并无听障专项内容。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ey also worked on a pedagogical proposal for didactic subtitling prepared by the teaching team in which they participated as students. An ad hoc que",
+          "supports": "线上语言教师培训考察通过视听翻译和字幕活动教授外语的一般教学设计，研究对象及课程并无听障专项内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Online Language Teacher Training Using Audiovisual Translation",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、7–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001840472200001",
+      "sequence": 910,
+      "title": "Communication, psychological, and social outcomes for DHH adults with DHH parents",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对有及无聋或重听父母的聋及重听成人比较家庭沟通条件与结果，独立分析家庭中可及语言输入及沟通实践，与儿童期家庭语言支持直接相关",
+      "reason": "对有及无聋或重听父母的聋及重听成人比较家庭沟通条件与结果，独立分析家庭中可及语言输入及沟通实践，与儿童期家庭语言支持直接相关。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "ous research emphasizing the pivotal role of familial com- munication patterns in shaping the experiences of DHH individuals. In a retrospect",
+          "supports": "对有及无聋或重听父母的聋及重听成人比较家庭沟通条件与结果，独立分析家庭中可及语言输入及沟通实践，与儿童期家庭语言支持直接相关。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Communication, psychological, and social outcomes for DHH adults with DHH parents",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-000743947600004",
+      "sequence": 909,
+      "title": "Deaf Children's ASL Vocabulary and ASL Syntax Knowledge Supports English Knowledge",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究聋童美国手语词汇、句法知识与英语能力，比较不同手语接触经历下的语言表现，直接分析双语语言发展及教育相关结果",
+      "reason": "研究聋童美国手语词汇、句法知识与英语能力，比较不同手语接触经历下的语言表现，直接分析双语语言发展及教育相关结果。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "s Hoffmeister (2000) grouped participants by intensive and limited ASL experience. We replace these categories with native and non-native, respectiv",
+          "supports": "研究聋童美国手语词汇、句法知识与英语能力，比较不同手语接触经历下的语言表现，直接分析双语语言发展及教育相关结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Deaf Children's ASL Vocabulary and ASL Syntax Knowledge Supports English Knowledge",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-001845656300001",
+      "sequence": 908,
+      "title": "Exploring avatar-mediated learning outcomes and motivation in the metaverse environment for sign language education",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "通过66名起初未学过手语的学生比较元宇宙化身教学及其他方式，量化手语学习表现和动机",
+      "reason": "通过66名起初未学过手语的学生比较元宇宙化身教学及其他方式，量化手语学习表现和动机。具体资源以聋人社区的手语教学为任务。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "tudy employed convenient sampling, involving 66 hearing students from secondary schools and universities in Hong Kong who had no prior experience wi",
+          "supports": "通过66名起初未学过手语的学生比较元宇宙化身教学及其他方式，量化手语学习表现和动机。具体资源以聋人社区的手语教学为任务。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Exploring avatar-mediated learning outcomes and motivation in the metaverse environment for sign language education",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、10页及结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    },
+    {
+      "id": "WOS-000842960600017",
+      "sequence": 907,
+      "title": "Influence of cochlear implants on hearing-related quality of life: results from Chinese children with cochlear implants entering mainstream education",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究人工耳蜗儿童进入普通学校后的听力相关生活质量，单独统计普通学校表现及其相关因素，学校参与和表现是具体结果维度",
+      "reason": "研究人工耳蜗儿童进入普通学校后的听力相关生活质量，单独统计普通学校表现及其相关因素，学校参与和表现是具体结果维度。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": " = 0.006), a 0.216-unit decrease in academic performance in the mainstream education system (β = -0.216, p = 0.021), and a 0.184-unit decrease in the social inter­ action perf",
+          "supports": "研究人工耳蜗儿童进入普通学校后的听力相关生活质量，单独统计普通学校表现及其相关因素，学校参与和表现是具体结果维度。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Influence of cochlear implants on hearing-related quality of life: results from Chinese children with cochlear implants entering mainstream education",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:55:47.701751+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035442Z-2c542bbe"
+    }
+  ]
+}
