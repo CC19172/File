@@ -1,0 +1,1324 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T035916Z-9827a082",
+  "records": [
+    {
+      "id": "WOS-001343722500001",
+      "sequence": 883,
+      "title": "A comparative study of how teachers communicate in deaf education classrooms",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "比较四名教师与九名处于早期写作阶段的聋生的课堂交流，区分手语和口语教学中的指令、回应及沟通修复，并分析这些差异如何影响学生参与",
+      "reason": "比较四名教师与九名处于早期写作阶段的聋生的课堂交流，区分手语和口语教学中的指令、回应及沟通修复，并分析这些差异如何影响学生参与。",
+      "evidence": [
+        {
+          "source_id": "P8",
+          "page": 8,
+          "quote": "ication styles, we examined patterns between teacher-centered (general comments) versus student-centered (responsive) utterances. Jessica demonst",
+          "supports": "比较四名教师与九名处于早期写作阶段的聋生的课堂交流，区分手语和口语教学中的指令、回应及沟通修复，并分析这些差异如何影响学生参与。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A comparative study of how teachers communicate in deaf education classrooms",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、8页课堂比较。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001182004400001",
+      "sequence": 882,
+      "title": "The life experiences of deaf Georgian students during the COVID-19 lockdowns: A time of quiet waiting",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈格鲁吉亚聋生，独立分析疫情停课、远程教学和寄宿聋校支持中断怎样影响其学习与课堂沟通",
+      "reason": "访谈格鲁吉亚聋生，独立分析疫情停课、远程教学和寄宿聋校支持中断怎样影响其学习与课堂沟通。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "uld encounter signiﬁcant diﬃcul- ties due to school closures and returns to their homes. This assumption stemmed primarily from the fact that mo",
+          "supports": "访谈格鲁吉亚聋生，独立分析疫情停课、远程教学和寄宿聋校支持中断怎样影响其学习与课堂沟通。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The life experiences of deaf Georgian students during the COVID-19 lockdowns: A time of quiet waiting",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–9页问题、案例和方法。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001267724800005",
+      "sequence": 881,
+      "title": "Inhibitory control and value-directed strategic attention in persons with mild age-related hearing loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D04"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "轻度老年听损组与健听组完成价值引导词表学习任务",
+      "reason": "轻度老年听损组与健听组完成价值引导词表学习任务。研究直接测量选择性编码与回忆策略，并检验抑制控制与策略注意的关系，涉及具体学习过程。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": " value-directed strategic attention is using word list learning tasks in which words are paired with diﬀerent values ranging from high to low, e.g., nume",
+          "supports": "轻度老年听损组与健听组完成价值引导词表学习任务。研究直接测量选择性编码与回忆策略，并检验抑制控制与策略注意的关系，涉及具体学习过程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Inhibitory control and value-directed strategic attention in persons with mild age-related hearing loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4页目的、实验与结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001139412800001",
+      "sequence": 880,
+      "title": "Social Determinants of Health and Hearing Loss in US Adults",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "调查社会人口因素和听力损失的关联，受教育程度作为社会决定因素与听损状态进行关联比较，未分析听障者的受教育机会或教学活动",
+      "reason": "调查社会人口因素和听力损失的关联，受教育程度作为社会决定因素与听损状态进行关联比较，未分析听障者的受教育机会或教学活动。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "spanic White. (B) Adjusted odds ratios of HL by education level compared with the reference group: college graduate or above. (C) Adjusted odds rat",
+          "supports": "调查社会人口因素和听力损失的关联，受教育程度作为社会决定因素与听损状态进行关联比较，未分析听障者的受教育机会或教学活动。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Social Determinants of Health and Hearing Loss in US Adults",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001481715700001",
+      "sequence": 879,
+      "title": "Health-related quality of life perspectives of cochlear implanted children, their hearing peers, and their parents: a prospective case-control study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "比较人工耳蜗儿童、父母及健听同龄者的生活质量报告，其中独立统计学校功能分量表并进行组别比较",
+      "reason": "比较人工耳蜗儿童、父母及健听同龄者的生活质量报告，其中独立统计学校功能分量表并进行组别比较。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "ing Emotional functioning Social functioning School functioning Implanted Parents n = 108 Minimum 20.00 25.00 0.00 0.00 Maximum 100.00 100.00 100.0",
+          "supports": "比较人工耳蜗儿童、父母及健听同龄者的生活质量报告，其中独立统计学校功能分量表并进行组别比较。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Health-related quality of life perspectives of cochlear implanted children, their hearing peers, and their parents: a prospective case-control study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4页分量表及结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001837745300001",
+      "sequence": 878,
+      "title": "Hearing loss and cognition in older Latino adults",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "研究老年拉美裔成人的纯音听阈、助听器使用和认知筛查表现，未分析学习、教学或助听技能培养",
+      "reason": "研究老年拉美裔成人的纯音听阈、助听器使用和认知筛查表现，未分析学习、教学或助听技能培养。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "8.5) completed pure- tone audiometry and the Montreal Cognitive Assessment (MoCA). Hearing was measured by better-ear pure-tone average (PTA; 0.5–4 kHz). Mult",
+          "supports": "研究老年拉美裔成人的纯音听阈、助听器使用和认知筛查表现，未分析学习、教学或助听技能培养。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing loss and cognition in older Latino adults",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001157714000001",
+      "sequence": 877,
+      "title": "Building Inclusive Dispositions Within Interdisciplinary Training for Teachers of the Deaf and Speech-Language Pathologists",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "详细描述聋教育教师和言语语言病理专业的跨学科培养，通过自我反思循环讨论共同教学及协作所需的专业态度",
+      "reason": "详细描述聋教育教师和言语语言病理专业的跨学科培养，通过自我反思循环讨论共同教学及协作所需的专业态度。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": "t of a self-reflective cycle that focused on inclusive interdisciplinary dispositions, highlighting a framework developed for training in speech-language pathology and d",
+          "supports": "详细描述聋教育教师和言语语言病理专业的跨学科培养，通过自我反思循环讨论共同教学及协作所需的专业态度。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Building Inclusive Dispositions Within Interdisciplinary Training for Teachers of the Deaf and Speech-Language Pathologists",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、9–10页课程与反思。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001080405000001",
+      "sequence": 876,
+      "title": "RETRACTED: Association between hearing aid use and all-cause and cause-specific dementia: an analysis of the UK Biobank cohort (Retracted Article)",
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E15",
+      "U_codes": [],
+      "study_content": "PDF印有撤稿标记，且期刊撤稿公告确认原文因分析数据编码错误而被撤回，按资格规则排除",
+      "reason": "PDF印有撤稿标记，且期刊撤稿公告确认原文因分析数据编码错误而被撤回，按资格规则排除。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "th non-users or were based on small samples. RETRACTED",
+          "supports": "PDF印有撤稿标记，且期刊撤稿公告确认原文因分析数据编码错误而被撤回，按资格规则排除。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "RETRACTED: Association between hearing aid use and all-cause and cause-specific dementia: an analysis of the UK Biobank cohort (Retracted Article)",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页撤稿标记及期刊公告。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082",
+      "retraction_url": "https://pubmed.ncbi.nlm.nih.gov/38101424/"
+    },
+    {
+      "id": "WOS-001099200700001",
+      "sequence": 875,
+      "title": "Hearing Loss in the Elderly: A Proposal for Intervention in Primary Health Care",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09",
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对87名巴西初级保健人员开展老年听损理论与实操培训，以前后测比较听力健康知识并分析培训表现，直接研究听障相关专业人员教育",
+      "reason": "对87名巴西初级保健人员开展老年听损理论与实操培训，以前后测比较听力健康知识并分析培训表现，直接研究听障相关专业人员教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": ". An intervention study was carried out with 87 Primary Health Care professionals in a municipality of Brazil. A survey of the participants’ knowledge related to hea",
+          "supports": "对87名巴西初级保健人员开展老年听损理论与实操培训，以前后测比较听力健康知识并分析培训表现，直接研究听障相关专业人员教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing Loss in the Elderly: A Proposal for Intervention in Primary Health Care",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究概览及正文培训与结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-000623704800017",
+      "sequence": 874,
+      "title": "Hearing-related quality of life, developmental outcomes and performance in children and young adults with unilateral conductive hearing loss due to aural atresia",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究单侧先天传导性听损儿童和青年，独立测量其语言发展及教育表现，并与量表常模对比，教育结果超出听觉功能本身",
+      "reason": "研究单侧先天传导性听损儿童和青年，独立测量其语言发展及教育表现，并与量表常模对比，教育结果超出听觉功能本身。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "11]. 2.8. General Qol, language development, educational performance and social emotional and behavioral outcome As secondary outcome general quality of",
+          "supports": "研究单侧先天传导性听损儿童和青年，独立测量其语言发展及教育表现，并与量表常模对比，教育结果超出听觉功能本身。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing-related quality of life, developmental outcomes and performance in children and young adults with unilateral conductive hearing loss due to aural atresia",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4页研究目的及结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001232678500001",
+      "sequence": 873,
+      "title": "Ionically Imprinting-Based Copper (II) Label-Free Detection for Preventing Hearing Loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E08",
+      "U_codes": [],
+      "study_content": "研究开发铜离子特异性检测材料，比较水凝胶结构及检测性能，听损是检测应用背景，没有听障教学或学习内容",
+      "reason": "研究开发铜离子特异性检测材料，比较水凝胶结构及检测性能，听损是检测应用背景，没有听障教学或学习内容。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ticle Ionically Imprinting-Based Copper (II) Label-Free Detection for Preventing Hearing Loss Huan Wang a,c,#,⇑, Hui Zhang b,#, Xiaoli Zhang d, Hong ",
+          "supports": "研究开发铜离子特异性检测材料，比较水凝胶结构及检测性能，听损是检测应用背景，没有听障教学或学习内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Ionically Imprinting-Based Copper (II) Label-Free Detection for Preventing Hearing Loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001520137000001",
+      "sequence": 872,
+      "title": "Breaking silence: unveiling the multilingual repertoire of Chinese deaf and hard-of-hearing English learners",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以中国聋及重听英语学习者及教师为对象，分析不同语言模态在教育场景的使用与偏好，结合课堂需求讨论多语教学",
+      "reason": "以中国聋及重听英语学习者及教师为对象，分析不同语言模态在教育场景的使用与偏好，结合课堂需求讨论多语教学。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "dy involved a demographic questionnaire with 83 students (44 high school and 39 university participants) and semi-structured interviews with",
+          "supports": "以中国聋及重听英语学习者及教师为对象，分析不同语言模态在教育场景的使用与偏好，结合课堂需求讨论多语教学。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Breaking silence: unveiling the multilingual repertoire of Chinese deaf and hard-of-hearing English learners",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2页样本与方法及正文结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001816484700001",
+      "sequence": 871,
+      "title": "Predictors of resilience in deaf and hard of hearing adolescents and adolescents with developmental language disorders",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "研究比较聋及重听、发展性语言障碍及其他青少年的心理韧性，并考察认知和社会预测因素；学校为样本场景，未开展教育专项研究",
+      "reason": "研究比较聋及重听、发展性语言障碍及其他青少年的心理韧性，并考察认知和社会预测因素；学校为样本场景，未开展教育专项研究。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ere identiﬁed, and none were found regarding dysfunctional schemas in this group, an exploratory approach is used to assess adolescents’ dysfunctional",
+          "supports": "研究比较聋及重听、发展性语言障碍及其他青少年的心理韧性，并考察认知和社会预测因素；学校为样本场景，未开展教育专项研究。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Predictors of resilience in deaf and hard of hearing adolescents and adolescents with developmental language disorders",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–9页问题、模型及讨论。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001571370000001",
+      "sequence": 870,
+      "title": "Primary care professionals' knowledge, attitude and practice towards paediatric hearing loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09",
+        "D10"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "调查初级保健人员关于儿童听损的知识、态度与实践，独立报告其培训经历和能力缺口，属于听障相关专业人员教育分析",
+      "reason": "调查初级保健人员关于儿童听损的知识、态度与实践，独立报告其培训经历和能力缺口，属于听障相关专业人员教育分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "were not properly equipped with childhood HL during their medical training. PCPs showed prepon- derance towards online continuous medical education (CME) as m",
+          "supports": "调查初级保健人员关于儿童听损的知识、态度与实践，独立报告其培训经历和能力缺口，属于听障相关专业人员教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Primary care professionals' knowledge, attitude and practice towards paediatric hearing loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001753056500001",
+      "sequence": 869,
+      "title": "MULTIMODAL LEARNING IN A METAVERSE-BASED GEOMETRY ENVIRONMENT: ENGAGEMENT AND SOCIAL PRESENCE AMONG DEAF AND HARD-OF-HEARING STUDENTS",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "十名聋及重听中学生参加元宇宙几何学习活动，研究结合定量及质性资料，分析视觉空间学习中的参与、互动和社会临场感",
+      "reason": "十名聋及重听中学生参加元宇宙几何学习活动，研究结合定量及质性资料，分析视觉空间学习中的参与、互动和社会临场感。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " sequential mixed-methods design involv- ing ten Malaysian DHH secondary students who participated in four metaverse-",
+          "supports": "十名聋及重听中学生参加元宇宙几何学习活动，研究结合定量及质性资料，分析视觉空间学习中的参与、互动和社会临场感。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "MULTIMODAL LEARNING IN A METAVERSE-BASED GEOMETRY ENVIRONMENT: ENGAGEMENT AND SOCIAL PRESENCE AMONG DEAF AND HARD-OF-HEARING STUDENTS",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页设计概览及正文教学活动。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001640111200001",
+      "sequence": 868,
+      "title": "Occupational noise induced hearing loss in orthopaedic theatre nurses: Exposing the silent threat and outlining interventions to prevent it",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "文章讨论骨科手术室护士普遍面临的噪声风险及职业防护措施，未针对已有听损护士的教育、学习或适配进行专项分析",
+      "reason": "文章讨论骨科手术室护士普遍面临的噪声风险及职业防护措施，未针对已有听损护士的教育、学习或适配进行专项分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ceeding 100 dB. Theatre nurses are therefore at risk of developing NIHL and multiple other complications associated with hearing loss, such as higher rates",
+          "supports": "文章讨论骨科手术室护士普遍面临的噪声风险及职业防护措施，未针对已有听损护士的教育、学习或适配进行专项分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Occupational noise induced hearing loss in orthopaedic theatre nurses: Exposing the silent threat and outlining interventions to prevent it",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-000508742100017",
+      "sequence": 867,
+      "title": "Quality of life of children with hearing loss in special and mainstream education: A longitudinal study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "纵向跟踪听损儿童，按教育类型比较学校功能，并在早期独立测量理解及表达语言，包含听障儿童的具体学校及语言发展分析",
+      "reason": "纵向跟踪听损儿童，按教育类型比较学校功能，并在早期独立测量理解及表达语言，包含听障儿童的具体学校及语言发展分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "essments of Physical, Emotional, Social, and School functioning, was completed by parents at both time points and by the children with HL at the se",
+          "supports": "纵向跟踪听损儿童，按教育类型比较学校功能，并在早期独立测量理解及表达语言，包含听障儿童的具体学校及语言发展分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Quality of life of children with hearing loss in special and mainstream education: A longitudinal study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究设计及正文结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001828409300001",
+      "sequence": 866,
+      "title": "Communicating with deaf and hard of hearing individuals in urgent care",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "急诊项目以教育视频、自评和前后问卷培训医护人员使用远程手语口译，独立报告其服务听障患者的信心和沟通行为变化",
+      "reason": "急诊项目以教育视频、自评和前后问卷培训医护人员使用远程手语口译，独立报告其服务听障患者的信心和沟通行为变化。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "OP, self-assessment, and educational video), providers’ comfort in caring for DHH patients increased from 46% to 79% and confidence increased from ",
+          "supports": "急诊项目以教育视频、自评和前后问卷培训医护人员使用远程手语口译，独立报告其服务听障患者的信心和沟通行为变化。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Communicating with deaf and hard of hearing individuals in urgent care",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001572955800001",
+      "sequence": 865,
+      "title": "What Do Special Education Teacher Candidates Say About Supporting Language and Communication Skillsof Deaf and Hard of Hearing Children?",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "调查特殊教育师范生如何支持聋及重听儿童的语言与沟通技能，分析课堂安排、家庭和教师支持及教师所需能力",
+      "reason": "调查特殊教育师范生如何支持聋及重听儿童的语言与沟通技能，分析课堂安排、家庭和教师支持及教师所需能力。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ommunication skills. The study that included 76 teacher candidates studying in the Department of Special Education was conducted in line with phenomen",
+          "supports": "调查特殊教育师范生如何支持聋及重听儿童的语言与沟通技能，分析课堂安排、家庭和教师支持及教师所需能力。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "What Do Special Education Teacher Candidates Say About Supporting Language and Communication Skillsof Deaf and Hard of Hearing Children?",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页样本与目的及正文分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001800187500001",
+      "sequence": 864,
+      "title": "Hearing loss and postural balance performance in adults and the elderly in ELSA-Brazil",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E07",
+      "U_codes": [],
+      "study_content": "研究以巴西成人及老年人的姿势平衡为结果，使用听阈与改良闭目直立测试估计关系，没有平衡训练、学习任务或听障教育内容",
+      "reason": "研究以巴西成人及老年人的姿势平衡为结果，使用听阈与改良闭目直立测试估计关系，没有平衡训练、学习任务或听障教育内容。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " hearing ear. Balance was assessed using the modified Romberg test, in four progressive conditions (eyes open on a firm surface, eyes closed on a firm",
+          "supports": "研究以巴西成人及老年人的姿势平衡为结果，使用听阈与改良闭目直立测试估计关系，没有平衡训练、学习任务或听障教育内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing loss and postural balance performance in adults and the elderly in ELSA-Brazil",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页目的方法及正文结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001717089700001",
+      "sequence": 863,
+      "title": "Hearing loss and aging-related health outcomes-A natural population cohort study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "中国成人队列研究听损与认知、日常功能、营养及肌少症的关联",
+      "reason": "中国成人队列研究听损与认知、日常功能、营养及肌少症的关联。教育程度用于分层，研究未分析教育过程或听障教育成果。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ion, with subgroup analyses by age, sex, and level of education. Results: A total of 545 eligible participants (mean age 64.6 years; 374 women [68.",
+          "supports": "中国成人队列研究听损与认知、日常功能、营养及肌少症的关联。教育程度用于分层，研究未分析教育过程或听障教育成果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hearing loss and aging-related health outcomes-A natural population cohort study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001547035200001",
+      "sequence": 862,
+      "title": "Nutrition Education Interventions for the d/Deaf and Hard-of-Hearing: A Systematic Scoping Review",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "范围综述专门综合聋及重听者的营养教育干预，梳理可及方案、学习内容与健康行为结果，并比较实施方式",
+      "reason": "范围综述专门综合聋及重听者的营养教育干预，梳理可及方案、学习内容与健康行为结果，并比较实施方式。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " scope, effectiveness, and best practices of nutrition- focused interventions tailored for the general DHH population. Using the PICOS search method of 16 biblio",
+          "supports": "范围综述专门综合聋及重听者的营养教育干预，梳理可及方案、学习内容与健康行为结果，并比较实施方式。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Nutrition Education Interventions for the d/Deaf and Hard-of-Hearing: A Systematic Scoping Review",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第3页研究概览及正文干预综合。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001831211000001",
+      "sequence": 861,
+      "title": "Effects of the preventive hypertension self-management education program for deaf and hard of hearing adults: a randomized controlled trial",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "随机试验对聋及重听成年人实施八周手语高血压预防教育，含每周视频和线下环节，比较健康促进行为与久坐变化",
+      "reason": "随机试验对聋及重听成年人实施八周手语高血压预防教育，含每周视频和线下环节，比较健康促进行为与久坐变化。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "with the control group. The program included weekly sign language educational videos and two in-person sessions. A total of 37 participants completed the study (interve",
+          "supports": "随机试验对聋及重听成年人实施八周手语高血压预防教育，含每周视频和线下环节，比较健康促进行为与久坐变化。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Effects of the preventive hypertension self-management education program for deaf and hard of hearing adults: a randomized controlled trial",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页项目与结果及正文干预。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001579468900002",
+      "sequence": 860,
+      "title": "A novel autosomal dominant variant in TMC1 and rare autosomal recessive variants in GJB2, SLC26A4 caused congenital hearing loss in Vietnamese children",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "对越南先天听损家庭以全外显子组测序和家系验证研究遗传病因",
+      "reason": "对越南先天听损家庭以全外显子组测序和家系验证研究遗传病因。语言及教育仅说明背景影响，没有学业或语言习得分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " F O Edited by Gulcin Itirli Aslan Keywords: Whole exome sequencing Hearing loss Deafness genes A B S T R A C T Background: Hearing loss in children ca",
+          "supports": "对越南先天听损家庭以全外显子组测序和家系验证研究遗传病因。语言及教育仅说明背景影响，没有学业或语言习得分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A novel autosomal dominant variant in TMC1 and rare autosomal recessive variants in GJB2, SLC26A4 caused congenital hearing loss in Vietnamese children",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究目标和方法及正文变异结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001661490700001",
+      "sequence": 859,
+      "title": "Roles and responsibilities of educational interpreters: moving from decades of documentation to transformative change",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "调查482名教育口译员承担的课堂职责及对职责适当性的判断，讨论个别化教育支持与培训需求，是直接的聋教育人员研究",
+      "reason": "调查482名教育口译员承担的课堂职责及对职责适当性的判断，讨论个别化教育支持与培训需求，是直接的聋教育人员研究。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "nal survey, this mixed-method study explored 482 educational interpreters’ fulfillment of various roles and responsibilities and their perspectives regarding",
+          "supports": "调查482名教育口译员承担的课堂职责及对职责适当性的判断，讨论个别化教育支持与培训需求，是直接的聋教育人员研究。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Roles and responsibilities of educational interpreters: moving from decades of documentation to transformative change",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页方法及正文职责结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001459201300001",
+      "sequence": 858,
+      "title": "Effects on health outcomes following a nurse-led hearing loss management intervention designed for older adults: A randomized controlled trial",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10",
+        "D11"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以十周护士主导课程训练老年听损者的沟通与自我管理策略，按周开展健康教育与追踪，并比较沟通和心理社会结果",
+      "reason": "以十周护士主导课程训练老年听损者的沟通与自我管理策略，按周开展健康教育与追踪，并比较沟通和心理社会结果。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": " were provided by a research assistant after each weekly health education session. These phone calls, conducted three days after completion of the weekly session, la",
+          "supports": "以十周护士主导课程训练老年听损者的沟通与自我管理策略，按周开展健康教育与追踪，并比较沟通和心理社会结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Effects on health outcomes following a nurse-led hearing loss management intervention designed for older adults: A randomized controlled trial",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4、9–10页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001719948800001",
+      "sequence": 857,
+      "title": "Dynamic functional connectivity changes in noise-induced hearing loss: A resting-state fMRI study with machine learning-based classification",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "静息态脑成像研究利用动态连接分析分类噪声性听损，教育程度只用于匹配，未检验任何学习或教育相关的认知过程",
+      "reason": "静息态脑成像研究利用动态连接分析分类噪声性听损，教育程度只用于匹配，未检验任何学习或教育相关的认知过程。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "d hearing loss and 42 healthy male controls, matched for age and education, underwent resting-state functional magnetic resonance imaging. The sliding window ",
+          "supports": "静息态脑成像研究利用动态连接分析分类噪声性听损，教育程度只用于匹配，未检验任何学习或教育相关的认知过程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Dynamic functional connectivity changes in noise-induced hearing loss: A resting-state fMRI study with machine learning-based classification",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页设计及正文成像结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001218119100003",
+      "sequence": 856,
+      "title": "Design and Methods of the Early Age-Related Hearing Loss Investigation Randomized Controlled Trial",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10",
+        "D11"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "试验设计独立说明听损干预中的设备技能指导、明确个人目标及沟通和自我管理工具，具备具体教育性康复方案",
+      "reason": "试验设计独立说明听损干预中的设备技能指导、明确个人目标及沟通和自我管理工具，具备具体教育性康复方案。论文报告的是试验设计。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "o devices such as smartphones and computers, systematic orientation and instruction in device use, and provision and discussion of hearing “toolkit” materials for self-management an",
+          "supports": "试验设计独立说明听损干预中的设备技能指导、明确个人目标及沟通和自我管理工具，具备具体教育性康复方案。论文报告的是试验设计。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Design and Methods of the Early Age-Related Hearing Loss Investigation Randomized Controlled Trial",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–9页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-001510640100001",
+      "sequence": 855,
+      "title": "Career aspirations of deaf and hard of hearing young people: findings from the READY study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "READY纵向调查研究聋及重听青年职业抱负，并具体检视教育成绩如何与从中学到就业的转衔关联，学习成果与生涯计划是研究内容",
+      "reason": "READY纵向调查研究聋及重听青年职业抱负，并具体检视教育成绩如何与从中学到就业的转衔关联，学习成果与生涯计划是研究内容。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "s held by DHH young people as they move from secondary education towards employment and whether the assumptions derived from the historical literature DEAFNESS & EDUCA",
+          "supports": "READY纵向调查研究聋及重听青年职业抱负，并具体检视教育成绩如何与从中学到就业的转衔关联，学习成果与生涯计划是研究内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Career aspirations of deaf and hard of hearing young people: findings from the READY study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–6、12页及正文结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    },
+    {
+      "id": "WOS-000953543200010",
+      "sequence": 854,
+      "title": "Prevalence of Cognitive Impairment and Its Association With Hearing Loss Among Adults Over 50 Years of Age: Results From a Population-Based Survey in Santiago, Chile",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "智利成人研究估计听损与认知筛查异常的关联，受教育程度作为调整因素",
+      "reason": "智利成人研究估计听损与认知筛查异常的关联，受教育程度作为调整因素。结果未分析听障成人教育机会或学习活动。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "earing loss (OR = 2.19 (95% CI = 1.00, 4.80) adjusted for age, sex, education, SEP and head trauma). Subjects with hearing loss and who reported any use of heari",
+          "supports": "智利成人研究估计听损与认知筛查异常的关联，受教育程度作为调整因素。结果未分析听障成人教育机会或学习活动。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Prevalence of Cognitive Impairment and Its Association With Hearing Loss Among Adults Over 50 Years of Age: Results From a Population-Based Survey in Santiago, Chile",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第3页模型及正文认知结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:00:54.547054+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035916Z-9827a082"
+    }
+  ]
+}
