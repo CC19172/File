@@ -1,0 +1,439 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T035009Z-fdd0dc64",
+  "records": [
+    {
+      "id": "WOS-001532743100001",
+      "sequence": 946,
+      "title": "Pediatric otologic health disparities in Hispanic populations: A PRISMA-based systematic review",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "综述西语裔儿童耳科就医差异，家庭教育程度作为治疗可及性的相关因素，主要结局为耳科服务利用及处置，没有面向听障家庭的独立教学或健康素养项目",
+      "reason": "综述西语裔儿童耳科就医差异，家庭教育程度作为治疗可及性的相关因素，主要结局为耳科服务利用及处置，没有面向听障家庭的独立教学或健康素养项目。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " disparities Two of the 22 studies evaluated family education as a potential barrier to care. One of these studies found that higher family education increased perceive",
+          "supports": "综述西语裔儿童耳科就医差异，家庭教育程度作为治疗可及性的相关因素，主要结局为耳科服务利用及处置，没有面向听障家庭的独立教学或健康素养项目。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Pediatric otologic health disparities in Hispanic populations: A PRISMA-based systematic review",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4、7–9页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001842401700001",
+      "sequence": 945,
+      "title": "Modifiable factors explaining improved hearing in Swedish 70-year-olds over four decades: a mediation analysis",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "对比瑞典不同出生队列七十岁人群的听阈，教育程度作为听力改善的中介变量",
+      "reason": "对比瑞典不同出生队列七十岁人群的听阈，教育程度作为听力改善的中介变量。研究解释的是听力变化，未分析听损人群的教育机会或学习。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": " PTA4, −4.3 dB for PTA3, and −6.6 dB for HF. Educational level was the dominant mediator, explaining 33.9% (1.6 dB HL) of the effect for PTA4 and 41.1% (1.8 dB HL) for PTA3",
+          "supports": "对比瑞典不同出生队列七十岁人群的听阈，教育程度作为听力改善的中介变量。研究解释的是听力变化，未分析听损人群的教育机会或学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Modifiable factors explaining improved hearing in Swedish 70-year-olds over four decades: a mediation analysis",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–6、8–12页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001881605300001",
+      "sequence": 944,
+      "title": "Knowledge gaps regarding congenital cytomegalovirus among pregnant women, co-parents and healthcare professionals in a French-speaking network in Belgium: a cross-sectional survey",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "研究调查孕妇、共同养育者和医疗人员对先天性巨细胞病毒的知识",
+      "reason": "研究调查孕妇、共同养育者和医疗人员对先天性巨细胞病毒的知识。听损属于感染后果，教育和知识调查以孕产感染预防为对象，未对听障人群或其教育资源作专项分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ngenital cytomegalovirus Pregnancy Awareness Patient education Prevention Healthcare professionals A B S T R A C T Background: Congenital cytomega",
+          "supports": "研究调查孕妇、共同养育者和医疗人员对先天性巨细胞病毒的知识。听损属于感染后果，教育和知识调查以孕产感染预防为对象，未对听障人群或其教育资源作专项分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Knowledge gaps regarding congenital cytomegalovirus among pregnant women, co-parents and healthcare professionals in a French-speaking network in Belgium: a cross-sectional survey",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001934265900001",
+      "sequence": 943,
+      "title": "Speech perception and hearing outcomes following pediatric bilateral cochlear implants: a scoping review of developmental contextual influences",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "综述双侧人工耳蜗儿童的言语结果，独立综合普通教育与特殊教育安置、家庭语言及口语训练等情境因素，报告不同教育环境与言语表现之间的关联",
+      "reason": "综述双侧人工耳蜗儿童的言语结果，独立综合普通教育与特殊教育安置、家庭语言及口语训练等情境因素，报告不同教育环境与言语表现之间的关联。",
+      "evidence": [
+        {
+          "source_id": "P12",
+          "page": 12,
+          "quote": "cation placements (Sparreboom et al., 2015). Children in mainstream education attained signiﬁcantly higher speech recognition scores than children in schools for",
+          "supports": "综述双侧人工耳蜗儿童的言语结果，独立综合普通教育与特殊教育安置、家庭语言及口语训练等情境因素，报告不同教育环境与言语表现之间的关联。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Speech perception and hearing outcomes following pediatric bilateral cochlear implants: a scoping review of developmental contextual influences",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、12–14页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001715987000001",
+      "sequence": 942,
+      "title": "Update on Alport Syndrome: The Report of the 2024 International Workshop on Alport Syndrome",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "研讨综述关注阿尔波特综合征及胶原相关肾病的临床特征、遗传诊断与治疗开发",
+      "reason": "研讨综述关注阿尔波特综合征及胶原相关肾病的临床特征、遗传诊断与治疗开发。听损属于综合征表型，没有听障学习、教育或健康素养的独立分析。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " The diverse spectrum of Alport syndrome and collagen-associated nephropathies Inheritance Prevalence Gene affected Collagen (IV) chain--affected Number of pathog",
+          "supports": "研讨综述关注阿尔波特综合征及胶原相关肾病的临床特征、遗传诊断与治疗开发。听损属于综合征表型，没有听障学习、教育或健康素养的独立分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Update on Alport Syndrome: The Report of the 2024 International Workshop on Alport Syndrome",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-000861237500007",
+      "sequence": 941,
+      "title": "Sociodemographic disparities in pediatric cochlear implantation outcomes: A systematic review*",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "系统综述独立综合儿童人工耳蜗植入后的语言和教育结果，讨论家庭因素与留级、语言发展等结局的关系，满足听障专项学业与语言分析要求",
+      "reason": "系统综述独立综合儿童人工耳蜗植入后的语言和教育结果，讨论家庭因素与留级、语言发展等结局的关系，满足听障专项学业与语言分析要求。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "tion was still significantly associated with increased grade failure when controlling for age at implant and spoken word intelligibility. increased usag",
+          "supports": "系统综述独立综合儿童人工耳蜗植入后的语言和教育结果，讨论家庭因素与留级、语言发展等结局的关系，满足听障专项学业与语言分析要求。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Sociodemographic disparities in pediatric cochlear implantation outcomes: A systematic review*",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–8、12–13页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001807053600001",
+      "sequence": 940,
+      "title": "Long COVID Among Adults With Pre-Existing Disabilities: Evidence From the 2022 National Health Interview Survey",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "全国调查比较预先存在不同障碍的成人长新冠风险",
+      "reason": "全国调查比较预先存在不同障碍的成人长新冠风险。教育程度作为人口学协变量，论文虽包含听障类别，但没有独立的听障教育结果或策略分析。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ale. Gender was measured as straight or not. Educational attainment was measured as having at least a high school education or not. Metropolitan status was measured",
+          "supports": "全国调查比较预先存在不同障碍的成人长新冠风险。教育程度作为人口学协变量，论文虽包含听障类别，但没有独立的听障教育结果或策略分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Long COVID Among Adults With Pre-Existing Disabilities: Evidence From the 2022 National Health Interview Survey",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001158022700001",
+      "sequence": 939,
+      "title": "Enhancing risk assessment skills in hazardous environments: Priming with a serious game approach",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "实证研究评价职业卫生课程学员使用虚拟现实严肃游戏后识别危险的表现",
+      "reason": "实证研究评价职业卫生课程学员使用虚拟现实严肃游戏后识别危险的表现。对象和教学目标均为通用工业风险评估，未开展听障学习者或听障专项教学分析。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ion. 3. Methodology 3.1. Experimental design Industrial hygiene courses introduce Occupational Hearing Loss modules. The material introduced in these modul",
+          "supports": "实证研究评价职业卫生课程学员使用虚拟现实严肃游戏后识别危险的表现。对象和教学目标均为通用工业风险评估，未开展听障学习者或听障专项教学分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Enhancing risk assessment skills in hazardous environments: Priming with a serious game approach",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4、7–12页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001517542900001",
+      "sequence": 938,
+      "title": "Caring for a child with a cochlear implant: A narrative review of the challenges, needs, and potential digital options for parents of children with cochlear implants",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D07",
+        "D10"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "叙述综述分析人工耳蜗儿童家长的知识、设备管理、教育选择及支持需求，独立梳理线上培训与数字知识资源，并讨论家长在学校沟通和课堂支持中遇到的具体困难",
+      "reason": "叙述综述分析人工耳蜗儿童家长的知识、设备管理、教育选择及支持需求，独立梳理线上培训与数字知识资源，并讨论家长在学校沟通和课堂支持中遇到的具体困难。",
+      "evidence": [
+        {
+          "source_id": "P8",
+          "page": 8,
+          "quote": "edicine interventions for parents, including online training methods and chatbots, was less common compared to studies about online support groups and mobile health ",
+          "supports": "叙述综述分析人工耳蜗儿童家长的知识、设备管理、教育选择及支持需求，独立梳理线上培训与数字知识资源，并讨论家长在学校沟通和课堂支持中遇到的具体困难。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Caring for a child with a cochlear implant: A narrative review of the challenges, needs, and potential digital options for parents of children with cochlear implants",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、4–14页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    },
+    {
+      "id": "WOS-001396601700001",
+      "sequence": 937,
+      "title": "Exploring the association between hearing status and suicidal ideation among US adults: An observational study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "美国成人观察性研究以听力状态与自杀意念的关联为分析对象",
+      "reason": "美国成人观察性研究以听力状态与自杀意念的关联为分析对象。正文比较风险并讨论临床筛查和人员培训建议，未实质研究听障对象的学习、认知发展或教育。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "3.2. Association between hearing status and suicidal ideation Table 2 presents the relationship between hearing status and suicidal ideation usin",
+          "supports": "美国成人观察性研究以听力状态与自杀意念的关联为分析对象。正文比较风险并讨论临床筛查和人员培训建议，未实质研究听障对象的学习、认知发展或教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Exploring the association between hearing status and suicidal ideation among US adults: An observational study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:50:46.018278+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035009Z-fdd0dc64"
+    }
+  ]
+}
