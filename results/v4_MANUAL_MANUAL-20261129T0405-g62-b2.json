@@ -1,0 +1,254 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T0405-g62-b2",
+  "records": [
+    {
+      "id": "WOS-A1973R361000004",
+      "sequence": 718,
+      "title": "HEARING IMPAIRED CEREBRAL PALSIED CHILDREN AND THEIR EDUCATION",
+      "doi": "10.1016/S0033-3506(73)80006-X",
+      "publication_year": "1973",
+      "I1": "不明",
+      "I2": "不明",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U01",
+        "U08"
+      ],
+      "study_content": "PubMed确认书目身份，但无原始摘要。仓库PDF无法传入渲染环境；不能根据题名或他文转述裁决。",
+      "reason": "PubMed确认书目身份，但无原始摘要。仓库PDF无法传入渲染环境；不能根据题名或他文转述裁决。",
+      "evidence": [
+        {
+          "source_id": "META",
+          "supports": "PubMed确认书目身份，但无原始摘要。仓库PDF无法传入渲染环境；不能根据题名或他文转述裁决。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/4804870/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1973R361000004/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库元数据摘要为空；PubMed明确无摘要；DOI访问失败。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNAVAILABLE",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库元数据摘要为空；PubMed明确无摘要；DOI访问失败。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:10:23.216Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b2"
+    },
+    {
+      "id": "WOS-000736131700018",
+      "sequence": 736,
+      "title": "Academic Performance of Hearing Impaired Children Who Received Early Intervention",
+      "doi": "10.9734/JPRI/2021/v33i57A33991",
+      "publication_year": "2021",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以97名接受早期干预的听障儿童为样本，调查多门课程的实际学业表现，属于直接的听障学习与成绩研究；横断面设计不支持因果结论。",
+      "reason": "以97名接受早期干预的听障儿童为样本，调查多门课程的实际学业表现，属于直接的听障学习与成绩研究；横断面设计不支持因果结论。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "以97名接受早期干预的听障儿童为样本，调查多门课程的实际学业表现，属于直接的听障学习与成绩研究；横断面设计不支持因果结论。",
+          "source_url": "https://journaljpri.com/index.php/JPRI/article/view/4770",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000736131700018/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "出版方PDF链接超时，已核对原始摘要。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。出版方PDF链接超时，已核对原始摘要。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:10:23.216Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b2"
+    },
+    {
+      "id": "WOS-000700363700001",
+      "sequence": 737,
+      "title": "Knowledge and attitudes of schoolteachers in the Pacific Islands to childhood hearing loss and hearing services: A national survey protocol for Samoa",
+      "doi": "10.1177/20503121211041518",
+      "publication_year": "2021",
+      "I1": "不明",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U08"
+      ],
+      "study_content": "研究方案明确设计教师对听障儿童融合教育及支持的问卷，具有实质教育联系；但明确是尚未报告实证结果的研究方案，WOS文献类型Article/Review尚未确认，需核查资格而非直接排除。",
+      "reason": "研究方案明确设计教师对听障儿童融合教育及支持的问卷，具有实质教育联系；但明确是尚未报告实证结果的研究方案，WOS文献类型Article/Review尚未确认，需核查资格而非直接排除。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "研究方案明确设计教师对听障儿童融合教育及支持的问卷，具有实质教育联系；但明确是尚未报告实证结果的研究方案，WOS文献类型Article/Review尚未确认，需核查资格而非直接排除。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411643/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000700363700001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "核读目标摘要及PMC研究方案正文、问卷条目；未取得可渲染PDF。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。核读目标摘要及PMC研究方案正文、问卷条目；未取得可渲染PDF。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:10:23.217Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b2"
+    },
+    {
+      "id": "WOS-001649476000001",
+      "sequence": 738,
+      "title": "Design and implementation of a VR-based evacuation simulation system: A case study with impaired people",
+      "doi": "10.1016/j.jlp.2025.105888",
+      "publication_year": "2026",
+      "I1": "是",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U04"
+      ],
+      "study_content": "研究报告听障及认知障碍参与者的虚拟现实疏散指引评价，确有听障分组结果；摘要所报告的实验集中于指引设计与行为表现，虽称系统支持培训，但尚不能确认实际学习或教育性训练过程，需全文区分技术评估与教育研究。",
+      "reason": "研究报告听障及认知障碍参与者的虚拟现实疏散指引评价，确有听障分组结果；摘要所报告的实验集中于指引设计与行为表现，虽称系统支持培训，但尚不能确认实际学习或教育性训练过程，需全文区分技术评估与教育研究。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "研究报告听障及认知障碍参与者的虚拟现实疏散指引评价，确有听障分组结果；摘要所报告的实验集中于指引设计与行为表现，虽称系统支持培训，但尚不能确认实际学习或教育性训练过程，需全文区分技术评估与教育研究。",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0950423025003481",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001649476000001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF返回空内容；公开页面检索未取得可渲染全文。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF返回空内容；公开页面检索未取得可渲染全文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:10:23.217Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b2"
+    },
+    {
+      "id": "WOS-001115856400002",
+      "sequence": 739,
+      "title": "Allostatic load and risk of hearing impairment",
+      "doi": "10.1016/j.bbih.2022.100496",
+      "publication_year": "2022",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "研究使用英国老龄化纵向数据分析生理累积负荷与听力损失风险；教育程度仅为回归协变量，结局为听力损失而非教育机会、学习或教育干预。健康生活建议不构成独立教育内容。",
+      "reason": "研究使用英国老龄化纵向数据分析生理累积负荷与听力损失风险；教育程度仅为回归协变量，结局为听力损失而非教育机会、学习或教育干预。健康生活建议不构成独立教育内容。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "研究使用英国老龄化纵向数据分析生理累积负荷与听力损失风险；教育程度仅为回归协变量，结局为听力损失而非教育机会、学习或教育干预。健康生活建议不构成独立教育内容。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36061925/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001115856400002/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF字节无法进入渲染环境；原始摘要与PubMed相符。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF字节无法进入渲染环境；原始摘要与PubMed相符。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:10:23.217Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b2"
+    }
+  ]
+}
