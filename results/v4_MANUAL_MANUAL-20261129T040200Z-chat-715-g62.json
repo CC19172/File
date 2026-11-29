@@ -1,0 +1,64 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040200Z-chat-715-g62",
+  "execution_context": "manual chat review",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "id": "WOS-001017768500001",
+      "sequence": 715,
+      "title": "Health education interventions for individuals with hearing impairment: A systematic review",
+      "authors": "Choi, GW; Lee, KE; Chang, SJ; Kim, HJ",
+      "doi": "10.1016/j.pec.2023.107830",
+      "year": "2023",
+      "assignment_group": "F",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_MISSING_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001017768500001/WOS-001017768500001.pdf",
+      "pdf_blob_sha": "1a27e32c2be543274547ad9d555a0788329288b4",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001017768500001/metadata.json",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/37301012/",
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF接口返回空内容，未取得可渲染正文；摘要题名、作者及DOI与目标记录一致",
+        "source_id": "ABSTRACT"
+      },
+      "study_content": "系统综述听障人群健康教育干预，纳入18项研究，分析教育材料、沟通支持及知识学习结果。",
+      "reason": "WOS清单及原始摘要对应2023年期刊系统综述，研究专门面向听障者的健康教育干预。纳入18项研究，综合视频材料、手语翻译等教育策略及知识学习结果，报告干预主要提高知识水平。健康教育为核心研究目标而非一般医疗告知，满足I1–I4及D10，L5。仓库PDF未成功取得，仅作摘要层面纳入，全文仍待核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "目标摘要明确研究对象为听障人群，综述健康教育干预，并报告知识学习结果；支持I2–I4、D10与L5",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/37301012/"
+        }
+      ],
+      "review_status": "读取仓库metadata.json及abstract.txt；外部PubMed检索结果、出版商及机构书目信息核对题名作者DOI。仓库PDF base64返回空内容，网页打开返回DisabledError，容器下载未成功。未核对PDF正文、页码或图表；独立复核未完成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:03:05.126Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040200Z-chat-715-g62"
+    }
+  ]
+}
