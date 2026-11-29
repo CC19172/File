@@ -147,7 +147,11 @@ def reconcile():
             errors[name]=str(e);entries[name]={"sha":h,"coverage_complete":False,"unparsed":1,"records":[]}
     removed=sorted(set(old.get("files",{}))-set(entries))
     # A disappearing result may conceal a previous decision: fail closed until audited.
-    if removed:errors["removed_result_files"]=removed
+    if removed:
+        errors["removed_result_files"]=removed
+        # Retain tombstone SHAs until a human restores or explicitly resolves removed evidence.
+        for name in removed:
+            entries[name]={**old["files"][name],"coverage_complete":False,"missing":True}
     for name,v in entries.items():
         if not v.get("coverage_complete"):errors.setdefault(name,"incomplete coverage")
     coverage=defaultdict(list)
