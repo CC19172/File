@@ -1,0 +1,107 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "assignment_groups": [
+    "F"
+  ],
+  "run_token": "MANUAL-20261129T0401-chat-714-review",
+  "started_at_utc": "2026-11-29T04:02:00.669Z",
+  "finished_at_utc": "2026-11-29T04:03:57.775Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "connect",
+      "status": "OK",
+      "path": "coordination/README.md",
+      "blob_sha": "169e8dc6e8b97d0026a894050b3b6aff3715014b"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "queue",
+      "status": "OK",
+      "path": "coordination/queues/AF.json",
+      "blob_sha": "c202d1463d399cb2e4d463c1c0d6d77b3c9f9387"
+    },
+    {
+      "started_at_utc": "2026-11-29T04:02:00.669Z",
+      "finished_at_utc": null,
+      "stage": "claim",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "blob_sha": "0a84fb69b442a90d236cdc2aef7f2353ce056cfb",
+      "commit_sha": "181155c9f0cafaba726bd74007e3861a30a6cf0b"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_fetch",
+      "status": "FAILED",
+      "error_message": "curl DNS resolution failed; web DisabledError; GitHub base64 returned empty content",
+      "blob_sha": "112f04f1ce973fa98335301739ede096bab931ab"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_visual",
+      "status": "BLOCKED",
+      "error_message": "No renderable PDF bytes"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T04:03:32.182Z",
+      "stage": "review",
+      "status": "OK",
+      "error_message": null,
+      "path": "supplements/pending-20261129-092640/materials/WOS-001926102000001/metadata.json",
+      "blob_sha": "830bedf75202aa0707274265b4840624e252bda6"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_MANUAL_MANUAL-20261129T0401-chat-714-review.json",
+      "blob_sha": "9e4e9714bd4ff48e33de5415e2ba17d99944e785",
+      "commit_sha": "6c84895b4192410dfac4378ea40e6ef54d328810"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "release",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "blob_sha": "b48d4e34355816ebaddc1f611b126a500f8d99d2",
+      "commit_sha": "1ef56501d027c7df745d8e6acb92db6ac81245e5"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv",
+      "blob_sha": "22e7d75ba585eae3413863b85010a178a7b76af2"
+    }
+  ],
+  "counts": {
+    "candidates": 1,
+    "claimed": 1,
+    "pdf_attempted": 1,
+    "substantive_review": 1,
+    "include": 1,
+    "exclude": 0,
+    "uncertain": 0,
+    "submitted": 1,
+    "synced": 1,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_MANUAL_MANUAL-20261129T0401-chat-714-review.json"
+  ],
+  "final_status": "PARTIAL"
+}
