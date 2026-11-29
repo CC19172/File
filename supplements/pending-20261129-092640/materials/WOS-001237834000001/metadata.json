@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001237834000001",
+  "标题": "Association of metabolic syndrome and its components with hearing loss in low-income women: A population-based cross-sectional study",
+  "作者": "Xu, Y; Wang, GY; Wang, MX; Guo, SQ; Tu, J; Wang, JH; Ning, XJ; Li, X; Yang, D",
+  "年份": "2024",
+  "DOI": "10.1016/j.cegh.2024.101623",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001237834000001/WOS-001237834000001.pdf",
+  "pdf_sha256": "0263107dbd269f1619541f21dfed902eea7b4bf3e8961fce6c4cdf1f5de36981",
+  "摘要": "Background: Hearing loss (HL) is globally prevalent among older adults and a common disability cause. Metabolic syndrome (MetS) is a complex disorder characterized by high blood pressure, high blood sugar, excess fat around the waist, and abnormal cholesterol or triglyceride levels. Few studies have examined the association between MetS and HL in women. This study investigated the association between HL and metabolic disease among lowincome population women in China. Methods: This population-based cross-sectional study was conducted between September and November 2013. All participants completed questionnaires, physical examinations, laboratory examinations, and hearing tests. HL was measured using pure-tone audiometry, and audiologists determined the final diagnoses. Results: A total of 1448 women were enrolled, including 781 (53.9 %) with demonstrated HL and 804 (55.5 %) with MetS. Elevated blood pressure (BP) and fasting blood glucose (FBG) levels were independent risk factors for pure-tone averages (PTAs) in the high pure tone audiometry (high-PTA) group, after adjusting for education level, smoking and drinking status, body mass index group, and low high-density lipopolysaccharide cholesterol levels (all, P < 0.05); PTAs increased by 2.11 dB HL of hearing level in patients with elevated BP compared with normal BP (95 % confidence interval [CI], 0.22-4.01; P = 0.029); PTAs increased by 1.64 dB HL of hearing level (95 % CI, 0.12-3.15; P = 0.034) in patients with elevated FBG levels compared with normal FBG levels. Conclusion: These results indicate that hypertension and hyperglycemia are influencing factors for HL, and strengthening the management of blood glucose and blood pressure in community populations can reduce the burden of HL.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001237834000001/metadata.json"
+}

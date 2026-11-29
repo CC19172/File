@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04111",
+  "标题": "聋校信息技术与课程整合的阶段性特点、困难与对策研究",
+  "作者": "陆军",
+  "年份": "2005-02-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04111/CNKI-JNL-04111.pdf",
+  "pdf_sha256": "182a21657b4df10394c5d06997f4f78e78c426fb643acbab92bcf2bca70b12b7",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04111/metadata.json"
+}

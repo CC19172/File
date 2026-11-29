@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02211",
+  "标题": "走进听障孩子封闭的心灵",
+  "作者": "张学萍",
+  "年份": "2016-05-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02211/CNKI-JNL-02211.pdf",
+  "pdf_sha256": "9fded2f7828cd78610b6e0e079e8f17a708d29c38673d1630072fc8b05f094a3",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02211/metadata.json"
+}

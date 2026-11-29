@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001577719900029",
+  "标题": "ChatGPT's Role in Addressing the Real-World Concerns of Adolescents With Hearing Loss: Insights From Otolaryngologists With Lived Experience",
+  "作者": "Motegi, M; Noda, T; Morino, T; Torii, J; Ohto, H; Yoshida, S; Tada, H; Matsuyama, T; Chikamatsu, K",
+  "年份": "2025",
+  "DOI": "10.1016/j.jadohealth.2025.06.018",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001577719900029/WOS-001577719900029.pdf",
+  "pdf_sha256": "30b9115f9422a8214c5da536f2070e838aa114bd45e8b27e4f99b82800d56ff1",
+  "摘要": "Purpose: This study aimed to evaluate ChatGPT-generated responses to psychosocial concerns of hearing-impaired adolescents, assessed by otolaryngologists with lived experiences, exploring artificial intelligence's (AI's) potential as complementary support when professional or peer assistance is unavailable. Methods: Twenty scenario-based inquiries spanning 5 domains (interpersonal communication, education, emotional well-being, future aspirations, and hearing aid use) were submitted to ChatGPT-4o on August 25, 2024. Responses were evaluated by 6 board-certified otolaryngologists with lived experiences of adolescent hearing loss using 7 criteria: overall quality, empathy, medical consensus alignment, appropriateness, inquiry comprehension, harm, and age-appropriate comprehensibility. Ratings were assigned on a five-point Likert scale; inter-rater reliability was assessed using Fleiss' kappa. Results: The Fleiss' kappa was 0.442. The mean ratings for all criteria exceeded 4.0, except for overall quality. Logistic regression analysis identified high levels of empathy (odds ratio, 7.189; p < .0001) and inquiry comprehension (odds ratio, 4.163; p = .0185) as significant predictors of high-quality responses. The Kruskal-Wallis test revealed significant differences in ratings for the medical consensus criterion across domains (p = .0094). Post hoc analysis indicated that responses in the emotional well-being domain (median, 4.0) scored significantly lower than those in the hearing aid use domain (median, 5.0) for medical consensus (p = .0058). Discussion: Incorporating evaluators with lived experiences provided a reliable framework for assessing AI's potential as a complementary support tool for hearing-impaired adolescents. The findings highlight AI's potential for integrating empathy and improved inquiry comprehension into text-based health-care consultations, particularly in contexts lacking professional or peer support. (c) 2025 Society for Adolescent Health and Medicine. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001577719900029/metadata.json"
+}

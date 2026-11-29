@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001662758700002",
+  "标题": "Nomogram for predicting cognitive impairment in middle-aged and elderly individuals with self-reported hearing loss: Insights from the longitudinal CHARLS cohort",
+  "作者": "Li, C; Mei, Y; Li, W; Liu, D",
+  "年份": "2026",
+  "DOI": "10.1016/j.bjorl.2025.101751",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001662758700002/WOS-001662758700002.pdf",
+  "pdf_sha256": "e23eb6238fc2faaebb7a61c157e318d932f2f57f098d719a1503e415d7e2a674",
+  "摘要": "Objective: To develop and evaluate a predictive model for cognitive impairment, assessed by a brief cognitive test, among middle-aged and older adults with self-reported hearing loss, aiming to facilitate early identification and targeted intervention in high-risk populations. Methods: This study utilized data from the 2011-2018 waves of the China Health and Retirement Longitudinal Study, including 1,093 individuals aged 45 and above with self-reported hearing impairment but normal cognition at baseline. The average follow-up duration was 5.2-years. Cognitive impairment was defined as a total cognitive score at least one standard deviation below the mean for the corresponding age group. Univariate and multivariate Cox proportional hazards models were used to identify independent predictors, and a nomogram was constructed based on significant variables. Model performance was assessed using calibration curves, time-dependent Concordance indices (C-index), and the Area Under the receiver operating Characteristic Curve (AUC). Risk stratification analysis was conducted across various sociodemographic subgroups. Results: During follow-up, 152 individuals (13.9%) developed cognitive impairment. Higher education level, urban residence, and participation in leisure social activities (e.g., playing mahjong) were independently associated with lower risk of cognitive impairment. The nomogram demonstrated good discriminative performance, with AUCs of 0.728, 0.762, and 0.768, and corresponding time-dependent C-indices of 0.719, 0.761, and 0.767 at 3-, 5-, and 6-year follow-up points, respectively. Calibration plots indicated good agreement between predicted and observed risks. Risk scores varied significantly across subgroups defined by sex, age, education level, and residential location. Kaplan-Meier analyses confirmed the model's effective risk stratification capability. Conclusion: This study presents the first predictive model tailored to cognitive risk heterogeneity among older adults with self-reported hearing loss. By incorporating a brief cognitive test, the nomogram demonstrated reliable performance and holds potential for use in risk stratification, population screening, and personalized preventive interventions. Level of evidence: 2 - Prospective cohort study based on the longitudinal CHARLS data.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001662758700002/metadata.json"
+}

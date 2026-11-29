@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03141",
+  "标题": "学校发展规划:校长引领学校发展的行动纲领",
+  "作者": "张全宝",
+  "年份": "2011-01-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03141/CNKI-JNL-03141.pdf",
+  "pdf_sha256": "31b9cd3b1e9be80e74b057231a3a58a26c42211f88749766810f03c79753e47c",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03141/metadata.json"
+}

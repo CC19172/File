@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02356",
+  "标题": "听障人群信息感知特征的分析",
+  "作者": "何海燕;陈昱",
+  "年份": "2015-03-01",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U02,U04",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02356/CNKI-JNL-02356.pdf",
+  "pdf_sha256": "a4c2f3b297ef68bd9415a15f52ee9023d202ddb7ac2ef544541ee3dfaaa1bc96",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02356/metadata.json"
+}

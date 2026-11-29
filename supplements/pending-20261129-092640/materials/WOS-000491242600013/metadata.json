@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000491242600013",
+  "标题": "Sensorineural Impairments, Cardiovascular Risk Factors, and 10-Year Incidence of Cognitive Impairment and Decline in Midlife: The Beaver Dam Offspring Study",
+  "作者": "Schubert, CR; Cruickshanks, KJ; Fischer, ME; Pinto, AA; Chen, YJ; Huang, GH; Klein, BEK; Klein, R; Pankow, JS; Paulsen, AJ; Dalton, DS; Tweed, TS",
+  "年份": "2019",
+  "DOI": "10.1093/gerona/glz011",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：主代码优先规则：本结论认为教育年限仅协变量，按规则使用E09为主代码，L_level=2；E06/E07等可作辅助，不得重复错误主代码；第2次：教育仅样本描述或统计协变量的关联等级应为L2，而非L0；请设置L_level=2",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000491242600013/WOS-000491242600013.pdf",
+  "pdf_sha256": "20ed04d0fd27aeb1edf989f86448846db2d15cf5c857b818f73cb9fe408a5b70",
+  "摘要": "Background: Sensorineural impairments and cardiovascular risk factors (CVRF) and disease (CVD) in midlife may be important predictors of future cognitive health, but longitudinal studies that include multiple sensorineural measures in middle-aged adults are lacking. Methods: Hearing, vision, and olfaction, and CVRF and CVD were measured at the Beaver Dam Offspring Study baseline (2005-2008) examination. The Mini-Mental State Examination and Trail Making Tests A and B were administered at all phases and additional cognitive function measures were obtained at 5 (2010-2013) and 10 years (2015-2017). Cox proportional hazards models were used to evaluate associations between baseline sensorineural impairments, CVRF, CVD, and 10-year cumulative incidence of cognitive impairment and decline. Results: There were 2,556 participants (22-84 years) without cognitive impairment at baseline and data from at least one follow-up. In a multivariable model including age, sex, education, and head injury, visual impairment (hazard ratio = 2.59, 95% confidence interval = 1.34, 5.02), olfactory impairment (hazard ratio = 3.18, 95% confidence interval = 1.53, 6.59), CVD (hazard ratio = 2.37, 95% confidence interval = 1.24, 4.52), and not consuming alcohol in the past year (hazard ratio = 2.21, 95% confidence interval = 1.16, 4.19) were associated with the 10-year cumulative incidence of cognitive impairment. Current smoking and diabetes were associated with increased risk, and exercise with decreased risk, of 10-year decline in cognitive function. Conclusions: Visual and olfactory impairments, CVRF, and CVD were associated with the 10-year cumulative incidence of cognitive impairment and decline in middle-aged adults. Identifying modifiable factors associated with cognitive decline and impairment in midlife may provide opportunities for prevention or treatment and improve cognitive health later in life.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000491242600013/metadata.json"
+}

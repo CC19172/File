@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-00885",
+  "标题": "微信干预对工人听力防护和认知的影响",
+  "作者": "谢庆堂;张志惠;曾凌宇;杨光;伍灿辉;罗健;赖元南",
+  "年份": "2021-01-27",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "研究对象为职业噪声暴露工人，属于职业卫生与听力保护范畴，并非针对聋/重听人群的教育研究。虽然涉及“听力防护认知教育”，但这是面向听力正常或早期受损工人的预防性健康宣教，不符合I2听障指向（聋/重听人群及其教育）和I3教育内容（D01-D12均针对听障教育或康复）。因此排除。",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-00885/CNKI-JNL-00885.pdf",
+  "pdf_sha256": "c9107017f2ec126b78fb3febb08a71aa32c37fd0d72f3e9db76945004fc9f746",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-00885/metadata.json"
+}

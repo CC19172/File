@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001591745100002",
+  "标题": "Association between the exposome score for schizophrenia and functioning in remitted first-episode psychosis: results from the HAMLETT study",
+  "作者": "Kamphuis, S; Arias-Magnasco, A; Gangadin, S; Begemann, M; Wijnen, B; Veling, W; de Haan, L; Sommer, I; van Os, J; Bakker, PR; Güloksüz, S",
+  "年份": "2025",
+  "DOI": "10.1016/j.schres.2025.09.023",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001591745100002/WOS-001591745100002.pdf",
+  "pdf_sha256": "dc5e8a1682c31e55e9082be12742c8d66d9941d807faa1337eaf8ada399b8630",
+  "摘要": "Background: Environmental risk factors contribute to functional impairment, which can persist even after symptomatic remission of a first episode of psychosis (FEP). To quantify this effect, we calculated the association between exposome score for schizophrenia (ES-SCZ), a cumulative environmental liability score, and functioning in remitted FEP patients. Methods: Data of 286 participants were derived from the HAMLETT study. General functioning was assessed using the Global Assessment of Functioning (GAF) scale at baseline, when participants were in remission for 3-6 months. ES-SCZ was calculated based on previously validated estimates and included childhood adversity domains (emotional and physical neglect; emotional, physical and sexual abuse; and bullying), cannabis use, hearing impairment, and winter birth. The association between ES-SCZ and GAF was evaluated in three multiple linear regression models, with each successive model including additional covariates. Results: ES-SCZ was negatively associated with the GAF score, even after accounting for age, sex at birth, education, migrant status, antipsychotic type, and FEP duration [B = -1.51 (-2.78 to -0.24), p = .022]. This final model explained 8.6 % of the variance (R2) in the GAF score, with ES-SCZ being the primary contributor, accounting for 35.5 % of this explained variance. Conclusions: This study independently replicated the finding that ES-SCZ predicts general functioning in FEP, showing its potential for forecasting functioning in remitted FEP patients.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001591745100002/metadata.json"
+}

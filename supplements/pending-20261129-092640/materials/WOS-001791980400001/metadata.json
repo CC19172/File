@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001791980400001",
+  "标题": "Vocal emotion perception in hearing loss - feasibility of an online training program to improve emotion perception in older adults",
+  "作者": "Schönenberg, A; Wagner, A; Prell, T; Ruttloff, J; Schweinberger, SR; von Eiff, CI",
+  "年份": "2026",
+  "DOI": "10.1016/j.heares.2026.109687",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001791980400001/WOS-001791980400001.pdf",
+  "pdf_sha256": "92d87a065b2016cac795ec5dd6b7421c2c6b6d775a9ef38392332f084766f736",
+  "摘要": "Background: Age-related hearing loss (ARHL) represents a frequent decline in hearing abilities reducing older adults' quality of life. Human communication not only depends on mere sound detection but also on extralinguistic and paralinguistic information like emotions. Understanding the emotions of a conversation partner is vital for connection, but is oftentimes reduced in ARHL. Methods: A feasibility study was conducted on N = 18 (14 female) participants aged 74.6 +/- 6.7 years with ARHL. Basic effectiveness and applicability of an online emotion-perception training was assessed in a pre- and post-training test. The study utilized standardized auditory stimuli of pseudowords spoken in basic emotions (anger, fear, sadness, surprise, happiness and disgust), four of which were trained in a classification task for 30 days. Accuracy improvements were assessed with ANOVA, and feedback regarding feasibility is reported descriptively. Results: 17 of 18 participants showed improvements from pre-to post-training test for trained (F(1,17) = 55.66, p < .001, eta & sup2;G = 0.447), but not for untrained emotions, depending on the specific emotion: significant improvements were found for the trained emotions disgust, happiness and fear, but not for sadness nor the untrained emotions surprise and anger. While the majority of patients managed the training well, open feedback indicated difficulties with the abstractness of the pseudowords and standardized procedure. Conclusion: While a training to improve emotion perception in older adults with ARHL was well-received and indicates first effectiveness, strategies should be developed to consider inter-individual differences, and to improve usability for older adults irrespective of education and technology experience.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001791980400001/metadata.json"
+}

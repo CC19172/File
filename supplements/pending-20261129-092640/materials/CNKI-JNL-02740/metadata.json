@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02740",
+  "标题": "一名特教工作者对“爱”的解读",
+  "作者": "郑方",
+  "年份": "2014-11-19",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "提供的PDF材料中正文文本几乎为空（仅提取到DOI），无法核实研究对象是否为听障群体，也无法判断是否包含符合D01-D12的教育内容。虽然标题提及“特教工作者”，但特殊教育涵盖多种残疾类型，不能仅凭标题推断为听障教育。因缺乏正文证据，无法做出纳入或排除的决定，标记为待核查。",
+  "待核查代码": "U01,U03,U04",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02740/CNKI-JNL-02740.pdf",
+  "pdf_sha256": "5da336c8d44925f253fbf4b6ce777d51a35e3d069dfdc7ec2c7425c9170eac9a",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02740/metadata.json"
+}

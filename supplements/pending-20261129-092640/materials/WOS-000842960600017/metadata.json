@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000842960600017",
+  "标题": "Influence of cochlear implants on hearing-related quality of life: results from Chinese children with cochlear implants entering mainstream education",
+  "作者": "Yang, Y; Gao, JY; Du, HL; Geng, LG; Li, A; Zhao, N; Xu, YQ; Liu, XY; Qian, XY; Gao, X",
+  "年份": "2022",
+  "DOI": "10.1016/j.ijporl.2022.111228",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000842960600017/WOS-000842960600017.pdf",
+  "pdf_sha256": "10940233a19d335f764942ce6306bcc96662d5fc620f59b889e110bf001e6ac1",
+  "摘要": "Objectives: This study aimed to 1) assess the hearing-related Quality of Life (QoL) of children with cochlear implants (CIs) in China and 2) investigate the impact of CI in children and of the socio-demographic backgrounds of their guardians on the hearing-related QoL of children with CIs in the Chinese mainstream education system. Methods: This study used the Mandarin Children with Cochlear Implants: Parental Perspectives questionnaire (MPP), which assessed the communication capability, auditory perception, self-independence, level of happiness with family, social interaction, academic performance, outcome assessment for CI, and level of family support in children with CIs. Both univariate and multiple linear regression analyses were performed to identify the relationship of CI in children and the socio-demographic backgrounds of their guardians with hearing-related QoL in children with CI.Result: A total of 124 responses were collected, and they indicated satisfaction and improvement across all aspects of the MPP Questionnaire. Statistical analysis revealed that an earlier age of cochlear implantation (<= 3 years old) could improve the communication capabilities, self-independence, social interaction performance, and academic performance of children with CIs. In addition, children with CI from the urban regions demonstrated better social interaction performance than that by those from the rural regions of China.Conclusion: CIs can improve hearing-related QoL in children with pre-lingual or congenital hearing loss entering the mainstream education system in China. This study showed that early age of cochlear implantation was critical for successful long-term auditory development and academic achievement in children with CIs in China. Therefore, healthcare professionals and educators in China should advocate for CI for children with severe congenital or pre-lingual hearing loss.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000842960600017/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03142",
+  "标题": "语文教学应提高聋生搜集和处理信息的能力",
+  "作者": "刘德华",
+  "年份": "2011-01-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03142/CNKI-JNL-03142.pdf",
+  "pdf_sha256": "c6f2cf150558ad358c8ab0b1d66bb5c119a4ce4e201b19fea5c68ac22fac9915",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03142/metadata.json"
+}

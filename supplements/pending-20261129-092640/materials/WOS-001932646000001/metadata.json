@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001932646000001",
+  "标题": "Lorlatinib-associated sensorineural deafness in a non-small cell lung cancer patient with ALK-fusion: a Case Report",
+  "作者": "Cai, LJ; Peng, WY; Yang, RX; Wu, J; Luo, CX; Yang, F",
+  "年份": "2026",
+  "DOI": "10.3389/fphar.2026.1969621",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001932646000001/WOS-001932646000001.pdf",
+  "pdf_sha256": "048246c85b710368be32ee824411cd85eec34279cf562b3cb5658c79badd9127",
+  "摘要": "In the era of precision targeted therapy, anaplastic lymphoma kinase (ALK) tyrosine kinase inhibitors (TKIs) have significantly improved survival outcomes for patients with ALK-positive non-small cell lung cancer (NSCLC). The third-generation ALK inhibitor lorlatinib, characterized by superior antitumor activity, a broader spectrum of ALK mutation sites and enhanced central nervous system (CNS) penetrability, has yielded breakthrough clinical benefits. However, lorlatinib has a distinct adverse event profile, with edema, dyslipidemia, central and peripheral nervous system toxicities, posing key clinical management challenges. Herein, we report the first case of an ALK-fusion NSCLC patient who developed peripheral neuropathy, dysarthria, and sensorineural deafness following lorlatinib treatment. While dysarthria and peripheral neuropathy have been previously documented, sensorineural deafness is extremely rare, and no prior reports describe the concurrent and persistent onset of all three symptoms, underscoring the need for enhanced toxicity monitoring and patient education.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001932646000001/metadata.json"
+}

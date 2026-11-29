@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02464",
+  "标题": "新生儿听力障碍早期筛查的临床分析",
+  "作者": "潘金兰",
+  "年份": "2015-10-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U02,U03,U04",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02464/CNKI-JNL-02464.pdf",
+  "pdf_sha256": "0aca3350ba4bcef1db09c39af2d3d21d03c1818787bc4ed7a7567245f46159d1",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02464/metadata.json"
+}

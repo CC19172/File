@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03021",
+  "标题": "特教学校德育与心理教育结合模式新探",
+  "作者": "王珏瑜",
+  "年份": "2012-06-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03021/CNKI-JNL-03021.pdf",
+  "pdf_sha256": "4d415a34bc7608febffaea931f697914ac5a76dd4eef8c4df395ef961bb4d1c8",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03021/metadata.json"
+}

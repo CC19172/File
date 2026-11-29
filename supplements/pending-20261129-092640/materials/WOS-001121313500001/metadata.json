@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001121313500001",
+  "标题": "An Examination of the Social Skills of Preschool-Age Children with Cochlear Implants",
+  "作者": "Kutlu, S; Yücel, E",
+  "年份": "2023",
+  "DOI": "10.21565/ozelegitimdergisi.1277447",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U08",
+  "原清单已有": "是",
+  "pdf_url": "",
+  "pdf_sha256": "",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001121313500001/metadata.json"
+}

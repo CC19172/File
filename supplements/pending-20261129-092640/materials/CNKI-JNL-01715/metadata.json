@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01715",
+  "标题": "山医大二院举办全国耳鼻咽喉头颈外科学术会议",
+  "作者": "任晓辉;张静芳",
+  "年份": "2017-09-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "文献类型为会议新闻/活动报道，非独立学术论文或研究指南，不符合I1基本资格（非独立学术解读/研究）。虽提及聋病基因诊断，但仅为会议议题列表，无实质教育内容分析，故排除。",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01715/CNKI-JNL-01715.pdf",
+  "pdf_sha256": "940901d2a61e8ef3629fd21b40801dfbb20e6c76546181e95a866855945ef09f",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01715/metadata.json"
+}

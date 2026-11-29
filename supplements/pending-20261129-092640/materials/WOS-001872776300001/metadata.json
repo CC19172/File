@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001872776300001",
+  "标题": "Spatial mismatch and mobility barriers: A spatially matched case-control study of special education (SPED) school students",
+  "作者": "Wang, ZJ; Ma, L; Wu, DW; Hu, ZJ; Eboli, L; Mazzulla, G; Yan, XD",
+  "年份": "2026",
+  "DOI": "10.1016/j.jtrangeo.2026.104837",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001872776300001/WOS-001872776300001.pdf",
+  "pdf_sha256": "9f62b11bd078c77c7eb0a6580ff622b891f6f7ddf342a2cbf09857f81a2e36e7",
+  "摘要": "In high-density urban structures, particularly in large cities of the Global South, the acute spatial mismatch between centralized special education resources and dispersed residential populations imposes severe structural constraints on accessibility. While transportation accessibility is a key determinant of inclusive education, the mechanisms of exclusion affecting children with disabilities in this context remain understudied. This study leverages a unique dataset of 491 children with disabilities attending special education (SPED) schools and 982 spatially matched peers in Beijing, employing a multi-stage Spatial Propensity Score Matching (S-PSM) and Firthpenalized multinomial logit (MNL) framework. We identify three interconnected mechanisms of exclusion. First, distance attenuation patterns differ markedly across student groups: students with intellectual disabilities experience a pronounced mobility cliff at approximately 2 km when walking, whereas those with hearing impairments can endure longer walking distances for survival commuting. Second, comparative analysis reveals a non-linear inverted-U pattern of car usage, indicating that the private coping strategy will collapse under hyper-dense urban congestion. Third, the household strategy of renting for education exposes the privatization of public responsibility, where families are forced to convert transport barriers into severe housing burdens. Our findings demonstrate that transport inaccessibility acts as a core mechanism of social exclusion, indicating that effective intervention must address deep-seated spatial inequities rather than transport demand alone in rapidly urbanizing contexts. In this context, we propose three policy recommendations addressing housing support, dedicated school transportation, and inclusive infrastructure.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001872776300001/metadata.json"
+}

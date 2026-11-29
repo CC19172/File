@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000599675500001",
+  "标题": "Screening for GJB2-R143W-Associated Hearing Impairment: Implications for Health Policy and Practice in Ghana",
+  "作者": "Adadey, SM; Quaye, O; Amedofu, GK; Awandare, GA; Wonkam, A",
+  "年份": "2021",
+  "DOI": "10.1159/000512121",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000599675500001/WOS-000599675500001.pdf",
+  "pdf_sha256": "087833a013cd4247773fef5055d3aa0071b7327aa78b449575da8d1314fe6e9c",
+  "摘要": "Genetic factors significantly contribute to the burden of hearing impairment (HI) in Ghana as there is a high carrier frequency (1.5%) of the connexin 26 gene founder variant GJB2-R143W in the healthy Ghanaian population. GJB2-R143W mutation accounts for nearly 26% of causes in families segregating congenital non-syndromic HI. With HI associated with high genetic fitness, this indicates that Ghana will likely sustain an increase in the number of individuals living with inheritable HI. There is a universal newborn hearing screening (UNHS) program in Ghana. However, this program does not include genetic testing. Adding genetic testing of GJB2-R143W mutation for the population, prenatal and neonatal stages may lead to guiding genetic counseling for individual and couples, early detection of HI for at-risk infants, and improvement of medical management, including speech therapy and audiologic intervention, as well as provision of the needed social service to enhance parenting and education for children with HI. Based on published research on the genetics of HI in Ghana, we recommend that the UNHS program should include genetic screening for the GJB2-R143W gene variant for newborns who did not pass the initial UNHS tests. This will require an upgrade and resourcing of public health infrastructures to implement the rapid and cost-effective GJB2-R143W testing, followed by appropriate genetic and anticipatory guidance for medical care.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000599675500001/metadata.json"
+}

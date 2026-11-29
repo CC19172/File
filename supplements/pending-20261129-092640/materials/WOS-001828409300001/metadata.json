@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001828409300001",
+  "标题": "Communicating with deaf and hard of hearing individuals in urgent care",
+  "作者": "Foster, K; Barrows, J; Tailakh, A",
+  "年份": "2026",
+  "DOI": "10.1093/jdsade/enag043",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001828409300001/WOS-001828409300001.pdf",
+  "pdf_sha256": "294fe175bdb793b359813a4cc285df31b9ee54c2377cf11cef23f653c0e8bfa4",
+  "摘要": "Deaf and hard-of-hearing (DHH) individuals continue to experience inequitable access to healthcare despite federal mandates ensuring communication accessibility. Communication barriers between healthcare providers and DHH patients contribute to misunderstandings, undermining quality of care and increasing risk of adverse health outcomes. In the urgent care setting, where time-sensitive decision-making is critical, limited access to communication aids and services such as qualified sign language interpreters can further exacerbate disparities. Emerging technologies such as video remote interpreting (VRI) can bridge communication gaps. This project evaluated communication disparities between DHH individuals and healthcare providers in the urgent care setting and examined the impact of an intervention designed to improve provider awareness, communication practices, and adoption of VRI. It included a standard operations protocol, provider self-assessment, educational video, and pre/post-surveys. Findings indicated increased provider engagement in discussing language barriers and greater willingness to address communication inequities affecting DHH patients. These results suggest that combing provider education with communication protocols and VRI technology may improve equitable care delivery in urgent care settings.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001828409300001/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001158022700001",
+  "标题": "Enhancing risk assessment skills in hazardous environments: Priming with a serious game approach",
+  "作者": "Yrjo, TT; Keren, N; Cena, L; Simpson, SA; Stone, RT",
+  "年份": "2024",
+  "DOI": "10.1016/j.ssci.2023.106402",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001158022700001/WOS-001158022700001.pdf",
+  "pdf_sha256": "447fb530e2b31de21e92db514575e3066d89283c5f450698247b1cd94abc425d",
+  "摘要": "Occupational risk assessments, critical for identifying hazards such as noise, radiation, and air quality, are challenging due to their complex and often invisible nature. In response, we developed AssessVR, a serious game-based simulation tool, designed to enhance risk assessment skills among students and safety professionals. This study included twenty-seven students from three US universities, all of whom had completed a module on Occupational Hearing Loss and risk assessment in an Industrial Hygiene course. These students were assigned to either the Utilitarian or Gamified version of AssessVR for a risk assessment case study. The results indicated that students using the Gamified version of AssessVR tended to perform better in specific risk assessment areas, such as Exposure Assessment and Reference to Exposure Standards. However, this improvement was not uniform across all evaluation metrics. These findings suggest that while AssessVR, particularly its Gamified form, has potential in risk assessment skill acquisition, its effectiveness varies across different assessment areas. This underscores the need for further research and development in serious game-based simulations to optimize their role in enhancing occupational hazards management competencies.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001158022700001/metadata.json"
+}

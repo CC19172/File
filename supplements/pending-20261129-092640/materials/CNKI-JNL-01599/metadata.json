@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01599",
+  "标题": "“精、智、适、融”——浙江省宁波市特殊教育中心学校简介",
+  "作者": "",
+  "年份": "2018-02-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01599/CNKI-JNL-01599.pdf",
+  "pdf_sha256": "8eafe0892ea542f5bc4c844b31ecd3f202e9e79fb18fc9bcca9dbff9de13fafe",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01599/metadata.json"
+}

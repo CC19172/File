@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001915753900001",
+  "标题": "Cross-seasonal thermal comfort and indoor environmental perception of hearing-impaired students in a cold-region special education school",
+  "作者": "She, XY; He, JH; Jiang, L; Wang, ZH; Zhao, LH; Zhen, M",
+  "年份": "2027",
+  "DOI": "10.1016/j.buildenv.2026.115464",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001915753900001/WOS-001915753900001.pdf",
+  "pdf_sha256": "71f23581398762a67242e9acb777b15a9120d6eacdab8cb3817fe5bbab4aca72",
+  "摘要": "This study examined cross-seasonal thermal comfort and indoor environmental quality (IEQ) perceptions among hearing-impaired students in a cold-region special education school. A repeated cross-sectional field survey combined 847 valid questionnaires with concurrent point measurements during winter, transition-season, and summer daytime teaching periods. Thermal sensation, preference, acceptability, PMV performance, and the associations of IEQ domains with overall satisfaction were analysed. The pooled three-campaign sample had neutral operative temperature and standard effective temperature estimates of 18.42 degrees C and 20.46 degrees C, respectively; these estimates apply only to the studied school, climate, and sampling conditions. PMV underestimated thermal sensation by 0.60 vote on average. A context-specific linear calibration reduced MAE by 26.7%, although its R2 was 0.156 and most variation in thermal sensation remained unexplained. In a complete-case hierarchical model (n = 585), lighting comfort had the largest standardized association with overall satisfaction ((3 = 0.206), followed by thermal comfort ((3 = 0.162). The results indicate that thermal operation in comparable classrooms should be coordinated with visual communication conditions, air quality, and acoustic stability. Multi-school and multi-climate validation is required before the reported values are used as design references.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001915753900001/metadata.json"
+}

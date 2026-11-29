@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001484880200003",
+  "标题": "The Analysis of Sociodemographic Modulators of Early Pediatric Cochlear Implantation: The Truth and Myths",
+  "作者": "Sinha, R; Mala, M; Singh, RK",
+  "年份": "2025",
+  "DOI": "10.4103/indianjotol.indianjotol_127_24",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001484880200003/WOS-001484880200003.pdf",
+  "pdf_sha256": "880e7506892e11d9f4c055f3400b5f32d98c27c3f32d807649aaf44a2d477d76",
+  "摘要": "Context: Cochlear implantation has revolutionized the management of profound hearing loss; however, the timing of cochlear implantation can significantly impact outcomes. Aims: This study aims to evaluate the impact of the sociodemographic depictions as modulators of access to an early pediatric expeditious cochlear implantation. Settings and Design: A retrospective observational study of 221 cochlear implant recipients at the institute aged 14 years and below. Materials and Methods: Data on demographic variables, including gender, religion (Hindu, Muslim, Sikh, Christian), urban-rural location, socioeconomic status (SES), family history of congenital deafness, and maternal education, were collected. Maternal education was measured as the highest number of years completed in the education center. Statistical Analysis Used: Preliminary data management and basic statistical analyses were conducted using Microsoft Excel (v16.0). The data were further analyzed using Stata, version 18.0 (StataCorp, College Station, TX, United States). Results: When investigating factors influencing early implantation, urban residence (adjusted odds ratio [OR], 3.12; 95% confidence interval, 1.10-8.85; P = 0.03), and family history of congenital deafness (OR, 5.66; 95% confidence interval, 1.33-2.42; P = 0.01) were associated with increased odds. Non-Hindu religions such as Muslims (relative risk, 4.90; 95% confidence interval, 3.35-7.16; P < 0.001) and others had a relatively higher likelihood of receiving cochlear implantation compared to the Hindu religion. Gender, maternal education, and SES were not associated with early intervention. Conclusions: Families from rural areas, unaware of congenital deafness and certain religious affiliations, may be at increased risk of delayed cochlear implantation.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001484880200003/metadata.json"
+}

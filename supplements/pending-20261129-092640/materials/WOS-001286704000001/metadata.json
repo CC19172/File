@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001286704000001",
+  "标题": "Walking and balance in older adults with age-related hearing loss: A cross-sectional study of cases and matched controls",
+  "作者": "Kolasa, S; Magnussen, LH; Nilsen, RM; Wilhelmsen, KT; Goplen, FK; Nordahl, SHG; Meldrum, D; Berge, JE; Hernes, SS; Steihaug, OM; Bogen, B",
+  "年份": "2024",
+  "DOI": "10.1016/j.gaitpost.2024.07.301",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001286704000001/WOS-001286704000001.pdf",
+  "pdf_sha256": "d7df7c04b18a36f11ea891c1da1596fe13f85996bfe71eeea0369dff668b80ec",
+  "摘要": "Background: Hearing loss (HL) is prevalent in older individuals. It is suggested that there is an association between age-related HL, walking and balance, leading to poorer function and increased risk of falls in older individuals. Research question: Is HL associated with physical performance, gait variability, and postural sway in older adults, and will additional dizziness moderate the effect of HL on balance? Methods: In this cross-sectional study we examined 100 older individuals (age >= 70 years, 60 % females), divided in two groups, with or without age-related HL. Physical function and balance were evaluated by the Short Physical Performance Battery (SPPB), postural sway measured on a force platform (posturography), and balance in walking (gait variability) measured with a body-worn sensor. Multiple linear regression was used to examine the relationships between the variables, with physical function and balance as outcomes and HL as a dichotomous exposure (>30 dB). For all analyses, we further tested if associations were modified by self-reported dizziness. Results: Multiple regression analysis with HL, age, sex, education, diabetes, and cardiovascular disease revealed a significant association between reduced SPPB and HL. Multiple linear regression analysis also showed that HL was associated with increased postural sway on firm surface with eyes open and closed after adjusting for age, sex, education, diabetes, and cardiovascular disease. There was significant association between HL and increased gait variability during dual task walking in all directions after adjusting for age, sex, education, diabetes, and cardiovascular disease. Further, we found that the association between HL and SPPB was significantly stronger in those with dizziness compared with those without dizziness. Dizziness also modified the association of HL with the other SPPB sub-scores but not for the other outcomes of postural sway or gait variability. Significance: In this study, age-related HL was associated with worse physical performance as measured by SPPB, postural sway, and gait variability. This relationship illustrates the importance of assessing physical performance in people with HL to prevent risk of falls and disability.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001286704000001/metadata.json"
+}

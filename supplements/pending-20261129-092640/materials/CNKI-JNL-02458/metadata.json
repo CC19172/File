@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02458",
+  "标题": "聋哑语文课堂教学有效性研究",
+  "作者": "张黎明",
+  "年份": "2015-08-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U02,U03,U04",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02458/CNKI-JNL-02458.pdf",
+  "pdf_sha256": "72663b7cd0e4dd5eb102c2d61cfec9de5d91fee5153ee49f36af11d1a80526f5",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02458/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03047",
+  "标题": "听障生心理补偿教育初探",
+  "作者": "李杜",
+  "年份": "2012-08-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03047/CNKI-JNL-03047.pdf",
+  "pdf_sha256": "74d114000a20a68baf8572b14e9ef72f516f561e720ae36c73c4fc4abd31e334",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03047/metadata.json"
+}

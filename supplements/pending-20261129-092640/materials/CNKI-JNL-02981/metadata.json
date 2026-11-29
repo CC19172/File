@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02981",
+  "标题": "体验也是一种教育",
+  "作者": "阮红秋",
+  "年份": "2012-04-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02981/CNKI-JNL-02981.pdf",
+  "pdf_sha256": "bbac95fe7013a15e6b667626cde5c52f2973b3d14a78d61d970016756ed2c5b7",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02981/metadata.json"
+}

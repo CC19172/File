@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03700",
+  "标题": "日本儿童服务机构的特殊教育",
+  "作者": "彭嘉琳",
+  "年份": "2008-07-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03700/CNKI-JNL-03700.pdf",
+  "pdf_sha256": "55f1a941f7ab0265fc2428c4a48c00fe507cbb3998db759f7c4c72cd8734d12d",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03700/metadata.json"
+}

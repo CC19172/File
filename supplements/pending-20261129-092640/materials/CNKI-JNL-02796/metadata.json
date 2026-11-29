@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02796",
+  "标题": "谈面向听障生的计算机科学与技术专业教学计划的制订",
+  "作者": "赵卫绩;刘井莲;马春华;张继山",
+  "年份": "2013-04-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02796/CNKI-JNL-02796.pdf",
+  "pdf_sha256": "f2528ac88bda70433b713ae3840a6eb273bef7269b3991b04cf3679a8a0a9792",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02796/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01960",
+  "标题": "花开有声,梦想启程",
+  "作者": "",
+  "年份": "2016-09-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01960/CNKI-JNL-01960.pdf",
+  "pdf_sha256": "d7b88feeaeec0d85c7a7ce77dc95343ef464d45590fc25a851864aff67801f4c",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01960/metadata.json"
+}

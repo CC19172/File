@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001920597200001",
+  "标题": "Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study",
+  "作者": "Schoonover, T; Horton, E; Frawley, C; Bradley, K",
+  "年份": "2026",
+  "DOI": "10.1177/00343552261496453",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U10",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/WOS/WOS-001920597200001/WOS-001920597200001.pdf",
+  "pdf_sha256": "a98b9df60d321f3bd8425c98daa8b5b43cf3e8f16707816878d333be1c7c4d82",
+  "摘要": "Including graphic memoirs in counseling courses offers a creative approach to enhancing counselors-in-training's (CITs) understanding of ableism and its harmful effects. While conceptual literature is abundant on the use of creative pedagogy in counselor education, there is limited empirical research on its impact on students. Even less research exists on how creative pedagogy influences CIT's views on ableism. This pilot study is the first in counselor education to use quantitative data, comparing experimental and control groups, to evaluate the impact of a graphic memoir on reducing ableism among CITs.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001920597200001/metadata.json"
+}

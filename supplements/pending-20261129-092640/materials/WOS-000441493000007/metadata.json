@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000441493000007",
+  "标题": "Linguistic and behavioral performance of bilingual children with hearing loss",
+  "作者": "Vukkadala, N; Pereza, D; Cabala, S; Kapur, C; Chan, DK",
+  "年份": "2018",
+  "DOI": "10.1016/j.ijporl.2018.06.020",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000441493000007/WOS-000441493000007.pdf",
+  "pdf_sha256": "a5848af40b8ee50348cbe6f087646852409e9358e964444cf703ebefcba20646",
+  "摘要": "Objective: To compare the English and non-English language performance of deaf or hard-of-hearing (DHH) children raised in homes where English was not the primary language to their typically hearing peers from similar language backgrounds. Methods: Case control study of bilingual DHH children with unilateral or bilateral non-fluctuating hearing loss defined as the most recent PTA between 26 and 70 dB in one or both ears. Typically hearing controls included bilingual siblings and children recruited from the General Pediatrics practice. Subjects completed the OWLS-II, a validated English language proficiency tool. The subject's parents completed the Child Behavioral Checklist, an assessment of problem behavior; the Student Oral Language Observation Matrix (SOLOM), an assessment of the child's non-English home language; and a study questionnaire on the child's medical, social, and language history. Results: 26 typically hearing controls, 15 children with bilateral hearing loss, and 18 children with unilateral hearing loss participated. The groups were similar in age, sex, insurance status, place of birth, age at arrival in the US, and maternal education status. Performance on the English language oral composite was significantly lower amongst the bilateral hearing loss group (BHL: 66.9, 95% CI [56.2-77.7]; UHL: 82.9, 95% CI [75.6-90.2]; NH: 84.4, 95% CI [79.5-89.3], p = 0.002). Performance on the SOLOM was significantly lower in bilateral hearing loss group. (BHL: 18.6, 95% CI [15.9-21.3]; UHL: 19.8, 95% CI [17.1-22.4]; NH: 22.3, 95% CI [20.6-24.0], p = 0.036). Conclusions: Bilingual children with bilateral hearing loss are at increased risk for poor oral expressive and receptive language development. These children comprise a particularly vulnerable population who might benefit from additional focused interventions to support their language development.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000441493000007/metadata.json"
+}

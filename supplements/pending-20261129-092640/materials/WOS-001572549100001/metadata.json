@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001572549100001",
+  "标题": "Does General Education Lead to Higher Educational Attainment? Nuanced Insights From French Retrospective Longitudinal Data",
+  "作者": "Bouchet, C",
+  "年份": "2026",
+  "DOI": "10.1177/10442073251370993",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001572549100001/WOS-001572549100001.pdf",
+  "pdf_sha256": "9adaad40a9337ac035c3134ad8da3564215140eef4c8b51aa24966af43494143",
+  "摘要": "This article used regression analysis of retrospective longitudinal data from the 2011 French Employment Survey to estimate the effect on educational attainment of different school settings across facilities and subgroups of children with disabilities. Controlling for impairments and sociodemographics, educational achievement was significantly lower for individuals who attended a special classroom, a special school, or, more markedly, did not attend any school as compared to those who attended only a general education classroom. However, interaction effects revealed that it was primarily for those with a cognitive impairment and those from higher socioeconomic backgrounds that special school outcomes were lower than general education outcomes. There was little or no difference for those with a major hearing impairment, a major mobility impairment, or disadvantaged backgrounds. These results call for careful attention to the diversity of facilities and audiences when evaluating the direct and indirect effects of educational policies on people with disabilities.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001572549100001/metadata.json"
+}

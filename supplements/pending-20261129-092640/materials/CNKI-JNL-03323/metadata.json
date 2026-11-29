@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03323",
+  "标题": "让职业教育为聋生插上腾飞的翅膀——湖北省武汉市第二聋校职业教育纪实",
+  "作者": "吴永平;湘明",
+  "年份": "2010-02-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01;U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03323/CNKI-JNL-03323.pdf",
+  "pdf_sha256": "c2ef51e8727fc5100a14f1382dc100ac1981434fdb7efaeff54cd39f444e3243",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03323/metadata.json"
+}

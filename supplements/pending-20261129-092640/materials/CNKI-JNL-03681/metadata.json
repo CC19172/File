@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03681",
+  "标题": "赏识教育的反思",
+  "作者": "李亚平",
+  "年份": "2008-01-23",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "文献标题及来源显示其主题为一般性的“赏识教育”反思，未提及聋人、重听或听力损失人群。根据规则I2，研究对象必须指向听障人群或其相关教育环境。由于缺乏听障指向，且无证据表明包含听障专项分析，故排除。",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03681/CNKI-JNL-03681.pdf",
+  "pdf_sha256": "3ea8e4b00ac0776a45438435b869ae4a4cecb7a5642d1e18fe1938b390485b29",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03681/metadata.json"
+}

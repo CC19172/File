@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01909",
+  "标题": "聋生性教育的现状调查与分析——以铜仁市特殊教育学校为例",
+  "作者": "陆艳;邢明明",
+  "年份": "2016-11-28",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01909/CNKI-JNL-01909.pdf",
+  "pdf_sha256": "ed65c40a7f17fe8b33be9ede3a7c52af70b430749fd76ec5465f0b04f4c0b60f",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01909/metadata.json"
+}

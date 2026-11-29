@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-A1971L138600007",
+  "标题": "EDUCATION OF DEAF IN CANADA",
+  "作者": "MACDOUGALL, JC",
+  "年份": "1971",
+  "DOI": "10.1037/h0082160",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U08",
+  "原清单已有": "是",
+  "pdf_url": "",
+  "pdf_sha256": "",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1971L138600007/metadata.json"
+}

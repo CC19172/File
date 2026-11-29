@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04370",
+  "标题": "浅谈聋生“生存能力”培养",
+  "作者": "冯汉平",
+  "年份": "2003-05-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04370/CNKI-JNL-04370.pdf",
+  "pdf_sha256": "e4157e37a11e69bcea78e498e2769273c8d7b86765e745cf9ae8510a180ccf16",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04370/metadata.json"
+}

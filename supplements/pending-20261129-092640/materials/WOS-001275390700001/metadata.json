@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001275390700001",
+  "标题": "Inclusive Deaf Education Enabled by Artificial Intelligence: The Path to a Solution",
+  "作者": "Coy, A; Mohammed, PS; Skerrit, P",
+  "年份": "2025",
+  "DOI": "10.1007/s40593-024-00419-9",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001275390700001/WOS-001275390700001.pdf",
+  "pdf_sha256": "f9f7625eea3dab45b0bf1f843756bcab6ba8baa211240f02c670d17b020433f7",
+  "摘要": "Deaf learners in the Global South struggle to access equitable education, in particular, there are few instances where they can be facilitated in inclusive classrooms. The challenges include a lack of teachers that can sign proficiently, the unavailability of interpreters and few teachers trained in Deaf education. This paper explores the potential and challenges of an approach that aims to facilitate real-time communication between Deaf students and non-signing teachers, by combining speech and language technologies, computer vision, machine translation and 3-D avatars, all underpinned by artificial intelligence. A closed-loop solution is proposed that takes advantage advances in gesture recognition, machine translation and speech and language technologies to allow for communication between Deaf students and hearing teachers, both using their preferred medium of communication. A focus group was held with members of the Deaf community to gauge their interest and concerns about the proposed system. The results revealed a fair level of curiosity and concern. Five major themes emerged: Avatar Effectiveness and Realism; Language and Cultural Considerations; Resource and Cost Concerns; Real-time Translation Challenges and Community Involvement and Feedback. The results revealed important issues concerning bilingual-bicultural access for the hearing teacher and the need for sign language production systems to factor in the nuances of unfamiliar concepts, essentially emulating the role of Deaf Relay Interpreters.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001275390700001/metadata.json"
+}

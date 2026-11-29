@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000463126600008",
+  "标题": "Digital transformation to support literacy teaching to deaf Children: From storytelling to digital interactive storytelling",
+  "作者": "Flórez-Aristizábal, L; Cano, S; Collazos, CA; Benavides, F; Moreira, F; Fardoun, HM",
+  "年份": "2019",
+  "DOI": "10.1016/j.tele.2018.09.002",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000463126600008/WOS-000463126600008.pdf",
+  "pdf_sha256": "16eab8af07c0b4818cd5c3019f72d9585f1cd2d7ebb4d0eed26c78ff4e66e40d",
+  "摘要": "Currently, learning technologies are transforming and modifying educational systems with impressive progress of Information and Communication Technologies. Furthermore, when these technologies are available, accessible, usable and affordable, they represent more than just a transformation for people with disabilities, they represent real opportunities with access to an inclusive education and help to overcome the obstacles they meet in classical educational systems. In this paper we present some experiences using technology to support literacy teaching for deaf children through a storytelling technique.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000463126600008/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01173",
+  "标题": "医学听障生随专业就读融合教育支持服务体系建设研究——以滨州医学院为例",
+  "作者": "马慧莹;曹同涛",
+  "年份": "2019-10-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：未知证据ID:P012-B001-S001、未知证据ID:P012-B001-S002、未知证据ID:P007-B001-S001、未知证据ID:P008-B001-S001；第2次：未知证据ID:P012-B001-S001、未知证据ID:P012-B001-S002、未知证据ID:P007-B001-S001、未知证据ID:P008-B001-S001",
+  "待核查代码": "U10",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01173/CNKI-JNL-01173.pdf",
+  "pdf_sha256": "5361a169a17cb00ec74ece7149b52d139359863ab519d0b97a2798ba018d9eb6",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01173/metadata.json"
+}

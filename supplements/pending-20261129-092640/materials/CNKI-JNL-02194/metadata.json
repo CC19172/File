@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02194",
+  "标题": "信息技术在听障学生思想品德教学中的应用",
+  "作者": "高婷婷",
+  "年份": "2016-02-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02194/CNKI-JNL-02194.pdf",
+  "pdf_sha256": "fe25593b58278bad57e237dd05d906ce45c1a512a2b3905dfff99c5cc5fe9a5e",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02194/metadata.json"
+}

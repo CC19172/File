@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03160",
+  "标题": "特殊教育教学实践形式与理论探讨",
+  "作者": "班东杰;尹天天;张百慧;贺璐;顿中萍;邵伟婷;李思明;陈建军;袁静;孙静;王明玥;焦彗颖;姚艳丽;刘扬;姜秋立;王男;杨红菊;赵慧舒;韩庆巍",
+  "年份": "2011-02-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03160/CNKI-JNL-03160.pdf",
+  "pdf_sha256": "1ecd4fa7f9130f4dff5ba5f1c387ec956939ed57183ee97db0438f5f0f1ab9aa",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03160/metadata.json"
+}

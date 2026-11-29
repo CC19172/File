@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02577",
+  "标题": "特殊教育学校开展职业教育的现状分析及对策研究——以甲、乙两所特殊教育学校为例",
+  "作者": "董金月",
+  "年份": "2014-03-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02577/CNKI-JNL-02577.pdf",
+  "pdf_sha256": "aa9aa039c27e0da3c5c15a312759064fc764778ee20c468f220b7cc9204028a4",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02577/metadata.json"
+}

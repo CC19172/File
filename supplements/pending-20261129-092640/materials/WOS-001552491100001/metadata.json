@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001552491100001",
+  "标题": "The Laterality of Age-related Hearing Loss and Cognition",
+  "作者": "Chern, A; Irace, AL; Golub, JS",
+  "年份": "2022",
+  "DOI": "10.1097/ONO.0000000000000008",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001552491100001/WOS-001552491100001.pdf",
+  "pdf_sha256": "02261c8786c76f9a0f1ef27bd531db3c41021c84e0021f3eef19cb942f7febee",
+  "摘要": "Objectives:To analyze the association between neurocognitive performance and age-related hearing loss in the right and left ear, individually.Design:Subjects included 5277 participants (>= 50 years) from the general Hispanic population who underwent audiometric testing in a US multicentered epidemiologic study. Linear regression was performed to assess the cross-sectional association between cognitive performance (Digit Symbol Substitution Test [DSST], Word Frequency Test, Spanish-English Verbal Learning Test [SEVLT] 3 Trials, SEVLT Recall, and Six-Item Screener) and hearing in each ear (4-frequency pure-tone average), adjusting for age, sex, education, cardiovascular disease, and hearing aid use.Results:Mean age was 58.4 +/- 6.2 years; 3254 (61.7%) were women. Mean pure-tone averages were 20.2 +/- 11.7 dB (right ear) and 20.2 +/- 12.3 dB (left ear). Multivariable regression demonstrated significant associations between all cognitive tests and hearing loss in both ears.Conclusions:Worsening hearing loss in the right and left ear was associated with decreased performance across all tests. No laterality in the association was demonstrated.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001552491100001/metadata.json"
+}

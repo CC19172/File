@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001717558500001",
+  "标题": "Cognitive Shifting Ability Does Not Predict Self-Perceived Hearing Difficulties in Adult Hearing-Aid Users",
+  "作者": "Luccini, FM; Danielsson, H; Stenbäck, V; Ng, EHN; Holmer, E",
+  "年份": "2026",
+  "DOI": "10.1177/23312165261433705",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001717558500001/WOS-001717558500001.pdf",
+  "pdf_sha256": "d877c3a8c0eace129e8927fd84f0f987dda726c8b167ffb6db8f0e0a87bfa042",
+  "摘要": "Age-related hearing loss (ARHL) often leads to hearing difficulties, impacting communication and daily functioning even among hearing-aid users. While hearing loss and cognitive functions, such as cognitive shifting ability, have been proposed as predictors of hearing difficulties, their specific contributions remain unclear. This study investigated whether hearing loss and cognitive shifting ability predict self-reported hearing difficulties across the Speech, Spatial, and Qualities of Hearing Scale questionnaire (SSQ) subscales in adults with ARHL who use hearing aids, and whether sex moderates these associations, while controlling for age and level of education. A total of 215 adults underwent audiometry, completed a cognitive flexibility task, and answered the SSQ questionnaire, of which 203 (89 females) were included in our analysis. Hierarchical multiple regression analyses revealed that less hearing loss predicted lower levels of hearing difficulties in the three subscales of the SSQ, and higher education level was a significant predictor of less reported difficulties in the Speech and Spatial subscales. Contrary to our expectations, cognitive shifting ability was not associated with hearing difficulties in any subscale, nor did sex moderate the associations between cognitive shifting ability, degree of hearing loss and hearing difficulties. The findings highlight the influence of hearing loss and education on self-reported hearing difficulties and suggest that cognitive shifting ability does not play a significant role. Future studies should explore other cognitive and demographic factors that might contribute to hearing difficulties in hearing-aid users.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001717558500001/metadata.json"
+}

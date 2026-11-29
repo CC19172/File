@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02983",
+  "标题": "南京特院举行2012年全国聋人单招考试",
+  "作者": "孙家文",
+  "年份": "2012-04-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02983/CNKI-JNL-02983.pdf",
+  "pdf_sha256": "b65150c9a0a90a1a6f08172777b2d9cfcd6a2a81754bf5ab45976700c01747fe",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02983/metadata.json"
+}

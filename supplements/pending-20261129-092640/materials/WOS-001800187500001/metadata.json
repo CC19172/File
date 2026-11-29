@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001800187500001",
+  "标题": "Hearing loss and postural balance performance in adults and the elderly in ELSA-Brazil",
+  "作者": "Padilha, FYOMM; Guesser, VM; Rabelo, CM; Moreira, RR; Santos, ID; Bensenor, IM; Lotufo, PA; Samelli, AG",
+  "年份": "2026",
+  "DOI": "10.11606/s1518-8787.2026060007332",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001800187500001/WOS-001800187500001.pdf",
+  "pdf_sha256": "d4568a1ff0380c5214535c3150df412893395796a74496009e224a458856a9f2",
+  "摘要": "OBJECTIVE: To investigate the association between hearing loss and postural balance in adults and the elderly participating in the Estudo Longitudinal da Sa & uacute;de do Adulto (ELSA-Brazil-Longitudinal Study of Adult Health). METHODS: Cross-sectional studywith data from the fourth wave (2020-2025) ofELSA-Brazil, in the center of S & atilde;o Paulo. Sociodemographic, clinical, and audiological variables were analyzed. Hearing loss was defined by the average of the tonal thresholds (> 25 dBHL) in different criteria: PTA (0.5 kHz-2kHz), speech-frequency PTA (0.5 kHz-4kHz), and high-frequency PTA (3 kHz-8kHz), considering the better and the worst hearing ear. Balance was assessed using the modified Romberg test, in four progressive conditions (eyes open on a firm surface, eyes closed on a firm surface, eyes open on a soft surface, and eyes closed on a soft surface), with a binary classification (pass/fail). The outcome was performance in the balance test. RESULTS: Atotal of540 participants were assessed, mostlywomen, self-declared white, mean age of63.1 years, mean Body Mass Index (BMI) of 28.4 kg/m(2,) with higher education and income between R$ 1,245.00 and R$ 3,319.00. The rate ofbalance failure was 13.3%. The prevalence ofhearing loss ranged from 13.7% to 59.8%, depending on the criteria used. There was an association between hearing loss and worse performance in the balance test, especially for high-frequency PTA. In the logistic regression models, there was a significant association between the explanatory variable age and failure in the balance test. After excluding the age variable, there was an association for hearing loss, BMI, schooling, and income. CONCLUSION: There was an association between hearing loss and poorer balance performance. The highest proportion of failures was for the hearing loss criterion that included high frequencies. Age was the most relevant explanatory variable in balance test performance, in addition to hearing loss, schooling, income, and BMI, emphasizing the need for a multifactorial view of this function.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001800187500001/metadata.json"
+}

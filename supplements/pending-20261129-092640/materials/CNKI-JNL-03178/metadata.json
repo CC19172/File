@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03178",
+  "标题": "呼伦贝尔草原上的璀璨明珠——内蒙古呼伦贝尔市特殊教育中心办学纪实",
+  "作者": "丁宇",
+  "年份": "2011-04-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03178/CNKI-JNL-03178.pdf",
+  "pdf_sha256": "3e0e628d9fbf061e991445d7a7e817e68cb2866ba03840e4a9dd0f38a94eb157",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03178/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02984",
+  "标题": "高职听障生语文校本教材的开发策略",
+  "作者": "傅敏",
+  "年份": "2012-04-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02984/CNKI-JNL-02984.pdf",
+  "pdf_sha256": "28f312ab48b4c0612ac99029ad51b02a0d260281dfea8eae72d6ef8b8aff4b9f",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02984/metadata.json"
+}

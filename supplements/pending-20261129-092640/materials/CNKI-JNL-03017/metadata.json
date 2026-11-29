@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03017",
+  "标题": "相谐相融 且歌且行——江苏省徐州市特殊教育发展掠影",
+  "作者": "于国宁",
+  "年份": "2012-06-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03017/CNKI-JNL-03017.pdf",
+  "pdf_sha256": "b235ac88b1e12c299106e642d6cd0fad4d7f397dc67652032a358ac6049cef24",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03017/metadata.json"
+}

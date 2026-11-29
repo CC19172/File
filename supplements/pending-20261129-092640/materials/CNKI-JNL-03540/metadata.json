@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03540",
+  "标题": "现代日本的聋教育及其启示",
+  "作者": "徐雪娇",
+  "年份": "2009-08-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03540/CNKI-JNL-03540.pdf",
+  "pdf_sha256": "8ea1f7bca075c36fc8fa951bc87044e2e5c1b762bf554952bade0b17539410a5",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03540/metadata.json"
+}

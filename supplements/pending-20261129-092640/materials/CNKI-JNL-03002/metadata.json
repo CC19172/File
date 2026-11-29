@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03002",
+  "标题": "盐城开展全市特校课堂教学展评活动",
+  "作者": "严彦",
+  "年份": "2012-05-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03002/CNKI-JNL-03002.pdf",
+  "pdf_sha256": "675b5a66dfa97766cd21070c08e3db45325c693891344316be3e8fb5a2c61ae5",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03002/metadata.json"
+}

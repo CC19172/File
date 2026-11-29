@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000200674000015",
+  "标题": "Functional examination of hearing; Deaf-mutism and education of the deaf",
+  "作者": "Sonnenschein, R",
+  "年份": "1931",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U08",
+  "原清单已有": "是",
+  "pdf_url": "",
+  "pdf_sha256": "",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000200674000015/metadata.json"
+}

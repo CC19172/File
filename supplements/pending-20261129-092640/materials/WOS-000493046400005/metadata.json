@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000493046400005",
+  "标题": "Signing Exact English Transliteration: Effects of Speaking Rate and Lag Time on Production Accuracy",
+  "作者": "Krause, JC; Murray, NJ",
+  "年份": "2019",
+  "DOI": "10.1093/deafed/enz013",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000493046400005/WOS-000493046400005.pdf",
+  "pdf_sha256": "b2c80265bff29c4546877c9b018bcd0c65b45a0bfc7a423e2f0da744a9975a24",
+  "摘要": "This paper is the third in a series concerned with the level of access provided to deaf and hard of hearing children who rely on interpreters to access classroom communication. The first two papers focused on the accuracy and intelligibility of educational interpreters who use Cued Speech (CS); this study examines the accuracy of those who use Signing Exact English (SEE). Accuracy, or the proportion of the message correctly produced by the interpreter, was evaluated in 12 SEE transliterators with varying degrees of experience at three different speaking rates (slow, normal, and fast). Results were similar to those previously reported for CS transliterators: (a) speaking rate had a large negative effect on accuracy, primarily due to increased frequency of omissions, (b) the effect of lag time on accuracy was also negative, but relatively small, accounting for just 8% of the variance, and (c) highly experienced transliterators were somewhat more accurate than transliterators with minimal experience, although experience alone did not guarantee accuracy. Lastly, like their CS counterparts, the overall accuracy of the 12 SEE transliterators, 42% on average, was low enough to raise serious concerns about the quality of transliteration services that (at least some) children receive in educational settings.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000493046400005/metadata.json"
+}

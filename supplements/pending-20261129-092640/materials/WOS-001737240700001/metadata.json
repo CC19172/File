@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001737240700001",
+  "标题": "Effects of hearing aid use on memory, executive function, and cognitive impairment among older adults with hearing loss: a systematic review and meta-analysis",
+  "作者": "Liu, GW; Zhang, ZY; Yang, Y; Huang, YQ; Huang, YJ; Zhang, YM; Luo, YA",
+  "年份": "2026",
+  "DOI": "10.1093/geronb/gbag033",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001737240700001/WOS-001737240700001.pdf",
+  "pdf_sha256": "fa5fd278fd4d3fe3b36c7ded049d5bec38ef257eb5bf8da51a0f6441f1316b3b",
+  "摘要": "Objectives This study aimed to investigate the effects of hearing aid use on various cognitive domains (global cognition, memory, executive function/attention) and the risk of cognitive impairment, and to analyze how these effects differ across sociodemographic factors and severity of cognitive decline among older adults with hearing loss.Methods PubMed, Web of Science, Cochrane, CNKI, and Wanfang databases were searched, with a search period from the establishment of the database to May 1, 2025. Standardized mean difference (SMD) was used to synthesize data on different cognitive function domains, and odds ratio (OR) and relative risk (RR) were used to synthesize data on cognitive impairment incidence. Subgroup analyses by age, sex, study design, degree of hearing loss, years of education, and whether with dementia or high risk for dementia were conducted to explore the source of heterogeneity.Results Forty-six studies (N = 231,565) were included. Hearing aid use was associated with improved global cognition (SMD = 0.27, 95% CI 0.08, 0.45), memory (SMD = 0.13, 95% CI: 0.09, 0.18), and executive function/attention (SMD = -0.12, 95% CI: -0.20, -0.04), along with a decreased risk of cognitive impairment (RR = 0.84, 95% CI: 0.80, 0.88) among older adults with hearing loss. The effects of hearing aid use differed across subgroups based on age, sex, degree of hearing loss, years of education, and dementia status.Discussion Cognitive benefits of hearing aid use were found among older adults with hearing loss, with mixed evidence based on different domains. Personalized interventions among individuals with different characteristics were recommended in the hearing aids rehabilitation.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001737240700001/metadata.json"
+}

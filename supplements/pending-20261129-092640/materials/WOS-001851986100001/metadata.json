@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001851986100001",
+  "标题": "Hearing-related quality of life in children with otitis media with effusion: The impact of hearing loss presence and laterality",
+  "作者": "Hira, B; Alkaya, M; Yuksel, M; Nemli, N; Dogan, M",
+  "年份": "2026",
+  "DOI": "10.1016/j.ijporl.2026.112977",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001851986100001/WOS-001851986100001.pdf",
+  "pdf_sha256": "c64af927af00657f404bbed3bc6eb11b14a837d24466f9b4cc5e24cb420d6c12",
+  "摘要": "Objective: To evaluate hearing-related quality of life in children aged 7-12 years with otitis media with effusion (OME) and determine whether it differs according to hearing loss presence and laterality. Methods: This prospective cross-sectional single-center study included consecutive children aged 7-12 years with OME. Diagnosis was established using otoscopic/otomicroscopic findings and tympanometric assessment. Hearing status was classified according to pure-tone average from air-conduction thresholds at 0.5, 1, 2, and 4 kHz, and patients were categorized into three groups: no hearing loss, unilateral hearing loss, and bilateral hearing loss. Hearing-related quality of life was assessed using the Turkish adaptation of the Quality of Life Questionnaire for Children with Hearing Loss. Results: A total of 115 children were included: 36 had no hearing loss, 38 had unilateral hearing loss, and 41 had bilateral hearing loss. Age and sex distributions were similar across groups. Environment, activity, emotion, and total scores differed significantly among groups, with the highest scores in children without hearing loss and the lowest in those with bilateral hearing loss. All pairwise comparisons remained significant after correction for multiple testing. Effect sizes were large, particularly for the total score (epsilon 2 = 0.777; 95% CI, 0.711-0.844). Maternal education level, number of siblings, and symptom duration also differed significantly. Conclusion: Hearing-related quality of life in school-aged children with OME is associated with both hearing loss presence and laterality. Bilateral hearing loss showed the greatest impairment, while unilateral hearing loss was also associated with significantly reduced quality of life. These findings indicate that unilateral involvement should not be overlooked in clinical evaluation and follow-up.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001851986100001/metadata.json"
+}

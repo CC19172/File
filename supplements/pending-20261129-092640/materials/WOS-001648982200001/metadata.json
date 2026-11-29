@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001648982200001",
+  "标题": "Sign Dance Maker: A Generative AI-Assisted Framework for Inclusive Music Performance Support for Sign Language Interpreters",
+  "作者": "Moon, J; Choi, Y; Hong, JH; Kim, KJ",
+  "年份": "2026",
+  "DOI": "10.1080/10447318.2025.2596857",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001648982200001/WOS-001648982200001.pdf",
+  "pdf_sha256": "c168dd8b0b970c649ad47edc645a85d654610f0878e4cf18853d10e8e21f02ca",
+  "摘要": "Inclusive musical performances have been crucial in bridging the gap between hearing and Deaf communities, with sign language interpreters playing a vital role. However, these interpreters face significant challenges regarding musical expression and translation efficiency. We introduce a generative AI-based Sign Dance Maker (SDM) tool to address these issues. Informed by focus group interviews with four experienced music sign language interpreters, we designed SDM to integrate a fine-tuned dance generation model with a Large Language Model. This system enables text-based 3D motion editing, specifically supporting visual feedback and a streamlined translation process. A user study with 10 interpreters confirmed that SDM enhances creative expression while reducing cognitive burden in both qualitative and quantitative measures. Beyond performance applications, our findings suggest potential extensions to sign language education and improving accessibility in essential services, contributing to more inclusive cultural experiences through AI-assisted sign dance creation.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001648982200001/metadata.json"
+}

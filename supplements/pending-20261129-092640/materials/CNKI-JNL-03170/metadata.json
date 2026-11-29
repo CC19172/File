@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03170",
+  "标题": "展望未来 迎接春天",
+  "作者": "许家成",
+  "年份": "2011-03-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03170/CNKI-JNL-03170.pdf",
+  "pdf_sha256": "3510c55d46d3790ba083a17608462a4036eec0a4238f6412cc528cd51930f187",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03170/metadata.json"
+}

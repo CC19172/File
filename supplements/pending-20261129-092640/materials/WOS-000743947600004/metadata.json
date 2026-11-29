@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000743947600004",
+  "标题": "Deaf Children's ASL Vocabulary and ASL Syntax Knowledge Supports English Knowledge",
+  "作者": "Hoffmeister, R; Henner, J; Caldwell-Harris, C; Novogrodsky, R",
+  "年份": "2022",
+  "DOI": "10.1093/deafed/enab032",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000743947600004/WOS-000743947600004.pdf",
+  "pdf_sha256": "ddc5ffa31374170e80f12495783fa68c7c667b49c6c43e0397b629417b67bd90",
+  "摘要": "The current study contributes empirical data to our understanding of how knowledge of American Sign Language (ASL) syntax aids reading print English for deaf children who are bilingual and bimodal in ASL and English print. The first analysis, a conceptual replication of Hoffmeister (2000), showed that performance on the American Sign Language Assessment Instrument correlated with the Sanford Achievement Test-Reading Comprehension (SAT-RC) and the Rhode Island Test of Language Structures (RITLS, Engen & Engen, 1983). The second analysis was a quantile regression using ASL assessments to predict English print abilities. Different ASL skills were important for English reading comprehension (SAT-RC) versus understanding English syntax (RITLS); the relationship between ASL skills and English print performance also varied for students at different English print ability levels. Strikingly, knowledge of ASL syntax was robustly correlated with knowledge of English syntax at all ability levels. Our findings provide novel and strong evidence for the impact of ASL on the development of English literacy.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000743947600004/metadata.json"
+}

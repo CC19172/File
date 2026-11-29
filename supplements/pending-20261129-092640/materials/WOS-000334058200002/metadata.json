@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000334058200002",
+  "标题": "Prominent Messages in Television Drama Switched at Birth Promote Attitude Change Toward Deafness",
+  "作者": "An, SK; Paine, LE; McNiel, JN; Rask, A; Holder, JT; Varan, D",
+  "年份": "2014",
+  "DOI": "10.1080/15205436.2013.804934",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U08",
+  "原清单已有": "是",
+  "pdf_url": "",
+  "pdf_sha256": "",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000334058200002/metadata.json"
+}

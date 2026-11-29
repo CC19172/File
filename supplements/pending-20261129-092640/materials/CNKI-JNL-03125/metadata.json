@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03125",
+  "标题": "人人有技能 个个有特长——江苏省昆山市爱心学校特色教育扫描",
+  "作者": "",
+  "年份": "2012-11-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03125/CNKI-JNL-03125.pdf",
+  "pdf_sha256": "17234623c5686460aa722186c638fa7c39c0ff5d7c64d8f5721368307bd22e05",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03125/metadata.json"
+}

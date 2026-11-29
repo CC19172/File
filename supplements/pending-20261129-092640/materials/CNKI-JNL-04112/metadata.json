@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04112",
+  "标题": "道德教育重在育心",
+  "作者": "刘琴",
+  "年份": "2005-02-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04112/CNKI-JNL-04112.pdf",
+  "pdf_sha256": "e57535b57ece71da6e5d65d9ae591637b8e8feb91a015197b7b9f147ea7ed605",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04112/metadata.json"
+}

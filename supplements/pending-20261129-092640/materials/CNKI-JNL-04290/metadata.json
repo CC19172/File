@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04290",
+  "标题": "随班就读聋童与聋校聋童心理行为的调查分析",
+  "作者": "阮明慧;连勇",
+  "年份": "2004-08-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04290/CNKI-JNL-04290.pdf",
+  "pdf_sha256": "68c404f459c9ebcde3adc098bb42169d1ea220d9f448c3b0eeff7f773c679350",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04290/metadata.json"
+}

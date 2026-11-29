@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03208",
+  "标题": "试论聋校沟通与交往课程的实施原则",
+  "作者": "陈建军",
+  "年份": "2011-06-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03208/CNKI-JNL-03208.pdf",
+  "pdf_sha256": "39ec48de6d1259404aeff7c336bce1e161187d50bf48be6d4225342fbda2b761",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03208/metadata.json"
+}

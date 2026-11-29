@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001441612300001",
+  "标题": "Mutation spectrum of GJB2, SLC26A4 and mtDNA12SrRNA genes in non-syndromic hearing loss patients from Gansu, China",
+  "作者": "Duan, SH; Hou, Y; Li, Y; Guo, YF",
+  "年份": "2025",
+  "DOI": "10.1016/j.ijporl.2025.112298",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001441612300001/WOS-001441612300001.pdf",
+  "pdf_sha256": "ac9e6d2fff9ff15545ff59188f99377e9809f34def441828749fdd0893fc5113",
+  "摘要": "Objective: This study examined the mutation spectrum and frequency of three prevalent pathogenic genes in patients with non-syndromic hearing loss (NSHL) from Gansu Province, China. Methods: We analyzed 452 NSHL patients from five special education schools across several cities in Gansu Province using SNPscan technology to determine the mutation spectrum of mtDNA 12S rRNA, GJB2, and SLC26A4 genes. Results: Among the 452 patients evaluated, mutations in the GJB2 gene were observed in 91 cases (20.13 %), mutations in the SLC26A4 gene in 81 cases (17.92 %), and homoplasmic mutations in mtDNA 12S rRNA in 26 cases (5.75 %). Significant differences in GJB2 mutations were observed between Han patients and those of Hui, Tibetan and Mongolian ethnicity (chi 2 = 4.554, p = 0.033; chi 2 = 3.987, p = 0.046; chi 2 = 4.041, p = 0.044), as well as in SLC26A4 gene mutations between Han patients and both Hui and Tu patients (chi 2 = 4.247, p = 0.039; p = 0.035, two-sided). MT-RNR1 mutations were exclusively identified in Tibetans, Han, and Hui patients. Conclusion: Our findings demonstrate variations in the mutation spectra of the GJB2, SLC26A4, and mtDNA 12S rRNA genes across different ethnic groups, highlighting ethnic variations in mutation prevalence. This study expands the understanding of the genetic mutation spectrum associated with deafness in Gansu and supports the enhancement of molecular diagnostic accuracy for diverse ethnic populations in the region.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001441612300001/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000623704800017",
+  "标题": "Hearing-related quality of life, developmental outcomes and performance in children and young adults with unilateral conductive hearing loss due to aural atresia",
+  "作者": "Smit, AL; Burgers, YRW; de Veye, HFNS; Stegeman, ; Breugem, CC",
+  "年份": "2021",
+  "DOI": "10.1016/j.ijporl.2020.110590",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000623704800017/WOS-000623704800017.pdf",
+  "pdf_sha256": "a25120f625dfe3d519ff69fd50f828ddc6a15b5210010e96a3caf5ab65fde3a5",
+  "摘要": "Background: While research has shown that children with single sided deafness have a lower quality of life and developmental outcomes compared to normal hearing peers, little is known about these domains in children with unilateral congenital conductive hearing loss due to aural atresia. Objectives: This study aims to investigate the hearing-related quality of life, developmental outcomes and educational performance in children and young adults with unilateral conductive hearing loss due to aural atresia. Methods: Nineteen children and young adults with unilateral aural atresia received a set of five questionnaires. Hearing-related quality of life (SSQ), general quality of life (Kidscreen-27), speech and language development (CCC-2-Nl), educational performance and problems in social-emotional and behavioral domains (CBCL/YSR/ ASR) were measured with validated questionnaires. Scores on the questionnaires were compared to their norm scores. Mann-Whitney U tests and independent t-tests were used to identify significant differences between age groups. Results: Mean scores on the SSQ subscales were speech 6.78, spatial 5.00 and quality 6.98. Mean scores on the Kidscreen-27, CCC-2-NL, CBCL/YSR/ASR fell within normal or non-clinical range. A high number of cases needed speech therapy (60.7%) or special measures in class (79.3%) or showed grade repetition (>30%) in primary or secondary school. Conclusion: Children and young adults with unilateral conductive hearing loss due to congenital aural atresia showed lower scores regarding hearing-related quality of life compared to normal-hearing peers. The result show similarities with children with single sided deafness. Regarding general quality of life, speech and language development and in social-emotional and behavioral domains the studied children and young adults seem to develop according to norm scores. It is important to observe these children closely as they may need guidance during education to allow them to thrive.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000623704800017/metadata.json"
+}

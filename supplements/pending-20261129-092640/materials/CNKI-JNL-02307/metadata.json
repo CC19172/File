@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02307",
+  "标题": "聋人大学生二维动画设计的教学方法研究",
+  "作者": "苏力健",
+  "年份": "2014-12-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U02,U03,U04",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02307/CNKI-JNL-02307.pdf",
+  "pdf_sha256": "694a6e9a004390a0500018ca41258c381c0804a05ab44aab50b50a14f1810266",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02307/metadata.json"
+}

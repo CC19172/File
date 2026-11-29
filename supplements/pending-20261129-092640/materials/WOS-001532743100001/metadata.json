@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001532743100001",
+  "标题": "Pediatric otologic health disparities in Hispanic populations: A PRISMA-based systematic review",
+  "作者": "Barton, EB; Chiao, A; Chiao, J",
+  "年份": "2025",
+  "DOI": "10.1016/j.ijporl.2025.112413",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001532743100001/WOS-001532743100001.pdf",
+  "pdf_sha256": "d7dec41097f5ff32d5d29c93f858e4e3ec080f11edb4165644f124774f44edef",
+  "摘要": "Objective: This systematic review aims to determine the impact of social determinants of health (SDoHs), such as race, ethnicity, socioeconomic status, and insurance status, on access to care for Hispanic children with otologic conditions. Identifying targetable disparities is vital to improve health equity in the United States. Review methods: A systematic review of PubMed and Scopus databases, all years through February 2023, for articles evaluating health disparities related to pediatric otology conditions or settings was conducted. Inclusion criteria included all peer-reviewed publications of any design and publication date which focused on health disparities and otology outcomes among Hispanic pediatric participants (0-18 years old) in the United States. Eligibility assessment was performed via two independent investigators. Results: Of 373 unique abstracts, 59 studies underwent full-text review, and 22 remained for final evaluation. The three most frequently examined topics were hearing loss (10/22, 45.5%), otitis media (7/22, 31.8%), and microtia or aural atresia (2/22, 9.1%). Race or ethnicity (n = 20) and insurance status (n = 15) were the most common disparity categories discussed, while primary language (n = 4), parental education (n = 2), and family structure (n = 2) were least discussed. Conclusion: This study captures the existing literature regarding health disparities affecting pediatric Hispanic populations and outcomes in otology. The lack of robust data suggests further studies are needed to investigate factors influencing otologic care in this growing minority population and pushes for specific collection and evaluation of SDoHs.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001532743100001/metadata.json"
+}

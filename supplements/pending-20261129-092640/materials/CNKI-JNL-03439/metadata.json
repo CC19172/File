@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03439",
+  "标题": "网络环境下聋生自主性学习初探",
+  "作者": "吴俊",
+  "年份": "2010-11-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03439/CNKI-JNL-03439.pdf",
+  "pdf_sha256": "bb7d58d2480736421da9cfd482bb9454ebed085f7ba96acbca44c454c6073b6a",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03439/metadata.json"
+}

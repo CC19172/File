@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03019",
+  "标题": "用新闻教学提升聋生的媒介素养",
+  "作者": "袁芯",
+  "年份": "2012-06-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03019/CNKI-JNL-03019.pdf",
+  "pdf_sha256": "75c650576bb8c9203a2e819e26fdf3fc896ccdb4fd02d3a422a41b86345921c2",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03019/metadata.json"
+}

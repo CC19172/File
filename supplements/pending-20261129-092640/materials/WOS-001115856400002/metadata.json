@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001115856400002",
+  "标题": "Allostatic load and risk of hearing impairment",
+  "作者": "Matthews, K; Dawes, P; Elliot, R; Maharani, A; Pendleton, N; Tampubolon, G",
+  "年份": "2022",
+  "DOI": "10.1016/j.bbih.2022.100496",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001115856400002/WOS-001115856400002.pdf",
+  "pdf_sha256": "d0dbdec4cf44df15f7534ce3dfed2e8753d0c1a34651fb96f5e59f112ee38609",
+  "摘要": "Background: Prevention of hearing loss via addressing potentially modifiable risk factors may offer means of reducing the global burden of hearing loss. Prior studies reported associations between individual markers of inflammation and risk of hearing impairment. Allostatic load is an index of cumulative physiological stressors, including inflammation, to multiple biological systems. Our aims were to investigate associations between allostatic load and both audiometric and self-reported hearing impairment and examine whether associations are stronger over time due to prolonged high allostatic load.Methods: Data were taken from the English Longitudinal Study of Ageing (ELSA), a nationally representative study of people aged 50+ living in England over 3 time points between 2008 and 2014. Allostatic load score was comprised of thirteen different measures available at baseline and 4 years post-baseline (high-density lipopro-tein/total cholesterol, triglyceride, fibrinogen, haemoglobin A1c, C-reactive protein, insulin-like growth factor 1 (IGF-1), systolic and diastolic blood pressure, mean arterial pressure, resting pulse rate, peak expiratory flow, BMI and waist circumference), measured using clinical cut-off points for normal biomarker parameters. Hearing acuity was measured with a simple handheld tone-producing device at follow-up 7 years post-baseline, while self-reported hearing impairment was measured at time point.Results: We included samples of 4373 and 4430 for the cross-sectional and longitudinal analysis, respectively. In the cross-sectional model high allostatic load was associated both self-reported (OR = 1.08, 95% CI 1.0,1.1; p < 0.01) and objective hearing loss (OR = 1.10, 95% CI 1.1,1.2; p < 0.001) adjusting for age and sex. Cross-sectional associations between allostatic load and hearing were not significant after further adjustment for covariates (qualification, physical activity and smoking).In longitudinal modelling, high allostatic load was associated with both audiometric (Z score OR = 1.11, 95% CI 1.1,1.2; p < 0.001) and self-reported hearing impairment (OR = 1.08, 95% CI 1.0,1.1; p < 0.001) adjusting for age and sex. Allostatic load was no longer associated with self-reported hearing loss but the association with audiometric hearing impairment (OR = 1.08, 95% CI 1.03,1.13; p < 0.001) remained following additional adjustment for baseline self-reported hearing, education, physical activity, and smoking.Conclusions: Prolonged high allostatic load was associated with risk of hearing impairment. Reducing allostatic load via healthy lifestyle changes including non-smoking, healthy diet and exercise may offer an opportunity to reduce the risk of hearing impairment in later life.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001115856400002/metadata.json"
+}

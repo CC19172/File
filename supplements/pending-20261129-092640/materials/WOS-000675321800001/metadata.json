@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000675321800001",
+  "标题": "Spatial Ability and Mathematics Achievement in Deaf Children: The Mediating Role of Processing Speed and Intelligence",
+  "作者": "Chen, LL",
+  "年份": "2022",
+  "DOI": "10.1007/s10882-021-09805-w",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000675321800001/WOS-000675321800001.pdf",
+  "pdf_sha256": "153097e7745a43beef4818364cb59a23f0e83f53251fa05b171424d2bfb9d7ce",
+  "摘要": "Spatial ability has been shown the positive correlations with the mathematics achievement of typically developing children. However, whether there is a relationship between spatial ability and mathematics achievement in deaf children and the mechanisms that underlie the relationship remain unknown. 256 deaf children in Grades 3 to 9 in two special education schools in China performed a series of cognitive and mathematical tests. After controlling for age and gender, we found that spatial ability, processing speed (both accuracy and reaction time), and intelligence were significantly related to mathematics achievement. Moreover, processing speed and intelligence were found to mediate the relationship between spatial ability and mathematics achievement in deaf children. The mediating effect of intelligence was significantly greater than the serial mediating effect of processing speed (accuracy) and then intelligence; both the mediating effect of processing speed (reaction time) and the mediating effect of intelligence were significantly greater than the serial mediating effect of processing speed (reaction time) and then intelligence. These findings suggest a process through which processing speed can decrease intelligence and identify the mediating effects of processing speed (both accuracy and reaction time) and intelligence in the relationship between spatial ability and mathematics achievement in deaf children.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000675321800001/metadata.json"
+}

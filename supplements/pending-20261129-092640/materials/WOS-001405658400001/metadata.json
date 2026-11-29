@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001405658400001",
+  "标题": "Neurovascular coupling dysfunction associated with inflammatory factors in sudden sensorineural hearing loss",
+  "作者": "Feng, CY; Li, S; Xing, CH; Xu, XM; Xu, JJ; Meng, W; Chen, YC; Che, ZG",
+  "年份": "2025",
+  "DOI": "10.1016/j.neuroscience.2025.01.035",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001405658400001/WOS-001405658400001.pdf",
+  "pdf_sha256": "5f6fa86bc37726647afc2e18e06641ce79d6377e68083bbc08732c76e4603794",
+  "摘要": "Purpose: The neuropathologic mechanisms of sudden sensorineural hearing loss (SSNHL) are unknown. The aim of this study was to investigate the alterations of neurovascular coupling (NVC) in patients with SSNHL and its association with hematologic inflammatory factors. Methods: The amplitude of low-frequency fluctuations (ALFF), fractional amplitude of low-frequency fluctuations (fALFF), regional homogeneity (ReHo), and degree centrality (DC) were calculated in 48 patients with SSNHL and 54 age-, gender-, and education-matched healthy control (HC), and also utilized the arterial spin labeling imaging (ASL) to calculate cerebral blood flow (CBF). Four indices of NVC (CBF-ALFF, CBF-fALFF, CBF-ReHo, and CBF-DC) in the whole brain gray matter as well as the NVC ratio were compared between two groups. In addition, correlation analyses were performed with inflammatory factors for the NVC indexes at the global level and regional level, respectively. Results: The NVC at global level was lower in SSNHL group than in HC, except for CBF-ALFF. At the regional level, most of the brain regions with abnormal NVC in SSNHL patients involved auditory and sensorimotor language centers and limbic system compared to HC. In addition, both at the global and regional levels, NVC metrics were shown to correlate with partial inflammatory factors or hematologic parameters, including platelet- lymphocyte ratio (PLR), neutrophil-lymphocyte ratio (NLR), systemic immunoinflammatory index (SII), blood platelet count (PLT), and lymphocyte count (Lym). Conclusion: From the view of the NVC metrics, these findings provide new perspectives on the neuropathologic mechanisms and clinical treatment of SSNHL.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001405658400001/metadata.json"
+}

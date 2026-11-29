@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001267724800005",
+  "标题": "Inhibitory control and value-directed strategic attention in persons with mild age-related hearing loss",
+  "作者": "Shende, SA; Lydon, EA; Husain, FT; Mudar, RA",
+  "年份": "2022",
+  "DOI": "10.1016/j.ahr.2022.100074",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001267724800005/WOS-001267724800005.pdf",
+  "pdf_sha256": "d4893ee2cbd6cdc28bd51675b715f36ed7641ca51c60529eda2e9f5b25e6201a",
+  "摘要": "Background: Growing evidence suggests changes in cognitive control in persons with age-related hearing loss (ARHL); however, the nature of these alterations especially in those with mild ARHL needs further investigation. Methods: This study examined group differences in cognitive control between 20 older adults with unaided mild ARHL and 20 age- and education-matched normal hearing (NH) controls using inhibitory control and valuedirected strategic attention tasks. Additionally, the association between inhibitory control and strategic attention was evaluated. A visual Go/No-Go task and a value-directed word list learning task were used to examine inhibitory control and value-directed strategic attention, respectively. Results: Data analysis revealed that the persons with mild ARHL performed worse on both tasks relative to NH controls, suggesting poorer inhibitory control and lower value-directed strategic attention. Additionally, poorer inhibitory control was associated with worse strategic attention even when demographic variables, cognitive screening score, and hearing ability were controlled. Conclusions: Our findings contribute to the body of literature on modality-independent changes in cognitive control in persons with mild ARHL and advance our knowledge of the links between cognitive control processes.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001267724800005/metadata.json"
+}

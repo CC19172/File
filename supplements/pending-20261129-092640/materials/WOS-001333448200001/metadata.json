@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001333448200001",
+  "标题": "The impact of hearing aids on cognitive function and quality of life in patients with hearing impairment: A cross-sectional study",
+  "作者": "Morita, Y; Yagi, C; Wada, T; Fujisaki, T; Ohtaki, H; Kitazawa, M; Yamagishi, T; Ohshima, S; Izumi, S; Oi, Y; Ito, S; Horii, A",
+  "年份": "2024",
+  "DOI": "10.1016/j.anl.2024.05.005",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001333448200001/WOS-001333448200001.pdf",
+  "pdf_sha256": "ee8593190e06220a8e64b2598c75f145292b1689a3144061df987b827ed34d1e",
+  "摘要": "Objective: Age-related cognitive decline involves a complex set of factors. Among these factors, hearing loss is considered to have a significant impact, but the effect of hearing aid use remains unresolved. The purpose of this study was to evaluate the effects of hearing aid use by simultaneously assessing various factors not only cognitive function but also frailty, anxiety, depression, and quality of life (QOL) in patients with hearing loss. Methods: The cross-sectional study at the Hearing Aid (HA) Center was conducted between 2020 and 2021. Initially, associations with cognitive function, QOL, frailty, and mental state among patients with hearing loss were examined, irrespective of whether they wore a hearing aid or not. Next, these patients were divided into HA users (using HA for more than 1 year) and non-users (no prior use of HA) with 42 patients in each group. The average age and 6-frequency pure tone audiometry (PTA) was 74.5 +/- 6.5 years and 50.6 +/- 12.1 dB, respectively. All participants filled out the questionnaire about their life style, medical condition. Mini-Mental State Examination (MMSE) for cognitive function, Hospital Anxiety and Depression Scale for mental state, Short Form 36 version 2 (SF-36v2) for QOL, and Kihon Checklist for frailty were compared between HA users and non-users and correlated with the auditory data (PTA and speech discrimination). Results: Among 84 patients, 40 had an MMSE score <= 26. All eight scores and three components of SF-36v2 were lower than those of the control group. The patients with hypertension were significantly more in HA user than in non-HA user, whereas there was no difference in diabetes, heart attack, stroke and education. Although HA users were older and showed hypertension more their PTA was worse than that of non-users, MMSE scores were not different between the groups. MMSE scores correlated with both PTA and speech discrimination in non-users but not in HA users. However, a multivariate analysis of the effect of HA use on MMSE scores adjusting for age, hypertension, and hearing loss, could not be revealed. The vitality and mental component summary of the SF- 36v2 was better in HA users than in non-users. Conclusion: Elderly patients with hearing loss were cognitively impaired and had low QOL. HA users showed better QOL score than non-HA user, especially about the mental condition. The absence of a correlation between MMSE scores and hearing loss in HA users suggests the potential use of HA in preventing cognitive decline.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001333448200001/metadata.json"
+}

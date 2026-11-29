@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001008065300004",
+  "标题": "Accelerated Cognitive Decline Associated With Hearing Loss and Bilateral Vestibulopathy: Insights From a Prospective Cross-Sectional Study Using the Repeatable Battery for the Assessment of Neuropsychological Status Adjusted for the Hearing Impaired in the DFNA9 Population",
+  "作者": "Gommeren, H; Bosmans, J; Moyaert, J; Mertens, G; Cras, P; Engelborghs, S; Van Ombergen, A; Gilles, A; Fransen, E; van de Berg, R; JanssensdeVarebeke, S; Van Rompaey, V",
+  "年份": "2023",
+  "DOI": "10.1097/AUD.0000000000001315",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001008065300004/WOS-001008065300004.pdf",
+  "pdf_sha256": "4196ca6d572084454f13b110aa1f09306911d67f607289d9425e9c7f3f8e8282",
+  "摘要": "Background:DeaFNess Autosomal dominant 9 (DFNA9) is a hereditary disorder known to affect both hearing and vestibular function in its carriers. Its phenotype is characterized by progressive sensorineural hearing loss (SNHL) and vestibular dysfunction evolving towards bilateral vestibulopathy (BV) by the 3rd to 5th life decade. Recent studies have identified the impact of hearing loss and vestibular dysfunction on cognitive functioning. Objective:The main objective of this study was to investigate how the cognitive functioning of carriers of the p.Pro51Ser variant in the COCH gene is affected by the disease and compare these results with a matched healthy control group. Study design:Forty-six carriers of the pathogenic p.Pro51Ser variant in the COCH gene were included in this study, of which 38 met the Barany Society criteria and were thus diagnosed with BV. All subjects were between the age of 22 and 72 years old. Each control was individually matched based on age, gender, and education level. A cognitive, vestibular, and hearing assessment was performed in all subjects. All participants completed the Repeatable Battery for the Assessment of Neuropsychological Status, adjusted for the Hearing Impaired (RBANS-H), a cognitive test battery that includes subtests probing Immediate and Delayed Memory, Visuospatial/Constructional, Language, and Attention. Results:Overall, the DFNA9 patients demonstrated significantly lower scores on the Immediate Memory subscale and lower Total Scale scores than their healthy matched controls. The total sample was divided into two groups: age Conclusion:This cross-sectional study found that DFNA9 patients demonstrated cognitive deficits in comparison with their healthy matched controls. The DFNA9 group aged >= 55 years old obtained significantly lower scores on the Total Scale and Attention subscale. This finding; however, was not observed for the age group younger than 55 years old. Further research is needed on the individual trajectory of SNHL and vestibular function, and how hearing rehabilitation affects cognitive functioning.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001008065300004/metadata.json"
+}

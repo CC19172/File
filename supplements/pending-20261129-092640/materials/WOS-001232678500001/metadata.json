@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001232678500001",
+  "标题": "Ionically Imprinting-Based Copper (II) Label-Free Detection for Preventing Hearing Loss",
+  "作者": "Wang, H; Zhang, H; Zhang, XL; Chen, H; Lu, L; Chai, RJ",
+  "年份": "2024",
+  "DOI": "10.1016/j.eng.2023.09.001",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001232678500001/WOS-001232678500001.pdf",
+  "pdf_sha256": "b087d5d623e8ce5fc421cdda6df7b7750575ddd2411f3e36fe8c0fdc1a98a920",
+  "摘要": "Copper is a microelement with important physiological functions in the body. However, the excess copper ion (Cu2+) may cause severe health problems, such as hair cell apoptosis and the resultant hearing loss. Therefore, the assay of Cu2+ is important. We integrate ionic imprinting technology (IIT) and structurally colored hydrogel beads to prepare chitosan-based ionically imprinted hydrogel beads (IIHBs) as a low-cost and high-specificity platform for Cu2+ detection. The IIHBs have a macroporous microstructure, uniform size, vivid structural color, and magnetic responsiveness. When incubated in solution, IIHBs recognize Cu2+ and exhibit a reflective peak change, thereby achieving label -free detection. In addition, benefiting from the IIT, the IIHBs display good specificity and selectivity and have an imprinting factor of 19.14 at 100 lmol center dot L-1. These features indicated that the developed IIHBs are promising candidates for Cu2+ detection, particularly for the prevention of hearing loss. (c) 2023 THE AUTHORS. Published by Elsevier LTD on behalf of Chinese Academy of Engineering and Higher Education Press Limited Company. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001232678500001/metadata.json"
+}

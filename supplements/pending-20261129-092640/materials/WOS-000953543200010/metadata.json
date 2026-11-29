@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000953543200010",
+  "标题": "Prevalence of Cognitive Impairment and Its Association With Hearing Loss Among Adults Over 50 Years of Age: Results From a Population-Based Survey in Santiago, Chile",
+  "作者": "Tamblay, N; Boggs, D; Huidobro, B; Tapia-Mora, D; Anabalon, K; Delgado, C; Polack, S; Bright, T; Torrente, MC",
+  "年份": "2023",
+  "DOI": "10.1044/2022_AJA-22-00042",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000953543200010/WOS-000953543200010.pdf",
+  "pdf_sha256": "572a2fa040452b64e531c4875f79144434d5c9ee0b08db60ae304e76f30bf3d8",
+  "摘要": "Purpose: The purpose of this study was to estimate the prevalence of cognitive impairment and explore its association with hearing loss and other socio-demographic and clinical risk factors, using an objective measurement of hear-ing levels, in adults over 50 years of age.Method: A population-based survey was completed in Santiago, Chile between December 2019 and March 2020. Participants were screened for cognitive impairment using the Short Chilean Mini-Mental State Examination and hearing levels were assessed with tonal audiometry (hearTest). Data on demographic, socioeconomic, and clinical characteristics were collected.Results: A total of 538 persons completed the assessment. The prevalence of cognitive impairment in the 50+ population was 9.3% (95% confidence interval [CI] [5.8, 14.7]). Cognitive impairment was significantly higher in individuals with any level of hearing loss (odds ratio [OR] = 2.19, 95% CI [1.00, 4.80], adjusted for age, sex, education, socioeconomic position [SEP], and head trauma). Sub-jects with hearing loss and who reported any use of hearing aids (16% of the sample) had a lower risk of cognitive impairment (OR of nonusers 3.64, 95% CI [1.00, 13.28], adjusted for age, sex, education, SEP, and head trauma).Conclusion: Strategies for addressing cognitive impairment should further explore the integration of early diagnosis of hearing loss and the regular use of hearing aids.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000953543200010/metadata.json"
+}

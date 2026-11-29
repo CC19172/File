@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02786",
+  "标题": "广州某大专院校团体辅导在融合教育中的运用案例",
+  "作者": "韩建梅",
+  "年份": "2013-03-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02786/CNKI-JNL-02786.pdf",
+  "pdf_sha256": "670ed08dd16fbfcdf5bc0c86a5bf062bd7cd7c2ee35288b0a9e4a009b9941e61",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02786/metadata.json"
+}

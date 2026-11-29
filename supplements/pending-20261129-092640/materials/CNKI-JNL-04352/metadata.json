@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04352",
+  "标题": "聋校初中生学习现状的调查研究",
+  "作者": "汪昌乐",
+  "年份": "2003-02-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04352/CNKI-JNL-04352.pdf",
+  "pdf_sha256": "8cccb2db7ff24e19d0e682245c599d9af1e524b42a44101ddb9dfe3329994387",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04352/metadata.json"
+}

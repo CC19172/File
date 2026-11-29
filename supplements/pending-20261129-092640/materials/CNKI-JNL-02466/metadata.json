@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02466",
+  "标题": "论舞蹈教育对特殊儿童身心发展的影响",
+  "作者": "张歆冉",
+  "年份": "2015-09-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U02,U03,U05",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02466/CNKI-JNL-02466.pdf",
+  "pdf_sha256": "05ad7d8fc89403fdfdec80045561b7b1b2af9887eda660aae1ff426cd5f93978",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02466/metadata.json"
+}

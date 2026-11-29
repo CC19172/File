@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04359",
+  "标题": "父亲、儿子和一所聋人大学",
+  "作者": "陈少毅",
+  "年份": "2003-03-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04359/CNKI-JNL-04359.pdf",
+  "pdf_sha256": "71acc73f94b36424ce5d70fb644b7d746d2fa9aa7c6af2144ab52d3f38c60aa3",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04359/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001921432600001",
+  "标题": "From intelligent TPACK to Self-Efficacy: A PLS-SEM analysis of cognitive, psychological and organizational pathways in AI-enabled teaching",
+  "作者": "Rasheed, K; Uddin, F; Islam, A; Suresh, S; Saidalavi, K; Hossain, MB",
+  "年份": "2027",
+  "DOI": "10.1016/j.newideapsych.2026.101314",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001921432600001/WOS-001921432600001.pdf",
+  "pdf_sha256": "cc503d9020cbc056a99a6c6a3e3352461a528f5e293d5390bcc844ff638c1958",
+  "摘要": "The educational landscape has been subjected to unprecedented transformations due to the rapid emergence and integration of artificial intelligence (AI). This has highlighted the need to examine how teachers convert AIrelated expertise into effective instructional practices. Though prior studies have addressed this through traditional technology acceptance models, limited works have explored how cognitive and psychological factors connect AI integration with teachers' self-efficacy. Based on the theoretical foundations of prominent frameworks like 'Technological, Pedagogical, and Content Knowledge (TPACK), Technology Acceptance Model, Unified Theory of Acceptance and Use of Technology, and Social Cognitive Theory', the current study empirically validates a conceptual model based on how Intelligent TPACK influences teachers' self-efficacy through mediating paths like perceived usefulness and techno-pedagogical confidence and the moderating effect of perceived organizational support. The data were collected from 320 teachers from higher education institutions in Kolkata, India, and analyzed using 'Partial Least Squares Structural Equation Modeling (PLS-SEM)'. The results indicate that Intelligent TPACK has strong positive impact on both perceived usefulness and techno-pedagogical confidence which subsequently lead to teachers' self-efficacy. The mediation analysis highlights that the indirect effects of Intelligent TPACK on self-efficacy through perceived usefulness and techno-pedagogical confidence are also significant. In addition, the moderation analysis indicates that organizational support positively strengthens the relationship between Intelligent TPACK on both mediators. Through highlighting cognitive, psychological, and contextual factors, this study provides several theoretical and practical insights for sustainable AI integration in educational settings.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001921432600001/metadata.json"
+}

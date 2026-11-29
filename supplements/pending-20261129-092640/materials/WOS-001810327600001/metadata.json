@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001810327600001",
+  "标题": "Proton Beam Therapy for Intracranial Germ Cell Tumors in Pediatric, Adolescent, and Young Adult Patients: A Single-Center Experience",
+  "作者": "Kokubo, Y; Demizu, Y; Kajihara, A; Bessho, R; Park, S; Sulaiman, NS; Fukumitsu, N; Suzuki, T; Kawamura, A; Hasegawa, D; Sasaki, R; Kokubo, M; Soejima, T; Tokumaru, S",
+  "年份": "2026",
+  "DOI": "10.1016/j.clon.2026.104207",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001810327600001/WOS-001810327600001.pdf",
+  "pdf_sha256": "9f6212a406e43a240b191400bc5eee22c95fc33d6b3033aadb83f0c78cf37bf9",
+  "摘要": "Background: Radiotherapy is essential for the treatment of intracranial germ cell tumor (ICGCT), but late effects are a concern. Proton beam therapy (PBT) is a promising modality as it reduces the radiotherapy dosage needed for the normal brain. Herein, we report the long-term outcomes for one of the largest samples of pediatric/adolescent and young adult patients with ICGCT treated with PBT at our institution.Materials and Methods: We retrospectively analyzed patients aged <30 years who received PBT for ICGCT at our institution. Overall survival (OS) and progression-free survival (PFS) were estimated, and adverse events (AEs) were graded.Results: Thirty-six patients were enrolled: 23 with pure germinoma (PG) and 13 with non-germinomatous germ cell tumor (NGGCT). Most patients received upfront chemotherapy. The median prescribed doses were 25.2 Gy (relative biological effectiveness [RBE]) for PG and 48.6 Gy (RBE) for NGGCT. The median follow-up duration was 58 months. The 5-year OS rates were 91% and 88% for PG and NGGCT, respectively, with corresponding 5-year PFS rates of 94% and 90%. Two patients experienced locoregional relapse. Grade >= 2 late AEs included seizure, hearing impairment, and newly diagnosed learning disability. Nearly all patients, excluding the one with learning disability, attended regular classes after PBT. All 12 high-school graduates at the time of the analysis pursued higher education or employment.Conclusions: PBT for ICGCT yielded a survival rate comparable with that documented in previous reports, with favorable safety profiles.(c) 2026 Published by Elsevier Ltd on behalf of The Royal College of Radiologists.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001810327600001/metadata.json"
+}

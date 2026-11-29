@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001750090600001",
+  "标题": "Educational Strategies in Children's Oral Health: A Critical Integrative Review on Pedagogical Foundations",
+  "作者": "Martins, VS; Caldas, JB; de Souza, TAC; Biato, ECL",
+  "年份": "2026",
+  "DOI": "10.1111/eje.70171",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U10",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/WOS/WOS-001750090600001/WOS-001750090600001.pdf",
+  "pdf_sha256": "68b197f51ae05f1df5ca9ffaa48be4f8dd685664490b224fc592606a9cb3699a",
+  "摘要": "Objectives: This study aims to critically analyse whether the pedagogical methods employed in promoting children's oral health are anchored in theoretical and methodological frameworks in education, and to what extent this anchoring manifests itself. Methods: We searched in PubMed, Embase, Scopus, Web of Science, LILACS and ERIC databases, including grey literature (Google Scholar and ProQuest). Two researchers independently screened titles, abstracts and full-text articles for eligibility and extracted relevant data using a standardized form. Qualitative analysis categorized the studies into five pedagogical approaches (Technicism, Pragmatism, Constructivism, Historical-Cultural and Contemporary), based on the objectives and conduct of the interventions. Results: We included 76 articles in the review. The qualitative analysis indicated that the Technicist Perspective predominated in 38 studies, followed by Constructivism (18), Historical-Cultural (9), Pragmatism (8) and Contemporary (3).Conclusion Most interventions in children's Oral Health Education lack a theoretical and pedagogical foundation.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001750090600001/metadata.json"
+}

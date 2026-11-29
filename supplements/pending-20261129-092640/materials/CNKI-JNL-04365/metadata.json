@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04365",
+  "标题": "更新观念 构建职教社会实践新模式",
+  "作者": "曹立新;曹婷婷",
+  "年份": "2003-04-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04365/CNKI-JNL-04365.pdf",
+  "pdf_sha256": "32e44ffeb3ebd949f01cccf95cc2724ec5c4c902cd6f4f0cab05fc7107e269bc",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04365/metadata.json"
+}

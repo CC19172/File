@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001695923400001",
+  "标题": "Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",
+  "作者": "Ogondiek, J",
+  "年份": "2026",
+  "DOI": "10.1080/1045988X.2026.2630343",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U05",
+  "原清单已有": "是",
+  "pdf_url": "",
+  "pdf_sha256": "",
+  "摘要": "This study investigates the status of assistive technology devices (ATDs) availability in schools, the challenges impeding their effective use, and their impact on academic performance of pupils with disabilities (PwDs) in Tanzania. A cross-sectional survey design was employed, utilizing open-ended field interviews and semi-structured questionnaires for data collection. Statistical analyses reveal a significant relationship between the use of ATDs and academic performance [Chi-square value was 15.8 (df = 1, p = 0.000)]. Findings underscore the importance of not only providing ATDs but also ensuring their effective implementation to enhance learning outcomes for PwDs. Recommendations include strategic distribution of ATDs, specialized teacher training, and infrastructure improvements to support ATD utilization. This study contributes to the discourse on special needs education and informs policy and practice aimed at optimizing educational opportunities for PwDs in Tanzania and beyond.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001695923400001/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001839214400001",
+  "标题": "Parental awareness of childhood hearing loss, risk factors and communication milestones following newborn hearing screening",
+  "作者": "Mackey, AR; Löfkvist, U",
+  "年份": "2026",
+  "DOI": "10.1016/j.ijporl.2026.112962",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001839214400001/WOS-001839214400001.pdf",
+  "pdf_sha256": "77f36d90084ba90b545b5b199de3d4541c190aa4b93c739741c7eb89c463934c",
+  "摘要": "Background: The prevalence of childhood hearing loss doubles from newborn period to school age. Parental concern and developmental checklists are often used to flag potential hearing loss after newborn screening, but parental concern alone is a poor indicator. This study explored parental awareness of childhood hearing loss, communication milestones, and risk factors, and particularly whether this knowledge was gained during the newborn period. Methods: A digital survey was anonymously completed by parents of children under 2 years old living in Sweden. Results: While 98% of parents were aware of the impact of hearing loss on language development, only 56% recalled receiving information about early detection during newborn screening. Most parents (70%) believed a child could still have hearing loss despite passing the screening. This belief was less common among parents with lower education or who did not speak Swedish at home. Parents often underestimated the age at which children reach communication milestones, and 74% reported not considering hearing loss when their child failed to respond to a direction. Conclusions: Parents demonstrated high overall awareness of childhood hearing loss. However, whether information was provided during newborn screening was inconsistent. The limited sensitivity of parental concern in detecting hearing loss may not stem from a lack of knowledge, but rather from the fact that parents often do not consider hearing loss as a possible explanation when their child does not respond in everyday situations.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001839214400001/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04363",
+  "标题": "创设双语环境提高聋生语言能力",
+  "作者": "邱慎永",
+  "年份": "2003-04-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04363/CNKI-JNL-04363.pdf",
+  "pdf_sha256": "540be9f868a3dcba86a8352345b6f2307df30f693b41bba8ea7c9ab63c0701ef",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04363/metadata.json"
+}

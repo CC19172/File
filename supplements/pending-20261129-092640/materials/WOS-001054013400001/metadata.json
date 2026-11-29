@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001054013400001",
+  "标题": "An end-to-end framework for translation of American sign language to low-resource languages in Nigeria",
+  "作者": "Dere, MD; Dere, RO; Adesina, A; Yauri, AR",
+  "年份": "2023",
+  "DOI": "10.1016/j.sciaf.2023.e01809",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001054013400001/WOS-001054013400001.pdf",
+  "pdf_sha256": "86c9f4932949e4a5c010bd24db388166301d7f9a70059f10f1a55e1a7ecd5e5e",
+  "摘要": "Deaf and hard of hearing (DHH) is a communication impairment that affects millions of people worldwide, hindering communication through the vocal cavity and requiring the use of sign language. This communication gap often leads to limited access to education and job opportu-nities. While artificial intelligence (AI)-driven technologies have been investigated to address this issue, there has been no study focusing on the intelligent and automatic translation of American sign gestures to text in low-resource languages (LRL) specifically in Nigeria. To address this gap, we propose a novel end-to-end framework for translating American Sign Language (ASL) to LRLs such as Hausa, Ibo, and Yoruba in Nigeria. Our framework employs a Transformer-based model for ASL-to-Text generation and a translation model known as no language left behind for trans-lating the generated text from English to LRL. We evaluated the performance of the ASL-to-Text model using BLEU scores, which resulted in BLEU-1, BLEU-2, BLEU-3, and BLEU-4 scores of 18.55, 8.99, 4.99, and 2.96, respectively. Qualitative analysis of the framework shows that the participants were able to comprehend the translated text and were also satisfied with both the ASL-to-Text and Text-to-LRL models. Our proposed framework demonstrates the potential for AI-driven technologies to foster inclusivity in sociocultural interactions and education, especially for people with DHH in low-resource settings.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001054013400001/metadata.json"
+}

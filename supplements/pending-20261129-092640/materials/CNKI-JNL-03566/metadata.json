@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03566",
+  "标题": "在大爱中重获新生——靖江市特殊教育合格学校创建纪实",
+  "作者": "陆霞萍",
+  "年份": "2009-10-30",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "该文献为新闻纪实/特稿，非学术论文（无研究目的、方法、数据分析），不符合I1中“原CNKI中文学术期刊...Article/Review”的学术类型要求，属于E12类型不符。虽然内容涉及听障教育（D08），但因非学术条目予以排除。",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03566/CNKI-JNL-03566.pdf",
+  "pdf_sha256": "32aac0cd2c3c4831e91d2127abb0887e198acda13cd6c0782c19a8a8c85c30f4",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03566/metadata.json"
+}

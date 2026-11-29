@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04759",
+  "标题": "教育短波",
+  "作者": "",
+  "年份": "1996-03-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U10",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04759/CNKI-JNL-04759.pdf",
+  "pdf_sha256": "e56a1f0929037af70226a757d6979fdf90a064631e2981128d0e0194257ea51e",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04759/metadata.json"
+}

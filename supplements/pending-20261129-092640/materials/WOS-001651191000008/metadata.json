@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001651191000008",
+  "标题": "The impact of sensory impairment on cardiometabolic multimorbidity in middle-aged and older adults: the mediating role of depressive symptoms",
+  "作者": "Fang, YT; Zhao, JQ; Xu, HX; Shen, JY; Wei, XW; Huang, QW; Hu, WM; Lv, LC",
+  "年份": "2025",
+  "DOI": "10.1186/s40001-025-03517-z",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001651191000008/WOS-001651191000008.pdf",
+  "pdf_sha256": "a486e439f06f00c91cebbbd62774e96810b922a8bf7f216d6e37def36598ef96",
+  "摘要": "BackgroundSensory impairment has imposed a great burden on public health, particularly among middle-aged and older adults. Individuals with dual sensory impairment (DSI) often experience multiple chronic conditions. This study aimed to investigate the association between sensory impairment and cardiometabolic multimorbidity (CMM) and to explore the mediating role of depression.MethodsThis study included 8602 individuals from the China Health and Retirement Longitudinal Study (CHARLS) for longitudinal analysis. Cox proportional hazards regression models were used to assess the associations between vision impairment (VI), hearing impairment (HI) and incident CMM. In addition, sensory impairment was categorized into four groups to examine its relationship with CMM. Furthermore, subgroup analyses were conducted to better stratify analyses among certain populations and show the interaction of variables. We performed a mediation analysis to determine the mediating role of depression in the relationship between sensory impairment and CMM. Finally, sensitivity analyses were conducted to suggest the robustness of the main findings.ResultsDuring the 7-year follow-up period, the mean age of the 8602 participants was 58.35 +/- (8.79), and 46.57% were male. In the longitudinal analysis, VI and HI were associated with incident CMM. Compared with people without sensory impairment, those with DSI were more likely to have CMM, with an HR of 1.4 (95%CI 1.1-1.78) after adjustment for all covariates. A lower education level was found to be an effect modifier, significantly interacting with sensory impairment in relation to CMM. Depression played a mediating role in the relationships among VI, HI, DSI and CMM that accounted for more than 19% of the total effect.ConclusionsThis study revealed that VI, HI and DSI were associated with incident CMM. In addition, depressive symptoms played a mediating role in the relationships among VI, HI, DSI and CMM. Our results provide new insights into the prevention of CMM through the targeting of sensory impairment and depressive symptoms.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001651191000008/metadata.json"
+}

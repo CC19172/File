@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000508742100017",
+  "标题": "Quality of life of children with hearing loss in special and mainstream education: A longitudinal study",
+  "作者": "van der Straaten, TFK; Rieffe, C; Soede, W; Netten, AP; Dirks, E; Oudesluys-Murphy, AM; Dekker, FW; Böhringer, S; Frijns, JHM",
+  "年份": "2020",
+  "DOI": "10.1016/j.ijporl.2019.109701",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000508742100017/WOS-000508742100017.pdf",
+  "pdf_sha256": "f32e376b3adf6904e5a29e24b57696cd6f24331e585854be8cf40d6723301658",
+  "摘要": "Objectives: To compare the quality of life (QoL) of children with hearing loss (HL) and children with normal hearing (NH) and to examine how the QoL of children with HL changes over time, considering language skills, type of hearing device, degree of HL, and type of education. Methods and materials: This longitudinal study included 62 children with HL and their parents. Developmental outcome data were collected at two time points, when the mean ages of the children were 4 and 11 years. The Pediatric Quality of Life (PedsQL (TM)) questionnaire, which includes assessments of Physical, Emotional, Social, and School functioning, was completed by parents at both time points and by the children with HL at the second time point. Receptive and expressive language skills at 4 years were assessed by the Reynell Developmental Language Scale. Results were compared with a Dutch normative sample. Results: The QoL of children with HL was similar to that of children with NH at both time points on two of the four QoL scales, Emotional and Physical functioning. On the other two scales, Social and School functioning, children with HL who attended special education and children who switched to mainstream education showed lower scores than children with HL who were consistently in mainstream education and lower scores than children with NH. The School QoL of children with HL decreased over time, as did the School QoL of children with NH. Social QoL of children with cochlear implants decreased over time, but this was not the case in children with hearing aids. Language skills and the degree of HL did not clinically improve the QoL over time of preschool children with HL. Conclusions: The QoL of children with HL in mainstream education and the Physical and Emotional QoL of all children with HL were satisfactory. It is essential to develop specific guidance regarding school activities for children with HL in special education and for children with HL who switch to mainstream education in order to increase their social QoL.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000508742100017/metadata.json"
+}

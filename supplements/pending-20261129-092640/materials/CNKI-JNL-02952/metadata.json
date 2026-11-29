@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02952",
+  "标题": "沟通是聋教育的关键——挪威聋教育的理念与模式",
+  "作者": "M.H.Dalbye;李雪",
+  "年份": "2012-02-20",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02952/CNKI-JNL-02952.pdf",
+  "pdf_sha256": "bb5b2e20d7d3bbc76bd2c0721c330a181d042b43810fa10e5d2bcf87d15500a9",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02952/metadata.json"
+}

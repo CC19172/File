@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001865607100001",
+  "标题": "Combined Noise Exposure and Hearing Difficulty as Independent Correlates of Tinnitus-Related Trouble Falling Asleep: A Nationally Representative Analysis of US Adults",
+  "作者": "Sadegh-Zadeh, SA; Saadat, S; Mamalo, AS; Atashbar, H; Rayeni, NB; Mohammadinezhad, Z; Noshirvanbaboli, Y; Naghdibak, G; Hajizadeh, R; Pashaei, M",
+  "年份": "2026",
+  "DOI": "10.4103/nah.nah_81_26",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001865607100001/WOS-001865607100001.pdf",
+  "pdf_sha256": "5b8d8cb42e2bbcbdc460ea5d17d886483d1ac74e3b721f1dd1a01359351e8aab",
+  "摘要": "Background: Noise exposure is an established risk factor for tinnitus, yet its association with tinnitus-related trouble falling asleep remains underexplored at the population level. This study examined associations between occupational and leisure noise exposure and tinnitus-related trouble falling asleep in U.S. adults, adjusting for hearing difficulty. Methods: Cross-sectional analysis of 36,697 adults aged >= 18 years from the 2014 National Health Interview Survey (NHIS), which included a hearing supplement. The primary outcome was tinnitus-related trouble falling asleep among adults with tinnitus (n = 4,292). Secondary outcomes included short sleep (>7 hours) in the full sample (n = 33,507). Noise exposure was categorized as: no exposure, occupational only, leisure only, or both. Survey-weighted logistic regression with design-based standard errors estimated adjusted odds ratios (aOR) controlling for age, sex, race/ethnicity, education, smoking, and hearing difficulty. Results: The weighted 12-month tinnitus prevalence was 11.5%. Among those with tinnitus, 41.8% reported trouble falling asleep. Combined occupational and leisure noise exposure was associated with the highest odds of tinnitus-related trouble falling asleep (aOR = 1.69, 95% confidence interval [CI]: 1.30-2.19, P < 0.001), followed by leisure noise only (aOR = 1.37, 95% CI: 1.03-1.84, P = 0.033); occupational noise alone was not independently significant (aOR = 1.13, 95% CI: 0.92-1.39, P = 0.23; P-for-trend < 0.001). Hearing difficulty was a strong independent predictor (aOR = 1.78, 95% CI: 1.47-2.15, P < 0.001). Conclusions: Combined noise exposure is associated with elevated odds of tinnitus-related trouble falling asleep after adjustment for hearing difficulty. Hearing difficulty is the strongest correlate, suggesting that hearing status should be routinely assessed in tinnitus patients with sleep complaints.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001865607100001/metadata.json"
+}

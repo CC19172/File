@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001245952000011",
+  "标题": "Description of the Baseline Audiologic Characteristics of the Participants Enrolled in the Aging and Cognitive Health Evaluation in Elders Study",
+  "作者": "Sanchez, VA; Arnold, ML; Betz, JF; Reed, NS; Faucette, S; Anderson, E; Burgard, S; Coresh, J; Deal, JA; Eddins, AC; Goman, AM; Glynn, NW; Gravens-Mueller, L; Hampton, J; Hayden, KM; Huang, AR; Liou, K; Mitchell, CM; Mosley, TH Jr; Neil, HN; Pankow, JS; Pike, JR; Schrack, JA; Sherry, L; Teece, KH; Witherell, K; Lin, FR; Chisolm, TH",
+  "年份": "2024",
+  "DOI": "10.1044/2023_AJA-23-00066",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001245952000011/WOS-001245952000011.pdf",
+  "pdf_sha256": "bf470da3cfd3a76ceb46d08d63d6fa61172e19dad03dfa9d556aca1d27f5c541",
+  "摘要": "Purpose: The Aging and Cognitive Health Evaluation in Elders (ACHIEVE) study is a randomized clinical trial designed to determine the effects of a bestpractice hearing intervention versus a successful aging health education control intervention on cognitive decline among community -dwelling older adults with untreated mild -to -moderate hearing loss. We describe the baseline audiologic characteristics of the ACHIEVE participants. Method: Participants aged 70-84 years ( N = 977; M age = 76.8) were enrolled at four U.S. sites through two recruitment routes: (a) an ongoing longitudinal study and (b) de novo through the community. Participants underwent diagnostic evaluation including otoscopy, tympanometry, pure -tone and speech audiometry, speech -in -noise testing, and provided self -reported hearing abilities. Baseline characteristics are reported as frequencies (percentages) for categorical variables or medians (interquartiles, Q1-Q3) for continuous variables. Between -groups comparisons were conducted using chi-square tests for categorical variables or Kruskal-Wallis test for continuous variables. Spearman correlations assessed relationships between measured hearing function and self -reported hearing handicap. Results: The median four -frequency pure -tone average of the better ear was 39 dB HL, and the median speech -in -noise performance was a 6 -dB SNR loss, indicating mild speech -in -noise difficulty. No clinically meaningful differences were found across sites. Significant differences in subjective measures were found for recruitment route. Expected correlations between hearing measurements and self -reported handicap were found. Conclusions: The extensive baseline audiologic characteristics reported here will inform future analyses examining associations between hearing loss and cognitive decline. The final ACHIEVE data set will be publicly available for use among the scientific community. Supplemental Material: https://doi.org/10.23641/asha.24756948",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001245952000011/metadata.json"
+}

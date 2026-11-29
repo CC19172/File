@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01752",
+  "标题": "《中国特殊教育》征稿简则及作者须知",
+  "作者": "",
+  "年份": "2017-07-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01752/CNKI-JNL-01752.pdf",
+  "pdf_sha256": "0f87dc55734119e2eb31055ff38c644f2a559fe77c2c4539c1edadaa28467a66",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01752/metadata.json"
+}

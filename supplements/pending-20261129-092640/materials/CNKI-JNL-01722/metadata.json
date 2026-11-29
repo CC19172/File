@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01722",
+  "标题": "大爱善为 华枝春满——热烈庆祝长春大学特殊教育学院成立30周年",
+  "作者": "",
+  "年份": "2017-08-30",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01722/CNKI-JNL-01722.pdf",
+  "pdf_sha256": "7a556f883907f225820e7daa53bbc8d4f4a07f2bbfb59e448c8a3eaf0bd09e98",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01722/metadata.json"
+}

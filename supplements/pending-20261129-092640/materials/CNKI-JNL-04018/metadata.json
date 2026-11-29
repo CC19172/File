@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04018",
+  "标题": "加强和改进未成年人思想道德建设讨论④ 构建教育网络 引进社会资源",
+  "作者": "裴莹",
+  "年份": "2005-01-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04018/CNKI-JNL-04018.pdf",
+  "pdf_sha256": "05c69471d0ab634fb8bbc5df0ba2876e24b8108310d0967e6e6f8db3a6e2a0c2",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04018/metadata.json"
+}

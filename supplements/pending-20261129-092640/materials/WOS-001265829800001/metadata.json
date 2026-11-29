@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001265829800001",
+  "标题": "Hearing impairment increases the risk of hip fracture-related mortality and recurrent hip fractures: A propensity score matching analysis",
+  "作者": "Choi, Y; Han, SW; Kim, YJ; Kim, JW; Kim, CH",
+  "年份": "2024",
+  "DOI": "10.1016/j.archger.2024.105548",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001265829800001/WOS-001265829800001.pdf",
+  "pdf_sha256": "9dcb840b42e0389f6550fdd04ff945f18250c512c72c447f19bc53b37cbe87c3",
+  "摘要": "Purpose: Despite the ongoing rise in hip fractures and the adverse effects of hearing impairment (HI) on increased mortality and morbidity, research addressing the influence of HI on mortality risk or complications in patients with hip fractures remains absent. This study aimed to analyze the effects of HI on mortality and treatment outcomes among patients with hip fracture. Methods: We retrospectively collected data from consecutive patients diagnosed with hip fractures between January 2007 and March 2022 who had auditory examination records. From the initially enrolled 265 patients, data for 58 with HI and 58 without HI (control group) were extracted using a 1:1 propensity score matching. The primary outcome included comparison of mortality rates, and the secondary outcome encompassed the comparison of postoperative medical and surgical complications. Results: The 1-year cumulative mortality rate was not significantly different between the HI and control groups, but the overall cumulative mortality rate was significantly higher in the HI than in the control group (63.0 % and 48.6, respectively; P = 0.046) in a follow-up period of up to 16 years. The HI group had a significantly higher incidence of second hip fractures due to falls than the control group (P = 0.016), although no differences in other medical and surgical complications were revealed. Conclusions: Awareness of the long-term risk of higher mortality when managing patients with hip fracture and HI is important. To reduce the risk of second hip fractures, paying more attention to fall prevention education and taking a more proactive approach, especially for those with HI.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001265829800001/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001930763000001",
+  "标题": "Vision-Based Human-Computer Interaction System for Mexican Sign Language Recognition and Robotic Reproduction: Toward Inclusive Educational Applications",
+  "作者": "Cano-Ibarra, DA; Flores-Carmona, W; Roa-Tort, K; Fabila-Bustos, DA; Hernández-Chávez, M; Aguirre-Anaya, JA; Rivera-Fernández, JD",
+  "年份": "2026",
+  "DOI": "10.3390/s26216990",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001930763000001/WOS-001930763000001.pdf",
+  "pdf_sha256": "c192d59d63653502648c582dc4e5093f51fe7bb59daf1565d9e867fe5f261c92",
+  "摘要": "Mexican Sign Language (MSL) plays an essential role in communication within the Deaf community, yet access to sign-language learning resources remains limited in some educational settings. This study presents a vision-based Human-Computer Interaction (HCI) system for MSL recognition and robotic reproduction, developed as a proof of concept toward inclusive educational applications. The system uses an RGB camera and MediaPipe Hands for hand-landmark extraction, a multilayer perceptron (MLP) for recognition of 29 static classes, and a TimeDistributed-Long Short-Term Memory (LSTM) model for 10 dynamic classes. Recognized signs are mapped to predefined motion sequences executed by an ATmega2560-controlled robotic arm. Under stratified random and sequential partitioning protocols, the static model achieved accuracies of 100.00% and 99.88%, respectively, while the dynamic model achieved 100.00% under both protocols. Additional comparisons with Support Vector Machine (SVM) and Random Forest classifiers, using three random seeds, demonstrated competitive performance and low variability within the original single-participant dataset. To assess generalization beyond the training participant, a preliminary signer-independent evaluation was conducted with three previously unseen participants, without model retraining or adaptation. Across 585 recognition attempts involving 39 classes, the system achieved an overall accuracy of 89.06%, providing initial evidence of recognition performance across different signers. Furthermore, 92 accepted recognition trials successfully triggered their corresponding robotic sequences, demonstrating functional integration between recognition and actuation. These findings support the technical feasibility of the proposed contactless HCI architecture as a potential foundation for interactive MSL learning tools. Nevertheless, broader signer-independent validation and user-centered evaluations are required to establish its accessibility, usability, and educational effectiveness.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001930763000001/metadata.json"
+}

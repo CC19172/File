@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001796332100001",
+  "标题": "Exploring the design of LLM-powered question generation for deaf and hard of hearing learners",
+  "作者": "Chen, S; Huffman, S; Zhu, QXY; Su, HT; Wang, Q; Kushalnagar, R",
+  "年份": "2026",
+  "DOI": "10.1016/j.caeai.2026.100615",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001796332100001/WOS-001796332100001.pdf",
+  "pdf_sha256": "a70dffa85f8afca97f805cc720c396302d3ebd99bd88c9ea9e1b20ed54f684fa",
+  "摘要": "Deaf and Hard of Hearing (DHH) learners face unique learning challenges, often due to a lack of customized educational materials that address their specific needs. This study explores the potential of Large Language Models (LLMs) to generate personalized quiz questions to enhance the video-based learning experiences of DHH students. We iteratively designed, developed, and evaluated a prototype that combines LLMs to generate questions with the characteristics of the DHH learners in focus. The two unique question generation strategies include Visual Questions, which identify video segments where visual information might be misinterpreted, and Emotion Questions, which highlight moments where previous DHH learners experienced video learning difficulties manifested in emotional responses. Through user studies with undergraduate DHH students, we evaluated the effectiveness of these LLM-powered questions generated to support the learning experience. Our findings indicate that while LLMs offer significant potential for personalized learning, challenges remain in the human-machine interaction caused by inherent accessibility issues between text-based AI prompts and DHH students' sign-based first/native languages. The study highlights the importance of considering language diversity and culture in the design of LLM-based educational technology.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001796332100001/metadata.json"
+}

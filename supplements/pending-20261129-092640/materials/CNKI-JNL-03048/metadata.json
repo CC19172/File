@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03048",
+  "标题": "聋校学生语文学习兴趣的调查与反思",
+  "作者": "刘德华",
+  "年份": "2012-08-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03048/CNKI-JNL-03048.pdf",
+  "pdf_sha256": "7150f5683dbf6de43c6efbc9abd46fb2c1f75b58cd8f72a9ea7a47a006d4639b",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03048/metadata.json"
+}

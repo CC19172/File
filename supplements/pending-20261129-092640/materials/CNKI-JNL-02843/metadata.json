@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02843",
+  "标题": "“家”的隐喻与戏剧性呈现 四川德阳特殊教育学校设计的解读",
+  "作者": "邓敬;刘康",
+  "年份": "2013-07-18",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "文献为建筑学设计解读，虽涉及特殊教育学校（含聋哑班），但核心内容为建筑形态、空间隐喻及戏剧性场景分析，未包含D01-D12范围内的实质教育内容（如教学、康复、政策等）。教育仅作为建筑服务的背景对象出现，符合E10（非教育性社会/文化/设计研究）或E11（教育仅附带提及）的排除标准，依据规则优先选择更具体的主题排除代码E10（因主要讨论的是建筑文化/设计理论而非单纯背景）。",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02843/CNKI-JNL-02843.pdf",
+  "pdf_sha256": "a2f19504096abb6f6590f3bb5c47fd2160ec3f6a448f0de464cf2cd88aa6e3e3",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02843/metadata.json"
+}

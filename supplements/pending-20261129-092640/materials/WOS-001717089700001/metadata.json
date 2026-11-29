@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001717089700001",
+  "标题": "Hearing loss and aging-related health outcomes-A natural population cohort study",
+  "作者": "Pang, WD; Qiu, K; Wu, XC; Luo, YX; Song, Y; Rao, YF; Mao, MZ; Li, JH; Cheng, DN; Lai, XY; Jin, RQ; Zhou, YR; Dong, BR; Ren, JJ; Zhao, Y",
+  "年份": "2026",
+  "DOI": "10.1016/j.maturitas.2026.108897",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001717089700001/WOS-001717089700001.pdf",
+  "pdf_sha256": "9c33fcdd454dd48af5b5e3354a3774356bdd6ec294b6605a0e81b8cf5980fa9d",
+  "摘要": "Objectives: To investigate the associations between hearing loss and five aging-related health outcomes-cognitive function, activities of daily living, instrumental activities of daily living, nutritional status, and sarcopenia-among Chinese adults. Methods: This cohort study used data from the West China Health and Aging Trends Study. Hearing loss was measured by pure tone audiometry, and health outcomes were evaluated using standardized instruments: the Montreal Cognitive Assessment, activities of daily living and instrumental activities of daily living scales, the Mini Nutritional Assessment Short-Form, and a simple five-item scale for sarcopenia (the SARC-F). Associations were examined using both univariable and multivariable logistic regression, with subgroup analyses by age, sex, and level of education. Results: A total of 545 eligible participants (mean age 64.6 years; 374 women [68.6%]) were included. Multi-variable analysis showed significant associations between hearing loss and cognitive function (OR 1.7; 95% CI 1.11-2.61), activities of daily living (OR 3.74; 95% CI 1.09-12.82) and instrumental activities of daily living (OR 5.28; 95% CI 1.2-23.35). In adjusted models, moderate or higher-level hearing loss was associated with sarcopenia (OR 3.1; 95% CI 1.32-7.27), difficulties with instrumental activities of daily living (OR 22.62; 95% CI 4.47-114.43), impairments in activities of daily living (OR 6.14; 95% CI 1.55-24.33), poor nutrition (OR 2.8; 95% CI 1.15-6.82) and cognitive decline (OR 2.12; 95% CI 1.13-3.98). Conclusion: These findings suggest that both the presence and severity of hearing loss, particularly sensorineural hearing loss, are important factors influencing multi-dimensional aging-related health outcomes. This highlights the importance of regular hearing assessments and timely interventions to support health in older adults.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001717089700001/metadata.json"
+}

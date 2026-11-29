@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02213",
+  "标题": "“温暖贵州·福彩公益金福音工程——走进威宁”助听器验配活动启动",
+  "作者": "本刊",
+  "年份": "2016-05-01",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02213/CNKI-JNL-02213.pdf",
+  "pdf_sha256": "ba81004039c09ea6b4c6707657b8737493bee166a6b3c261d7695599ba3b6ea1",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02213/metadata.json"
+}

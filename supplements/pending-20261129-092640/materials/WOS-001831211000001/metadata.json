@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001831211000001",
+  "标题": "Effects of the preventive hypertension self-management education program for deaf and hard of hearing adults: a randomized controlled trial",
+  "作者": "Park, Y; Kim, YW; Choi, GW; Jeong, H; Kim, HJ; Chang, SJ",
+  "年份": "2026",
+  "DOI": "10.1093/jdsade/enag042",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001831211000001/WOS-001831211000001.pdf",
+  "pdf_sha256": "1acbe2dd1d12703d0fd9a805c82c9483c5c62493571138b40b027d6f6ecfcc13",
+  "摘要": "Deaf and hard of hearing (DHH) individuals often experience limited access to health information due to communication barriers, increasing their risk for hypertension. This randomized controlled trial evaluated PRE-H-SMILE (PREventive Hypertension Self-Management Intervention using sign LanguagE), an 8-week, sign language-based program for DHH adults without prior hypertension. It was hypothesized that the intervention group would exhibit higher levels of health-promoting behaviors and show a trend toward blood pressure reduction compared with the control group. The program included weekly sign language educational videos and two in-person sessions. A total of 37 participants completed the study (intervention = 20, control = 17). Total health-promoting behavior scores increased significantly in the intervention group (chi 2 = 5.530, p = .019), and sedentary time decreased significantly (F = 4.766, p = .039). No significant changes were observed in blood pressure. Findings suggest that PRE-H-SMILE can effectively support healthier behaviors among DHH adults.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001831211000001/metadata.json"
+}

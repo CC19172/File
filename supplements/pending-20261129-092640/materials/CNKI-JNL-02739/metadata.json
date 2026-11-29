@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02739",
+  "标题": "关于聋哑学校职业教育的分析",
+  "作者": "张玉玲",
+  "年份": "2014-11-19",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "元数据符合I1（CNKI期刊，2014年）、I2（聋哑学校）、I3（职业教育D09）。但因PDF正文提取失败（仅38字符，无实质内容），无法核实I4（直接联系）及L等级，故标记为待核查。",
+  "待核查代码": "U01,U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02739/CNKI-JNL-02739.pdf",
+  "pdf_sha256": "fef3a2d1c7adc5bc77713075baa56a8bbecce95fffe3d2f226761e3e6f0e13f5",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02739/metadata.json"
+}

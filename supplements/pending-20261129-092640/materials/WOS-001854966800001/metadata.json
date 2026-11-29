@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001854966800001",
+  "标题": "Quantitative Effects of Image Complexity on Learning Performance in Multimedia Instructional Interfaces for Deaf and Hard-of-Hearing Children",
+  "作者": "Zhu, ZH; Zhu, CQ; Zhang, XQ; Shi, MN; Tang, TT; Yao, SP",
+  "年份": "2026",
+  "DOI": "10.1080/10447318.2026.2718629",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001854966800001/WOS-001854966800001.pdf",
+  "pdf_sha256": "c9dfb9ff08c9b7552edae0cb03786012985a0719aeee6c21c6db2e3d0a7164b7",
+  "摘要": "Deaf and hard-of-hearing (DHH) children rely primarily on visual channels to acquire information in multimedia learning environments. However, excessive visual stimulation and redundant information may hinder information processing and impair learning efficiency. To assess the effects of image complexity on DHH children's multimedia learning, this study investigated four image-complexity parameters-color saturation, abstraction level, number of images, and animation frequency-and examined their effects on learning performance in terms of immediate task performance and cognitive processing by integrating behavioral data, eye-tracking measures, and frontal electroencephalography (EEG) indices. The results showed that color saturation and abstraction level mainly influenced response efficiency and comprehension accuracy, whereas number of images and animation frequency primarily modulated attentional allocation and dynamic information tracking during learning. These findings provide preliminary evidence that optimizing instructional image complexity may support more efficient multimedia learning processes for DHH children and inform adaptive interface design in special education.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001854966800001/metadata.json"
+}

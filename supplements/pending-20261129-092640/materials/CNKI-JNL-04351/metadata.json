@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04351",
+  "标题": "为了每一个聋孩子的充分发展——访“全国聋教育新课程方案”研制组组长程益基同志",
+  "作者": "展雷蕾",
+  "年份": "2003-02-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04351/CNKI-JNL-04351.pdf",
+  "pdf_sha256": "028ef54696ab9dfa7924bd26a4b2ba39c49c7e61dd7ba752e6beec58ee14aebe",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04351/metadata.json"
+}

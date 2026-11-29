@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-A1982PK46800008",
+  "标题": "AUDIOLOGY IN HEARING EDUCATION - REVISION BEHAVIORS OF NORMAL AND HEARING-IMPAIRED CHILDREN",
+  "作者": "GIVENS, GD; GREENFELD, D",
+  "年份": "1982",
+  "DOI": "10.1097/00003446-198209000-00008",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U01,U03,U04,U08",
+  "原清单已有": "是",
+  "pdf_url": "",
+  "pdf_sha256": "",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1982PK46800008/metadata.json"
+}

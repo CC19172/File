@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000523598100005",
+  "标题": "An educational game to teach numbers in Brazilian Sign Language while having fun",
+  "作者": "Pontes, HP; Duarte, JBF; Pinheiro, PR",
+  "年份": "2020",
+  "DOI": "10.1016/j.chb.2018.12.003",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000523598100005/WOS-000523598100005.pdf",
+  "pdf_sha256": "33c7838c93b26aa0ae77bab6875fef08aea49e3e58f6895284430fe4db263a69",
+  "摘要": "This work presents an educational, cross-platform, turn-based, heavily visual-based and touch-ready digital game that targets the learning of signs in BSL for some Natural Numbers by children and adults, called MatLIBRAS Racing. This solution differs from others by having its gameplay based on a cognitive perspective, by promoting the deaf culture in its features as game requirements, by targeting multiple age groups with a single software and by offering a modular software architecture that enables the use of other sign languages besides Brazilian Sign Language (BSL) in the game. An evaluation about educational and gaming features of the game was conducted, focusing its learning potential, gaming components, user experience and social engagement, using as tools surveys, quizzes and observation. The results demonstrated the potential MatLIBRAS Racing as an educational tool, since the majority of its features were rated positively by students, it engaged social relationship among players and helped the learning of signs in BSL, suggesting a promising future for this game in academic environments.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000523598100005/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03084",
+  "标题": "一切为了学生 始终着眼未来——前进中的江苏省南京市聋人学校",
+  "作者": "",
+  "年份": "2012-10-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03084/CNKI-JNL-03084.pdf",
+  "pdf_sha256": "38d00bf008afb7567c8696b93954f2feadd55c43d232d4e2a0ee453d94ca94d4",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03084/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03049",
+  "标题": "残障学生“青春期现象”的成因分析及解决策略",
+  "作者": "仇中辉",
+  "年份": "2012-08-25",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03049/CNKI-JNL-03049.pdf",
+  "pdf_sha256": "513eebcf89d2541c6e9d6922308a049b4ae8ea704e4d1969ef63f7f682aee1b3",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03049/metadata.json"
+}

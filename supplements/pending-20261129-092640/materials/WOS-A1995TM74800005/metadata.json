@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-A1995TM74800005",
+  "标题": "The implementation and evaluation of a hypertext system for teaching employment-related language to hearing-impaired school leavers",
+  "作者": "Bloor, C; Curran, DAS; Fowler, J; Manktelow, K; Middleton, W; Moscardini, AO; Wildig, S",
+  "年份": "1995",
+  "DOI": "10.1016/S0745-7138(05)80031-4",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1995TM74800005/WOS-A1995TM74800005.pdf",
+  "pdf_sha256": "ce604cae8019d2f3f046adf89293eed5fffe40f5b467dcb8461ae93eb219e807",
+  "摘要": "This paper reports the outcome of a project sponsored by the UK Government Training Enterprise and Education Directorate (TEED) to produce CAL material to teach employment-related language to hearing-impaired school leavers. The tutorial content was decided after conducting a survey of teachers of the deaf. A survey of the literature relating to language and the deaf produced a number of rules for the generation of the language content. The language used was also agreed with teachers of the deaf before implementation of the system. Tutorials were written at two levels of language so that the material can be related to the needs of the student using the system. These needs are assessed by a computerized version of the SPAR reading rest. A management system guides the student through the tutorials and reports back to the teacher on the student's progress, what help has been requested, and the results of the tests which are included in the tutorials. Because of the complexity of the system a rigorous methodology was required at the implementation stage. This is explained in the paper and results of the evaluation of the system, by pupils and teachers, are given. (C) 1995 Academic Press Limited",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1995TM74800005/metadata.json"
+}

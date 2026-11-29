@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000865465900003",
+  "标题": "Increased mortality risk for adults aged 25-44 years with long-term disability: A prospective cohort study with a 35-year follow-up of 30,080 individuals from 1984-2019 in the population-based HUNT study",
+  "作者": "Langballe, EM; Tangen, GG; Engdahl, B; Strand, BH",
+  "年份": "2022",
+  "DOI": "10.1016/j.lanepe.2022.100482",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000865465900003/WOS-000865465900003.pdf",
+  "pdf_sha256": "970bcf1151ea168df870202a289b16d3f8cc8202ba80cbffa46bdacafd494845",
+  "摘要": "Background Differences in survival between groups may reflect avoidable and modifiable inequalities. This study examines the 35-year mortality risk for adults aged 25-44 years in the mid-1980s with disability due to vision, hear-ing, or motor impairment; physical illness; or mental health problems. Methods This Norwegian study was based on data from the Trondelag Health Study (HUNT1, 1984-86, and HUNT2, 1995-97) linked to tax-registry data for deaths before 15 November 2019. Mortality risk was estimated by Cox regression analysis adjusted for age and sex. Sensitivity analysis included the following possible mediators: edu-cation, work, living situation, body mass index, systolic blood pressure and smoking.Findings Of the 30,080 HUNT1 participants aged 25-44 years, 5071 (16.9%) reported having disability. During the 35 years of follow-up, 1069 (21.1%) participants with disability and 3107 (12.4%) without disability died. Individuals with any type of disability had 62% higher mortality risk compared to those without a disability, adjusted by age and sex. The highest mortality risks were observed for disability due to severe motor impairment (HR=3.67, 95%CI=2.89-4.67) and severe mental health problems (HR=3.40, 95%CI=2.75-4.23) compared to those without these disabilities. Increased mortality risk was found for all the included disability types. The associations were somewhat mediated, especially by education, work and living situation.Interpretation This study shows that among adults aged 25-44 years, the risk of death increases with disability of different types and severity levels, particularly for disability related to mental health problems or motor impairment.Copyright (c) 2022 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/)",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000865465900003/metadata.json"
+}

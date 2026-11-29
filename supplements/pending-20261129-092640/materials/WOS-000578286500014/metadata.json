@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000578286500014",
+  "标题": "Clinician-judged hearing impairment and associations with neuropathologic burden",
+  "作者": "Brenowitz, WD; Besser, LM; Kukull, WA; Keene, CD; Glymour, MM; Yaffe, K",
+  "年份": "2020",
+  "DOI": "10.1212/WNL.0000000000010575",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：主代码优先规则：本结论认为教育年限仅协变量，按规则使用E09为主代码，L_level=2；E06/E07等可作辅助，不得重复错误主代码；第2次：教育仅样本描述或统计协变量的关联等级应为L2，而非L0；请设置L_level=2",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000578286500014/WOS-000578286500014.pdf",
+  "pdf_sha256": "4280d0098279cf3ae178b738c0910dd9dfeb24cab258ce0a311fca212b224b6f",
+  "摘要": "Objective To examine whether neuropathologic burden is associated with hearing impairment. Methods We studied 2,755 autopsied participants >= 55 years of age from the National Alzheimer's Coordinating Center database. Participants had at least 1 clinical evaluation at US National Institute on Aging-funded Alzheimer's Disease Center no more than 2 years before death. Patients were classified as hearing impaired by clinician report at baseline. Common dementia neuropathologies included Alzheimer disease pathologic change (Consortium to Establish a Registry for Alzheimer's Disease neuritic plaque density, neurofibrillary degeneration Braak stage), Lewy body disease, gross infarcts, and microinfarcts. Logistic regression models predicted impaired hearing with adjustment for age at death, sex, race, education, center, and follow-up time. Relative risks were calculated with the use of marginal standardization. Results Impaired hearing was common (32%). In participants who were cognitively normal at baseline (n = 580), impaired hearing was associated with higher Braak stage (relative risk [RR] 1.33 per 2-stage increase, 95% confidence interval [CI] 1.06-1.66) but not other pathologies. In participants with dementia (n = 2,175), impaired hearing was positively associated with microinfarcts (RR 1.18, 95% CI 1.00-1.39) and inversely associated with neuritic plaque density (RR 0.91 per score increase, 95% CI 0.85-0.99). Development of impaired hearing in those with cognitive impairment was associated with neocortical Lewy bodies (1.26, 95% CI 1.02-1.55). Conclusions Impaired hearing, reported before the onset of cognitive impairment, was associated with increased neurofibrillary tangle burden. Impaired hearing in those with cognitive impairment was associated with microinfarcts and neocortical Lewy bodies but not typical Alzheimer disease pathologic change. Functional hearing problems may be a preclinical marker of neurofibrillary neurodegeneration, although replication is needed.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000578286500014/metadata.json"
+}

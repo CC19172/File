@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001106662400021",
+  "标题": "Elevated Pure Tone Thresholds Are Associated with Altered Microstructure in Cortical Areas Related to Auditory Processing and Attentional Allocation",
+  "作者": "McEvoy, LK; Bergstrom, J; Hagler, DJ ; Wing, D; Reas, ET",
+  "年份": "2023",
+  "DOI": "10.3233/JAD-230767",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001106662400021/WOS-001106662400021.pdf",
+  "pdf_sha256": "1a4a85489b06d0065216d17fae1f9a5591ee6d96a5788cfb2ac5e1a533f2d9c1",
+  "摘要": "Background: Hearing loss is associated with cognitive decline and increased risk for Alzheimer's disease, but the basis of this association is not understood. Objective: To determine whether hearing impairment is associated with advanced brain aging or altered microstructure in areas involved with auditory and cognitive processing. Methods: 130 participants, (mean 76.4 +/- 7.3 years; 65% women) of the Rancho Bernardo Study of Healthy Aging had a screening audiogram in 2003-2005 and brain magnetic resonance imaging in 2014-2016. Hearing ability was defined as the average pure tone threshold (PTA) at 500, 1000, 2000, and 4000 Hz in the better-hearing ear. Brain-predicted age difference (Brain-pad) was calculated as the difference between brain-predicted age based on a validated structural imaging biomarker of brain age, and chronological age. Regional diffusion metrics in temporal and frontal cortex regions were obtained from diffusion-weighted MRIs. Linear regression analyses adjusted for age, gender, education, and health-related measures. Results: PTAs were not associated with brain-PAD (beta = 0.09; 95% CI: -0.084 to 0.243; p = 0.34). PTAs were associated with reduced restricted diffusion and increased free water diffusion primarily in right hemisphere temporal and frontal areas (restricted diffusion: beta s = -0.21 to -0.30; 95% CIs from -0.48 to -0.02; ps < 0.03; free water: beta s = 0.18 to 0.26; 95% CIs 0.01 to 0.438; ps < 0.04). Conclusions: Hearing impairment is not associated with advanced brain aging but is associated with differences in brain regions involved with auditory processing and attentional control. It is thus possible that increased dementia risk associated with hearing impairment arises, in part, from compensatory brain changes that may decrease resilience.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001106662400021/metadata.json"
+}

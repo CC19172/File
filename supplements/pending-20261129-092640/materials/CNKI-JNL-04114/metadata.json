@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04114",
+  "标题": "听障儿童随班就读学好语文的一点尝试",
+  "作者": "李海涛;刘志平",
+  "年份": "2005-02-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04114/CNKI-JNL-04114.pdf",
+  "pdf_sha256": "9c1604c2383168d81bd6ae9198eb5c4852f5571f04ac11ae57fdbee370f9cd3b",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04114/metadata.json"
+}

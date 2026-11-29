@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000900934200002",
+  "标题": "Self-reported hearing loss is associated with poorer perceived health care access, timeliness, satisfaction, and quality: Findings from the Survey of the Health of Wisconsin",
+  "作者": "Dillard, LK; Nelson-Bakkum, ER; Walsh, MC; Schultz, A",
+  "年份": "2023",
+  "DOI": "10.1016/j.dhjo.2022.101394",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000900934200002/WOS-000900934200002.pdf",
+  "pdf_sha256": "89df98ac2af5310688224ab5c111bda18b9f4972dda411290140edfd86d23617",
+  "摘要": "Background: Hearing loss is a highly prevalent chronic condition impacting communication and may negatively influence patients' health care experiences. Objective: Determine associations of hearing loss with perceived health care access, timeliness, satisfaction, and quality in a representative sample of the general population. Methods: The Survey of the Health of Wisconsin (SHOW) is a household-based examination survey that collects data from a representative sample of Wisconsin residents. SHOW participants from years 2008 -2013 with data on self-reported hearing loss and health care access, timeliness, satisfaction, and quality were included in this study. Age- and sex- and multivariable-adjusted (additionally adjusted for race/ ethnicity, education, marital status, public health region, smoking, chronic disease, self-reported health, and insurance coverage) logistic regression models were used to evaluate associations of hearing loss with participants' health care experiences. Results are presented as odds ratios (OR) with corresponding 95% confidence intervals. Results: There were 2438 individuals (42.1% men) included in this study with an average age of 48.3 (range 21-74; standard deviation [SD] 14.4) years. The number of participants who self-reported hearing loss was 642 (26.3%). After multivariable adjustment, hearing loss was associated with increased odds of perceived difficulties with health care access (OR 1.47 [1.05, 2.05]), timeliness (OR 1.69 [1.23, 2.32]), quality (OR 2.54 [1.50, 4.32]), and satisfaction (OR 2.50 [1.51, 4.13]). Conclusions: Given the high prevalence of hearing loss and the growing aging population, there is an urgent need to prioritize interventions to improve health care provision for individuals with hearing loss. (c) 2022 Elsevier Inc. All rights reserved.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000900934200002/metadata.json"
+}

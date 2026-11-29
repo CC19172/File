@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02717",
+  "标题": "浅析中国教育手语翻译现状",
+  "作者": "高明月",
+  "年份": "2014-09-01",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "PDF文本提取严重缺失，仅获取到DOI，正文几乎为空。虽然标题暗示与教育手语翻译相关，可能涉及D06或D05，但无法从现有证据中证实I2（听障指向的具体性）和I3/I4（教育内容的实质联系）。根据规则，缺全文或解析异常导致无法可靠裁决时，应标记为UNCERTAIN，并记录U01（缺全文）和U02（解析异常/内容缺失）。",
+  "待核查代码": "U01,U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02717/CNKI-JNL-02717.pdf",
+  "pdf_sha256": "bda655d0f70873465b584c862b82384d067d18eaa229bca9e87aca6305fc83e4",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02717/metadata.json"
+}

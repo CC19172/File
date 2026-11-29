@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-01835",
+  "标题": "终身教育视野中的特殊支持教育",
+  "作者": "",
+  "年份": "2017-03-10",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-01835/CNKI-JNL-01835.pdf",
+  "pdf_sha256": "33647f5267e9126a19461d5166145cc32c2e3daf8dfcf4433111300ae494f707",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-01835/metadata.json"
+}

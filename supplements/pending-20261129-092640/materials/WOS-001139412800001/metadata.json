@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001139412800001",
+  "标题": "Social Determinants of Health and Hearing Loss in US Adults",
+  "作者": "O'Brien, M; Danis, DO; Gall, E; Woods, K; Noonan, K",
+  "年份": "2024",
+  "DOI": "10.1002/lary.31268",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001139412800001/WOS-001139412800001.pdf",
+  "pdf_sha256": "17419ff1481515a6f957d57a81c2155b5b5f325a23cd245397b86300da38acba",
+  "摘要": "ObjectivesSocial determinants of health (SDH) are nonmedical, societal factors that influence health. There is limited information on the current relationship between SDH and hearing loss (HL) in the United States. This study aims to compare the odds of HL among US adults by race/ethnicity, education level, income-to-poverty level ratio, health insurance coverage, and health care access.Study DesignCross-sectional study.MethodsThe 2015-2020 National Health and Nutrition Examination Survey data were analyzed to compare odds ratios (ORs) for HL, defined as pure tone average over 25 dB HL in at least one ear, by SDH categories using sample weights. Adjusted ORs were calculated using logistic regression models controlling for sex, age, race/ethnicity, education level, income-to-federal-poverty level, health care insurance coverage and access, and loud noise, pesticide, and cigarette exposure.ResultsA total of 6028 participants were included. Non-Hispanic Black participants had half the odds of HL as Non-Hispanic White participants (OR 0.52, p < 0.05). Lower education level correlated with higher odds of HL: those without a high school diploma had double the odds of HL compared with college graduates or above (OR 2.05, 1.91, p < 0.05). The income-to-federal-poverty level ratio of 1.3 to less than 2 had higher odds of HL than the 4+ group (OR 1.45, p < 0.05). Use of multiple health care locations was associated with nearly three times the odds of HL than the group using one location (OR 2.87, p < 0.05).ConclusionSDH are associated with HL. Further investigation is needed into the mechanism of disparities for targeted prevention and treatment for hearing care equity.Level of EvidenceIV Laryngoscope, 2024",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001139412800001/metadata.json"
+}

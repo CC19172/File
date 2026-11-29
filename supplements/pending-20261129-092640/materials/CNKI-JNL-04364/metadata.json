@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-04364",
+  "标题": "给她机会,她就有可能成功——一个聋生的心理教育案例",
+  "作者": "万珊燕",
+  "年份": "2003-04-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04364/CNKI-JNL-04364.pdf",
+  "pdf_sha256": "bcc931bbed139af0a9c918bff8cec18d93fd260f983d5f43a3ac2c2ff12ba68b",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-04364/metadata.json"
+}

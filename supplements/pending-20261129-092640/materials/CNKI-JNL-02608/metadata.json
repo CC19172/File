@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02608",
+  "标题": "无声世界亦多彩——陶艺塑造美好 爱心成就梦想",
+  "作者": "孙晓君;王新会",
+  "年份": "2014-05-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "PDF文本提取失败或内容为空，无法核实I2（听障指向）和I3/I4（教育内容及联系）。虽然标题暗示可能相关，但缺乏正文证据支持纳入或排除，故标记为待核查。",
+  "待核查代码": "U01,U03,U04",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02608/CNKI-JNL-02608.pdf",
+  "pdf_sha256": "59cccd83ac3809d367772a3e65a7b1b09c5d39a07b4ba325d873f0234148f11b",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02608/metadata.json"
+}

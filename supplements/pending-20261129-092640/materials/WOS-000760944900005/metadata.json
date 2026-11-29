@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000760944900005",
+  "标题": "Transitions Out of Early Intervention A Qualitative Investigation of Families' Experiences",
+  "作者": "Mahurin-Smith, J",
+  "年份": "2022",
+  "DOI": "10.1097/IYC.0000000000000211",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "摘要明确涉及从早期干预到早期儿童特殊教育的过渡，符合教育内容（D01/D08）及教育关联（L4/L5）。然而，摘要中仅提及“children”（儿童），未明确说明这些儿童是否属于听障/聋/重听人群。根据规则，I2要求明确的听障指向，混合残疾研究需有具体听障数据。由于摘要未提供残疾类型信息，无法确认I2是否满足，故判定为对象不明。",
+  "待核查代码": "U03",
+  "原清单已有": "是",
+  "pdf_url": "",
+  "pdf_sha256": "",
+  "摘要": "This study was designed to describe the experience of families exiting the early intervention (EI) system and transitioning into early childhood special education (ECSE) programs. Eight mothers of children preparing to exit EI services completed semistructured interviews, which were transcribed and analyzed using interpretative phenomenological analysis. Four mothers answered additional post-transition interview questions. Interview participants experienced anxiety about the transition process but reported that they found EI personnel to be knowledgeable and supportive allies. Participants also described favorable outcomes related to a structured transition class. These findings indicate that the transition out of EI is associated with parental anxiety and uncertainty, which can be allayed through strong relationships with EI service providers.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000760944900005/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03424",
+  "标题": "班主任如何上好晨会课?",
+  "作者": "赵启申",
+  "年份": "2010-10-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03424/CNKI-JNL-03424.pdf",
+  "pdf_sha256": "88128a2e0a4504ae36fc46bc0cd6652f48df7eca049945c39e2051857c2dc07b",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03424/metadata.json"
+}

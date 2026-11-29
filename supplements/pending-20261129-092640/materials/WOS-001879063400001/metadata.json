@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-001879063400001",
+  "标题": "Peripheral hearing, brainstem auditory responses, and P300 potentials in Parkinson's disease: A cross-sectional study with one-year follow-up",
+  "作者": "Gözütok, Ö; Gündogdu, AA; Gültekin, E",
+  "年份": "2027",
+  "DOI": "10.1016/j.clineuro.2026.109648",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "历史推理请求或处理失败，未取得有效裁决，需重新审核",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001879063400001/WOS-001879063400001.pdf",
+  "pdf_sha256": "43b2da341d897610b77a3a04797f5b75903420fd35a743199d13aeacb74ae435",
+  "摘要": "Background: Auditory dysfunction and cognitive impairment are increasingly recognized as non-motor features of Parkinson's disease (PD), but longitudinal data integrating peripheral hearing, brainstem auditory responses, and cortical auditory-cognitive processing are limited. This study compared pure-tone audiometry, brainstem auditory evoked responses, and auditory P300 potentials between patients with PD and healthy controls at baseline and one year. Methods: This cross-sectional study with one-year follow-up evaluated pure-tone audiometry, Brainstem Evoked Response Audiometry (BERA), and auditory P300 event-related potentials in 50 patients with PD and 28 healthy controls who completed both assessments. Clinical and neuropsychological measures were assessed. Results: Patients with PD had lower Montreal Cognitive Assessment (MoCA) scores than controls at baseline and one year, higher anxiety scores at both assessments, and higher depression scores at one year. Motor severity remained stable, whereas levodopa equivalent daily dose increased. Peripheral hearing impairment at baseline was more frequent in PD. Selected BERA latencies, particularly left-ear wave IV latency, showed nominal between-group differences, but no BERA parameter survived false discovery rate correction. Baseline Cz-P300 amplitude was higher in PD and remained independently associated with PD status after adjustment for age, sex, education, and hearing status. Cz-P300 parameters were not independently associated with MoCA scores in PD-only models. Conclusion: Peripheral hearing impairment was more frequent in PD, whereas only the baseline Cz-P300 amplitude remained significant after correction for multiple testing and multivariable adjustment. These findings suggest that auditory electrophysiological measures may capture aspects of sensory-cognitive dysfunction in PD, although their clinical significance requires further clarification.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001879063400001/metadata.json"
+}

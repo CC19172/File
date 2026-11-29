@@ -1,0 +1,17 @@
+{
+  "数据库": "WOS",
+  "ID": "WOS-000527281700033",
+  "标题": "Long-term treatment outcomes in children with auditory neuropathy spectrum disorder (ANSD)",
+  "作者": "Ehrmann-Müller, D; Back, D; Kühn, H; Hagen, R; Shehata-Dieler, W",
+  "年份": "2020",
+  "DOI": "10.1016/j.ijporl.2020.109938",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "千问",
+  "待核查原因": "两次输出仍未通过结构/证据ID校验；第1次：纳入教育关联等级须达到L3；第2次：纳入教育关联等级须达到L3",
+  "待核查代码": "U10",
+  "原清单已有": "否",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000527281700033/WOS-000527281700033.pdf",
+  "pdf_sha256": "fea26cd43dfa9e1a706cf5aa37adf93f96a73461a429221bdc9356813162522e",
+  "摘要": "Introduction: The present article shows long-term results in the hearing and speech development of children with auditory neuropathy spectrum disorder (ANSD). Some children were followed up for nearly 20 years, monitoring their progress through childhood into adulthood. Methods: This retrospective study examined data from 10 children who were diagnosed and treated at our tertiary referral center. All children were provided with hearing aids and/or cochlear implants. The children's hearing and speech development and their social and educational development were evaluated. Results: Seven children were provided with cochlear implants on both sides; three children, one of which had single-sided deafness, received hearing aids. All children with cochlear implants on both sides used their devices full-time. Speech perception ranged between 100% and 0% on one side. Five children attended a school for the hearing impaired; four children attended a regular school. Four children attended vocational training. Conclusions: M present, there is a lack of literature on the long-term outcomes of treatment in children with ANSD. The data presented show that the hearing and speech development in children with ANSD are significantly heterogeneous. Regular school education and social integration of children with ANSD can be achieved with intensive and supportive rehabilitative methods.",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000527281700033/metadata.json"
+}

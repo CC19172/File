@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-02371",
+  "标题": "浅谈高校聋生思想政治教育",
+  "作者": "王玉峰",
+  "年份": "2015-03-05",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "网页版GPT",
+  "待核查原因": "GitHub进度清单标记待核查",
+  "待核查代码": "U02,U03,U04",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-02371/CNKI-JNL-02371.pdf",
+  "pdf_sha256": "2ae5d8a0b3e8a743f05fb26580159ec4e0be06726297e8dce807bd77c8a1a0e5",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-02371/metadata.json"
+}

@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03666",
+  "标题": "学习障碍聋童的教育康复个案及分析",
+  "作者": "刘蕊",
+  "年份": "2008-01-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03666/CNKI-JNL-03666.pdf",
+  "pdf_sha256": "ccb546bb351cc1439c07fe1a0d999e22fd9e0af08f4aa0c9d97c99ea539b1c5c",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03666/metadata.json"
+}

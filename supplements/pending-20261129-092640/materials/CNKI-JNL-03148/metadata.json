@@ -1,0 +1,17 @@
+{
+  "数据库": "知网",
+  "ID": "CNKI-JNL-03148",
+  "标题": "聋生家庭教育问题的探讨",
+  "作者": "唐宁;孙莉",
+  "年份": "2011-02-15",
+  "DOI": "",
+  "当前状态": "UNCERTAIN",
+  "判定来源": "程序自动标记，未调用模型",
+  "待核查原因": "无可用正文文本，未调用模型；需OCR或图像审核",
+  "待核查代码": "U02",
+  "原清单已有": "是",
+  "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03148/CNKI-JNL-03148.pdf",
+  "pdf_sha256": "4e4d585afd4a44848f3e4b60e8200b57e9072a0b99d5f2e342ea38244470e877",
+  "摘要": "",
+  "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/CNKI-JNL-03148/metadata.json"
+}
