@@ -1,0 +1,105 @@
+{
+  "schema_version": 4,
+  "worker": "E",
+  "assignment_groups": [
+    "E",
+    "J"
+  ],
+  "run_token": "E-v4-inline-20261129T030336616Z",
+  "execution_context": "ChatGPT_TASK_INLINE in coordinator conversation; not independent scheduled worker",
+  "started_at_utc": null,
+  "finished_at_utc": "2026-11-29T03:07:34.569Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "ChatGPT_TASK_INLINE",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/claims.json",
+      "blob_sha": "d6061babfd0807a645ff83f99ad9cebd91d8b737"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "queue",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/queues/EJ.json",
+      "blob_sha": "bb64a07455f1c171360b111915f48ec1eb6c659d"
+    },
+    {
+      "started_at_utc": "2026-11-29T03:03:36.616Z",
+      "finished_at_utc": null,
+      "stage": "claim",
+      "status": "OK",
+      "commit_sha": "c874cea4c13b396b4cf4faaff9037d32deebda1a",
+      "path": "coordination/claims.json"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_fetch",
+      "status": "OK",
+      "blob_sha": "e59153eb7ed487d42bef59b31cfab700997fd887",
+      "error_message": null
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_visual",
+      "status": "FAILED",
+      "error_message": "出版方PDF文本可读，页面截图403；依据正文文本纳入"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T03:06:02.566Z",
+      "stage": "review",
+      "status": "OK",
+      "decision": "INCLUDE"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_E_E-v4-inline-20261129T030336616Z.json",
+      "blob_sha": "b7cc922eda5255e4351bf9e5f658931935519bd6"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "release",
+      "status": "OK",
+      "commit_sha": "317c7630f9330ccbde15feb8db1b4dfef7f45dc4"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T03:06:50.946Z",
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv"
+    }
+  ],
+  "counts": {
+    "candidates": 1,
+    "claimed": 1,
+    "pdf_attempted": 1,
+    "substantive_review": 1,
+    "include": 1,
+    "exclude": 0,
+    "uncertain": 0,
+    "submitted": 1,
+    "synced": 1,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_E_E-v4-inline-20261129T030336616Z.json"
+  ],
+  "final_status": "SUCCESS",
+  "limitations": "出版方PDF文本可读，页面截图403；依据正文文本纳入"
+}
