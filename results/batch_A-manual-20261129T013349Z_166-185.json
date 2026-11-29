@@ -1,0 +1,775 @@
+[
+  {
+    "sequence": 166,
+    "id": "CNKI-JNL-01525",
+    "title": "杜文昌和他的受赠收据",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08",
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "杜文昌个人生平、创办聋校及馆藏受赠收据的介绍。",
+    "reason": "正文以杜文昌个人求学、任教、办校及晚年经历为主线，辅以访问回忆、教材馆藏及收据照片。虽然记载聋校历史与职业技能培养，但研究形态为人物事迹及文物故事，未独立开展教育史学术论证。依据用户明确的人物传记排除规则及E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "人物生平、校长经历及聋校办学背景"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "受赠收据图像及简短说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "杜文昌和他的受赠收据",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 167,
+    "id": "CNKI-JNL-01571",
+    "title": "罗蜀芳和她的一桌两椅",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "罗蜀芳个人经历和馆藏桌椅的故事。",
+    "reason": "两页材料属于特教文物故事栏目，第1页以罗蜀芳个人学习、工作、特殊教育活动及馆藏征集经历为主体，第2页展示桌椅及简短说明。材料具有历史资料价值，但体裁为人物事迹回顾和文物介绍，而非独立学术研究，依人物传记规则及E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "个人经历、特教工作及文物征集叙述"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "桌椅照片和来源说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "罗蜀芳和她的一桌两椅",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 168,
+    "id": "CNKI-JNL-01592",
+    "title": "龚宝荣和他的端砚、印章",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "龚宝荣个人特教经历与馆藏端砚、印章介绍。",
+    "reason": "第1页以龚宝荣个人经历、聋哑教育工作和历史贡献为叙事中心，第2页展示其端砚和印章并说明来源。虽可为教育史研究提供史料，但本条目以个人故事和藏品介绍为主，未形成独立学术教育史论证。按照人物传记排除规则和E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "人物小照、生平与特教经历叙述"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "端砚、印章实物照片及来源说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "龚宝荣和他的端砚、印章",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 169,
+    "id": "CNKI-JNL-01599",
+    "title": "“精、智、适、融”——浙江省宁波市特殊教育中心学校简介",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "宁波市特殊教育中心学校办学理念和教育成果介绍。",
+    "reason": "单页图文以学校办学历史、理念、特色课程与活动成果为主体，配校舍及活动照片，属于机构简介。虽然包含听障学生教育和职业教育信息，但并非以独立研究问题、方法或学术论证为目的。依据资格优先原则按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校简介副标题、办学情况和图文成果展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "“精、智、适、融”——浙江省宁波市特殊教育中心学校简介",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 170,
+    "id": "CNKI-JNL-01613",
+    "title": "高等特殊教育专业介绍 南京特殊教育师范学院特殊教育专业",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "南京特殊教育师范学院特殊教育专业介绍。",
+    "reason": "页面明确属于高等特殊教育专业介绍栏目，叙述专业历史、人才培养、师资及建设成果，配学术活动与获奖图片。材料为院校专业介绍，未形成独立学术研究；不从专业名称推断听障专项教学研究。按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "专业介绍栏目、培养与建设成果图文"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "高等特殊教育专业介绍 南京特殊教育师范学院特殊教育专业",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 171,
+    "id": "CNKI-JNL-01650",
+    "title": "让残障学生健康快乐成长",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "扬州市邗江区特殊教育学校办学及学生成长成果展示。",
+    "reason": "单页以学校基本情况、医教结合、技能训练、文体活动和获奖情况为内容，配多张活动及荣誉照片。呈现方式为办学宣传与成果介绍，而非独立学术研究；即便涉及教育实践，也不满足文献资格。以E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校简介、活动照片、荣誉及办学成果"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "让残障学生健康快乐成长",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 172,
+    "id": "CNKI-JNL-01685",
+    "title": "《中国特殊教育》征稿简则及作者须知",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "《中国特殊教育》期刊投稿和编辑规范。",
+    "reason": "完整单页列明征稿范围、各类稿件要求、投稿事项、编辑规范、修改意见及稿件最终处理。文章功能是向作者发布投稿指南，不是针对听障教育的独立研究或教育性学术论证；文献类型明确不符，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "征稿简则标题及投稿、编辑与稿件处理条款"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "《中国特殊教育》征稿简则及作者须知",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 173,
+    "id": "CNKI-JNL-01714",
+    "title": "《中国特殊教育》征稿简则及作者须知",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "《中国特殊教育》期刊征稿及作者须知。",
+    "reason": "页面以期刊投稿要求、稿件写作体例、参考文献格式及编辑处理流程为主体，属于期刊编辑部通知，不是学术研究论文。与其他期次投稿须知题名相同，但未作逐字版本去重，因此按明确的非研究体裁E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "完整投稿规范与编辑处理条款"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "《中国特殊教育》征稿简则及作者须知",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 174,
+    "id": "CNKI-JNL-01715",
+    "title": "山医大二院举办全国耳鼻咽喉头颈外科学术会议",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "山西医科大学第二医院举办耳鼻咽喉科继续教育会议的新闻报道。",
+    "reason": "第1页上半部分为目标题名及署名，报道国家级继续教育项目、参会人员及聋病诊疗等交流主题；第2页为会议活动照片。虽涉及听障相关专业人员教育，但材料是会议新闻，不是对培训的独立学术研究，按E12排除。第1页另附无关报道，不视为错配。",
+    "evidence_basis": "PDF_MIXED",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "会议日期、继续教育项目、参会与学术交流新闻叙述"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "会议现场照片及图注"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "山医大二院举办全国耳鼻咽喉头颈外科学术会议",
+      "reason": "第1页目标新闻题名及署名一致，同页另一新闻不构成错配",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；正文文本及全部两页图像核对；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 175,
+    "id": "CNKI-JNL-01722",
+    "title": "大爱善为 华枝春满——热烈庆祝长春大学特殊教育学院成立30周年",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08",
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "长春大学特殊教育学院成立30周年庆祝介绍。",
+    "reason": "页面为学院成立周年纪念宣传材料，介绍办学历史、专业设置及在校学生构成，其中包括听障高等教育。内容提供学院背景，但未开展独立学术研究或教育政策分析。依据文献资格标准E12排除，不能以教育对象符合替代学术类型要求。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "周年庆祝标题、学院历史及专业与学生概况"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "大爱善为 华枝春满——热烈庆祝长春大学特殊教育学院成立30周年",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 176,
+    "id": "CNKI-JNL-01730",
+    "title": "《中国特殊教育》征稿简则及作者须知",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "《中国特殊教育》征稿及作者须知。",
+    "reason": "单页列出稿件范围、篇幅、格式、投稿方式和编辑程序，明确是期刊征稿规范而非学术论文。虽然其征稿范围涉及特殊教育领域，不能将编辑部对作者的要求作为听障教育研究证据。未进一步核验重复版本，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "征稿范围、作者规范与编辑处理流程"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "《中国特殊教育》征稿简则及作者须知",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 177,
+    "id": "CNKI-JNL-01735",
+    "title": "行走在融合教育的路上",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "南京市江宁特殊教育学校融合教育工作与活动展示。",
+    "reason": "单页图文介绍学校概况、融合教育资源中心建设、区域支持工作与教育活动，配多张师生活动照片。整体为学校办学工作宣传与实践成果展示，没有独立研究问题、方法或学术论证，亦不能确认听障专项研究。按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校基本情况、融合资源中心及活动成果展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "行走在融合教育的路上",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 178,
+    "id": "CNKI-JNL-01736",
+    "title": "传承启喑历史,发展学校文化——烟台市特殊教育学校办学掠影",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08",
+      "D01"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "烟台市特殊教育学校启喑历史与学校文化建设掠影。",
+    "reason": "页面介绍学校创办历史、校区发展、文化建设及艺术体育和技能教育活动，采用学校概况和成果照片相结合的宣传版式。虽有聋教育历史及具体办学信息，但未形成独立学术历史研究或教学分析，按资格E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "办学掠影标题、学校沿革和活动图片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "传承启喑历史,发展学校文化——烟台市特殊教育学校办学掠影",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 179,
+    "id": "CNKI-JNL-01752",
+    "title": "《中国特殊教育》征稿简则及作者须知",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "《中国特殊教育》征稿简则及作者须知。",
+    "reason": "页面完整列出期刊征稿范围、作者投稿规则、写作及引文格式、修改和稿件处理要求。其体裁为编辑事务说明，明确不属于独立学术研究。与其他月份相同标题的记录不在本轮认定为重复，直接按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "征稿、作者须知及稿件处理条款"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "《中国特殊教育》征稿简则及作者须知",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 180,
+    "id": "CNKI-JNL-01835",
+    "title": "终身教育视野中的特殊支持教育",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "长宁区特殊支持教育的全生命周期服务项目图文介绍。",
+    "reason": "页面以延伸拓展栏目展示早期干预、社区及成人支持服务、机构协作、培训等实践与照片，属于特殊教育服务项目概况。没有独立研究设计、专项听障教育结果或学术论证；不能把泛特殊支持服务等同听障专项教育研究，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "项目概况、服务内容和活动照片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "终身教育视野中的特殊支持教育",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 181,
+    "id": "CNKI-JNL-01860",
+    "title": "打造一所有温度有情怀的学校——山东省诸城市特殊教育学校掠影",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "诸城市特殊教育学校办学掠影。",
+    "reason": "单页介绍学校发展、教育环境、康复及校园活动，配多张教学和学校生活照片，标题及版式明确为办学掠影。内容是学校形象与成果展示，没有独立学术问题或研究论证，资格不符，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "办学掠影、学校情况及教育活动图片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "打造一所有温度有情怀的学校——山东省诸城市特殊教育学校掠影",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 182,
+    "id": "CNKI-JNL-01875",
+    "title": "乐山师范学院特殊教育发展简介",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "乐山师范学院特殊教育专业和学科发展简介。",
+    "reason": "两页图文分阶段介绍学院特殊教育发展、师资、课程资源、实训基地及建设成果，并列活动和设施图片。属于院校办学与学科发展概况，而非独立教育研究论文；相关专业名称不足以证明听障专项教育分析。按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "专业历史及发展阶段介绍"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "师资、基地、研究建设与成果展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "乐山师范学院特殊教育发展简介",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 183,
+    "id": "CNKI-JNL-01877",
+    "title": "扬长星苑——让每个孩子发光发亮",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "温州市特殊教育学校扬长星苑艺术、体育与技能活动展示。",
+    "reason": "两页以扬长星苑培养理念及健苑、艺苑、智苑等活动照片和获奖情况为主，记录学校项目开展及竞赛成果。虽属具体教育实践，但材料功能为成果宣传，并无独立学术研究方法或论证，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "项目理念、健苑活动及获奖成果"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "艺苑、智苑活动照片及获奖展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "扬长星苑——让每个孩子发光发亮",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 184,
+    "id": "CNKI-JNL-01903",
+    "title": "追逐梦想,扬帆远航——庆祝长春市特殊教育学校建校80周年",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08",
+      "D01"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "长春市特殊教育学校建校80周年纪念介绍。",
+    "reason": "单页图文庆祝学校建校80周年，介绍聋教育办学沿革、校舍及课程活动和师生情况。材料以周年纪念和学校宣传为主，未开展独立的历史或课程研究，故按文献资格E12排除。历史资料价值不等同于学术论文资格。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "周年纪念标题、办学历史及师生活动照片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "追逐梦想,扬帆远航——庆祝长春市特殊教育学校建校80周年",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；全部单页或双页图像核查体裁及内容；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+  },
+  {
+    "sequence": 185,
+    "id": "CNKI-JNL-01909",
+    "title": "聋生性教育的现状调查与分析——以铜仁市特殊教育学校为例",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D10",
+      "D05"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "铜仁市特殊教育学校聋生健康与青春期教育现状的问卷调查。",
+    "reason": "研究对该校11岁及以上聋生实施问卷调查，获得41份有效问卷，独立分析相关健康知识掌握、学习需求、教育态度及信息获取渠道，讨论家长和学校教育支持不足，并提出改进建议。研究对象、教育目标、方法及结果均明确，符合D10及家庭教育支持D05；单校小样本限制不影响纳入。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "目标题名作者、问卷样本和研究方法"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "健康知识、教育态度、信息渠道、家庭学校支持及研究局限"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "聋生性教育的现状调查与分析——以铜仁市特殊教育学校为例",
+      "reason": "页面标题与清单题名一致，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；两页图像放大核读研究方法、结果、表格及讨论；独立人工复核未完成",
+    "run_token": "A-manual-20261129T013349Z-166-185",
+    "rule_sha": "5741c1e40663348f74834d81fa0989570415f202",
+    "doi": "10.16541/j.cnki.2095-8420.2016.36.092"
+  }
+]
