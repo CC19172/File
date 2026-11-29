@@ -21,7 +21,16 @@
       }
     ],
     "review_status": "模型初筛；独立复核未完成；仅摘要，无PDF页码",
-    "pdf_title_check": null
+    "pdf_title_check": null,
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 710,
@@ -53,7 +62,16 @@
       "pdf_title": null,
       "reason": "清单无PDF，未触发已附PDF的身份核验门槛",
       "source_id": null
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 709,
@@ -89,7 +107,16 @@
       "pdf_title": "风光的人生，痛并快乐着",
       "reason": "仓库文件实际为可转换的 KDH。转换件首页署名刘若曦，题为《风光的人生，痛并快乐着》，刊载于《风能》，正文讲述风电工程人员，与清单中的郭俊峰及《痛并快乐着》错配。目标全文和摘要均缺，不能据所附人物报道判断目标记录。",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 708,
@@ -118,7 +145,16 @@
       "pdf_title": "全国聋人大学生汉语教学研讨会掠影",
       "reason": "正文题名与清单一致，清单未提供作者",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 707,
@@ -150,7 +186,16 @@
       "pdf_title": "谈聋生班班主任工作的体会",
       "reason": "正文题名及署名与清单一致",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 706,
@@ -179,7 +224,16 @@
       "pdf_title": "阳光洒满校园 爱心伴随成长——江苏省宝应县特殊教育学校一瞥",
       "reason": "正文题名与清单一致，清单未提供作者",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 705,
@@ -216,7 +270,16 @@
       "pdf_title": "课堂教学怎样调动学生的主观能动性",
       "reason": "正文题名及署名与清单一致",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 704,
@@ -259,7 +322,16 @@
       "pdf_title": "聋童与听力正常儿童分类能力的比较研究",
       "reason": "正文题名及署名与清单一致",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 703,
@@ -295,7 +367,16 @@
       "pdf_title": "美国普通班级中安置特殊儿童的四种模式",
       "reason": "正文题名及署名与清单一致",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 702,
@@ -327,6 +408,15 @@
       "pdf_title": "特教短波",
       "reason": "所附扫描页的栏目名虽同为《特教短波》，但新闻正文明确报道了2002年12月25日挂牌及2003年起实施的政策，与清单登记的1995年发表时间冲突，属于同名栏目错配。现有材料无法确认1995年目标条目的具体内容或文献类型，需取得对应刊期页面。",
       "source_id": "P0001"
-    }
+    },
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   }
 ]
