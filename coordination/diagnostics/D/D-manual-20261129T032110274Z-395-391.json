@@ -1,0 +1,79 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "assignment_groups": [
+    "D"
+  ],
+  "run_token": "D-manual-20261129T032110274Z-395-391",
+  "execution_context": "Manual user-requested review in this conversation, not independent scheduled worker",
+  "started_at_utc": "2026-11-29T03:21:10.274Z",
+  "finished_at_utc": "2026-11-29T03:29:49.851Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "queue",
+      "status": "OK",
+      "path": "coordination/queues/DI.json",
+      "blob_sha": "9d0d887642809d94b61283eaae7ba9e5630111fb"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "commit_sha": "5def0b0d5a9b29c4acd3c2a1f346c7e9394756c8",
+      "path": "coordination/claims.json"
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "OK",
+      "error_message": null
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "OK",
+      "reviewed": 5,
+      "method": "Extracted original JBIG2/JPEG layers; not full-page compositing."
+    },
+    {
+      "stage": "review",
+      "status": "OK"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_D_D-manual-20261129T032110274Z-395-391.json",
+      "commit_sha": "c24da2c8d789ba1b286eb3b2d92d25cb54c79a77",
+      "blob_sha": "0e4ae542082c673d393d4bc59d6dc401d043fbdf"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "commit_sha": "f2b48bc09660e4641e7195b24c3b27513332eb23"
+    },
+    {
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv",
+      "error_message": null
+    }
+  ],
+  "counts": {
+    "candidates": 5,
+    "claimed": 5,
+    "pdf_attempted": 5,
+    "substantive_review": 5,
+    "include": 3,
+    "exclude": 2,
+    "uncertain": 0,
+    "submitted": 5,
+    "synced": 5,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_D_D-manual-20261129T032110274Z-395-391.json"
+  ],
+  "final_status": "SUCCESS",
+  "limitations": "Model preliminary screening only; independent review pending; no full-page compositing."
+}
