@@ -320,12 +320,12 @@
 319,知网,CNKI-JNL-03378,为了班主任的幸福人生,已审核,UNCERTAIN,,U01;U02,OpenAI,ChatGPT,UNKNOWN,UNKNOWN,UNKNOWN,MANUAL,UNKNOWN
 320,知网,CNKI-JNL-03419,试论视觉文化对聋生智力开发的价值,已审核,INCLUDE,,,OpenAI,ChatGPT,UNKNOWN,UNKNOWN,UNKNOWN,MANUAL,UNKNOWN
 321,知网,CNKI-JNL-03420,生存教育:聋校教育的新观念,已审核,UNCERTAIN,,U02;U03;U04;U08,OpenAI,ChatGPT_TASK_INLINE,UNKNOWN,UNKNOWN,UNKNOWN,B,B-manual-20261129T013055243Z
-322,知网,CNKI-JNL-03421,聋校语文教学生活化的实践与探索,未审核,,,,,,,,,,
-323,知网,CNKI-JNL-03422,放飞沉默的梦想——江苏省徐州市特殊教育中心办学纪实,未审核,,,,,,,,,,
-324,知网,CNKI-JNL-03424,班主任如何上好晨会课?,未审核,,,,,,,,,,
+322,知网,CNKI-JNL-03421,聋校语文教学生活化的实践与探索,已审核,INCLUDE,,,OpenAI,UNKNOWN,GPT-6.2,UNKNOWN,2026-11-29T03:52:41.520Z,B,B-manual-20261129T034909629Z-322-327
+323,知网,CNKI-JNL-03422,放飞沉默的梦想——江苏省徐州市特殊教育中心办学纪实,已审核,EXCLUDE,E12,,OpenAI,UNKNOWN,GPT-6.2,UNKNOWN,2026-11-29T03:52:41.520Z,B,B-manual-20261129T034909629Z-322-327
+324,知网,CNKI-JNL-03424,班主任如何上好晨会课?,已审核,EXCLUDE,E12,,OpenAI,UNKNOWN,GPT-6.2,UNKNOWN,2026-11-29T03:52:41.520Z,B,B-manual-20261129T034909629Z-322-327
 325,知网,CNKI-JNL-03425,徐州市特殊教育中心康复融合教育概览,已审核,EXCLUDE,E12,,OpenAI,ChatGPT_TASK,UNKNOWN,UNKNOWN,UNKNOWN,B,B-20261128T193350Z-run3
-326,知网,CNKI-JNL-03438,共建和谐校园 共享幸福教育——江苏省江阴市特殊教育中心校掠影,未审核,,,,,,,,,,
-327,知网,CNKI-JNL-03439,网络环境下聋生自主性学习初探,未审核,,,,,,,,,,
+326,知网,CNKI-JNL-03438,共建和谐校园 共享幸福教育——江苏省江阴市特殊教育中心校掠影,已审核,EXCLUDE,E12,,OpenAI,UNKNOWN,GPT-6.2,UNKNOWN,2026-11-29T03:52:41.520Z,B,B-manual-20261129T034909629Z-322-327
+327,知网,CNKI-JNL-03439,网络环境下聋生自主性学习初探,已审核,INCLUDE,,,OpenAI,UNKNOWN,GPT-6.2,UNKNOWN,2026-11-29T03:52:41.520Z,B,B-manual-20261129T034909629Z-322-327
 328,知网,CNKI-JNL-03441,前进中的江苏省无锡市特殊教育学校,未审核,,,,,,,,,,
 329,知网,CNKI-JNL-03460,阳光少女从长江起舞——记阳光舞蹈艺术教育的探索者、长江艺校校长、太原市政协委员刘海红女士,未审核,,,,,,,,,,
 330,知网,CNKI-JNL-03516,针对聋童特殊需要的全纳教育探索,未审核,,,,,,,,,,
@@ -925,16 +925,16 @@
 924,WOS,WOS-001556634100001,"Evaluating United States Air Force hearing conservation educational materials for compliance, readability, understandability, and actionability",未审核,,,,,,,,,,
 925,WOS,WOS-001193655300001,Vitamin D Deficiency as a Risk Factor of Tinnitus: An Epidemiological Study,未审核,,,,,,,,,,
 926,WOS,WOS-001784266000001,The absent mirror: Deaf adults' retrospective accounts of growing up without Deaf role models,未审核,,,,,,,,,,
-927,WOS,WOS-001799431600001,Teaching practices of the teacher in the math class; an example from a school for the deaf,未审核,,,,,,,,,,
-928,WOS,WOS-001689899800001,Determinants influencing variability in outcomes of prelingual cochlear implantation,未审核,,,,,,,,,,
-929,WOS,WOS-001486840300001,The impact of teachers' iPad use on supporting functional abilities in children with special needs,未审核,,,,,,,,,,
-930,WOS,WOS-001518821800002,A qualitative study on deaf individuals' access to health knowledge and services in Lebanon,未审核,,,,,,,,,,
-931,WOS,WOS-001836813100001,"Training Toward Justice: A Community-Engaged HBCU Doula Certification Model Integrating Language Access, Medicaid Readiness, and Maternal Safety",未审核,,,,,,,,,,
-932,WOS,WOS-001914804200007,Social and physical predictors of mental health impact in adult women who have an FMR1 premutation,未审核,,,,,,,,,,
-933,WOS,WOS-A1990EK91600002,FOLLOW-UP OF PRETERM CHILDREN .2. GROWTH AND DEVELOPMENT AT 4 YEARS OF AGE,未审核,,,,,,,,,,
-934,WOS,WOS-000442844700010,"State of deaf children in West Bengal, India: What can be done to improve outcome",未审核,,,,,,,,,,
-935,WOS,WOS-001204921800001,"Potentially modifiable risk factors for dementia in six low-income and middle-income countries: A multinational, population-based survey",未审核,,,,,,,,,,
-936,WOS,WOS-000722882400003,Mathematics anxiety and mathematical calculation in deaf children: A moderated mediation model of mathematics self-efficacy and intelligence,未审核,,,,,,,,,,
+927,WOS,WOS-001799431600001,Teaching practices of the teacher in the math class; an example from a school for the deaf,已审核,INCLUDE,,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+928,WOS,WOS-001689899800001,Determinants influencing variability in outcomes of prelingual cochlear implantation,已审核,INCLUDE,,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+929,WOS,WOS-001486840300001,The impact of teachers' iPad use on supporting functional abilities in children with special needs,已审核,EXCLUDE,E02,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+930,WOS,WOS-001518821800002,A qualitative study on deaf individuals' access to health knowledge and services in Lebanon,已审核,INCLUDE,,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+931,WOS,WOS-001836813100001,"Training Toward Justice: A Community-Engaged HBCU Doula Certification Model Integrating Language Access, Medicaid Readiness, and Maternal Safety",已审核,INCLUDE,,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+932,WOS,WOS-001914804200007,Social and physical predictors of mental health impact in adult women who have an FMR1 premutation,已审核,EXCLUDE,E09,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+933,WOS,WOS-A1990EK91600002,FOLLOW-UP OF PRETERM CHILDREN .2. GROWTH AND DEVELOPMENT AT 4 YEARS OF AGE,已审核,EXCLUDE,E02,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+934,WOS,WOS-000442844700010,"State of deaf children in West Bengal, India: What can be done to improve outcome",已审核,INCLUDE,,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+935,WOS,WOS-001204921800001,"Potentially modifiable risk factors for dementia in six low-income and middle-income countries: A multinational, population-based survey",已审核,EXCLUDE,E09,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
+936,WOS,WOS-000722882400003,Mathematics anxiety and mathematical calculation in deaf children: A moderated mediation model of mathematics self-efficacy and intelligence,已审核,INCLUDE,,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:52:50.179048+00:00,MANUAL,MANUAL-20261129T035212Z-37fe8425
 937,WOS,WOS-001396601700001,Exploring the association between hearing status and suicidal ideation among US adults: An observational study,已审核,EXCLUDE,E06,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:50:46.018278+00:00,MANUAL,MANUAL-20261129T035009Z-fdd0dc64
 938,WOS,WOS-001517542900001,"Caring for a child with a cochlear implant: A narrative review of the challenges, needs, and potential digital options for parents of children with cochlear implants",已审核,INCLUDE,,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:50:46.018278+00:00,MANUAL,MANUAL-20261129T035009Z-fdd0dc64
 939,WOS,WOS-001158022700001,Enhancing risk assessment skills in hazardous environments: Priming with a serious game approach,已审核,EXCLUDE,E01,,OpenAI,CHATGPT_APP,GPT-6,UNKNOWN,2026-11-29T03:50:46.018278+00:00,MANUAL,MANUAL-20261129T035009Z-fdd0dc64
