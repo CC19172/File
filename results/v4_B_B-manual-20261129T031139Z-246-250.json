@@ -1,0 +1,267 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T031139Z-246-250",
+  "records": [
+    {
+      "id": "CNKI-JNL-02984",
+      "sequence": 246,
+      "title": "高职听障生语文校本教材的开发策略",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "高职听障生语文校本教材开发实践与策略。",
+      "reason": "原文以高职听障生为对象，提出以职业需求和学生发展为导向的教材观，并报告本校教材采用七个主题单元、笔谈训练、语文综合实践活动及专业相关选文等具体设计。还讨论导读、注释与自主学习支持。属于独立课程教材开发论述，满足听障教育直接联系；未报告控制性效果评价。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "研究目的、教材问题及职业教育导向"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "主题单元、笔谈训练和综合实践设计"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "自主学习支持、校本特色及研究项目说明"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "高职听障生语文校本教材的开发策略",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "28f312ab48b4c0612ac99029ad51b02a0d260281dfea8eae72d6ef8b8aff4b9f",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:13:00Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031139Z-246-250",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-02985",
+      "sequence": 247,
+      "title": "聋生语文作业浮躁现象分析及教学对策",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生语文作业态度、学习行为及教学对策。",
+      "reason": "原文报告匿名抽样调查聋生语文作业行为，分析学习动机、语言理解困难、教材及教师和家庭支持因素，提出心理疏导、作业难度递进、学习习惯与家校合作等教学措施。研究直接针对聋生学习过程与作业设计，符合纳入条件。未见明确调查样本总数，不能据所报比例推算人数。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "调查方式、作业行为结果及学习因素"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "教师家长因素、学习习惯与作业设计策略"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋生语文作业浮躁现象分析及教学对策",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "3bbe4658829f3d2c96a3d8fe545d4b8e7fcc8c07fa22be7bab30072eb18c45f8",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:13:00Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031139Z-246-250",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03000",
+      "sequence": 248,
+      "title": "依托地方产业文化 推进聋校职业教育",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "绍兴聋校依托地方工艺开展职业课程与校企合作。",
+      "reason": "原文根据产业调研、学生座谈和家长访谈开发花雕手绘职业课程，说明不同年级课时安排、师徒带教、资格考核、岗位实训及过程性评价，并报告校企合作与校本教材开发。教育技能培养过程具体，不是单纯就业结果或宣传介绍；作者报告的成效未由对照设计验证。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "职业需求调研、课程内容及分年级训练安排"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "分阶段培训、评价机制、合作成果及校本教材"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "依托地方产业文化 推进聋校职业教育",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "53ac237a4000a1c068da5fda8541985ea109a3a930e4007a2bb0eebfc686b1cd",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:13:00Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031139Z-246-250",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03001",
+      "sequence": 249,
+      "title": "听障高中生身心发展状况的调查研究",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "听障高中生一般身心健康状况的横断面调查。",
+      "reason": "研究采用SCL-90及体检数据，比较助听设备佩戴、性别及年级的身心健康差异，心理量表有效样本77份。年级仅为分组变量，主要测量为一般心理症状及身体指标；学校适应、学习压力和心理辅导仅作为讨论中的解释或建议，未独立测量教育过程或学习结果。按非教育性心理研究E06排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "样本、测量工具及研究目的"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "性别、年级与常模的心理症状比较"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "体质指标比较及讨论"
+        },
+        {
+          "source_id": "P0004",
+          "supports": "学校环境解释及心理辅导建议"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听障高中生身心发展状况的调查研究",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "50f6f12fc21b04cf8646105b4f25c3400f1e40b753b8460e734285a86c4f9c5e",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:13:00Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031139Z-246-250",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03002",
+      "sequence": 250,
+      "title": "盐城开展全市特校课堂教学展评活动",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "盐城特殊教育学校课堂教学展评活动简报。",
+      "reason": "目标位于PDF第1页下半部，明确标注动态和本刊讯，报道两天的课堂教学展评、参与学科与教师情况，并附现场图片。虽含听障学部与语文数学课程信息，材料是单次活动新闻，未展开独立教学研究或评价分析。按文献类型E12排除，不使用上方另一论文的内容。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "页面下半部目标新闻标题、动态栏、展评活动及照片"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "盐城开展全市特校课堂教学展评活动",
+        "reason": "第1页下半部目标新闻题名及署名一致，附带其他文章不算错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "675b5a66dfa97766cd21070c08e3db45325c693891344316be3e8fb5a2c61ae5",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:13:00Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031139Z-246-250",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
