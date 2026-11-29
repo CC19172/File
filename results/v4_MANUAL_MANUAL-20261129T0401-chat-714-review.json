@@ -1,0 +1,64 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T0401-chat-714-review",
+  "records": [
+    {
+      "id": "WOS-001926102000001",
+      "sequence": 714,
+      "assignment_group": "F",
+      "title": "A method to improve the street-crossing risk perception ability of hearing-impaired teenagers based on constructivist teaching theory",
+      "doi": "10.1016/j.jtte.2023.06.010",
+      "publication_year": 2026,
+      "online_publication_date": "2026-09-25",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D12"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "采用建构主义教学干预，针对20名听障青少年开展随机对照实验，评价道路安全风险感知能力。",
+      "reason": "WOS清单与出版社题名、作者、DOI一致，出版社标为研究论文，2026年正式卷期由EBSCO书目支持。研究直接针对听障青少年，以建构主义教学干预改善道路安全风险感知为核心目的，设置随机对照实验并评估能力变化，属于实质性非正式安全教育（D12，L5），而非仅描述交通安全或一般无障碍问题。摘要足以支持纳入；全文未核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "quote": "20 hearing-impaired teenagers were included in a randomized controlled experiment",
+          "supports": "研究对象和随机对照设计。",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S2095756426001340"
+        },
+        {
+          "source_id": "ABSTRACT",
+          "quote": "the teaching method based on constructivist intervention measures could improve their risk perception ability",
+          "supports": "直接教育干预及作者报告的学习能力结果。",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S2095756426001340"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "容器DNS失败，web原始PDF访问DisabledError，GitHub base64接口返回空内容；无法核验PDF身份。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。已核读仓库metadata.json原始摘要，与出版社摘要核对；未取得可渲染PDF，未目视核查正文或图表，无正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:03:32.182Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0401-chat-714-review"
+    }
+  ]
+}
