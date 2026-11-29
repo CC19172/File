@@ -1,41 +1,6 @@
 {
   "schema_version": 1,
   "claims": {
-    "CNKI-JNL-03049": {
-      "worker": "B",
-      "run_token": "B-manual-20261129T032256Z-266-270",
-      "sequence": 266,
-      "claimed_at": "2026-11-29T03:22:56Z",
-      "expires_at": "2026-11-29T05:22:56Z"
-    },
-    "CNKI-JNL-03050": {
-      "worker": "B",
-      "run_token": "B-manual-20261129T032256Z-266-270",
-      "sequence": 267,
-      "claimed_at": "2026-11-29T03:22:56Z",
-      "expires_at": "2026-11-29T05:22:56Z"
-    },
-    "CNKI-JNL-03051": {
-      "worker": "B",
-      "run_token": "B-manual-20261129T032256Z-266-270",
-      "sequence": 268,
-      "claimed_at": "2026-11-29T03:22:56Z",
-      "expires_at": "2026-11-29T05:22:56Z"
-    },
-    "CNKI-JNL-03065": {
-      "worker": "B",
-      "run_token": "B-manual-20261129T032256Z-266-270",
-      "sequence": 269,
-      "claimed_at": "2026-11-29T03:22:56Z",
-      "expires_at": "2026-11-29T05:22:56Z"
-    },
-    "CNKI-JNL-03084": {
-      "worker": "B",
-      "run_token": "B-manual-20261129T032256Z-266-270",
-      "sequence": 270,
-      "claimed_at": "2026-11-29T03:22:56Z",
-      "expires_at": "2026-11-29T05:22:56Z"
-    },
     "CNKI-JNL-04019": {
       "worker": "D",
       "run_token": "D-manual-20261129T032405692Z-390-386",
