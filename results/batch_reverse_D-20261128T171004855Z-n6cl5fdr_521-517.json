@@ -57,7 +57,16 @@
           "supports": "电子信息课程、教育方法开发中心及字幕教材"
         }
       ],
-      "review_status": "扫描PDF目视核读第1–2页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+      "review_status": "扫描PDF目视核读第1–2页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T171004855Z-n6cl5fdr",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "sequence": 520,
@@ -102,7 +111,16 @@
           "supports": "课堂案例、聋童语言产出及三点教学反思"
         }
       ],
-      "review_status": "扫描PDF目视核读第1–1页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+      "review_status": "扫描PDF目视核读第1–1页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T171004855Z-n6cl5fdr",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "sequence": 519,
@@ -151,7 +169,16 @@
           "supports": "另页为动态栏目，两页均标2003-12"
         }
       ],
-      "review_status": "扫描PDF目视核读第1–2页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+      "review_status": "扫描PDF目视核读第1–2页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T171004855Z-n6cl5fdr",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "sequence": 518,
@@ -196,7 +223,16 @@
           "supports": "聋生厌学的原因和三个方面的学校教育对策"
         }
       ],
-      "review_status": "扫描PDF目视核读第1–1页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。"
+      "review_status": "扫描PDF目视核读第1–1页（PDF实际页码），无不可读页。无关键图表。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T171004855Z-n6cl5fdr",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "sequence": 517,
@@ -253,7 +289,16 @@
           "supports": "个人经历及题词"
         }
       ],
-      "review_status": "扫描PDF目视核读第1–5页（PDF实际页码），无不可读页。人物照片、档案栏及题词均已查看，无决定性数据图表。模型初筛，独立复核未完成。"
+      "review_status": "扫描PDF目视核读第1–5页（PDF实际页码），无不可读页。人物照片、档案栏及题词均已查看，无决定性数据图表。模型初筛，独立复核未完成。",
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261128T171004855Z-n6cl5fdr",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     }
   ]
 }
