@@ -1,0 +1,451 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T034359Z-da716f46",
+  "records": [
+    {
+      "id": "WOS-001141052100001",
+      "sequence": 965,
+      "title": "Adverse health outcomes and global quality of life in long-term testicular cancer survivors: a longitudinal 30-year perspective",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "纵向随访睾丸癌幸存者，将听损列为治疗后不良结局，与其他症状一起评估健康生活质量",
+      "reason": "纵向随访睾丸癌幸存者，将听损列为治疗后不良结局，与其他症状一起评估健康生活质量。教育程度作为协变量进入分析，没有教育机会、学习表现或听障专项教育内容。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "dysfunction, unemployment, being single, and low education were additional covariates. Conclusions: After a median of 28 years since their treatment, HrQoL in TCSs was f",
+          "supports": "纵向随访睾丸癌幸存者，将听损列为治疗后不良结局，与其他症状一起评估健康生活质量。教育程度作为协变量进入分析，没有教育机会、学习表现或听障专项教育内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Adverse health outcomes and global quality of life in long-term testicular cancer survivors: a longitudinal 30-year perspective",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、4–5、8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001797872300002",
+      "sequence": 964,
+      "title": "Prevalence and associated factors of geriatric syndromes using an online self-administered screening tool based on the ICOPE framework in primary care",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "老年综合征研究以听损、认知下降及活动受限等为健康结局，教育程度是回归解释变量",
+      "reason": "老年综合征研究以听损、认知下降及活动受限等为健康结局，教育程度是回归解释变量。主要结果为各综合征的相关因素，没有分析听障者学习机会或健康教育。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": " included pre-specified variables: age, sex, education level, multimorbidity, polypharmacy, physical exercise, and body mass index (BMI). Potential multicolline",
+          "supports": "老年综合征研究以听损、认知下降及活动受限等为健康结局，教育程度是回归解释变量。主要结果为各综合征的相关因素，没有分析听障者学习机会或健康教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Prevalence and associated factors of geriatric syndromes using an online self-administered screening tool based on the ICOPE framework in primary care",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–8页关键文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001201121700001",
+      "sequence": 963,
+      "title": "Nothing for us without us: Student-identified approaches that can support the inclusion of deaf students in South African secondary schools",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈南非普通中学聋生，独立分析分组交流、教师可视性、课堂视觉材料、作业考试调整和同伴支持，形成由学生提出的具体融合教学办法",
+      "reason": "访谈南非普通中学聋生，独立分析分组交流、教师可视性、课堂视觉材料、作业考试调整和同伴支持，形成由学生提出的具体融合教学办法。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": "oom supports. All participants reported they experienced diﬃculties working in groups. They emphasised that in group settings students often tended to speak simultaneous",
+          "supports": "访谈南非普通中学聋生，独立分析分组交流、教师可视性、课堂视觉材料、作业考试调整和同伴支持，形成由学生提出的具体融合教学办法。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Nothing for us without us: Student-identified approaches that can support the inclusion of deaf students in South African secondary schools",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、5–15页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001401899300001",
+      "sequence": 962,
+      "title": "Inclusion into what? Education provision for students with disabilities and additional learning needs in Papua New Guinea",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "在巴布亚新几内亚融合小学观察课堂与访谈教师，单独呈现聋生遭遇的语言与写作任务障碍，以及同学协助转述的案例，具备听障专项教学分析",
+      "reason": "在巴布亚新几内亚融合小学观察课堂与访谈教师，单独呈现聋生遭遇的语言与写作任务障碍，以及同学协助转述的案例，具备听障专项教学分析。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "ve written, including the deaf student whose classmate provides simultaneous translation in spoken English. G4T instructs the class to give him “three big claps”. 5.2. Clas",
+          "supports": "在巴布亚新几内亚融合小学观察课堂与访谈教师，单独呈现聋生遭遇的语言与写作任务障碍，以及同学协助转述的案例，具备听障专项教学分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Inclusion into what? Education provision for students with disabilities and additional learning needs in Papua New Guinea",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、3–7页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001886576700001",
+      "sequence": 961,
+      "title": "Greater diversity, faster change? The role of the educational setting in the development of advanced theory of mind among primary school children",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "纵向模型比较普通与融合班中典型发展儿童的进阶心理理论，分析样本仅含无残疾认定儿童",
+      "reason": "纵向模型比较普通与融合班中典型发展儿童的进阶心理理论，分析样本仅含无残疾认定儿童。特殊教育需要学生作为同班背景，研究未对聋生或听障教育展开专项分析。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "the children who took part in the study were typically developing children without any statements of disability. Neuro-atypical children also took part in the study, but we do not present their r",
+          "supports": "纵向模型比较普通与融合班中典型发展儿童的进阶心理理论，分析样本仅含无残疾认定儿童。特殊教育需要学生作为同班背景，研究未对聋生或听障教育展开专项分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Greater diversity, faster change? The role of the educational setting in the development of advanced theory of mind among primary school children",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、4–5、13–14页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001611966800001",
+      "sequence": 960,
+      "title": "Teaching Deaf learners in multi-grade classes: Perceptions from a rural Mpumalanga special school",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈南非乡村特殊学校教师，分析不同年级共班时聋生的课程分层、南非手语资源不足及教师的应对策略，直接聚焦听障课堂教学",
+      "reason": "访谈南非乡村特殊学校教师，分析不同年级共班时聋生的课程分层、南非手语资源不足及教师的应对策略，直接聚焦听障课堂教学。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "f learners in multi-grade classrooms and the strategies teachers employ to address these needs. The following five key themes emerged from the data. Theme ",
+          "supports": "访谈南非乡村特殊学校教师，分析不同年级共班时聋生的课程分层、南非手语资源不足及教师的应对策略，直接聚焦听障课堂教学。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Teaching Deaf learners in multi-grade classes: Perceptions from a rural Mpumalanga special school",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、7–9页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001275390700001",
+      "sequence": 959,
+      "title": "Inclusive Deaf Education Enabled by Artificial Intelligence: The Path to a Solution",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06",
+        "D07"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究针对聋生与不懂手语教师的双向课堂交流设计系统，结合牙买加聋人焦点小组，独立分析课堂词汇、手语化身及师生沟通设计要求，具有具体的教育技术设计与参与者反馈",
+      "reason": "研究针对聋生与不懂手语教师的双向课堂交流设计系统，结合牙买加聋人焦点小组，独立分析课堂词汇、手语化身及师生沟通设计要求，具有具体的教育技术设计与参与者反馈。",
+      "evidence": [
+        {
+          "source_id": "P16",
+          "page": 16,
+          "quote": "challenges of educating the Deaf in Jamaica, a focus group was held in March 2020. The session was conducted at the weekly Deaf Club meeting in Kings- ",
+          "supports": "研究针对聋生与不懂手语教师的双向课堂交流设计系统，结合牙买加聋人焦点小组，独立分析课堂词汇、手语化身及师生沟通设计要求，具有具体的教育技术设计与参与者反馈。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Inclusive Deaf Education Enabled by Artificial Intelligence: The Path to a Solution",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、5、16–22页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001286035100001",
+      "sequence": 958,
+      "title": "Questioning inclusive city quality: Teachers' perspectives and experiences in sexuality education for children with special needs in Indonesia",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D10"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "混合特殊需要儿童研究中，教师访谈结果单独描述为聋童开展性教育时结合手语和视觉材料的沟通适配",
+      "reason": "混合特殊需要儿童研究中，教师访谈结果单独描述为聋童开展性教育时结合手语和视觉材料的沟通适配。该结果包含明确的听障教学策略。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "approach is adapted to various disabilities. For deaf children, sign language is employed along with visual aids. For children with autism, repeated use of specific words re",
+          "supports": "混合特殊需要儿童研究中，教师访谈结果单独描述为聋童开展性教育时结合手语和视觉材料的沟通适配。该结果包含明确的听障教学策略。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Questioning inclusive city quality: Teachers' perspectives and experiences in sexuality education for children with special needs in Indonesia",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、7、10页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-001032989000004",
+      "sequence": 957,
+      "title": "RESEARCH ON THE INTEGRATED TRAINING MODE OF HIGHER ART EDUCATION FOR THE DEAF",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究聚焦高校聋生高等艺术教育，比较教育经历与适应表现，分析融合培养方式、专业指导需求及课程支持，教育安置和职业培养均为实质内容",
+      "reason": "研究聚焦高校聋生高等艺术教育，比较教育经历与适应表现，分析融合培养方式、专业指导需求及课程支持，教育安置和职业培养均为实质内容。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "was more conducive to improve deaf students’ school adaptive ability and social interaction awareness. The deaf students had higher demand for professio",
+          "supports": "研究聚焦高校聋生高等艺术教育，比较教育经历与适应表现，分析融合培养方式、专业指导需求及课程支持，教育安置和职业培养均为实质内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "RESEARCH ON THE INTEGRATED TRAINING MODE OF HIGHER ART EDUCATION FOR THE DEAF",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究结果概览及正文培养方案。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    },
+    {
+      "id": "WOS-000729525900045",
+      "sequence": 956,
+      "title": "Viva la Parola!: The constitutions of truths on the education of the deaf in the Milan conference (1880)",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "论文独立分析1880年米兰会议的历史文献，考察聋教育口语教学法如何取得支配地位，以及支持者怎样建立教育论据与推动规范，属于聋教育史研究",
+      "reason": "论文独立分析1880年米兰会议的历史文献，考察聋教育口语教学法如何取得支配地位，以及支持者怎样建立教育论据与推动规范，属于聋教育史研究。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": " Partimos do pressuposto de que, em “Milão”, a decisão pelo método oral puro foi prévia. Interessa-nos, portanto, compreender como os participantes, já simpatizantes de ta",
+          "supports": "论文独立分析1880年米兰会议的历史文献，考察聋教育口语教学法如何取得支配地位，以及支持者怎样建立教育论据与推动规范，属于聋教育史研究。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Viva la Parola!: The constitutions of truths on the education of the deaf in the Milan conference (1880)",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、3–9、13–19页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:44:43.275207+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034359Z-da716f46"
+    }
+  ]
+}
