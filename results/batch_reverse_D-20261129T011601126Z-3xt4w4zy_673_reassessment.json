@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "worker": "D",
+  "run_token": "D-20261129T011601126Z-3xt4w4zy",
+  "base_commit": "0a644dbd6a5b6df31a8fb522744d931dd4074b2f",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "7625edc4721a50fcea9c5eb8634b3621813da7ab",
+  "revision_basis": "重新目视确认目标区块的条目体裁，另查知网期刊出处记录",
+  "records": [
+    {
+      "sequence": 673,
+      "id": "CNKI-JNL-04703",
+      "title": "新启音计划",
+      "authors": "朱佶",
+      "year": "1999",
+      "doi": null,
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04703/CNKI-JNL-04703.pdf",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "新启音计划",
+        "source_id": "P1",
+        "reason": "题名、作者及1999年8月相符"
+      },
+      "pdf_issue": "《上海微型计算机》1999年8月第35期，总211期，电脑教育版，印刷页28",
+      "pdf_doi_status": "未见",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "否",
+      "D_codes": [
+        "D07"
+      ],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "聋校校方信息化建设方案",
+      "reason": "目标署名区块列出启音学校拟建校园网络、聋校授课及语训应用、课件库与师资培训的目标和实施安排，属校方建设计划说明，无独立教学分析或实施评估。同页下方报道及学生自述为另文。按目标条目的非学术方案体裁排除，刊物在其他刊期有知网期刊数据库收录记录。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "页眉、题名与署名；学校建设目标、实施步骤及版面分隔"
+        }
+      ],
+      "review_status": "目视核读PDF第1页全部目标正文并检查版面界线和照片说明，无关键数据图表或不可读页。独立复核未完成。",
+      "supersedes": {
+        "path": "results/batch_reverse_681-662.json",
+        "blob_sha": "ad78a5893671138f13b311267bec9551f7586afd",
+        "decision": "UNCERTAIN"
+      }
+    }
+  ]
+}
