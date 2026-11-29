@@ -1,0 +1,269 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T034424346Z-286-290",
+  "records": [
+    {
+      "id": "CNKI-JNL-03175",
+      "sequence": 286,
+      "title": "合作办学:聋儿学前融合教育的实践与思考",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "苏州盲聋学校与普通幼儿园合作开展聋儿学前融合教育。",
+      "reason": "正文具体报告三阶段学前教育实践、合作幼儿园安置、资源教室、教师互训及同伴交往活动；八年招收30名聋儿，7名离开或转入聋校，23名完成三年融合教育并进入普通小学。明确研究教育过程和语言学习；留存样本结果不能解释为无偏因果效果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "办学阶段、合作安置及语言训练"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "资源教室、教师培训、同伴与家长沟通及30名儿童流向"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "上部目标续文：家庭教育及终身教育支持体系"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "合作办学:聋儿学前融合教育的实践与思考",
+        "reason": "目视核对目标题名及有署名作者，已定位目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "b1ef75ac8005af5d38f09015952fded49fd91e3c25a1dde0e270822fe4ca373c",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:46:20.937Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034424346Z-286-290",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03176",
+      "sequence": 287,
+      "title": "医教结合:实现教育与康复的深度融合",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "长春聋儿康复中心医教结合的学前课程与人员培训。",
+      "reason": "目标正文说明康复中心设施建设及在训儿童变化，具体分析评估、个别化课程与集体教育结合、语言习得、主题课、游戏和认知学习，并报告教师培训和教研实践。虽包含临床评估，但语言学习与教育课程是实质内容，符合纳入条件；未报告对照性教学效果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "下部目标标题作者及中心学前教育实践"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "评估、语言习得、主题课及师资培训"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "上部目标续文：教学与康复整合及课题研究"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "医教结合:实现教育与康复的深度融合",
+        "reason": "目视核对目标题名及有署名作者，已定位目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "c3bfb521b1f86b152f22e0cbaee4bdddc933795a41bc81eb95c69ac12842465e",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:46:20.937Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034424346Z-286-290",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03177",
+      "sequence": 288,
+      "title": "关于学前聋儿康复教育课程的探索与实践",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "学前聋儿康复教育课程分阶段设计与融合过渡。",
+      "reason": "正文介绍以听觉、言语、语言为基础并加入认知训练和社会适应的课程体系，设置启聪、启音、启慧及融合阶段，图1和后续表格列出语言目标、课程形式及准入准出标准，包含小组教学、个别训练和家庭教育。具体课程设计明确，非纯听觉功能康复。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "下部目标文章及课程设计问题"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "课程模式和图1阶段框架"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "阶段目标、教学形式与标准表"
+        },
+        {
+          "source_id": "P0004",
+          "supports": "启慧阶段表及融合教育过渡"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "关于学前聋儿康复教育课程的探索与实践",
+        "reason": "目视核对目标题名及有署名作者，已定位目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "4869100c16a033741447961565d4f9ee5ee811db5f6e3ff2155cc7c513eb4db6",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:46:20.937Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034424346Z-286-290",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03178",
+      "sequence": 289,
+      "title": "呼伦贝尔草原上的璀璨明珠——内蒙古呼伦贝尔市特殊教育中心办学纪实",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "呼伦贝尔市特殊教育中心办学发展报道。",
+      "reason": "首页明确标注学校揽胜、办学纪实，介绍学校发展、设施、课程、不同残障学生及荣誉等，主体为学校形象及办学成果报道。资格反证已明确，按E12排除，不将机构所报综合指标当作听障专项研究结果。后续两页未核读。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "栏目、目标题名和学校发展及成果报道体裁"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "呼伦贝尔草原上的璀璨明珠——内蒙古呼伦贝尔市特殊教育中心办学纪实",
+        "reason": "目视核对目标题名及有署名作者，已定位目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "3e0e628d9fbf061e991445d7a7e817e68cb2866ba03840e4a9dd0f38a94eb157",
+      "review_status": "模型初筛；第1页目视确认报道体裁后提前终止；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:46:20.937Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034424346Z-286-290",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03197",
+      "sequence": 290,
+      "title": "让蓝天下所有的孩子共享阳光——视力残疾幼儿的早期教育研究与探索",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "否",
+      "I3": "是",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "视力残疾幼儿早期教育专题导言。",
+      "reason": "整页明确标明写在前面，介绍本期视力残疾儿童学前教育组稿内容、政策背景及相关作者文章，听力残疾仅出现在以往专题回顾中。该记录为编辑导言，非独立学术研究，按资格优先E12排除；目标专题亦非听障教育。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "专题题名、编辑导言标识及本期组稿介绍"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "让蓝天下所有的孩子共享阳光——视力残疾幼儿的早期教育研究与探索",
+        "reason": "目视核对目标题名及有署名作者，已定位目标正文",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "8f04158d5bb5eefb0fc077b96d16ded7c6fdd48f6a2cac7f0f2cf0070a07adbc",
+      "review_status": "模型初筛；本地PDF哈希核验一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:46:20.937Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034424346Z-286-290",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
