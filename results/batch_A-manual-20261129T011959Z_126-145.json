@@ -1,0 +1,761 @@
+[
+  {
+    "sequence": 126,
+    "id": "CNKI-JNL-00224",
+    "title": "长春大学特殊教育学院学生作品",
+    "I1": "否",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "学生艺术设计作品展示。",
+    "reason": "单页图像展示两项学生设计作品及作品名、作者和指导教师，明确标注学生作品；没有独立研究问题、教学过程分析、研究方法或论证。即便作品创作者为听障学生，材料的决定性问题仍是作品展示而非学术文献。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "页面标题、两项作品图像及署名说明，确认作品展示体裁"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "长春大学特殊教育学院学生作品",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 127,
+    "id": "CNKI-JNL-00239",
+    "title": "“芳华·特教”人物故事我的特教,我的爱与梦",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊教育工作者个人经历及教育感悟。",
+    "reason": "页面为人物故事栏目，采用个人经历、教育情怀和工作回顾的叙述方式，配有活动照片；主要功能是呈现教师个人事迹，而非独立学术研究。按用户明确排除人物传记类及非学术条目的规定排除，不以教育主题本身否定其价值。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "人物故事栏目、讲述者署名和个人经历叙述"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "“芳华·特教”人物故事我的特教,我的爱与梦",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 128,
+    "id": "CNKI-JNL-00259",
+    "title": "语前聋儿童人工耳蜗植入术后听觉言语识别能力的发展规律及其影响因素",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "83名语前聋儿童人工耳蜗植入后的听觉及言语识别变化及影响因素。",
+    "reason": "研究追踪83名患儿开机后24个月内ITMAIS/MAIS及MESP表现，分析植入年龄、助听器及父母学历等因素。父母学历是解释临床听觉和言语识别结果的变量；讨论推测家长参与康复教育，但未独立测量家庭语言输入、教育干预或广义语言学习结果。作者结论亦限定量表为基础听觉及言语识别，故E09排除。",
+    "evidence_basis": "PDF_MIXED",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "目标论文题名、样本和临床评估指标"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "言语分辨评估方法及随访结果"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "目视核对表2—4，学历为解释变量"
+      },
+      {
+        "source_id": "P0006",
+        "supports": "目标论文结论及测量范围局限"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "语前聋儿童人工耳蜗植入术后听觉言语识别能力的发展规律及其影响因素",
+      "reason": "PDF第1页下部目标题名与作者一致，前后含相邻论文，不构成错配",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF正文文本与关键页面图像核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 129,
+    "id": "CNKI-JNL-00305",
+    "title": "浙江省宁波市特殊教育中心学校——以生为本 融爱汇智",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D01"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "宁波特殊教育中心学校办学与职业教育成果介绍。",
+    "reason": "两页图文介绍学校、课程资源、职业教育衔接、合作办学及人才培养成绩；第2页明确提及听障学生中高职衔接模式。材料有具体教育实践信息，但版式与叙述为学校宣传介绍，未形成独立学术研究或分析论证。按文献资格E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校名称、办学成果及活动图片"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "职业教育课程与听障学生升学衔接模式的宣传介绍"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "浙江省宁波市特殊教育中心学校——以生为本 融爱汇智",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 130,
+    "id": "CNKI-JNL-00331",
+    "title": "长春大学特殊教育学院学生作品",
+    "I1": "否",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "长春大学特殊教育学院学生美术作品展示。",
+    "reason": "页面以两项美术设计作品为主体，配作品名称、作者、学生身份及指导教师信息。没有关于听障学生学习过程、课程实施、艺术教育结果的独立分析。该条目属于作品展示，不符合学术期刊论文资格；不将作品本身当作教育研究。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "作品展示标题及图片、作品信息"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "长春大学特殊教育学院学生作品",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 131,
+    "id": "CNKI-JNL-00354",
+    "title": "为造福聋生,杜文昌筹款办聋校",
+    "I1": "不明",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U08"
+    ],
+    "study_content": "杜文昌创办聋校及师资、办学经费筹集的历史叙述。",
+    "reason": "单页特教文物故事栏目以杜文昌办聋校为线索，引用教育年鉴、报刊及馆藏实物，具体说明学校师资与筹资机制。教育史内容明确，但文体兼具人物事迹叙述与史料解读，尚不能确认属于独立学术史研究还是用户排除的人物故事类条目。保留资格待核查。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U08"
+    ],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "栏目、讲述者、教育年鉴与报刊依据、聋校师资及经费叙述"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "为造福聋生,杜文昌筹款办聋校",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 132,
+    "id": "CNKI-JNL-00379",
+    "title": "聋人教师贾士洪的1964年日记",
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "聋人教师日记的馆藏文物照片与简短介绍。",
+    "reason": "页面主体为日记封面及内页照片，配简短馆藏介绍与编辑部联系信息，未提供可独立审核的教育史研究或日记系统分析。该材料可作为历史研究的一手资料线索，但本条目是文物图录式介绍而非学术论文，故资格排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "日记照片、标题、简短说明及编辑部信息"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "聋人教师贾士洪的1964年日记",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 133,
+    "id": "CNKI-JNL-00393",
+    "title": "盲聋人手语图案照片",
+    "I1": "否",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "盲聋人手语图案照片展示。",
+    "reason": "单页主要为手语图案照片和简短来源说明，未报告手语教学、盲聋教育或手语学习研究。材料属于馆藏图片介绍，并非独立学术论文；不能仅因手语图案涉及盲聋者即判为教育学术研究，故按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "手语图案图片及说明文字"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "盲聋人手语图案照片",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 134,
+    "id": "CNKI-JNL-00421",
+    "title": "赤峰学院特殊教育专业简介",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [
+      "D05"
+    ],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "赤峰学院特殊教育专业办学简介。",
+    "reason": "单页栏目为高等特殊教育院系介绍，图文呈现专业发展、人才培养、实践基地等基本情况，没有独立学术研究设计或教育问题论证。尽管涉及特殊教育专业培养，不能据此确定听障专项教育研究；决定性排除原因为院系介绍体裁。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "院系介绍栏目、专业发展与配图"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "赤峰学院特殊教育专业简介",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 135,
+    "id": "CNKI-JNL-00640",
+    "title": "党建引领 立德树人 天津理工大学聋人工学院扎实开展党史学习教育",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D06"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "天津理工大学聋人工学院党史学习教育活动新闻。",
+    "reason": "第1页明确标注新闻镜头和本刊讯，报道听障大学生开展手语歌曲、志愿活动及红色文化教育，并介绍荣誉成果；第2页为活动照片。虽然存在真实的听障教育活动描述，发表类型为新闻宣传而非独立学术研究，按E12排除。",
+    "evidence_basis": "PDF_MIXED",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "新闻栏目、本刊讯及听障学生活动报道"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "活动照片拼版，确认新闻图文体裁"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "党建引领 立德树人 天津理工大学聋人工学院扎实开展党史学习教育",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；PDF正文文本与关键页面图像核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 136,
+    "id": "CNKI-JNL-00685",
+    "title": "打开公德福屏聋哑义务学校的历史尘封",
+    "I1": "不明",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U08"
+    ],
+    "study_content": "公德福屏聋哑义务学校创立、筹资与发展史料解读。",
+    "reason": "正文以馆藏缘起和收据为线索，参照历史档案及文献，梳理学校创办、招生发展、筹资及职业教育目的；有具体独立聋教育史论证，不是单纯人物传记。由于发表在特教文物故事栏目，无法确认其学术论文资格，保留U08，不能仅凭栏目名称排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U08"
+    ],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "两份馆藏史料、档案参照及聋校教育发展和筹资机制论述"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "打开公德福屏聋哑义务学校的历史尘封",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 137,
+    "id": "CNKI-JNL-00709",
+    "title": "朱菊玲:1981年她让全国人民与世界人民了解了聋教育",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "朱菊玲参与聋教育传播的个人事迹回顾。",
+    "reason": "页面属于特教文物背后的故事栏目，以个人经历、事迹及其对聋教育传播的贡献为叙述中心。其历史信息可能有教育史参考价值，但整体为人物故事，而非独立学术研究。依据用户明确的人物传记类不纳入规则及E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "人物故事栏目、个人经历及贡献回顾"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "朱菊玲:1981年她让全国人民与世界人民了解了聋教育",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 138,
+    "id": "CNKI-JNL-00713",
+    "title": "人和为本 点亮生命——长沙市特殊教育学校百十年发展历程",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08",
+      "D01"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "长沙市特殊教育学校发展历程及办学成果简介。",
+    "reason": "图文页面介绍学校历史沿革、发展建设、教育活动及荣誉，采用机构形象介绍式叙述，未形成针对学校历史的独立学术论证。学校教育史题材本身可纳入学术研究，但本条目为机构介绍而非研究论文，资格不符。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校发展历程简介、活动图片及成果展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "人和为本 点亮生命——长沙市特殊教育学校百十年发展历程",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 139,
+    "id": "CNKI-JNL-00718",
+    "title": "天津理工大学聋人工学院简介",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D09"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "天津理工大学聋人工学院办学及专业人才培养简介。",
+    "reason": "正文为高等特殊教育院系介绍，叙述聋人工学院建院、专业设置、培养成果及学生活动，具有听障高等教育信息，但未以独立研究问题、分析或学术论证为目的。该条目为院系概况与宣传展示，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "院系简介栏目、办学沿革和专业培养情况"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "天津理工大学聋人工学院简介",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 140,
+    "id": "CNKI-JNL-00733",
+    "title": "雷静贞三上北京城献身特教获殊荣",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "雷静贞献身特殊教育的个人经历与荣誉故事。",
+    "reason": "单页图文通过个人生平、赴京经历、特教工作与荣誉讲述雷静贞的事迹，属于特教人物故事。即便叙述涉及聋教育实践及历史背景，用户明确排除人物传记类材料，因此先按文献资格E12排除，不据此否定历史价值。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "个人姓名标题、人物照片及生平事迹叙述"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "雷静贞三上北京城献身特教获殊荣",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 141,
+    "id": "CNKI-JNL-00750",
+    "title": "滨州医学院特殊教育学院简介",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [
+      "D05"
+    ],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "滨州医学院特殊教育学院概况与建设成果介绍。",
+    "reason": "高等特殊教育院系介绍栏目以学院办学历史、专业建设、培养成果和活动图片为主要内容，并未提供独立学术研究。其具体教育资源可作为机构背景资料，但不符合纳入文献类型；不从院系名称推断听障专项分析。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "院系简介栏目、办学信息及荣誉和活动图片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "滨州医学院特殊教育学院简介",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 142,
+    "id": "CNKI-JNL-00802",
+    "title": "一张老照片 半部聋教史",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 1,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "1945年聋哑学校师生合影及文物背景说明。",
+    "reason": "页面主要为历史师生合影和短篇照片来源、遗物整理及教师署名说明，未展开对学校制度、师资培养或教学的独立历史分析。照片是有价值的史料，但该条目为图片与说明性质，非独立学术论文，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "1945年照片、拍摄背景、遗物来源及编辑部信息"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "一张老照片 半部聋教史",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 143,
+    "id": "CNKI-JNL-00808",
+    "title": "北京市东城区特殊教育学校",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "北京市东城区特殊教育学校办学宣传介绍。",
+    "reason": "单页以学校名称、办学理念、学校建设及成果照片为主体，属于专题宣传式学校简介，未提供独立学术研究问题及论证。即使学校服务听障学生，也不能从机构概况直接推断听障专项教育研究。决定性理由为文献类型不符。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校名称、专题宣传栏目及办学成就展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "北京市东城区特殊教育学校",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 144,
+    "id": "CNKI-JNL-00838",
+    "title": "吴燕生:中国聋教育的主要先驱者",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "吴燕生作为中国聋教育先驱者的生平事迹。",
+    "reason": "特教文物故事栏目围绕吴燕生个人生平、聋教育活动及历史贡献展开，配人物照片，整体为人物传记式叙述。按用户明确排除人物传记的要求作E12排除；不将历史人物在教育领域的贡献直接等同于学术教育史论文。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "人物题名、照片及个人生平与教育贡献叙述"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "吴燕生:中国聋教育的主要先驱者",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  },
+  {
+    "sequence": 145,
+    "id": "CNKI-JNL-00873",
+    "title": "南京特殊教育師範學院美术与设计学院简介",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "南京特殊教育师范学院美术与设计学院简介。",
+    "reason": "页面为高等特殊教育院系介绍，包含专业设置、学院发展、办学成果和作品照片，未构成独立教学研究或学术论证。尽管内容涉及特殊教育相关人才培养，不能仅凭学院名称确认听障专项研究；以院系宣传介绍体裁排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "院系介绍栏目及专业建设、办学成果图文"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "南京特殊教育師範學院美术与设计学院简介",
+      "reason": "目视核对页面标题与清单题名一致（标点和繁简差异允许）",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF图像目视审核；独立人工复核未完成",
+    "run_token": "A-manual-20261129T011959Z-126-145"
+  }
+]
