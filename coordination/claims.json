@@ -14,6 +14,27 @@
       "sequence": 298,
       "claimed_at": "2026-11-29T02:09:33.064Z",
       "expires_at": "2026-11-29T04:09:33.064Z"
+    },
+    "CNKI-JNL-02738": {
+      "worker": "A",
+      "sequence": 226,
+      "run_token": "A-v2-test-20261129T021048481Z",
+      "claimed_at": "2026-11-29T02:10:48.481Z",
+      "expires_at": "2026-11-29T04:10:48.481Z"
+    },
+    "CNKI-JNL-03421": {
+      "worker": "B",
+      "sequence": 322,
+      "run_token": "B-v2-test-20261129T021048481Z",
+      "claimed_at": "2026-11-29T02:10:48.481Z",
+      "expires_at": "2026-11-29T04:10:48.481Z"
+    },
+    "CNKI-JNL-03891": {
+      "worker": "C",
+      "sequence": 382,
+      "run_token": "C-v2-test-20261129T021048481Z",
+      "claimed_at": "2026-11-29T02:10:48.481Z",
+      "expires_at": "2026-11-29T04:10:48.481Z"
     }
   }
 }
