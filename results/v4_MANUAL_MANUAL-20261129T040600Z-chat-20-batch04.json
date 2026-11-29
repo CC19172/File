@@ -1,0 +1,250 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040600Z-chat-20",
+  "records": [
+    {
+      "id": "WOS-001651191000008",
+      "sequence": 750,
+      "title": "The impact of sensory impairment on cardiometabolic multimorbidity in middle-aged and older adults: the mediating role of depressive symptoms",
+      "doi": "10.1186/s40001-025-03517-z",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "CHARLS 8602人纵向分析视听障碍与心代谢多病共存的关系及抑郁中介作用。",
+      "reason": "听损为疾病风险因素，教育水平是感觉障碍与疾病关联的效应修饰变量。研究目标和结局均指向心代谢疾病风险及抑郁机制，并未研究教育机会、学习或干预。摘要足以支持教育仅为背景变量。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "CHARLS 8602人纵向分析视听障碍与心代谢多病共存的关系及抑郁中介作用。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001651191000008/metadata.json",
+          "source_sha": "b3555c14c0cbb60eb7102ce5e7ca83787fe4294e"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "3c403050fcfb5e6dda6a76449a971b7027a74ef5",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:45.111Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001576042800001",
+      "sequence": 751,
+      "title": "Hearing Aid Use is Associated with Faster Visual Lexical Decision",
+      "doi": "10.1177/23312165251375892",
+      "I1": "是",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U07",
+        "U04"
+      ],
+      "study_content": "比较不同助听器使用年限及未使用助听器的听损人群视觉词汇判断任务表现，控制年龄、听力及受教育年限。",
+      "reason": "研究直接测量视觉词识别和音韵加工，可能涉及语言经验或阅读认知，但摘要主要解释为助听器使用相关认知优势，并未充分交代学习或教育实质联系。既不能因词汇任务直接纳入，也不能排除正文中的合格教育分析。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "比较不同助听器使用年限及未使用助听器的听损人群视觉词汇判断任务表现，控制年龄、听力及受教育年限。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001576042800001/metadata.json",
+          "source_sha": "621fbb66456a55b00280ebdb0e0d01b635b0186d"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "5e3ef37eece18b66d2ac2a9726edbff60014613c",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:45.111Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-000599675500001",
+      "sequence": 752,
+      "title": "Screening for GJB2-R143W-Associated Hearing Impairment: Implications for Health Policy and Practice in Ghana",
+      "doi": "10.1159/000512121",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "基于加纳听损遗传研究，讨论新生儿听力筛查纳入GJB2-R143W遗传检测的卫生政策和临床实践。",
+      "reason": "研究论证的政策主题是遗传筛查与医疗资源配置，家长及儿童教育作为预期社会支持而非具体教育制度或教学分析，摘要明确建议实施遗传筛查和临床指导，教育仅为附带建议。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "基于加纳听损遗传研究，讨论新生儿听力筛查纳入GJB2-R143W遗传检测的卫生政策和临床实践。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-000599675500001/metadata.json",
+          "source_sha": "565b449ab80e30c3cb7b2e3df885baeafc9615e8"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "68f382c8fe4e4fe1ec75a71dfa70ad3cb370abc7",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:45.111Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-A1990DQ42100004",
+      "sequence": 753,
+      "title": "QUALITY-OF-LIFE CHANGES AND HEARING IMPAIRMENT - A RANDOMIZED TRIAL",
+      "doi": "10.7326/0003-4819-113-3-188",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E05",
+      "U_codes": [],
+      "study_content": "194名听损老年退伍军人随机分配接受助听器或进入等待组，比较生活质量、沟通、认知与情绪结局。",
+      "reason": "干预为助听器配发而非沟通策略教学或技能训练，结局为一般生活质量及功能变化。教育程度仅用于组间基线比较，摘要没有教育性康复的实质训练设计，按非教育性康复排除。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "194名听损老年退伍军人随机分配接受助听器或进入等待组，比较生活质量、沟通、认知与情绪结局。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-A1990DQ42100004/metadata.json",
+          "source_sha": "182b768b0f397038eb5adc23c64ac3d282594744"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "GitHub base64内容为空，未取得可读PDF。"
+      },
+      "pdf_content_status": "PDF_UNAVAILABLE",
+      "pdf_blob_sha": "394354973c4fd8e14f7b4007d210f962e79474a4",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_UNAVAILABLE",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:45.111Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001214187100007",
+      "sequence": 754,
+      "title": "Self-reported sexual coercion among in-school young people with disabilities in Ghana",
+      "doi": "10.1186/s12889-024-18631-6",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "加纳15所特殊学校979名视听障学生横断面公共卫生调查，比较健康风险结局及相关因素。",
+      "reason": "研究报告听障组相关结果，但教育阶段是风险因素而非教育机会、课程学习或教学效果。加强健康教育仅为结论建议，摘要研究目的与实证内容不构成独立听障教育分析。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "加纳15所特殊学校979名视听障学生横断面公共卫生调查，比较健康风险结局及相关因素。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001214187100007/metadata.json",
+          "source_sha": "cccd25f7ea3d4afd1378fadef15fd2eafc5cce42"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "ab61f88bef3542f4b572f1ba269c752e7ca316e7",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:12:45.111Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    }
+  ]
+}
