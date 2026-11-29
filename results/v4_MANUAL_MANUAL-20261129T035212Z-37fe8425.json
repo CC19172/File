@@ -1,0 +1,444 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T035212Z-37fe8425",
+  "records": [
+    {
+      "id": "WOS-000722882400003",
+      "sequence": 936,
+      "title": "Mathematics anxiety and mathematical calculation in deaf children: A moderated mediation model of mathematics self-efficacy and intelligence",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "比较247名聋童和247名健听儿童的数学计算、数学焦虑与数学自我效能，独立报告聋童的中介与调节关系，数学表现是直接的教育结果",
+      "reason": "比较247名聋童和247名健听儿童的数学计算、数学焦虑与数学自我效能，独立报告聋童的中介与调节关系，数学表现是直接的教育结果。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "efficacy as a mediator. Methods: A sample of 247 deaf children from 2 special education schools and 247 hearing children (matched in intelligence)",
+          "supports": "比较247名聋童和247名健听儿童的数学计算、数学焦虑与数学自我效能，独立报告聋童的中介与调节关系，数学表现是直接的教育结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Mathematics anxiety and mathematical calculation in deaf children: A moderated mediation model of mathematics self-efficacy and intelligence",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4、7–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-001204921800001",
+      "sequence": 935,
+      "title": "Potentially modifiable risk factors for dementia in six low-income and middle-income countries: A multinational, population-based survey",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "六国调查估计十项可改变因素对应的痴呆人口归因分值",
+      "reason": "六国调查估计十项可改变因素对应的痴呆人口归因分值。教育程度和听损分别作为风险暴露，研究未分析听障者的学习机会、教育活动或健康素养。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "for ten potentially modifiable risk factors: less education, hearing loss, hypertension, diabetes, depression, heavy drinking, obesity, smoking, physical ina",
+          "supports": "六国调查估计十项可改变因素对应的痴呆人口归因分值。教育程度和听损分别作为风险暴露，研究未分析听障者的学习机会、教育活动或健康素养。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Potentially modifiable risk factors for dementia in six low-income and middle-income countries: A multinational, population-based survey",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-000442844700010",
+      "sequence": 934,
+      "title": "State of deaf children in West Bengal, India: What can be done to improve outcome",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对西孟加拉聋童报告口语与手势沟通发展，并具体分析寄宿聋校留置助听器导致部分学生只在校佩戴的制度差异，涉及听障儿童言语发展与学校支持",
+      "reason": "对西孟加拉聋童报告口语与手势沟通发展，并具体分析寄宿聋校留置助听器导致部分学生只在校佩戴的制度差异，涉及听障儿童言语发展与学校支持。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "consistently both at home and in school, 11% used their aids only in school, mostly in residential schools as some schools had a policy of retaining the hearin",
+          "supports": "对西孟加拉聋童报告口语与手势沟通发展，并具体分析寄宿聋校留置助听器导致部分学生只在校佩戴的制度差异，涉及听障儿童言语发展与学校支持。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "State of deaf children in West Bengal, India: What can be done to improve outcome",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-A1990EK91600002",
+      "sequence": 933,
+      "title": "FOLLOW-UP OF PRETERM CHILDREN .2. GROWTH AND DEVELOPMENT AT 4 YEARS OF AGE",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "研究按早产与足月分组，分别报告听力状况、语言发展及言语治疗转介",
+      "reason": "研究按早产与足月分组，分别报告听力状况、语言发展及言语治疗转介。主要教育与发展结果未针对听损儿童进行分组或个案教育分析。",
+      "evidence": [
+        {
+          "source_id": "P8",
+          "page": 8,
+          "quote": "ent are presented in Table VI. Significantly more preterms (36%) than full-terms (12%) were undergoing speech therapy, including five of the s",
+          "supports": "研究按早产与足月分组，分别报告听力状况、语言发展及言语治疗转介。主要教育与发展结果未针对听损儿童进行分组或个案教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "FOLLOW-UP OF PRETERM CHILDREN .2. GROWTH AND DEVELOPMENT AT 4 YEARS OF AGE",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、5–11页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-001914804200007",
+      "sequence": 932,
+      "title": "Social and physical predictors of mental health impact in adult women who have an FMR1 premutation",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "研究以携带FMR1前突变的成人女性为对象分析心理健康影响",
+      "reason": "研究以携带FMR1前突变的成人女性为对象分析心理健康影响。教育程度和自报听损分别作为社会及身体因素进入模型，未独立研究听障者的教育或知识学习。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "es < .05) (Figure 2A, Supplemental Table 6). Education, migraine, IBS, and hearing loss symptoms remained signiﬁcant in the multivariable logistic regression (Figure 2C, S",
+          "supports": "研究以携带FMR1前突变的成人女性为对象分析心理健康影响。教育程度和自报听损分别作为社会及身体因素进入模型，未独立研究听障者的教育或知识学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Social and physical predictors of mental health impact in adult women who have an FMR1 premutation",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–8页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-001836813100001",
+      "sequence": 931,
+      "title": "Training Toward Justice: A Community-Engaged HBCU Doula Certification Model Integrating Language Access, Medicaid Readiness, and Maternal Safety",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09",
+        "D10"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "社区导乐认证方案将聋及重听产妇的沟通障碍纳入独立教学模块，以语言可及性训练培养导乐识别和支持沟通需求的技能，有具体的职业课程设计",
+      "reason": "社区导乐认证方案将聋及重听产妇的沟通障碍纳入独立教学模块，以语言可及性训练培养导乐识别和支持沟通需求的技能，有具体的职业课程设计。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "ice, Doula Scope & Trauma-Informed Practice, Language Justice & Communication Access, Community Maternal Safety & Referral Pathways, Medicaid Readiness & Practice Imple",
+          "supports": "社区导乐认证方案将聋及重听产妇的沟通障碍纳入独立教学模块，以语言可及性训练培养导乐识别和支持沟通需求的技能，有具体的职业课程设计。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Training Toward Justice: A Community-Engaged HBCU Doula Certification Model Integrating Language Access, Medicaid Readiness, and Maternal Safety",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、3–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-001518821800002",
+      "sequence": 930,
+      "title": "A qualitative study on deaf individuals' access to health knowledge and services in Lebanon",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以黎巴嫩手语使用者焦点小组研究常见疾病知识及获取渠道，报告健康知识材料缺乏手语和无障碍形式如何影响理解与自主决策",
+      "reason": "以黎巴嫩手语使用者焦点小组研究常见疾病知识及获取渠道，报告健康知识材料缺乏手语和无障碍形式如何影响理解与自主决策。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "heir understanding of common pathologies and how they acquire health knowledge, identify the challenges they encounter within the healthcare system, and gather th",
+          "supports": "以黎巴嫩手语使用者焦点小组研究常见疾病知识及获取渠道，报告健康知识材料缺乏手语和无障碍形式如何影响理解与自主决策。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A qualitative study on deaf individuals' access to health knowledge and services in Lebanon",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、5–7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-001486840300001",
+      "sequence": 929,
+      "title": "The impact of teachers' iPad use on supporting functional abilities in children with special needs",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "研究分析混合特殊需要儿童使用平板后总体功能改善",
+      "reason": "研究分析混合特殊需要儿童使用平板后总体功能改善。聋及重听儿童仅在样本分类表单列，干预和结果未提供其独立的教学策略或功能表现。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "6.6 %) .04 .843 Main severe disability level Deaf/ Hard-of-Hearing 9 (1.9 %) 8 (1.5 %) .28 .597 ID 62 (13.3 %) 75 (14.1 %) .11 .735 ​ ASD 223 (48.0 %)",
+          "supports": "研究分析混合特殊需要儿童使用平板后总体功能改善。聋及重听儿童仅在样本分类表单列，干预和结果未提供其独立的教学策略或功能表现。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The impact of teachers' iPad use on supporting functional abilities in children with special needs",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6、8–11页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-001689899800001",
+      "sequence": 928,
+      "title": "Determinants influencing variability in outcomes of prelingual cochlear implantation",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究对106名语前聋人工耳蜗儿童进行语言评估，独立报告语言发展与植入后训练时长等因素的关联",
+      "reason": "研究对106名语前聋人工耳蜗儿童进行语言评估，独立报告语言发展与植入后训练时长等因素的关联。研究聚焦儿童语言发展，包含超出听阈或听觉识别的语言结局。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " years of post-implant rehabilitation showed greater language development than those with ≤3 years. Conclusion: CI leads to a statistically significant impro",
+          "supports": "研究对106名语前聋人工耳蜗儿童进行语言评估，独立报告语言发展与植入后训练时长等因素的关联。研究聚焦儿童语言发展，包含超出听阈或听觉识别的语言结局。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Determinants influencing variability in outcomes of prelingual cochlear implantation",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    },
+    {
+      "id": "WOS-001799431600001",
+      "sequence": 927,
+      "title": "Teaching practices of the teacher in the math class; an example from a school for the deaf",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "通过课堂观察分析聋校七年级数学教师的教学过程，记录其在多边形教学中运用实物、手势、手语和问题练习，提供可核实的聋生数学课堂案例",
+      "reason": "通过课堂观察分析聋校七年级数学教师的教学过程，记录其在多边形教学中运用实物、手势、手语和问题练习，提供可核实的聋生数学课堂案例。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "etermined that the teacher had a tendency to concretize the concepts related to the definition of polygon and its properties, and in addition to her speaking, she used sign language and han",
+          "supports": "通过课堂观察分析聋校七年级数学教师的教学过程，记录其在多边形教学中运用实物、手势、手语和问题练习，提供可核实的聋生数学课堂案例。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Teaching practices of the teacher in the math class; an example from a school for the deaf",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5、10–11页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:50.179048+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T035212Z-37fe8425"
+    }
+  ]
+}
