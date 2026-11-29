@@ -1,4 +1,19 @@
 {
   "schema_version": 1,
-  "claims": {}
+  "claims": {
+    "CNKI-JNL-03293": {
+      "worker": "D",
+      "run_token": "D-20261129T022459680Z-gfbznb2s",
+      "sequence": 297,
+      "claimed_at": "2026-11-29T02:24:59.680Z",
+      "expires_at": "2026-11-29T04:24:59.680Z"
+    },
+    "CNKI-JNL-03251": {
+      "worker": "D",
+      "run_token": "D-20261129T022459680Z-gfbznb2s",
+      "sequence": 296,
+      "claimed_at": "2026-11-29T02:24:59.680Z",
+      "expires_at": "2026-11-29T04:24:59.680Z"
+    }
+  }
 }
