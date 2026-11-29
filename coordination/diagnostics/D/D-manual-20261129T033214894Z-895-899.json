@@ -1,0 +1,102 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "assignment_groups": [
+    "D",
+    "I"
+  ],
+  "active_assignment_group": "I",
+  "run_token": "D-manual-20261129T033214894Z-895-899",
+  "started_at_utc": "2026-11-29T03:32:14.894Z",
+  "finished_at_utc": "2026-11-29T03:49:05.383Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "queue",
+      "status": "OK",
+      "blob_sha": "326a6a2f312d3a8e26213ed1f61285281151fc12",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "commit_sha": "446e7ebaea72f448e6da12c5c66a56f548a1b038",
+      "started_at_utc": "2026-11-29T03:32:14.894Z",
+      "finished_at_utc": null
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "BLOCKED",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "error_message": "2篇公开版本PDF图文核读；3篇原始摘要替代。896、897资格仍不明；本地PDF版本未独立核实。"
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "OK",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "error_message": "2篇公开版本PDF图文核读；3篇原始摘要替代。896、897资格仍不明；本地PDF版本未独立核实。"
+    },
+    {
+      "stage": "review",
+      "status": "OK",
+      "finished_at_utc": "2026-11-29T03:34:07.596Z",
+      "started_at_utc": null
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_D_D-manual-20261129T033214894Z-895-899.json",
+      "blob_sha": "004cb3bf9739c964d5db8ce4eaad5523ab250a15",
+      "commit_sha": "da928f76ddf18672b93222719688051842280d10",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "commit_sha": "bda2b3467973b3007082c45e492a613eb6ac0391",
+      "started_at_utc": null,
+      "finished_at_utc": null
+    },
+    {
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv",
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "verification": "本轮结束回读CSV，全部20个ID已审核且run_token匹配"
+    }
+  ],
+  "counts": {
+    "candidates": 5,
+    "claimed": 5,
+    "pdf_attempted": 5,
+    "substantive_review": 5,
+    "include": 3,
+    "exclude": 0,
+    "uncertain": 2,
+    "submitted": 5,
+    "synced": 5,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_D_D-manual-20261129T033214894Z-895-899.json"
+  ],
+  "final_status": "SUCCESS",
+  "limitations": "2篇公开版本PDF图文核读；3篇原始摘要替代。896、897资格仍不明；本地PDF版本未独立核实。 阶段精确时间未记录者填null；模型初筛未独立复核。"
+}
