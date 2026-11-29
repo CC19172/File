@@ -1,0 +1,263 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T032256Z-266-270",
+  "records": [
+    {
+      "id": "CNKI-JNL-03049",
+      "sequence": 266,
+      "title": "残障学生“青春期现象”的成因分析及解决策略",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05",
+        "D10"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "混合残障学生青春期健康教育的案例分析与学校支持策略。",
+      "reason": "文章在混合残障教育框架内独立分析听障学生的健康教育需求、沟通和家庭支持问题，并提出校本课程、差异化心理辅导、教师沟通及家长手语培训等实际教育措施。听障专项案例和教学策略明确，达到L3。属于实践论述，不是对照干预效果研究；第三页下部为目标续文。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "目标题名作者、混合群体及听障专项教育需求"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "校本健康教育课程及差异化心理辅导"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "下部目标续文中的家校合作与家长沟通培训"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "残障学生“青春期现象”的成因分析及解决策略",
+        "reason": "目视核对目标题名及署名（有署名时），附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "513eebcf89d2541c6e9d6922308a049b4ae8ea704e4d1969ef63f7f682aee1b3",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:24:15Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032256Z-266-270",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03050",
+      "sequence": 267,
+      "title": "文法手语在信息传播中的局限性",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "其他期刊手语课堂信息传播研究的摘编。",
+      "reason": "目标位于单页左下，博览栏目明确说明内容摘自另一作者发表于《中国特殊教育》2012年第5期的论文，末尾标明摘编者。虽涉及聋校课堂手语与阅读教学，但本条目是对他人研究的简短摘述，并未形成独立学术研究。按资格E12排除，不将原论文结论视为本条目研究成果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "左下目标题名、原论文来源及摘编者署名"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "文法手语在信息传播中的局限性",
+        "reason": "目标摘编标题位于同页相应栏，来源及摘编署名已确认",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "9f1a1cdc6612e6ba4c1693ec8734daabeea7a4c35997fb3dbc311409c0a1d0ce",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:24:15Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032256Z-266-270",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03051",
+      "sequence": 268,
+      "title": "美国听障教育辅助技术的应用",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "美国听障教育辅助技术研究的期刊摘编。",
+      "reason": "目标位于右栏，博览栏目开头注明内容来自曹宇星发表于《中国听力语言康复科学杂志》2012年第3期的文章，末尾标明摘编者。虽总结教师培训、语音评估、课堂识别技术和网络学习，但本条目未提供独立研究或新增学术论证，属于他文摘编，按E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "右栏标题、来源论文说明、辅助技术摘述及摘编者署名"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "美国听障教育辅助技术的应用",
+        "reason": "目标摘编标题位于同页相应栏，来源及摘编署名已确认",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "8386f57c3d320b71c28a5c870698bbc38bbfee26d123b37a7bb5c261f2997f6e",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:24:15Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032256Z-266-270",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03065",
+      "sequence": 269,
+      "title": "听力障碍初中生自我决定能力的基本特点及社会支持的作用",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D04",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "听障初中生自我决定能力及教师、家庭社会支持的问卷研究。",
+      "reason": "研究在北京三所聋校取得125份有效问卷，采用学生自我决定能力与主观社会支持量表，独立分析教师工具性支持、母亲价值增进支持及年级的预测关系，讨论教师指导、学习计划、组织合作与反思能力培养。教育支持与发展能力是实质研究内容，符合D04、D05；横断面回归不证明因果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "研究对象、主要结果与自我决定能力定义"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "样本、测量工具及支持来源"
+        },
+        {
+          "source_id": "P0007",
+          "supports": "表5—7回归分析及教育联系讨论"
+        },
+        {
+          "source_id": "P0009",
+          "supports": "教师学习支持机制讨论及结论"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听力障碍初中生自我决定能力的基本特点及社会支持的作用",
+        "reason": "目视核对目标题名及署名（有署名时），附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "3ef51d7975d639add4a277f64f62ebca808e44f4338946089fa12ff990d53561",
+      "review_status": "模型初筛；视觉核读第1、3、7、9页，含关键回归表5—7；其余页未逐页核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:24:15Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032256Z-266-270",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03084",
+      "sequence": 270,
+      "title": "一切为了学生 始终着眼未来——前进中的江苏省南京市聋人学校",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "南京市聋人学校办学特色与成果宣传。",
+      "reason": "单页彩色图文介绍学校历史、聋生升学、课程特色、德育和教师团队，配校舍、学生活动及荣誉照片。其功能为学校办学概况及形象展示，并未形成独立研究问题或具体学术分析。尽管教育对象明确，文献资格不符合，按E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "学校宣传标题、办学概况和课程德育师资成果展示"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "一切为了学生 始终着眼未来——前进中的江苏省南京市聋人学校",
+        "reason": "目视核对目标题名及署名（有署名时），附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "38d00bf008afb7567c8696b93954f2feadd55c43d232d4e2a0ee453d94ca94d4",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:24:15Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032256Z-266-270",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
