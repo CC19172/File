@@ -1,0 +1,223 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T033341Z-13ed98ea",
+  "records": [
+    {
+      "id": "WOS-001617112800001",
+      "title": "Beyond the bilingual disadvantage: Language dominance and word-retrieval strategies in bimodal bilinguals' letter fluency",
+      "sequence": 1015,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "D_codes": [],
+      "L_level": 2,
+      "U_codes": [],
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "study_content": "实验组为15名有聋人父母的健听成人，对照组为健听捷克语单语者",
+      "reason": "实验组为15名有聋人父母的健听成人，对照组为健听捷克语单语者。实验比较字母流畅性与词汇提取策略，教育程度用于组间匹配，未分析聋人父母的教育活动或听障人群的学习。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "cipants A total of 30 adults participated. Half of them were bimodal bilinguals, specifically, hearing CODAs. They were users of spoken Czech and CSL, were between 18 and 62 years old, 13 of them were women and 2 were men. ",
+          "supports": "实验组为15名有聋人父母的健听成人，对照组为健听捷克语单语者。实验比较字母流畅性与词汇提取策略，教育程度用于组间匹配，未分析聋人父母的教育活动或听障人群的学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Beyond the bilingual disadvantage: Language dominance and word-retrieval strategies in bimodal bilinguals' letter fluency",
+        "reason": "PDF第1页题名与作者同清单一致",
+        "source_id": "P1"
+      },
+      "review_status": "模型初筛，独立复核未完成。文本核读第1、4–6、9–14页关键正文。",
+      "evidence_basis": "PDF_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:51.072732+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033341Z-13ed98ea"
+    },
+    {
+      "id": "WOS-001930763000001",
+      "title": "Vision-Based Human-Computer Interaction System for Mexican Sign Language Recognition and Robotic Reproduction: Toward Inclusive Educational Applications",
+      "sequence": 1014,
+      "decision": "EXCLUDE",
+      "primary_E": "E08",
+      "D_codes": [],
+      "L_level": 1,
+      "U_codes": [],
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "study_content": "研究开发墨西哥手语识别与机械臂复现原型，评价识别率、未见签者泛化及机械执行",
+      "reason": "研究开发墨西哥手语识别与机械臂复现原型，评价识别率、未见签者泛化及机械执行。教育用途位于应用展望，研究没有实施教学流程、学习任务或具体教育分析。",
+      "evidence": [
+        {
+          "source_id": "P27",
+          "page": 27,
+          "quote": "s. However, these potential contributions were not directly evaluated in the present study, as no educational intervention, learning-gain analysis, or user-centered assessment with Deaf and hard-of-hearing users, MSL instructors, or educ",
+          "supports": "研究开发墨西哥手语识别与机械臂复现原型，评价识别率、未见签者泛化及机械执行。教育用途位于应用展望，研究没有实施教学流程、学习任务或具体教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Vision-Based Human-Computer Interaction System for Mexican Sign Language Recognition and Robotic Reproduction: Toward Inclusive Educational Applications",
+        "reason": "PDF第1页题名与作者同清单一致",
+        "source_id": "P1"
+      },
+      "review_status": "模型初筛，独立复核未完成。文本核读第1–6、11–12、17–27页关键正文。",
+      "evidence_basis": "PDF_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:51.072732+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033341Z-13ed98ea"
+    },
+    {
+      "id": "WOS-001653612300003",
+      "title": "Understanding Variability in Long-Term Psychological Adjustment of Prelingually Deaf Young Adults Implanted During Childhood",
+      "sequence": 1013,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "D_codes": [],
+      "L_level": 1,
+      "U_codes": [],
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "study_content": "研究对象为儿童期植入人工耳蜗的语前聋青年，主要考察行为情绪调节和执行功能，并分析与成人词汇、语言理解及非语言智力的相关性",
+      "reason": "研究对象为儿童期植入人工耳蜗的语前聋青年，主要考察行为情绪调节和执行功能，并分析与成人词汇、语言理解及非语言智力的相关性。语言测量用于解释心理适应差异，未研究教育活动或技能培养。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "w score]) and speech recognition (LNT % keywords correct), vocabulary (PPVT-4 standard score), everyday language comprehension problems (LEAF verbal comprehension raw score), and nonverbal intelligence (standard score converted either from WASI matri",
+          "supports": "研究对象为儿童期植入人工耳蜗的语前聋青年，主要考察行为情绪调节和执行功能，并分析与成人词汇、语言理解及非语言智力的相关性。语言测量用于解释心理适应差异，未研究教育活动或技能培养。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Understanding Variability in Long-Term Psychological Adjustment of Prelingually Deaf Young Adults Implanted During Childhood",
+        "reason": "PDF第1页题名与作者同清单一致",
+        "source_id": "P1"
+      },
+      "review_status": "模型初筛，独立复核未完成。文本核读第1–6页关键正文。",
+      "evidence_basis": "PDF_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:51.072732+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033341Z-13ed98ea"
+    },
+    {
+      "id": "WOS-000485336800006",
+      "title": "The level of self-esteem of deaf children: Can participating in dance lessons with vibrational headphones improve it?",
+      "sequence": 1012,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "D_codes": [
+        "D01",
+        "D12"
+      ],
+      "L_level": 4,
+      "U_codes": [],
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "study_content": "以特殊学校28名9至13岁聋童为对象，实验组接受为期四个月的舞蹈教学",
+      "reason": "以特殊学校28名9至13岁聋童为对象，实验组接受为期四个月的舞蹈教学。课程结合振动耳机、教师节奏引导和分段动作练习，有明确的新动作教学及完整编舞练习，并评估课程参与后的自尊变化。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "ical education teacher who used sign language. After a 5-minute warmup to the rhythm of music, 16 new movements of choreography were taught. Fifteen minutes was devoted to learning the new steps. During this time, the short motion complexes were repeated",
+          "supports": "以特殊学校28名9至13岁聋童为对象，实验组接受为期四个月的舞蹈教学。课程结合振动耳机、教师节奏引导和分段动作练习，有明确的新动作教学及完整编舞练习，并评估课程参与后的自尊变化。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The level of self-esteem of deaf children: Can participating in dance lessons with vibrational headphones improve it?",
+        "reason": "PDF第1页题名与作者同清单一致",
+        "source_id": "P1"
+      },
+      "review_status": "模型初筛，独立复核未完成。文本核读第1–4页关键正文。",
+      "evidence_basis": "PDF_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:51.072732+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033341Z-13ed98ea"
+    },
+    {
+      "id": "WOS-001688440000001",
+      "title": "Mobile Auslan: A multimodal dialogue-centered sign language learning system",
+      "sequence": 1011,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "D_codes": [
+        "D06",
+        "D07"
+      ],
+      "L_level": 5,
+      "U_codes": [],
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "study_content": "论文设计澳大利亚手语学习平台，将单词、句子和对话任务与示范、纠错和分层提示结合，并以30名初学者开展八周学习比较",
+      "reason": "论文设计澳大利亚手语学习平台，将单词、句子和对话任务与示范、纠错和分层提示结合，并以30名初学者开展八周学习比较。研究直接提供面向聋人社区语言交流的手语教育资源及具体教学设计。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "n of learning performance. All participants had no prior knowledge of Auslan and engaged in an eight-week learn- ing period, ensuring that performance differences were less likely to be driven by random variation. The participants were di",
+          "supports": "论文设计澳大利亚手语学习平台，将单词、句子和对话任务与示范、纠错和分层提示结合，并以30名初学者开展八周学习比较。研究直接提供面向聋人社区语言交流的手语教育资源及具体教学设计。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Mobile Auslan: A multimodal dialogue-centered sign language learning system",
+        "reason": "PDF第1页题名与作者同清单一致",
+        "source_id": "P1"
+      },
+      "review_status": "模型初筛，独立复核未完成。文本核读第1–3、5–14页关键正文。",
+      "evidence_basis": "PDF_TEXT",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:51.072732+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033341Z-13ed98ea"
+    }
+  ]
+}
