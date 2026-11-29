@@ -1,0 +1,263 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T031616Z-256-260",
+  "records": [
+    {
+      "id": "CNKI-JNL-03020",
+      "sequence": 256,
+      "title": "聋校开展生命教育的策略与思考",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校生命教育课程及学校实践策略。",
+      "reason": "正文围绕聋生的知识、情感与生活适应教育，提出专门课时、学科渗透、班会讨论、日记反馈、阅读与影视资源、专题教育、家庭参与及生活实践等具体教学安排。教育对象和方法均指向聋生，具有独立课程论述；作者的实践经验不等同于对照验证的教育成效。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "研究主题、专门课时、学科渗透及班会教育"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "文化资源、环境支持、专题教育和实践安排"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋校开展生命教育的策略与思考",
+        "reason": "目视核对题名和署名与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "71101b264e6dadb88cc89f5ef82442eac887d8fe6d384b04243c457c353985d4",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031616Z-256-260",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03021",
+      "sequence": 257,
+      "title": "特教学校德育与心理教育结合模式新探",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "特教德育与心理教育结合，含高职听障生团体辅导课程案例。",
+      "reason": "原文虽以特教学校为总体框架，但具体讨论高职听障生心理需求、沟通特点和德育与心理教育结合方法，并报告本校听障生感恩教育团体活动的六个实施环节，包括故事讨论、角色扮演及交流反思。达到混合群体听障专项教育分析门槛；未报告标准化效果评价。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "高职听障生心理与德育联系分析"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "听障生团体辅导原理及感恩教育活动具体流程"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "特教学校德育与心理教育结合模式新探",
+        "reason": "目视核对题名和署名与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "4d415a34bc7608febffaea931f697914ac5a76dd4eef8c4df395ef961bb4d1c8",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031616Z-256-260",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03022",
+      "sequence": 258,
+      "title": "关注聋生随班就读 促进教育和谐发展",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "昆山市聋生随班就读管理与课堂教学实践。",
+      "reason": "正文报告当地8名聋生在5所普通学校随班就读，具体论述学校管理、课程分层、骨干教师配备、个别辅导、同伴支持、家校联系和教研机制，结合绘画、体育及陶艺活动案例。具有明确听障融合教育内容；文中成绩及发展陈述不是控制性效果评价。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "聋生人数与学校、管理考核及分层教学策略"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "个别辅导、同伴和家校支持、课程案例与教研"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "关注聋生随班就读 促进教育和谐发展",
+        "reason": "目视核对题名和署名与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "59567e0ca2826f1dd48a0b0127cde13edf9114e0b00c36ae0b2c85e334df753c",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031616Z-256-260",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03042",
+      "sequence": 259,
+      "title": "影响聋校教师心理健康差异的六因素",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校教师心理健康差异与教育岗位、教师培养及工作负荷的分析。",
+      "reason": "文章以聋校教师为明确对象，采用症状自评量表调查，除性别婚姻外，独立比较专业出身、班主任及其他教育职务、授课量和学历所对应的心理健康差异，讨论教育工作负担及教师专业支持。按D05师资研究的宽口径纳入；样本及统计细节未充分报告，不推断因果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "聋校教师研究对象及量表调查"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "专业出身、教育职务、授课量、学历与教师支持的独立分析"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "影响聋校教师心理健康差异的六因素",
+        "reason": "第一页上部为目标题名及作者，第二页为目标续文，第一页下部另一文献不作证据",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "8f95738b3e5145ddf13d64dd5c3f72da9cc9d9fda11e0e37335a7b11a3981fc5",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031616Z-256-260",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03043",
+      "sequence": 260,
+      "title": "聋校职业教育联合办学模式初探",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校与职业院校联合办学及职业技能培养实践。",
+      "reason": "正文分析聋生职业教育衔接问题，报告与职业院校联合办学的组织措施，具体涉及必修选修课程、课时、师资和实训设施、校本教材、职业课程评价、聋健合班及课后辅导。就业成效只是教育实践结果之一，职业技能训练过程本身满足D09；未进行控制性成效验证。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "联合办学背景、培养需求及实施框架"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "课程课时、师资教材、合班辅导与职业技能评价"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋校职业教育联合办学模式初探",
+        "reason": "目视核对题名和署名与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "456fef9f93059ec3ac1683fcc4c8b2f16219eba6965290e524b111b1699b6af1",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:17:20Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031616Z-256-260",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
