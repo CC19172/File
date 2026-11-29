@@ -1,0 +1,192 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-codex-20261129T035347Z",
+  "records": [
+    {
+      "id": "CNKI-JNL-00354",
+      "before": {
+        "id": "CNKI-JNL-00354",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U08"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "A",
+        "reviewer_run_token": "A-manual-20261129T011959Z-126-145"
+      },
+      "after": {
+        "id": "CNKI-JNL-00354",
+        "title": "为造福聋生,杜文昌筹款办聋校",
+        "sequence": 131,
+        "I1": "否",
+        "I2": "是",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [
+          "D08"
+        ],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "为造福聋生,杜文昌筹款办聋校",
+        "reason": "该页为《特教文物背后的故事》栏目，由博物馆人员讲述杜文昌募捐、办学及宣传事迹，配以馆藏捐款汇票和演出照片的说明。全文体裁为围绕创办人的人物纪事，按补充规则排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "supports": "该页为《特教文物背后的故事》栏目，由博物馆人员讲述杜文昌募捐、办学及宣传事迹，配以馆藏捐款汇票和演出照片的说明。全文体裁为围绕创办人的人物纪事，按补充规则排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "为造福聋生,杜文昌筹款办聋校",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面标题或栏目题名匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "已目视核读PDF第1页，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:53:47.185083+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035347Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-00685",
+      "before": {
+        "id": "CNKI-JNL-00685",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U08"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "A",
+        "reviewer_run_token": "A-manual-20261129T011959Z-126-145"
+      },
+      "after": {
+        "id": "CNKI-JNL-00685",
+        "title": "打开公德福屏聋哑义务学校的历史尘封",
+        "sequence": 136,
+        "I1": "否",
+        "I2": "是",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [
+          "D08"
+        ],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "打开公德福屏聋哑义务学校的历史尘封",
+        "reason": "该页为《特教文物背后的故事》栏目，由博物馆人员讲述两件馆藏筹款文物及聋校沿革。虽交代入学和课程情况，整体为博物馆文物故事栏目文章，按非学术条目排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "supports": "该页为《特教文物背后的故事》栏目，由博物馆人员讲述两件馆藏筹款文物及聋校沿革。虽交代入学和课程情况，整体为博物馆文物故事栏目文章，按非学术条目排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "打开公德福屏聋哑义务学校的历史尘封",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面标题或栏目题名匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "已目视核读PDF第1页，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:53:47.185083+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035347Z"
+      }
+    },
+    {
+      "id": "CNKI-JNL-04590",
+      "before": {
+        "id": "CNKI-JNL-04590",
+        "decision": "UNCERTAIN",
+        "primary_E": null,
+        "U_codes": [
+          "U01",
+          "U10"
+        ],
+        "reviewer_provider": "UNKNOWN",
+        "reviewer_platform": "UNKNOWN",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "UNKNOWN",
+        "reviewer_worker": "UNKNOWN",
+        "reviewer_run_token": "UNKNOWN"
+      },
+      "after": {
+        "id": "CNKI-JNL-04590",
+        "title": "特教短波",
+        "sequence": 608,
+        "I1": "否",
+        "I2": "是",
+        "I3": "是",
+        "I4": "不明",
+        "D_codes": [],
+        "L_level": null,
+        "decision": "EXCLUDE",
+        "primary_E": "E12",
+        "U_codes": [],
+        "study_content": "特教短波",
+        "reason": "页面上方为特教短波栏目，汇编学校建设、募捐、免收费入学及医院挂牌等短讯，分别署名。下半页属于相邻文章的续页。目标条目是新闻简讯合集，按非学术条目排除。",
+        "decision_stage": "FULL_TEXT_SCREENING",
+        "evidence_basis": "PDF_VISUAL",
+        "evidence": [
+          {
+            "source_id": "P0001-IMAGE",
+            "pdf_page": 1,
+            "supports": "页面上方为特教短波栏目，汇编学校建设、募捐、免收费入学及医院挂牌等短讯，分别署名。下半页属于相邻文章的续页。目标条目是新闻简讯合集，按非学术条目排除。"
+          }
+        ],
+        "pdf_title_check": {
+          "status": "MATCH",
+          "pdf_title": "特教短波",
+          "source_id": "P0001-IMAGE",
+          "reason": "页面标题或栏目题名匹配"
+        },
+        "pdf_content_status": "TARGET_FULL_TEXT",
+        "fulltext_decision": "EXCLUDE",
+        "fulltext_U_codes": [],
+        "review_status": "已目视核读PDF第1页，独立复核未完成。",
+        "reviewer_provider": "OpenAI",
+        "reviewer_platform": "API",
+        "reviewer_model": "UNKNOWN",
+        "reviewer_model_version": "UNKNOWN",
+        "reviewer_at_utc": "2026-11-29T03:53:47.185083+00:00",
+        "reviewer_worker": "MANUAL",
+        "reviewer_run_token": "MANUAL-codex-20261129T035347Z"
+      }
+    }
+  ]
+}
