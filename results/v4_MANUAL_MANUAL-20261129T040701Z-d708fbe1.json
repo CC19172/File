@@ -1,0 +1,721 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040701Z-d708fbe1",
+  "records": [
+    {
+      "id": "WOS-001110849400001",
+      "sequence": 820,
+      "title": "Knowledge and attitudes of school principals towards childhood hearing loss and hearing services: A cross-sectional survey to support the implementation of inclusive education in Samoa",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "调查萨摩亚校长对儿童听损、转介和听力服务的知识与态度，以师资在融合学校识别听力问题并支持学生为明确分析对象",
+      "reason": "调查萨摩亚校长对儿童听损、转介和听力服务的知识与态度，以师资在融合学校识别听力问题并支持学生为明确分析对象。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " 2022 were invited to anonymously complete a 23-item questionnaire on childhood hearing loss and hearing services. Participants were required to respo",
+          "supports": "调查萨摩亚校长对儿童听损、转介和听力服务的知识与态度，以师资在融合学校识别听力问题并支持学生为明确分析对象。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Knowledge and attitudes of school principals towards childhood hearing loss and hearing services: A cross-sectional survey to support the implementation of inclusive education in Samoa",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究设计及正文调查结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001661273800001",
+      "sequence": 819,
+      "title": "The complexity in deaf and hard-of-hearing multilingual learner education",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "系统综合移民背景聋及重听多语学生教育研究，分析适配测评、教学材料和家校合作，教育实践与制度均为独立主题",
+      "reason": "系统综合移民背景聋及重听多语学生教育研究，分析适配测评、教学材料和家校合作，教育实践与制度均为独立主题。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "systematic review synthesizes f indings from 17 peer-reviewed empirical studies, identifying four educational levels relevant to DMLs: context, organization, educa",
+          "supports": "系统综合移民背景聋及重听多语学生教育研究，分析适配测评、教学材料和家校合作，教育实践与制度均为独立主题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The complexity in deaf and hard-of-hearing multilingual learner education",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页概览及正文综合主题。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001284850000001",
+      "sequence": 818,
+      "title": "Audiological profile of patients with type 2 diabetes mellitus",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E04",
+      "U_codes": [],
+      "study_content": "对2型糖尿病成人实施听力学检测以描绘听觉功能和听损分布，未独立研究听障成人的教育、学习或沟通训练",
+      "reason": "对2型糖尿病成人实施听力学检测以描绘听觉功能和听损分布，未独立研究听障成人的教育、学习或沟通训练。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "ntly, all participants underwent a series of audiological assessments, which included otoscopic examination, tympanometry, pure tone air and bone conduct",
+          "supports": "对2型糖尿病成人实施听力学检测以描绘听觉功能和听损分布，未独立研究听障成人的教育、学习或沟通训练。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Audiological profile of patients with type 2 diabetes mellitus",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、7页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001446152300001",
+      "sequence": 817,
+      "title": "India's language policy for deaf and hard-of-hearing people",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "独立分析印度法律和政策如何规定聋及重听群体的教育及语言权利，并检视实际落实，教育政策是专门分析领域",
+      "reason": "独立分析印度法律和政策如何规定聋及重听群体的教育及语言权利，并检视实际落实，教育政策是专门分析领域。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "the paper examines policy legislation in two domains (media and education) along with certain recent initiatives and their implementation, with the purpose of",
+          "supports": "独立分析印度法律和政策如何规定聋及重听群体的教育及语言权利，并检视实际落实，教育政策是专门分析领域。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "India's language policy for deaf and hard-of-hearing people",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页问题及正文教育政策分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001208291900017",
+      "sequence": 816,
+      "title": "Speech, Sign, or Both? Factors Influencing Caregivers' Communication Method Decision Making for Deaf/Hard of Hearing Children",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "调查先天双侧听损幼儿家长收到的建议及其选择手语、口语或两者时考虑的因素，明确讨论家庭语言输入和早期教育决策",
+      "reason": "调查先天双侧听损幼儿家长收到的建议及其选择手语、口语或两者时考虑的因素，明确讨论家庭语言输入和早期教育决策。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "n making. Method: The current study enrolled 105 caregiver–child dyads, including chil- dren between 12 and 18 months of age with bilateral, congenital he",
+          "supports": "调查先天双侧听损幼儿家长收到的建议及其选择手语、口语或两者时考虑的因素，明确讨论家庭语言输入和早期教育决策。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Speech, Sign, or Both? Factors Influencing Caregivers' Communication Method Decision Making for Deaf/Hard of Hearing Children",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页样本与方法及正文决策结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001523909900001",
+      "sequence": 815,
+      "title": "Hard of hearing learners in a school for the deaf: A case study in the Eastern Cape province",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "南非聋校案例分析重听学习者课堂与社交经历，观察教师手语流利度不足引发沟通中断，部分重听学生协助转译",
+      "reason": "南非聋校案例分析重听学习者课堂与社交经历，观察教师手语流利度不足引发沟通中断，部分重听学生协助转译。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "sroom. Learners who are HoH sometimes had to assist in interpreting for the teacher and d/Deaf learners in the class. Diaz (2014) studied the experienc",
+          "supports": "南非聋校案例分析重听学习者课堂与社交经历，观察教师手语流利度不足引发沟通中断，部分重听学生协助转译。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Hard of hearing learners in a school for the deaf: A case study in the Eastern Cape province",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、5–6、8–9页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001565661100037",
+      "sequence": 814,
+      "title": "Early Communication Intervention for Deaf/Hard of Hearing Toddlers: A Randomized Clinical Trial",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "随机试验通过远程方式指导听障幼儿家长采用早期沟通策略，并直接评价家长策略应用及儿童沟通变化",
+      "reason": "随机试验通过远程方式指导听障幼儿家长采用早期沟通策略，并直接评价家长策略应用及儿童沟通变化。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ial to develop eﬀective early interventions. Parent-mediated interventions (PMIs) are a promising form of early communication interventions for DHH toddlers. ",
+          "supports": "随机试验通过远程方式指导听障幼儿家长采用早期沟通策略，并直接评价家长策略应用及儿童沟通变化。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Early Communication Intervention for Deaf/Hard of Hearing Toddlers: A Randomized Clinical Trial",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页设计及正文干预和结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001245952000011",
+      "sequence": 813,
+      "title": "Description of the Baseline Audiologic Characteristics of the Participants Enrolled in the Aging and Cognitive Health Evaluation in Elders Study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E04",
+      "U_codes": [],
+      "study_content": "本文报告ACHIEVE试验对象的基线听力特征和自报听觉能力",
+      "reason": "本文报告ACHIEVE试验对象的基线听力特征和自报听觉能力。健康教育是母试验的对照说明，本文没有教育实施或学习结果。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "• • • • Research Article Description of the Baseline Audiologic Characteristics of the Participants Enrolled in the Aging and Cognitive Health Evaluation in Elders",
+          "supports": "本文报告ACHIEVE试验对象的基线听力特征和自报听觉能力。健康教育是母试验的对照说明，本文没有教育实施或学习结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Description of the Baseline Audiologic Characteristics of the Participants Enrolled in the Aging and Cognitive Health Evaluation in Elders Study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页目标与测试及正文基线比较。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001088120000001",
+      "sequence": 812,
+      "title": "The Role of Institutional Practice in Promoting Inclusive Education for Deaf and Hard of Hearing Students: A Critical Analysis",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对教师、管理者及家长开展焦点小组分析，独立讨论沙特学校听障融合教育中的课堂支持、个别教育计划和制度落实",
+      "reason": "对教师、管理者及家长开展焦点小组分析，独立讨论沙特学校听障融合教育中的课堂支持、个别教育计划和制度落实。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "mprehensive environmental, support services, individualized education programs, general educa- tion teachers, and role of parents as sub-themes. Moreover, the fin",
+          "supports": "对教师、管理者及家长开展焦点小组分析，独立讨论沙特学校听障融合教育中的课堂支持、个别教育计划和制度落实。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The Role of Institutional Practice in Promoting Inclusive Education for Deaf and Hard of Hearing Students: A Critical Analysis",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究设计及正文主题分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-A1993LL50800013",
+      "sequence": 811,
+      "title": "ATTENTION DEFICITS IN CHILDREN AND ADOLESCENTS WITH HEARING-LOSS - A SURVEY",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D04"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "驻校聋生调查除注意和活动症状外单独比较学习问题量表，报告不同听损病因学生的学习困难与注意表现差异，研究直接涉及学校学习相关功能",
+      "reason": "驻校聋生调查除注意和活动症状外单独比较学习问题量表，报告不同听损病因学生的学习困难与注意表现差异，研究直接涉及学校学习相关功能。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "n scores were calculated on the Conners' PRS Learning Problems Factor, Impulsive-Hyperactive Factor, and Hy¬ peractivity Index and compared with previous",
+          "supports": "驻校聋生调查除注意和活动症状外单独比较学习问题量表，报告不同听损病因学生的学习困难与注意表现差异，研究直接涉及学校学习相关功能。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "ATTENTION DEFICITS IN CHILDREN AND ADOLESCENTS WITH HEARING-LOSS - A SURVEY",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页量表与结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001261630300001",
+      "sequence": 810,
+      "title": "Listening and learning challenges for deaf or hard of hearing students during different classroom scenarios: an itinerant teachers of the deaf perspective",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "调查巡回聋教育教师，比较讲授、小组指导及独立学习情景中6至9岁听障学生的课堂聆听、学习和技术支持条件",
+      "reason": "调查巡回聋教育教师，比较讲授、小组指导及独立学习情景中6至9岁听障学生的课堂聆听、学习和技术支持条件。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "g and learning during lecture-style lessons, guided-learning groups, and self-directed/independent work (Study 1), or were asked to rank the importance",
+          "supports": "调查巡回聋教育教师，比较讲授、小组指导及独立学习情景中6至9岁听障学生的课堂聆听、学习和技术支持条件。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Listening and learning challenges for deaf or hard of hearing students during different classroom scenarios: an itinerant teachers of the deaf perspective",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2页方法与初步结果及正文调查。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001306163000001",
+      "sequence": 809,
+      "title": "Experiences and expectations of hard of hearing students who use hearing aids",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈加纳大学四名使用助听器的重听学生，直接分析助听设备、课堂环境和机构支持如何影响其高等教育学习",
+      "reason": "访谈加纳大学四名使用助听器的重听学生，直接分析助听设备、课堂环境和机构支持如何影响其高等教育学习。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "ium of learning in post-secondary education. Four hard of hear- ing students who use hearing aids at the University of Education, Winneba, Ghana w",
+          "supports": "访谈加纳大学四名使用助听器的重听学生，直接分析助听设备、课堂环境和机构支持如何影响其高等教育学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Experiences and expectations of hard of hearing students who use hearing aids",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2页样本及正文访谈主题。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001617675100001",
+      "sequence": 808,
+      "title": "Too Loud to Learn? Communication Barriers, Psychological Safety, and Learning in the Operating Room",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "手术室研究纳入一般医学生，仅单列少数自认重听者；学习结果按整体以及广义情境性聆听困难报告，未独立分析重听亚组的教育表现或措施",
+      "reason": "手术室研究纳入一般医学生，仅单列少数自认重听者；学习结果按整体以及广义情境性聆听困难报告，未独立分析重听亚组的教育表现或措施。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "able 1. Hearing Status and Hearing Difﬁculty Three students (3.6%) identiﬁed as hard of hearing. One (1.2%) reported hearing sensitivity. Twent",
+          "supports": "手术室研究纳入一般医学生，仅单列少数自认重听者；学习结果按整体以及广义情境性聆听困难报告，未独立分析重听亚组的教育表现或措施。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Too Loud to Learn? Communication Barriers, Psychological Safety, and Learning in the Operating Room",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页样本、结局及讨论。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001865607100001",
+      "sequence": 807,
+      "title": "Combined Noise Exposure and Hearing Difficulty as Independent Correlates of Tinnitus-Related Trouble Falling Asleep: A Nationally Representative Analysis of US Adults",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "调查工作与休闲噪声暴露、听觉困难及耳鸣入睡障碍的关联，教育程度是回归调整因素，没有听障学习或教育内容",
+      "reason": "调查工作与休闲噪声暴露、听觉困难及耳鸣入睡障碍的关联，教育程度是回归调整因素，没有听障学习或教育内容。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "R) controlling for age, sex, race/ethnicity, education, smoking, and hearing difficulty. Results: The weighted 12-month tinnitus prevalence was 11.5%. Among those with tin",
+          "supports": "调查工作与休闲噪声暴露、听觉困难及耳鸣入睡障碍的关联，教育程度是回归调整因素，没有听障学习或教育内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Combined Noise Exposure and Hearing Difficulty as Independent Correlates of Tinnitus-Related Trouble Falling Asleep: A Nationally Representative Analysis of US Adults",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页目标与模型及正文结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-001900073500001",
+      "sequence": 806,
+      "title": "A Training Program for Improving Teachers' Knowledge and Attitudes Toward AI Apps Supporting Speech and Language Skills of Deaf and Hard-Of-Hearing Students",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对31名小学听障教育教师开展AI应用培训，前后测其支持聋及重听学生言语和语言发展的知识及态度，直接评价教师教育",
+      "reason": "对31名小学听障教育教师开展AI应用培训，前后测其支持聋及重听学生言语和语言发展的知识及态度，直接评价教师教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " the training. The study sample consisted of 31 female elementary school teachers of DHH students in Riyadh, Saudi Arabia. A quasi-experimental approach (Single-grou",
+          "supports": "对31名小学听障教育教师开展AI应用培训，前后测其支持聋及重听学生言语和语言发展的知识及态度，直接评价教师教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "A Training Program for Improving Teachers' Knowledge and Attitudes Toward AI Apps Supporting Speech and Language Skills of Deaf and Hard-Of-Hearing Students",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页样本与设计及正文培训结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    },
+    {
+      "id": "WOS-000441493000007",
+      "sequence": 805,
+      "title": "Linguistic and behavioral performance of bilingual children with hearing loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "比较双语聋及重听儿童和同语言背景健听同伴，分别评价英语与家庭语言表现，独立研究不同听力组儿童的双语语言发展",
+      "reason": "比较双语聋及重听儿童和同语言背景健听同伴，分别评价英语与家庭语言表现，独立研究不同听力组儿童的双语语言发展。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "list, an assessment of problem behavior; the Student Oral Language Observation Matrix (SOLOM), an assessment of the child's non-English home language; and a study questi",
+          "supports": "比较双语聋及重听儿童和同语言背景健听同伴，分别评价英语与家庭语言表现，独立研究不同听力组儿童的双语语言发展。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Linguistic and behavioral performance of bilingual children with hearing loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页对象、测量与结果及正文分组分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:08:03.842855+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040701Z-d708fbe1"
+    }
+  ]
+}
