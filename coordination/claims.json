@@ -148,13 +148,6 @@
       "claimed_at": "2026-11-29T04:02:04.625494+00:00",
       "expires_at": "2026-11-29T06:02:04.625494+00:00"
     },
-    "WOS-001017768500001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T040200Z-chat-715-g62",
-      "sequence": 715,
-      "claimed_at": "2026-11-29T04:02:09.580Z",
-      "expires_at": "2026-11-29T06:02:09.580Z"
-    },
     "WOS-001429958300001": {
       "worker": "MANUAL",
       "run_token": "MANUAL-20261129T040157Z-chat-BG-773",
