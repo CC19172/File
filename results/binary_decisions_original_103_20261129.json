@@ -9,9 +9,9 @@
   {
     "id": "WOS-001750090600001",
     "title": "Educational Strategies in Children's Oral Health: A Critical Integrative Review on Pedagogical Foundations",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "Wiley正文第3节逐项列出76篇纳入研究的教学法分类。第10、13号听障儿童口腔健康教学研究被归入技法取向，第49号听障儿童教育方法比较被归入建构主义，第73号听障儿童游戏式口腔健康教育被归入实用主义。结果中可直接定位到听障专项研究的教学分类。",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/eje.70171?af=R"
   },
   {
     "id": "WOS-001814545000003",
@@ -287,8 +287,8 @@
     "id": "WOS-000448636300005",
     "title": "What's It Like to Be Deaf? Reflections on Signed Language, Sustainable Development, and Equal Opportunities",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "核对2018年期刊记录及其可读原文片段。文章讨论聋人的缺损与优势观及其对口语、读写和课程指南的可能影响；现有片段未显示可单独核实的教学、教育政策或学习过程分析。按二分类口径排除，全文未取得。",
+    "source_url": "https://openalex.org/W2897002143"
   },
   {
     "id": "WOS-A1984SV78000010",
