@@ -710,7 +710,7 @@
 709,知网,CNKI-JNL-04960,痛并快乐着,已审核,UNCERTAIN,,"U01,U10",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 710,知网,CNKI-JNL-04982,大前庭水管综合征的相关因素分析及健康教育,已审核,UNCERTAIN,,"U01,U04",UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 711,知网,CNKI-JNL-04985,太原市高校护生预防突发性耳聋知识、态度、行为水平及影响因素分析,已审核,EXCLUDE,E01,,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-712,WOS,WOS-001369412300001,"Awareness, knowledge, and practice among regular primary school teachers about hearing impairment",未审核,,,,,,,,,,
+712,WOS,WOS-001369412300001,"Awareness, knowledge, and practice among regular primary school teachers about hearing impairment",已审核,INCLUDE,,,OpenAI,ChatGPT_TASK_INLINE,GPT-6.2,UNKNOWN,2026-11-29T03:05:45.204Z,A,A-v4-inline-20261129T030336616Z
 713,WOS,WOS-001456730800017,Activity participation on executive functions and well- being of hearing impaired children,未审核,,,,,,,,,,
 714,WOS,WOS-001926102000001,A method to improve the street-crossing risk perception ability of hearing-impaired teenagers based on constructivist teaching theory,未审核,,,,,,,,,,
 715,WOS,WOS-001017768500001,Health education interventions for individuals with hearing impairment: A systematic review,未审核,,,,,,,,,,
@@ -770,7 +770,7 @@
 769,WOS,WOS-001432728600007,Predictors of hearing screening among residents of Saudi Arabia at primary healthcare settings in Riyadh: useful insights from a cross-sectional survey,未审核,,,,,,,,,,
 770,WOS,WOS-001662758700002,Nomogram for predicting cognitive impairment in middle-aged and elderly individuals with self-reported hearing loss: Insights from the longitudinal CHARLS cohort,未审核,,,,,,,,,,
 771,WOS,WOS-000587739400010,"Health literacy of hearing-impaired adolescents, barriers and misunderstandings they encounter, and their expectations",未审核,,,,,,,,,,
-772,WOS,WOS-A1992HG94200013,HEALTH MEASURES CORRELATES IN A FRENCH ELDERLY COMMUNITY POPULATION - THE PAQUID STUDY,未审核,,,,,,,,,,
+772,WOS,WOS-A1992HG94200013,HEALTH MEASURES CORRELATES IN A FRENCH ELDERLY COMMUNITY POPULATION - THE PAQUID STUDY,已审核,EXCLUDE,E09,,OpenAI,ChatGPT_TASK_INLINE,GPT-6.2,UNKNOWN,2026-11-29T03:05:50.017Z,B,B-v4-inline-20261129T030336616Z
 773,WOS,WOS-001429958300001,Consensus on topics related to defining the functional definition of deafblindness in the Netherlands: A Delphi study,未审核,,,,,,,,,,
 774,WOS,WOS-001591745100002,Association between the exposome score for schizophrenia and functioning in remitted first-episode psychosis: results from the HAMLETT study,未审核,,,,,,,,,,
 775,WOS,WOS-A1980JT14400006,LET THE CHILDREN CHOOSE,未审核,,,,,,,,,,
