@@ -1,0 +1,4174 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-LOCAL-6f2cd3cb",
+  "source_commit": "6f2cd3cb81c80bbf5b40c0c22a28d1fa8ce6c554",
+  "records": [
+    {
+      "id": "WOS-000527281700033",
+      "sequence": 776,
+      "title": "Long-term treatment outcomes in children with auditory neuropathy spectrum disorder (ANSD)",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "长期随访儿童听觉神经病谱系障碍，记录普通和特殊学校安置、各科表现、语言发展和职业培养，给出专项教育结果。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": " For the performance of the children at primary and secondary school with grades for each subject see Fig. 5. Grade 1 is the best mark in Germany, g",
+          "supports": "长期随访儿童听觉神经病谱系障碍，记录普通和特殊学校安置、各科表现、语言发展和职业培养，给出专项教育结果。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Long-term treatment outcomes in children with auditory neuropathy spectrum disorder (ANSD)"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.435110+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-A1980JT14400006",
+      "sequence": 775,
+      "title": "LET THE CHILDREN CHOOSE",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D06",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "独立论证重度聋童早期语言输入、纯口语与手语教育选择，具体分析语言剥夺和选择适合儿童听觉水平的沟通媒介。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "nd, arguably, immoral. If a child needs sign language, he needs it from infancy. If we now look only at the principal skills of commu",
+          "supports": "独立论证重度聋童早期语言输入、纯口语与手语教育选择，具体分析语言剥夺和选择适合儿童听觉水平的沟通媒介。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "LET THE CHILDREN CHOOSE"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.435110+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001591745100002",
+      "sequence": 774,
+      "title": "Association between the exposome score for schizophrenia and functioning in remitted first-episode psychosis: results from the HAMLETT study",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "reason": "研究缓解期首发精神病患者的环境暴露综合分数与总体功能。听损为暴露组成项，没有面向听障者的教育分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "tal liability score, and functioning in remitted FEP patients. Methods: Data of 286 participants were derived from the HAMLETT study. General",
+          "supports": "研究缓解期首发精神病患者的环境暴露综合分数与总体功能。听损为暴露组成项，没有面向听障者的教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Association between the exposome score for schizophrenia and functioning in remitted first-episode psychosis: results from the HAMLETT study"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.435110+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-000587739400010",
+      "sequence": 771,
+      "title": "Health literacy of hearing-impaired adolescents, barriers and misunderstandings they encounter, and their expectations",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "调查88名聋及重听青少年的健康素养，具体分析理解医疗沟通和获取用药知识的障碍及信息需求。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "is descriptive study was conducted with 88 D/HoH adolescents over the age of 15. The Health Sciences Faculty granted approval for the study.",
+          "supports": "调查88名聋及重听青少年的健康素养，具体分析理解医疗沟通和获取用药知识的障碍及信息需求。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Health literacy of hearing-impaired adolescents, barriers and misunderstandings they encounter, and their expectations"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436116+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001662758700002",
+      "sequence": 770,
+      "title": "Nomogram for predicting cognitive impairment in middle-aged and elderly individuals with self-reported hearing loss: Insights from the longitudinal CHARLS cohort",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "reason": "用CHARLS队列开发听损成人认知障碍风险预测工具，主要结局为简短认知测验定义的异常，没有独立学习或教育过程。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " T Objective: To develop and evaluate a predictive model for cognitive impairment, assessed by a brief cognitive test, among middle-aged and older adults with se",
+          "supports": "用CHARLS队列开发听损成人认知障碍风险预测工具，主要结局为简短认知测验定义的异常，没有独立学习或教育过程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Nomogram for predicting cognitive impairment in middle-aged and elderly individuals with self-reported hearing loss: Insights from the longitudinal CHARLS cohort"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436116+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001432728600007",
+      "sequence": 769,
+      "title": "Predictors of hearing screening among residents of Saudi Arabia at primary healthcare settings in Riyadh: useful insights from a cross-sectional survey",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "reason": "初级医疗调查分析居民接受听力筛查的比例与预测因素，教育程度为相关变量，没有实质听障知识学习或专项教育。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "r, mari- tal status, employment status, level of education, health status, history of diabetes, hypertension, cardiovascular diseases, scr",
+          "supports": "初级医疗调查分析居民接受听力筛查的比例与预测因素，教育程度为相关变量，没有实质听障知识学习或专项教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Predictors of hearing screening among residents of Saudi Arabia at primary healthcare settings in Riyadh: useful insights from a cross-sectional survey"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436116+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-A1995TL16900040",
+      "sequence": 768,
+      "title": "COCHLEAR IMPLANTS IN ADULTS AND CHILDREN",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D08",
+        "D11"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "NIH人工耳蜗共识除临床技术外，专门讨论听障儿童和成人取得教育及康复服务的要求，明确提出服务衔接及支持。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "affected by etiology of hearing loss. • Access to optimal educational and (re)habilitation services is important for adults and is critical for child",
+          "supports": "NIH人工耳蜗共识除临床技术外，专门讨论听障儿童和成人取得教育及康复服务的要求，明确提出服务衔接及支持。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "COCHLEAR IMPLANTS IN ADULTS AND CHILDREN"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436619+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001054013400001",
+      "sequence": 767,
+      "title": "An end-to-end framework for translation of American sign language to low-resource languages in Nigeria",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E08",
+      "U_codes": [],
+      "reason": "研究设计美国手语到尼日利亚低资源语言的自动翻译流程，结果为模型转换及语言翻译性能，教育仅作为使用背景。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "uba in Nigeria. Our framework employs a Transformer-based model for ASL-to-Text generation and a translation model known as no language left be",
+          "supports": "研究设计美国手语到尼日利亚低资源语言的自动翻译流程，结果为模型转换及语言翻译性能，教育仅作为使用背景。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "An end-to-end framework for translation of American sign language to low-resource languages in Nigeria"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436619+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-000877353400009",
+      "sequence": 766,
+      "title": "Students with special educational needs and educational inclusion in Chile: Progress and challenges",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "reason": "比较智利与其他国家的融合教育政策，听障主要作为需要标签的类别列举，没有独立分析其教育安排、教学或制度实施。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "in a different cultural context, as are students with hearing impairment. lado, el Decreto N°83 establece criterios y orientaciones para las adecuacione",
+          "supports": "比较智利与其他国家的融合教育政策，听障主要作为需要标签的类别列举，没有独立分析其教育安排、教学或制度实施。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Students with special educational needs and educational inclusion in Chile: Progress and challenges"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436619+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001013526100001",
+      "sequence": 765,
+      "title": "Exploring impairments and allied health professional utilisation in people with myasthenia gravis: A cross-sectional study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E07",
+      "U_codes": [],
+      "reason": "重症肌无力调查研究视听和疲劳障碍、生活质量及医疗专业服务使用，未独立评价听障者获得教育、技能或健康知识资源。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "onfidence, community participation, and health-related quality of life. Additionally, this study investigated the utilisation and perception of the al",
+          "supports": "重症肌无力调查研究视听和疲劳障碍、生活质量及医疗专业服务使用，未独立评价听障者获得教育、技能或健康知识资源。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Exploring impairments and allied health professional utilisation in people with myasthenia gravis: A cross-sectional study"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436619+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001827684200002",
+      "sequence": 764,
+      "title": "Experiences of women with disabilities accessing maternal and newborn health services in Mogadishu, Somalia",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E11",
+      "U_codes": [],
+      "reason": "研究混合障碍女性获得孕产服务的障碍，听障案例聚焦医患沟通、口译不足及服务可及性，未实质分析健康知识学习或听障群体教育。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "ntellectual disabilities because of the absence of a standardized Somali sign language and concerns about obtaining informed consent. Instead, their care­ givers were",
+          "supports": "研究混合障碍女性获得孕产服务的障碍，听障案例聚焦医患沟通、口译不足及服务可及性，未实质分析健康知识学习或听障群体教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Experiences of women with disabilities accessing maternal and newborn health services in Mogadishu, Somalia"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.436619+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001889321200001",
+      "sequence": 763,
+      "title": "Association of functional and social factors with domain-specific quality of life profiles in children with cerebral palsy: findings from a low- and middle-income country",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "脑瘫队列分领域分析生活质量，单独比较有无听损儿童的言语沟通评分，并报告听损组的专项沟通发展差异。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "0.00–80.00) 80.00 (55.00–100.00) −25.00 Speech & communication 75.00 (18.75–100.00) 100.00 (75.00–100.00) −25.00 Cognitive impairment Overall ",
+          "supports": "脑瘫队列分领域分析生活质量，单独比较有无听损儿童的言语沟通评分，并报告听损组的专项沟通发展差异。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Association of functional and social factors with domain-specific quality of life profiles in children with cerebral palsy: findings from a low- and middle-income country"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名与关键正文证据段。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:16:38.437622+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "WOS-001717558500001",
+      "sequence": 762,
+      "title": "Cognitive Shifting Ability Does Not Predict Self-Perceived Hearing Difficulties in Adult Hearing-Aid Users",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "reason": "对成人助听器使用者分析听阈与认知转换对日常听觉困难的关联。教育程度是背景控制，研究未评价听障学习或沟通技巧训练。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.295670+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ons, while controlling for age and level of education. A total of 215 adults underwent audiometry, completed a cognitive ﬂexibility task, and a",
+          "supports": "对成人助听器使用者分析听阈与认知转换对日常听觉困难的关联。教育程度是背景控制，研究未评价听障学习或沟通技巧训练。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Cognitive Shifting Ability Does Not Predict Self-Perceived Hearing Difficulties in Adult Hearing-Aid Users"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。"
+    },
+    {
+      "id": "WOS-001643393200029",
+      "sequence": 761,
+      "title": "Knowledge and Perception of Hospital Noise and Its Effects among Staff Working in a Tertiary Care Hospital in Delhi, India",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "reason": "面向一般医院工作人员研究噪声知识及感受，听损是对噪声健康影响的看法，未专门调查听障工作人员或其教育需求。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.295670+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "al settings is necessary among the hospital staff to make noise reduction in hospitals a priority in India. The objective of this study is ",
+          "supports": "面向一般医院工作人员研究噪声知识及感受，听损是对噪声健康影响的看法，未专门调查听障工作人员或其教育需求。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Knowledge and Perception of Hospital Noise and Its Effects among Staff Working in a Tertiary Care Hospital in Delhi, India"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。"
+    },
+    {
+      "id": "WOS-001236127100001",
+      "sequence": 760,
+      "title": "Factors that influence stress in caregivers of 5-year-old children with hearing loss wearing hearing aids or cochlear implants",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "对五岁听损儿童照护者的压力按情境分域分析，单列教育领域，分析与儿童设备和沟通方式等因素及家庭支持的关联。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.296674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": ".5% of the variance in caregivers’ stress in the Education domain. Child’s communication mode had the strongest influence followed by the child’s be",
+          "supports": "对五岁听损儿童照护者的压力按情境分域分析，单列教育领域，分析与儿童设备和沟通方式等因素及家庭支持的关联。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Factors that influence stress in caregivers of 5-year-old children with hearing loss wearing hearing aids or cochlear implants"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。"
+    },
+    {
+      "id": "WOS-000865465900003",
+      "sequence": 759,
+      "title": "Increased mortality risk for adults aged 25-44 years with long-term disability: A prospective cohort study with a 35-year follow-up of 30,080 individuals from 1984-2019 in the population-based HUNT study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "reason": "HUNT随访按年龄和障碍类型估计死亡风险，教育程度仅在敏感性分析作为可能中介，未报告听障教育或学习。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.296674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ty analysis included the following possible mediators: edu- cation, work, living situation, body mass index, systolic blood pressure and smokin",
+          "supports": "HUNT随访按年龄和障碍类型估计死亡风险，教育程度仅在敏感性分析作为可能中介，未报告听障教育或学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Increased mortality risk for adults aged 25-44 years with long-term disability: A prospective cohort study with a 35-year follow-up of 30,080 individuals from 1984-2019 in the population-based HUNT study"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。"
+    },
+    {
+      "id": "CNKI-JNL-04370",
+      "sequence": 500,
+      "title": "浅谈聋生“生存能力”培养",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "将聋生生存能力分为道德素质、文化基础与职业劳动技能，结合课程改革、法治教育及职业实习提出具体培养办法。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "培养聋生良好的道德品质是培养“生存能力”的前提",
+          "supports": "将聋生生存能力分为道德素质、文化基础与职业劳动技能，结合课程改革、法治教育及职业实习提出具体培养办法。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "浅谈聋生“生存能力”培养",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全部目标正文及第2页下部续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04369",
+      "sequence": 499,
+      "title": "聋校课堂主体性教育学研究——互动式学习活动的实施策略",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "围绕聋校主体性教学，分解自学、讨论、质疑和发现创新等课堂活动，并借数学和语文课堂案例说明教师如何引导聋生参与。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "引导、启发学生围绕学习的内容进行讨论、交流",
+          "supports": "围绕聋校主体性教学，分解自学、讨论、质疑和发现创新等课堂活动，并借数学和语文课堂案例说明教师如何引导聋生参与。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋校课堂主体性教学研究——互动式学习活动的实施策略",
+        "reason": "目视核对作者与目标主题；题名转录差异已在实际题名保留"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页及第2页左栏续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04368",
+      "sequence": 498,
+      "title": "关于聋、培两校撤并融合的实践与思考",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋校和培智学校整合实践为对象，区分统一管理与按学生特点分开组织教学，具体说明聋部复试、师资和资源安排。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "教学质量标准分开设置；学籍分开管理",
+          "supports": "以聋校和培智学校整合实践为对象，区分统一管理与按学生特点分开组织教学，具体说明聋部复试、师资和资源安排。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "关于聋、培两校撤并整合的实践与思考",
+        "reason": "目视核对作者与目标主题；题名转录差异已在实际题名保留"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页，首页用词为“整合”。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04367",
+      "sequence": 497,
+      "title": "从聋人教工现象谈起",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "用本校聋人教师和教工数据说明其在聋校教育、班级沟通与榜样示范中的角色，讨论任职条件、培养和进修。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "教育行政部门应该在聋人教工的培训进修、职称评定等方面给予特殊的关爱",
+          "supports": "用本校聋人教师和教工数据说明其在聋校教育、班级沟通与榜样示范中的角色，讨论任职条件、培养和进修。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "从聋人教工现象谈起",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全部正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04366",
+      "sequence": 496,
+      "title": "论不同语言形式在聋人教育中的地位及相互关系",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "逐项分析手语、口语与书面语在聋人教学中的功能和限制，提出依学习条件综合安排语言媒介。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "不同形式的语言教学是互补的，是不相斥的",
+          "supports": "逐项分析手语、口语与书面语在聋人教学中的功能和限制，提出依学习条件综合安排语言媒介。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "论不同语言形式在聋人教育中的地位及相互关系",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页上部目标正文和第2至3页。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04365",
+      "sequence": 495,
+      "title": "更新观念 构建职教社会实践新模式",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "介绍聋校职业教育的课程设计、实作项目及社会实践，按聋生学习特点设置视觉和操作性强的课程并衔接升学就业。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "在职业班中开设了工艺编织课",
+          "supports": "介绍聋校职业教育的课程设计、实作项目及社会实践，按聋生学习特点设置视觉和操作性强的课程并衔接升学就业。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "更新观念 构建职教社会实践新模式",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全部正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04364",
+      "sequence": 494,
+      "title": "给她机会,她就有可能成功——一个聋生的心理教育案例",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋生为个案，说明教师如何通过分阶段练习、同伴支持和参与集体任务促进自信，正文包含描述、干预过程、结果及剖析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "我一定要帮助她，让她勇于、有机会展示自己",
+          "supports": "以聋生为个案，说明教师如何通过分阶段练习、同伴支持和参与集体任务促进自信，正文包含描述、干预过程、结果及剖析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "给她机会,她就有可能成功——一个聋生的心理教育案例",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全部正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04363",
+      "sequence": 493,
+      "title": "创设双语环境提高聋生语言能力",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "具体说明聋校如何设置手语与书面语标识、活动区域、角色扮演和小组交流，并记录实施后语言表达、参与和课堂关系变化。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "教师设计一些问题，以小组为单位用双语进行交流",
+          "supports": "具体说明聋校如何设置手语与书面语标识、活动区域、角色扮演和小组交流，并记录实施后语言表达、参与和课堂关系变化。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "创设双语环境提高聋生语言能力",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04362",
+      "sequence": 492,
+      "title": "基于网络环境的聋校德育",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "分析网络环境对聋校德育的机会与风险，提出校内德育课件、BBS互动、网络伦理活动及家校配合等实施策略。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "运用BBS公告板或聊天室，创设德育阵地",
+          "supports": "分析网络环境对聋校德育的机会与风险，提出校内德育课件、BBS互动、网络伦理活动及家校配合等实施策略。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "基于网络环境的聋校德育",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页上部、第2页及第3页下部续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04361",
+      "sequence": 491,
+      "title": "听障儿童融合教育中构建特教资源室的思考",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "论述听障儿童融合教育中特教资源室的评估、个别辅导、教师家长支持和政策保障，明确资源室如何服务随班就读。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "在个别辅导中资源室教师应充分利用现代教育设施",
+          "supports": "论述听障儿童融合教育中特教资源室的评估、个别辅导、教师家长支持和政策保障，明确资源室如何服务随班就读。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "听障儿童融合教育中构建特教资源室的思考",
+        "reason": "目视核对版面题名与署名相符"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页、第2页重复起首及第3页右栏署名和正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:20:49.674345+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04360",
+      "sequence": 490,
+      "title": "聋童主体潜能的开发策略",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "从聋童学习差异和课堂活动出发，提出个性化教学、鼓励提问及实践参与策略，并以课文教学示例说明如何调动主动学习。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "唤起聋童的参与热情是开发潜能的关键",
+          "supports": "从聋童学习差异和课堂活动出发，提出个性化教学、鼓励提问及实践参与策略，并以课文教学示例说明如何调动主动学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋童主体潜能的开发策略",
+        "reason": "目视核对题名与作者；部分文章的题名和作者分列相邻页"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:22:06.969734+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04359",
+      "sequence": 489,
+      "title": "父亲、儿子和一所聋人大学",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "从加劳德特父子成长、家庭和创办聋校经历串联人物生平与大学沿革，属于人物传记类纪事，按类型规则排除。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "老加劳德特与妻菲亚生了8个子女",
+          "supports": "从加劳德特父子成长、家庭和创办聋校经历串联人物生平与大学沿革，属于人物传记类纪事，按类型规则排除。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P2",
+        "pdf_title": "父亲、儿子和一所聋人大学",
+        "reason": "目视核对题名与作者；部分文章的题名和作者分列相邻页"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页右栏署名和开篇、第2至3页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:22:06.969734+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04358",
+      "sequence": 488,
+      "title": "康复后聋儿心理健康要“三多”",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "针对康复后聋儿，论述在学校中通过鼓励、同伴互动、课堂语言训练及社会实践改善沟通、自信和学习适应。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "课堂教学是巩固他们康复效果的最好阵地",
+          "supports": "针对康复后聋儿，论述在学校中通过鼓励、同伴互动、课堂语言训练及社会实践改善沟通、自信和学习适应。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P2",
+        "pdf_title": "康复后聋儿心理健康要“三多”",
+        "reason": "目视核对题名与作者；部分文章的题名和作者分列相邻页"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页右栏及第2页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:22:06.969734+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04357",
+      "sequence": 487,
+      "title": "把握聋生的心理 提高教育质量",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D04"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "独立讨论聋生学习心理如何影响课堂实践，提出自治及自我管理、加强言语训练、使用实物视觉材料等具体教学策略。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "解脱“保姆”监护的教育模式，代之以自治自理式教育",
+          "supports": "独立讨论聋生学习心理如何影响课堂实践，提出自治及自我管理、加强言语训练、使用实物视觉材料等具体教学策略。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "把握聋生的心理 提高教育质量",
+        "reason": "目视核对题名与作者；部分文章的题名和作者分列相邻页"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页目标正文；第2页重复同一刊页，未见目标续页。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:22:06.969734+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04356",
+      "sequence": 486,
+      "title": "聋校创新教育初探",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D04",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "聋校创新教育论述结合具体的加减混算教学活动，描述教师用课件演示、让学生归纳和编题，以及如何调整开放式教学目标与流程。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "再让学生观察“加减混算”的CAI课件",
+          "supports": "聋校创新教育论述结合具体的加减混算教学活动，描述教师用课件演示、让学生归纳和编题，以及如何调整开放式教学目标与流程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋校创新教育初探",
+        "reason": "目视核对题名与作者；部分文章的题名和作者分列相邻页"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页上部与第2页下部目标续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:22:06.970736+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04355",
+      "sequence": 485,
+      "title": "听障儿童良好个性品质培养的实验研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "对听障儿童个性品质培养开展实验，设置实验与对照组，结合问卷、前后测和课堂活动设计，分别报告独立性、坚持性等变化及研究局限。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "40名学生为实验组",
+          "supports": "对听障儿童个性品质培养开展实验，设置实验与对照组，结合问卷、前后测和课堂活动设计，分别报告独立性、坚持性等变化及研究局限。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "听障儿童良好个性品质培养的实验研究",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页上部至第4页左栏，核查方法、流程图、结果与小结。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04354",
+      "sequence": 484,
+      "title": "特殊教育的未来不是梦——澳、新之行有感",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "记录随团访问澳大利亚和新西兰特殊教育设施的所见所感，虽介绍听障早教中心及课程，整体是访察见闻与感想，未形成独立学术论证。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "在墨尔本，我参观了",
+          "supports": "记录随团访问澳大利亚和新西兰特殊教育设施的所见所感，虽介绍听障早教中心及课程，整体是访察见闻与感想，未形成独立学术论证。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "特殊教育的未来不是梦——澳、新之行有感",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页访察叙事及结尾。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04353",
+      "sequence": 483,
+      "title": "借乡土资源育茶乡能人——谈劳技教学中聋生创新精神和实践能力的培养",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09",
+        "D12"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋校劳动技术教学为主题，说明如何依托地方茶业、种植基地及社会实践调整课程，具体培养聋生职业和创新能力。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "增加学生实践课时，组织学生到“基地”劳动",
+          "supports": "以聋校劳动技术教学为主题，说明如何依托地方茶业、种植基地及社会实践调整课程，具体培养聋生职业和创新能力。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "借乡土资源育茶乡新人——谈劳技教学中聋生创新精神和实践能力的培养",
+        "reason": "作者、题名主体、副标题及正文匹配，清单“能人”与版面“新人”有一字差异"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页目标续文及第2页右栏署名和起始正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04352",
+      "sequence": 482,
+      "title": "聋校初中生学习现状的调查研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "问卷比较45名聋校与60名普通学校初中生的学习目的、主动性、方法、写作兴趣及成绩。正文分组报告结果并提出教育建议。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "学习方法的调查结果",
+          "supports": "问卷比较45名聋校与60名普通学校初中生的学习目的、主动性、方法、写作兴趣及成绩。正文分组报告结果并提出教育建议。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋校初中生学习现状的调查研究",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页上部至第4页，目视核查结果表。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04351",
+      "sequence": 481,
+      "title": "为了每一个聋孩子的充分发展——访“全国聋教育新课程方案”研制组组长程益基同志",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "以本刊记者问答形式采访聋教育课程方案研制组组长，内容涉及课程改革，但目标条目本身是记者访谈，按非学术出版类型排除。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "记者：程主任",
+          "supports": "以本刊记者问答形式采访聋教育课程方案研制组组长，内容涉及课程改革，但目标条目本身是记者访谈，按非学术出版类型排除。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "为了每一个聋孩子的充分发展——访“全国聋教育新课程方案”研制组组长程益基同志",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页题名、记者署名和问答体例；类型证据充分。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04350",
+      "sequence": 480,
+      "title": "由“双语”引出的话题",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D06",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "独立论证聋校双语的教学含义，区分手语、口语和书面语在教学中的位置，讨论儿童第一语言与课堂语言选择。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "聋校双语教学的“双语”指什么？",
+          "supports": "独立论证聋校双语的教学含义，区分手语、口语和书面语在教学中的位置，讨论儿童第一语言与课堂语言选择。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "由“双语”引出的话题",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04349",
+      "sequence": 479,
+      "title": "除了听聋人可以做任何事——第二届世界聋人行及中美结伴研修班追记",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "以访美期间的世界聋人行和中美研修活动为线索，记录会议展示、代表参与及交流见闻，属于活动追记和报道。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "应美国加劳德特大学的邀请",
+          "supports": "以访美期间的世界聋人行和中美研修活动为线索，记录会议展示、代表参与及交流见闻，属于活动追记和报道。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "除了听聋人可以做任何事——第二届世界聋人行及中美结伴研修班追记",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页标题、署名及活动追记正文；类型证据充分。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04348",
+      "sequence": 478,
+      "title": "特教短波",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "目标栏为特教短讯合集，刊发学校建设、免收费入学等多则新闻，各有单列标题和投稿署名，按非学术条目排除。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "宜宾县斥资百万修建特教学校",
+          "supports": "目标栏为特教短讯合集，刊发学校建设、免收费入学等多则新闻，各有单列标题和投稿署名，按非学术条目排除。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "特教短波",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页上部短讯栏目。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04347",
+      "sequence": 477,
+      "title": "浅谈聋校学科德育渗透工作",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "分析聋校学科教学中如何把德育目标纳入备课、听评课和教研，具体结合聋生语言特点、教材与学科教学实施。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "把学科的德育渗透作为教研的课题",
+          "supports": "分析聋校学科教学中如何把德育目标纳入备课、听评课和教研，具体结合聋生语言特点、教材与学科教学实施。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "浅谈聋校学科德育渗透工作",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全部目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04346",
+      "sequence": 476,
+      "title": "在聋高中综合文科教学中培养学生阅读理解能力",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "说明聋高中综合文科如何提升阅读理解，通过预习问题、文章结构推理、课文讨论及资料查找训练提出具体例子。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "学生们能在课前做好阅读预习",
+          "supports": "说明聋高中综合文科如何提升阅读理解，通过预习问题、文章结构推理、课文讨论及资料查找训练提出具体例子。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "在聋高中综合文科教学中培养学生阅读理解能力",
+        "reason": "目视核对题名与署名或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全部目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:27:03.955188+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04345",
+      "sequence": 475,
+      "title": "苏中平原上的特教之花——江苏南通市海安县聋哑学校改革与发展巡礼",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08",
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "特校风景线栏目由记者报道海安聋校发展、办学困难及改革举措，属学校巡礼报道。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "特校风景线栏目由记者报道海安聋校发展、办学困难及改革举措，属学校巡礼报道。",
+          "quote": "本刊记者"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "苏中平原上的特教之花——江苏南通市海安县聋哑学校改革与发展巡礼",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页标题、栏目、署名与报道正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04344",
+      "sequence": 474,
+      "title": "来自香港的悼念",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05"
+      ],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "以赵永平逝世开启，回顾生前参与两地特教交流及师资项目，体例为悼念文章。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "以赵永平逝世开启，回顾生前参与两地特教交流及师资项目，体例为悼念文章。",
+          "quote": "在北京逝世"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "来自香港的悼念",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页左栏及右上续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04343",
+      "sequence": 473,
+      "title": "有关日语手语构词法的研究",
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E16",
+      "U_codes": [],
+      "reason": "版面明确以日本作者署名及李宜冰译署名刊载，正文以形态素分析日语手语构词为目的，属于译文。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "版面明确以日本作者署名及李宜冰译署名刊载，正文以形态素分析日语手语构词为目的，属于译文。",
+          "quote": "小田侯朗／著"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "有关日语手语构词法的研究",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页上部署名和研究目的。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04342",
+      "sequence": 472,
+      "title": "呼唤手语——聋、健人士网上共话手语及其教学",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "将多位聋人及教育工作者的讨论按问题编排，独立分析聋童早期手语输入、课堂语言媒介，并具体提出双语学前与教师、家长培训策略。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "supports": "将多位聋人及教育工作者的讨论按问题编排，独立分析聋童早期手语输入、课堂语言媒介，并具体提出双语学前与教师、家长培训策略。",
+          "quote": "建立双语学前班"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "呼唤手语——聋、健人士网上共话手语及其教学",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至3页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04341",
+      "sequence": 471,
+      "title": "忆我的良师益友简栋梁老师",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05"
+      ],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "师生心语栏目作者回忆简栋梁的生平、教学及个人影响，属于回忆性人物文章。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "师生心语栏目作者回忆简栋梁的生平、教学及个人影响，属于回忆性人物文章。",
+          "quote": "我是简主任的学生"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "忆我的良师益友简栋梁老师",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04297",
+      "sequence": 470,
+      "title": "就业,放飞明天的希望",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "记者围绕残障毕业生就业难撰写专题报道，用就业安置情况与学校见闻举例，出版体例为记者报道。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "记者围绕残障毕业生就业难撰写专题报道，用就业安置情况与学校见闻举例，出版体例为记者报道。",
+          "quote": "本刊记者"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "就业,放飞明天的希望",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页题名、署名及专题报道正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04296",
+      "sequence": 469,
+      "title": "家长压力水平影响聋儿人格的形成",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D04",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "基于八名康复中心聋儿的家长访谈讨论家庭压力、沟通及早期家庭康复教育，具体提出家长会、信息反馈和训练支持办法。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "基于八名康复中心聋儿的家长访谈讨论家庭压力、沟通及早期家庭康复教育，具体提出家长会、信息反馈和训练支持办法。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "家长压力水平影响聋儿人格的形成",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页右栏目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04295",
+      "sequence": 468,
+      "title": "聋校创业教育初探",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "获奖论文摘编中的目标条目具体列出聋校创业教育的职业意识、技术操作、市场分析与沟通技能，具备可判断的职业培养框架。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "获奖论文摘编中的目标条目具体列出聋校创业教育的职业意识、技术操作、市场分析与沟通技能，具备可判断的职业培养框架。",
+          "quote": "掌握国家所规定的中级或中级以上专业知识和操作技能"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋校创业教育初探",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页右下目标摘编。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04294",
+      "sequence": 467,
+      "title": "聋校如何应对e时代",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "获奖论文摘编具体讨论聋校利用多媒体和网络拓展教学空间、培养信息判断能力，并将网络道德教育纳入学校教学。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "获奖论文摘编具体讨论聋校利用多媒体和网络拓展教学空间、培养信息判断能力，并将网络道德教育纳入学校教学。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋校如何应对e时代",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页左栏及右上目标续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-04293",
+      "sequence": 466,
+      "title": "语文学习必须重视对语言的学习——从大语文教育观看聋生作文教学",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋生作文教学为主题，论证手语与书面语之间的关系，提出连接阅读、写作、生活实践及语料积累的教学办法。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "supports": "以聋生作文教学为主题，论证手语与书面语之间的关系，提出连接阅读、写作、生活实践及语料积累的教学办法。",
+          "quote": "把课内学习和课外阅读"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "语文学习必须重视对语言的学习——从大语文教育观看聋生作文教学",
+        "reason": "目视核对题名和版面署名，短讯栏目核对栏目名"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页右下开篇及第2页左上续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:30:14.514302+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03868",
+      "sequence": 374,
+      "title": "参与·融合·平等",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "以卷首评论推介本期铜山聋校融合教育报告，并概述理念及后续问题；该条目属于卷首语。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "以卷首评论推介本期铜山聋校融合教育报告，并概述理念及后续问题；该条目属于卷首语。",
+          "quote": "卷首"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "参与·融合·平等",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03748",
+      "sequence": 373,
+      "title": "听障残疾人高等艺术设计教育面临的问题研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "分析听障大学生的艺术设计学习基础、课程衔接和培养问题，并具体说明课程分层、实践技能课程以及实训基地。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "supports": "分析听障大学生的艺术设计学习基础、课程衔接和培养问题，并具体说明课程分层、实践技能课程以及实训基地。",
+          "quote": "初步探索出适合听障学生学习特点的课程结构"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "听障残疾人高等艺术设计教育面临的问题研究",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页及第2页上部目标续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03745",
+      "sequence": 372,
+      "title": "为残疾儿童铺就康复之路——山东省淄博市张店区特殊教育学校学前康复掠影",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "单页图文展示学校学前康复项目、校园教学照片和联络信息，属于机构掠影及介绍。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "单页图文展示学校学前康复项目、校园教学照片和联络信息，属于机构掠影及介绍。",
+          "quote": "学前康复掠影"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "为残疾儿童铺就康复之路——山东省淄博市张店区特殊教育学校学前康复掠影",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页图文版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03718",
+      "sequence": 371,
+      "title": "聋校“9+X”生计教育模式的研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "聋校九年义务教育与弹性后续培养模式，具体组织模块课程、实训、在岗个别导师和持续评价，并说明学生个案变化。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "supports": "聋校九年义务教育与弹性后续培养模式，具体组织模块课程、实训、在岗个别导师和持续评价，并说明学生个案变化。",
+          "quote": "确立导师，实施一对一的个别指导"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋校“9+X”生计教育模式的研究",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页及第3页下部续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03717",
+      "sequence": 370,
+      "title": "聋生整体发展性评价的实践研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋生发展性评价实践为对象，分析自评、同伴、教师和家长参与，使用分级要求与实践任务评价学生的成长。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "supports": "以聋生发展性评价实践为对象，分析自评、同伴、教师和家长参与，使用分级要求与实践任务评价学生的成长。",
+          "quote": "发展性评价"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋生整体发展性评价的实践研究",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03716",
+      "sequence": 369,
+      "title": "对聋童健康人格培养的研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "对聋生开展人格因素测试，报告学习、社会和情绪相关特征，提出同伴互助、家校合作及学科课程调整。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "对聋生开展人格因素测试，报告学习、社会和情绪相关特征，提出同伴互助、家校合作及学科课程调整。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "对聋童健康人格培养的研究",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页调查及教育对策。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03715",
+      "sequence": 368,
+      "title": "新课程理念下聋校数学教学方法的研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "通过行动研究比较聋校数学教学，展示视觉化、生活化、分组探究及双语策略，并独立报告实验与对照班学习表现。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "supports": "通过行动研究比较聋校数学教学，展示视觉化、生活化、分组探究及双语策略，并独立报告实验与对照班学习表现。",
+          "quote": "实验班与对照班成绩统计表"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "新课程理念下聋校数学教学方法的研究",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至3页，含结果表。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03714",
+      "sequence": 367,
+      "title": "浅谈特校校长的岗位责任",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "reason": "文章主要分析综合特校校长的一般岗位责任，包括办学理念、发展机会和常规管理。虽提及聋生毕业去向变化，未形成针对听障学生的独立教育措施或分析。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "supports": "文章主要分析综合特校校长的一般岗位责任，包括办学理念、发展机会和常规管理。虽提及聋生毕业去向变化，未形成针对听障学生的独立教育措施或分析。",
+          "quote": "管理和经营相结合"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "浅谈特校校长的岗位责任",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至3页目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03706",
+      "sequence": 366,
+      "title": "高校优秀毕业生推荐",
+      "I1": "否",
+      "I2": "不明",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "页面列出优秀毕业生的履历、获奖及就业意愿，属人才推荐名单。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "页面列出优秀毕业生的履历、获奖及就业意愿，属人才推荐名单。",
+          "quote": "人才推荐"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "高校优秀毕业生推荐",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页栏目及名单。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03705",
+      "sequence": 365,
+      "title": "全纳教育背景下的双语共融计划——香港中文大学手语及聋人研究中心考察心得",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "虽然源自考察，正文独立分析香港双语共融实验的聋人与健听教师协作、手语辅助分层阅读、前后测及家庭培训。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "supports": "虽然源自考察，正文独立分析香港双语共融实验的聋人与健听教师协作、手语辅助分层阅读、前后测及家庭培训。",
+          "quote": "图词配对、重组句子"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "全纳教育背景下的双语共融计划——香港中文大学手语及聋人研究中心考察心得",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页及第2页上部目标续文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03704",
+      "sequence": 364,
+      "title": "心灵的触动——品德教育一例",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋校真实品德教育事件为案例，分析聋生道德经验与教育支持，说明学校集会、班级研讨、个别谈话及跟踪教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "以聋校真实品德教育事件为案例，分析聋生道德经验与教育支持，说明学校集会、班级研讨、个别谈话及跟踪教育。",
+          "quote": "对聋生集中进行一次深刻的品德教育"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "心灵的触动——品德教育一例",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页全部目标正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03703",
+      "sequence": 363,
+      "title": "回归自然 享受原生态的课堂生活",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "围绕聋校语文课堂，具体论述师生与文本对话、简化多媒体展示及动态调整教学，并举多篇课文及学生活动实例。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "supports": "围绕聋校语文课堂，具体论述师生与文本对话、简化多媒体展示及动态调整教学，并举多篇课文及学生活动实例。",
+          "quote": "在七年级语文教材《捞铁牛》的导入部分"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "回归自然 享受原生态的课堂生活",
+        "reason": "目视核对题名、署名或栏目"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页课堂例证。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:34:28.603298+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03702",
+      "sequence": 362,
+      "title": "聋人高等教育中几个问题的思考",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D08",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "比较聋人高等教育招考制度、分级备考、地区录取差异及专业设置，属于听障高教政策分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "单考单招入学模式",
+          "supports": "比较聋人高等教育招考制度、分级备考、地区录取差异及专业设置，属于听障高教政策分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋人高等教育中几个问题的思考",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03700",
+      "sequence": 361,
+      "title": "日本儿童服务机构的特殊教育",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "分析日本分离及融合特殊教育制度，单独介绍聋校高中学科设置、手语等沟通教学与义务教育安排。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "在聋学校重视运用声音、文字、手语等交流手段",
+          "supports": "分析日本分离及融合特殊教育制度，单独介绍聋校高中学科设置、手语等沟通教学与义务教育安排。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "日本儿童服务机构的特殊教育",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至3页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03683",
+      "sequence": 360,
+      "title": "探索适合聋生需要的课改和教材",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "比较旧聋校教材及普通教材与聋生认知、语言及学习需要之间的差距，直接讨论课程教材改革。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "聋生在知识的衔接上是有一定障碍",
+          "supports": "比较旧聋校教材及普通教材与聋生认知、语言及学习需要之间的差距，直接讨论课程教材改革。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "探索适合聋生需要的课改和教材",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03681",
+      "sequence": 359,
+      "title": "赏识教育的反思",
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "随笔先引用一名聋童的家庭故事，主体讨论一般儿童表扬、鼓励与批评的误区，属通用教育随笔。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "赏识教育",
+          "supports": "随笔先引用一名聋童的家庭故事，主体讨论一般儿童表扬、鼓励与批评的误区，属通用教育随笔。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "赏识教育的反思",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至3页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03679",
+      "sequence": 358,
+      "title": "新课程理念下的应用题教学五原则",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "结合聋生数学学习，提出生活情境、视觉演示与差异化分层指导等应用题教学原则。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "视觉优先的原则",
+          "supports": "结合聋生数学学习，提出生活情境、视觉演示与差异化分层指导等应用题教学原则。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "新课程理念下的应用题教学五原则",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03678",
+      "sequence": 357,
+      "title": "坚持以人为本理念 努力开发校本课程",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "结合聋校义务教育课程改革，具体讨论按聋生就业需求设置园艺课程、实训基地和课堂安排。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "开发盆景园艺职教课程",
+          "supports": "结合聋校义务教育课程改革，具体讨论按聋生就业需求设置园艺课程、实训基地和课堂安排。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "坚持以人为本理念 努力开发校本课程",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03677",
+      "sequence": 356,
+      "title": "以新课改精神引导聋校课改实践",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "分析聋校实施新课改、教师角色调整及课堂反思，具体提出开发沟通与交往校本课程。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "开发“沟通与交往”校本课程",
+          "supports": "分析聋校实施新课改、教师角色调整及课堂反思，具体提出开发沟通与交往校本课程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "以新课改精神引导聋校课改实践",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03676",
+      "sequence": 355,
+      "title": "对实施聋校新课程的认识与实践",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "总结聋校课程实验、普通教材适配、语言阅读材料开发及职业教育校本课程。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "编印聋校课外辅导材料",
+          "supports": "总结聋校课程实验、普通教材适配、语言阅读材料开发及职业教育校本课程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "对实施聋校新课程的认识与实践",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03675",
+      "sequence": 354,
+      "title": "推进课程建设 构建现代教育",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "聚焦聋校新课程实施，分析课程体系失衡、环境建设及教师专业发展，并说明学校改革做法。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "切实优化学校课程建设",
+          "supports": "聚焦聋校新课程实施，分析课程体系失衡、环境建设及教师专业发展，并说明学校改革做法。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "推进课程建设 构建现代教育",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03674",
+      "sequence": 353,
+      "title": "我看聋校综合实践活动课程",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "刊于卷首的署名短评，围绕聋校综合实践活动课程阐释个人观点并举日常案例，按卷首评论类型排除。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "卷首",
+          "supports": "刊于卷首的署名短评，围绕聋校综合实践活动课程阐释个人观点并举日常案例，按卷首评论类型排除。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "我看聋校综合实践活动课程",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03673",
+      "sequence": 352,
+      "title": "“聋校低年级‘强化口语、说写并重’语文教学模式实践研究\"实验报告",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "报告以13名聋校低年级学生为对象开展说写并重教学实践，具体记录课堂语言训练、校本教材及跨学科合作。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "运用“句子中心论”",
+          "supports": "报告以13名聋校低年级学生为对象开展说写并重教学实践，具体记录课堂语言训练、校本教材及跨学科合作。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "“聋校低年级‘强化口语、说写并重’语文教学模式实践研究\"实验报告",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1、3页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03672",
+      "sequence": 351,
+      "title": "开展关爱教育应坚持的几个原则",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "分析听障儿童在学校、家庭与社会体验关爱的差异，提出师生互助、家校协同和社会参与等实施原则。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "关爱教育的互动性",
+          "supports": "分析听障儿童在学校、家庭与社会体验关爱的差异，提出师生互助、家校协同和社会参与等实施原则。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "开展关爱教育应坚持的几个原则",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03671",
+      "sequence": 350,
+      "title": "新课程理念下的聋校语文教学观",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D03",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋校新课程为背景，具体讨论课堂语言实践、口语手语书面语的结合及语文评估改进。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "确定实践的语文教学观",
+          "supports": "以聋校新课程为背景，具体讨论课堂语言实践、口语手语书面语的结合及语文评估改进。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "新课程理念下的聋校语文教学观",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03669",
+      "sequence": 349,
+      "title": "爱，在这里静悄悄——记河南省平顶山特殊教育学校聋人教师李旭彬二三事",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "人物栏目以聋人教师李旭彬的成长、荣誉与教学事迹为主，属于人物报道。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "李旭彬年幼失聪",
+          "supports": "人物栏目以聋人教师李旭彬的成长、荣誉与教学事迹为主，属于人物报道。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "爱，在这里静悄悄——记河南省平顶山特殊教育学校聋人教师李旭彬二三事",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03668",
+      "sequence": 348,
+      "title": "论听障儿童语言教育教师的专业化",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "独立分析听障儿童语言教育教师的工作职责、学历来源和专业能力要求，讨论教师专业化。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "对听障儿童语言教育教师提出了多方位的知识和技能要求",
+          "supports": "独立分析听障儿童语言教育教师的工作职责、学历来源和专业能力要求，讨论教师专业化。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "论听障儿童语言教育教师的专业化",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03667",
+      "sequence": 347,
+      "title": "教师也需问题意识的培养",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D03",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "文章通过聋童课堂参与个案和聋校语文教材修订实例，说明教师如何观察并解决听障学生的教学问题。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "用视觉感知的方式代替听觉感知",
+          "supports": "文章通过聋童课堂参与个案和聋校语文教材修订实例，说明教师如何观察并解决听障学生的教学问题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "教师也需问题意识的培养",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03666",
+      "sequence": 346,
+      "title": "学习障碍聋童的教育康复个案及分析",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D04"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "按个案报告学习障碍聋童的学校教育与康复计划，包括集体生活适应、自控、注意和语言教学的具体措施。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "学校教育计划",
+          "supports": "按个案报告学习障碍聋童的学校教育与康复计划，包括集体生活适应、自控、注意和语言教学的具体措施。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "学习障碍聋童的教育康复个案及分析",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03664",
+      "sequence": 345,
+      "title": "未成年聋人犯罪情况的调查研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "调查未成年聋生及毕业生，独立报告法治知识学习、家庭沟通与学校德育不足，并提出具体课程措施。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "75%的聋生学过一点法律知识",
+          "supports": "调查未成年聋生及毕业生，独立报告法治知识学习、家庭沟通与学校德育不足，并提出具体课程措施。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "未成年聋人犯罪情况的调查研究",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至3页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03623",
+      "sequence": 344,
+      "title": "上海市闵行区启音学校",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "单页机构介绍列举学校成果、校园照片和服务项目，无独立学术研究或教学分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "启音学校是一所实施九年义务教育的听障特殊教育学校",
+          "supports": "单页机构介绍列举学校成果、校园照片和服务项目，无独立学术研究或教学分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "上海市闵行区启音学校",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03583",
+      "sequence": 343,
+      "title": "特殊教育理念的嬗变与课程的发展——关于特殊教育学校课程发展的比较研究",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D06",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "对特殊教育课程开展历史比较，单列聋校的手语、口语与职业教育课程，对照不同阶段课程结构和实施方式。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "聋校的课程",
+          "supports": "对特殊教育课程开展历史比较，单列聋校的手语、口语与职业教育课程，对照不同阶段课程结构和实施方式。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "特殊教育理念的嬗变与课程的发展——关于特殊教育学校课程发展的比较研究",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至3页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03575",
+      "sequence": 342,
+      "title": "又见姜飞",
+      "I1": "否",
+      "I2": "不明",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "由再次遇见旧生写起，记叙其个人成长以及教师往事。刊载形式为人物栏目随笔，且正文将学生描述为培智对象。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "随笔感怀",
+          "supports": "由再次遇见旧生写起，记叙其个人成长以及教师往事。刊载形式为人物栏目随笔，且正文将学生描述为培智对象。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "又见姜飞",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03566",
+      "sequence": 341,
+      "title": "在大爱中重获新生——靖江市特殊教育合格学校创建纪实",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "第1页目视确认题名和记者署名。文章为《现代特殊教育》学校揽胜栏目纪实，报道聋校重建、学校荣誉和募资经过，属新闻纪实。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.297674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "本刊特约记者 陆霞萍",
+          "supports": "第1页目视确认题名和记者署名。文章为《现代特殊教育》学校揽胜栏目纪实，报道聋校重建、学校荣誉和募资经过，属新闻纪实。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "在大爱中重获新生——靖江市特殊教育合格学校创建纪实"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核查第1页栏目、题名及正文。"
+    },
+    {
+      "id": "CNKI-JNL-03550",
+      "sequence": 340,
+      "title": "听障学生手语伴读现象剖析及教学策略",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D03",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "根据聋校阅读、体育和珠算实例界定手语伴读，分析现象原因，并从语言教学角度说明教师指导的需要。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "手语伴读的现象与界定",
+          "supports": "根据聋校阅读、体育和珠算实例界定手语伴读，分析现象原因，并从语言教学角度说明教师指导的需要。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "听障学生手语伴读现象剖析及教学策略",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03549",
+      "sequence": 339,
+      "title": "杭州聋校校长赴京参加教师节全国表彰会",
+      "I1": "否",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "reason": "页面下半版为聋校校长参加教师节表彰会的短讯，集中报道会议与荣誉。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "本刊讯",
+          "supports": "页面下半版为聋校校长参加教师节表彰会的短讯，集中报道会议与荣誉。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "杭州聋校校长赴京参加教师节全国表彰会",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03542",
+      "sequence": 338,
+      "title": "聋校心理咨询室的建设与运作",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋校心理咨询室建设为对象，论述学生学习生活指导、教师沟通与家校协同，并讨论适合听障学生的学校支持机制。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "学生生活指导的中心",
+          "supports": "以聋校心理咨询室建设为对象，论述学生学习生活指导、教师沟通与家校协同，并讨论适合听障学生的学校支持机制。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "聋校心理咨询室的建设与运作",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03540",
+      "sequence": 337,
+      "title": "现代日本的聋教育及其启示",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "专门分析日本聋教育的教育安置、课程和教师资格，独立比较分离形式、统合形式和特殊支持教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "聋教育的课程设置",
+          "supports": "专门分析日本聋教育的教育安置、课程和教师资格，独立比较分离形式、统合形式和特殊支持教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "现代日本的聋教育及其启示",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03539",
+      "sequence": 336,
+      "title": "教育科研与聋语文教学整合的探索",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "分析聋校语文教材、课堂沟通及阅读教学困难，并论述基于观察与教学实践的研究改进办法。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "如何将科研与聋语文教学有效整合",
+          "supports": "分析聋校语文教材、课堂沟通及阅读教学困难，并论述基于观察与教学实践的研究改进办法。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "教育科研与聋语文教学整合的探索",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03538",
+      "sequence": 335,
+      "title": "依托地方产业优势 发展聋校职业教育",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "以聋校职业教育实践为例，分析学校如何利用地方木雕产业联合办班、建立实训机制，并为聋生设计就业相关课程。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "培养聋哑学生的木雕技能",
+          "supports": "以聋校职业教育实践为例，分析学校如何利用地方木雕产业联合办班、建立实训机制，并为聋生设计就业相关课程。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "依托地方产业优势 发展聋校职业教育",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03537",
+      "sequence": 334,
+      "title": "坚持改革创新求发展 努力建设特教窗口校",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "reason": "讨论综合特校总体发展、政策和培养目标。听障学生与其他残障学生合并描述，缺少独立的听障教育实践或分析。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "“宝塔式”培养目标",
+          "supports": "讨论综合特校总体发展、政策和培养目标。听障学生与其他残障学生合并描述，缺少独立的听障教育实践或分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "坚持改革创新求发展 努力建设特教窗口校",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1至2页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    },
+    {
+      "id": "CNKI-JNL-03536",
+      "sequence": 333,
+      "title": "增强政策执行力 优化特教学校教育功能",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "综合特校政策实践中，独立说明听障学前中心的建立、全日制分班和按听力语言状况设置课程，具有专项教育分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "重点实施了听障儿童学前教育的系统整合",
+          "supports": "综合特校政策实践中，独立说明听障学前中心的建立、全日制分班和按听力语言状况设置课程，具有专项教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "增强政策执行力 优化特教学校教育功能",
+        "reason": "目视核对题名、作者或栏目版面"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_VISUAL",
+      "review_status": "模型初筛，独立复核未完成。目视核读第1页关键版面。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:41:01.010226+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb"
+    }
+  ],
+  "independent_comparison_only": [
+    {
+      "id": "WOS-001572549100001",
+      "sequence": 758,
+      "title": "Does General Education Lead to Higher Educational Attainment? Nuanced Insights From French Retrospective Longitudinal Data",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "用法国回顾性纵向数据比较普通与特殊教育安置下的受教育年数，单独估计重度听损群体的教育安置关联。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.296674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "t 0.1 (−0.5, 0.6) 0.04 (−0.5, 0.6) Major hearing impairment −0.1 (−0.7, 0.6) −0.1 (−0.8, 0.6) No visual impairment Ref Ref Mild visual impairment 0.2",
+          "supports": "用法国回顾性纵向数据比较普通与特殊教育安置下的受教育年数，单独估计重度听损群体的教育安置关联。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Does General Education Lead to Higher Educational Attainment? Nuanced Insights From French Retrospective Longitudinal Data"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。",
+      "existing_result_paths": [
+        "results/v4_MANUAL_MANUAL-20261129T0405-g62-b4.json"
+      ],
+      "active_claim": false
+    },
+    {
+      "id": "WOS-001769305200001",
+      "sequence": 757,
+      "title": "Cognitive status and associated risk factors in high-risk older adults of China: a population-based cross-sectional study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "reason": "中国高风险老年人调查以认知状态为结果，受教育程度及其他健康特征作为风险因素，未实质分析听障学习或教育。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.296674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": " [1.01–1.07] to 4.28 [3.84–4.78]). Lower education levels were also associ­ ated with higher risks, with ORs ranging from 1.37 [1.32– 1.41] to 3.74",
+          "supports": "中国高风险老年人调查以认知状态为结果，受教育程度及其他健康特征作为风险因素，未实质分析听障学习或教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Cognitive status and associated risk factors in high-risk older adults of China: a population-based cross-sectional study"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。",
+      "existing_result_paths": [
+        "results/v4_MANUAL_MANUAL-20261129T0405-g62-b4.json"
+      ],
+      "active_claim": false
+    },
+    {
+      "id": "WOS-001313529300001",
+      "sequence": 756,
+      "title": "Factors associated with cognitive impairment in patients with atrial fibrillation: A systematic review and meta-analysis",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "reason": "房颤患者综述分析认知障碍相关因素，教育和听力损伤分别作为风险变量，未分析听障人群的教育活动。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.297674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "t in patients with AF. • Age, sex, education level, smoking, exercise, hypertension, diabetes, hearing impairment.anticoagulation therapy, and catheter ablatio",
+          "supports": "房颤患者综述分析认知障碍相关因素，教育和听力损伤分别作为风险变量，未分析听障人群的教育活动。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "Factors associated with cognitive impairment in patients with atrial fibrillation: A systematic review and meta-analysis"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。",
+      "existing_result_paths": [
+        "results/v4_MANUAL_MANUAL-20261129T0405-g62-b4.json"
+      ],
+      "active_claim": false
+    },
+    {
+      "id": "WOS-001001162300001",
+      "sequence": 755,
+      "title": "Literacy, numeracy, and problem-solving skills of adults with disabilities in STEM fields",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U05"
+      ],
+      "reason": "本地PDF为OECD调查政策册，与目标期刊论文错配。原始摘要报告视障及听障合并组的STEM学位分析，无法确认是否单列听障分析，需核查目标全文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.297674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01",
+        "U10"
+      ],
+      "evidence_basis": "ABSTRACT_MISMATCH",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "pdf_title_check": {
+        "status": "MISMATCH",
+        "source_id": "P1",
+        "pdf_title": "How the Survey of Adult Skills Supports Policymaking"
+      },
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "quote": "findings suggest a significant association between problem-solving skills and having a STEM degree for people with visual and/or hearing impairments.",
+          "source_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001001162300001/metadata.json",
+          "supports": "仅确认视障及听障合并报告"
+        }
+      ],
+      "review_status": "模型摘要初筛，目标全文及听障专项结果待核。",
+      "existing_result_paths": [
+        "results/v4_MANUAL_MANUAL-20261129T0405-g62-b4.json"
+      ],
+      "active_claim": false
+    },
+    {
+      "id": "WOS-A19636371B00022",
+      "sequence": 741,
+      "title": "EDUCATION OF CHILDREN WITH HEARING IMPAIRMENTS",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "学术论述细分儿童听损程度与教育安置，独立分析口语、读唇、手指字母与手语对聋童沟通教学的作用。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:05.297674+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-LOCAL-6f2cd3cb",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": "forms of communication such as the manual alphabet or the language of signs. Perhaps the most significant fact about education of the deaf c",
+          "supports": "学术论述细分儿童听损程度与教育安置，独立分析口语、读唇、手指字母与手语对聋童沟通教学的作用。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "source_id": "P1",
+        "pdf_title": "EDUCATION OF CHILDREN WITH HEARING IMPAIRMENTS"
+      },
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_TEXT",
+      "review_status": "模型初筛，独立复核未完成。核读题名及关键正文。",
+      "existing_result_paths": [
+        "results/v4_MANUAL_MANUAL-20261129T0405-g62-b4.json"
+      ],
+      "active_claim": false
+    }
+  ]
+}
