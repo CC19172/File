@@ -35,6 +35,41 @@
       "sequence": 461,
       "claimed_at": "2026-11-29T03:13:22.718Z",
       "expires_at": "2026-11-29T05:13:22.718Z"
+    },
+    "CNKI-JNL-03020": {
+      "worker": "B",
+      "run_token": "B-manual-20261129T031616Z-256-260",
+      "sequence": 256,
+      "claimed_at": "2026-11-29T03:16:16Z",
+      "expires_at": "2026-11-29T05:16:16Z"
+    },
+    "CNKI-JNL-03021": {
+      "worker": "B",
+      "run_token": "B-manual-20261129T031616Z-256-260",
+      "sequence": 257,
+      "claimed_at": "2026-11-29T03:16:16Z",
+      "expires_at": "2026-11-29T05:16:16Z"
+    },
+    "CNKI-JNL-03022": {
+      "worker": "B",
+      "run_token": "B-manual-20261129T031616Z-256-260",
+      "sequence": 258,
+      "claimed_at": "2026-11-29T03:16:16Z",
+      "expires_at": "2026-11-29T05:16:16Z"
+    },
+    "CNKI-JNL-03042": {
+      "worker": "B",
+      "run_token": "B-manual-20261129T031616Z-256-260",
+      "sequence": 259,
+      "claimed_at": "2026-11-29T03:16:16Z",
+      "expires_at": "2026-11-29T05:16:16Z"
+    },
+    "CNKI-JNL-03043": {
+      "worker": "B",
+      "run_token": "B-manual-20261129T031616Z-256-260",
+      "sequence": 260,
+      "claimed_at": "2026-11-29T03:16:16Z",
+      "expires_at": "2026-11-29T05:16:16Z"
     }
   }
 }
