@@ -1,0 +1,269 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T031804Z-261-265",
+  "records": [
+    {
+      "id": "CNKI-JNL-03044",
+      "sequence": 261,
+      "title": "打造“博爱文化” 引领学校发展",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "特殊教育学校文化建设及针对不同残障类别的教育环境与管理实践。",
+      "reason": "校长论坛文章以学校文化建设为研究性实践论述，明确区分不同障别学生的教育环境与管理需求，具体说明听障儿童教室和活动场所的电子显示屏、宿舍双向唤醒设施，并讨论差异化教学管理与课程文化建设。听障专项教育支持并非只列类别，达到L3；不把全校课程和活动结果归因于听障亚组。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "学校文化建设的论述框架和办学理念"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "不同障别教育环境、听障教室及活动场所具体支持和管理"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "学校课程与管理文化的论证"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "打造“博爱文化” 引领学校发展",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "28d0210a2e510347b4657e9d3e95cdc83dc039870db9975ddcaf609691641ccf",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:19:10Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031804Z-261-265",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03045",
+      "sequence": 262,
+      "title": "改革·奋进·呼唤",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08",
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "我国特殊教育学校布局转型、资源配置与随班就读政策分析。",
+      "reason": "正文以政策变化和安徽学校数据讨论特殊教育从以听障教育为主向多类残疾教育转型，独立解释聋校生源变化、办学布局、普通学校随班就读及不同障别师生比例配置问题。存在具体听障教育制度与资源分析，符合D08；作者对生源变化的机制解释不能视为已经检验的因果结论。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "政策背景、安徽学校数据与聋教育办学类型转型分析"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "学校布局、听障与培智师生比及随班就读管理论证"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "改革·奋进·呼唤",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "83e3a67502ef497c237c5c28675c50ebdb61c17d1a5814061a38b39d27fe3151",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:19:10Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031804Z-261-265",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03046",
+      "sequence": 263,
+      "title": "因为爱,这里芳香满园——福建省霞浦县特殊教育学校一瞥",
+      "assignment_group": "B",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "福建霞浦特殊教育学校办学和教师事迹纪实。",
+      "reason": "正文为学校览胜栏目中的校况及教师奉献事迹报道，配活动照片和学生个别教育事例，以情感叙事、学校成绩及师生故事为主线。虽涉及聋生教学活动和个别支持，整体并未形成独立的学术教育研究论证，属于学校纪实宣传。按资格优先规则E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "学校览胜栏目、学校故事和教师事迹"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "师生故事、教育活动及获奖介绍"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "学校成绩及奉献事迹总结"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "因为爱,这里芳香满园——福建省霞浦县特殊教育学校一瞥",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "1d323edf77f9d3cbeba89e379daa9f0f3b1c51e7330102cb5c66f328dfbe0a57",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:19:10Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031804Z-261-265",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03047",
+      "sequence": 264,
+      "title": "听障生心理补偿教育初探",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "听障学生班级管理与心理补偿教育的具体原则和方法。",
+      "reason": "正文从班主任工作出发，论述针对听障学生的个别化教育、手语和书面沟通、师生与家校联系、教育目标和反馈，以及自我认同、学习习惯与技能培养。主题为听障学生心理教育与班级教育管理，具有具体策略而非一般心理症状测量。第2页下部为目标续文，上部是第259篇相邻文章。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "目标对象、个别化管理、沟通环境及教育原则"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "下部目标续文：学习目标、职业技能、自我认同及班级教育"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听障生心理补偿教育初探",
+        "reason": "目标题名作者在第1页，第2页下部为续文；上部相邻文章不算错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "74d114000a20a68baf8572b14e9ef72f516f561e720ae36c73c4fc4abd31e334",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:19:10Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031804Z-261-265",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03048",
+      "sequence": 265,
+      "title": "聋校学生语文学习兴趣的调查与反思",
+      "assignment_group": "B",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校高年级学生语文学习兴趣调查与教学反思。",
+      "reason": "正文报告校内高年级聋生语文学习兴趣问卷调查，分析学习目的、教师形象和家庭关注等因素，提出生活化语文教学、家长学校、教师专业发展与差异化教育策略。听障学生学习动机及教学支持为核心，符合纳入条件。未见明确样本总量，不根据文中比例推算具体人数。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "研究问题、问卷调查与语文学习兴趣相关因素"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "联系生活、家庭教育、教师发展及个别化教学策略"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋校学生语文学习兴趣的调查与反思",
+        "reason": "目视核对题名作者与清单相符",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "7150f5683dbf6de43c6efbc9abd46fb2c1f75b58cd8f72a9ea7a47a006d4639b",
+      "review_status": "模型初筛；本地原始PDF与补充清单哈希一致，全部页面图像核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:19:10Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T031804Z-261-265",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
