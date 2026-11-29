@@ -1,0 +1,257 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T032951Z-281-285",
+  "records": [
+    {
+      "id": "CNKI-JNL-03170",
+      "sequence": 281,
+      "title": "展望未来 迎接春天",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "特殊教育发展展望和学会年度工作安排的卷首文章。",
+      "reason": "单页正文标明卷首，概述国家教育规划下特殊教育未来发展方向，并预告学会学术会议、教师培训、资源建设及相关活动安排。聋教育仅是多类特殊教育工作之一，文章主要为新年工作展望及组织计划，不构成独立学术研究或专项教育分析，故按文献资格E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "卷首栏目、学会工作展望与未来活动安排"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "展望未来 迎接春天",
+        "reason": "目视核对目标题名及有署名的作者，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "3510c55d46d3790ba083a17608462a4036eec0a4238f6412cc528cd51930f187",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:31:12Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032951Z-281-285",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03171",
+      "sequence": 282,
+      "title": "从生活中来,到生活中去——运用生活教育理论改革聋校数学教学",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "陶行知生活教育理论在聋校数学课堂改革中的教学实践。",
+      "reason": "文章针对聋生数学学习与生活经验脱节问题，独立论证生活问题数学化和数学问题生活化，具体设计公交、家庭日常任务、人民币、利率和探究式问题等课堂案例，说明教材调整、生活实践及信息技术辅助的教学方式。教育对象与课程内容明确；教师实践论述并非控制性效果研究。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "目标文章标题、生活教育理论与聋校数学改革目标"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "生活情境导入、教材改编及数学问题实践"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "生活课堂和探究学习案例"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "从生活中来,到生活中去——运用生活教育理论改革聋校数学教学",
+        "reason": "目视核对目标题名及有署名的作者，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "6fa974c3adb635d4d32c00455c5c3abd4405d8a3df13465f28bc0627148e9f72",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:31:12Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032951Z-281-285",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03172",
+      "sequence": 283,
+      "title": "加强普通幼儿园对融合教育的支持",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "普通幼儿园支持听障儿童融合教育的他文摘编。",
+      "reason": "PDF左上目标条目标明文摘栏目，注明观点来源为季兰芬在《中国听力语言康复科学杂志》2011年第1期的文章，末尾标明摘编者。虽具体涉及座位安排、同伴助学、个别指导和班级参与，但本记录是他文摘编而不是独立学术论文，故按E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "左上文摘栏目、原论文来源、四项支持策略及摘编者署名"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "加强普通幼儿园对融合教育的支持",
+        "reason": "目视核对目标题名及有署名的作者，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "d33bd9d62ea95866d045ea425033b9cac2ef8aa17bb1370737bb78d41c0afd3b",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:31:12Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032951Z-281-285",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03173",
+      "sequence": 284,
+      "title": "为聋孩子提供适合和科学的早期教育",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08",
+        "D02"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "听障儿童学前教育专题的编辑导言。",
+      "reason": "单页材料明确标明写在前面，围绕学前教育政策背景、听障儿童教育需求和资源不足进行简要说明，并介绍本期观点栏目收录其他作者的实践文章。整体功能为专题导言与选题说明，而非独立学术研究或完整政策论证，按文献资格E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "专题标题、写在前面标识及本期文章导读说明"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "为聋孩子提供适合和科学的早期教育",
+        "reason": "目视核对目标题名及有署名的作者，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "ed8cc5e91b6af4b86c1d6ca626effa439aa8d19e122e1fff216a63af8fdf289e",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:31:12Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032951Z-281-285",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03174",
+      "sequence": 285,
+      "title": "健聋融合:聋儿早期康复教育的实践探索",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "广州聋校附属幼儿园健聋融合早期康复教育模式的实践探索。",
+      "reason": "文章报告融合幼儿园办学演变及在园320名幼儿中41名聋幼儿的实际构成，说明融合班与康复班安置、评估及个别化教育计划、集体语言教学、亲子同训和教师家长培训，并讨论融合支持政策。教育实践与听障语言学习均为核心；作者报告的成效不等于有对照的因果证据。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "融合模式发展、在园儿童构成及班级设置"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "评估与个别化计划、课程和教师家长培训"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "顶部目标续文：资源与政策支持建议"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "健聋融合:聋儿早期康复教育的实践探索",
+        "reason": "目视核对目标题名及有署名的作者，已定位目标正文，附带相邻条目不构成错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "2f1026823e5ffb14ef1e4ad9501295fb2ab7b9065f1352fe363bc93c554e44c6",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，目标正文全部页面目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:31:12Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T032951Z-281-285",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
