@@ -1,41 +1,6 @@
 {
   "schema_version": 1,
   "claims": {
-    "WOS-A1994MW64000007": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T040600Z-chat-20",
-      "sequence": 740,
-      "claimed_at": "2026-11-29T04:09:49.190Z",
-      "expires_at": "2026-11-29T06:09:49.190Z"
-    },
-    "WOS-A19636371B00022": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T040600Z-chat-20",
-      "sequence": 741,
-      "claimed_at": "2026-11-29T04:09:49.190Z",
-      "expires_at": "2026-11-29T06:09:49.190Z"
-    },
-    "WOS-001365279100001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T040600Z-chat-20",
-      "sequence": 742,
-      "claimed_at": "2026-11-29T04:09:49.190Z",
-      "expires_at": "2026-11-29T06:09:49.190Z"
-    },
-    "WOS-001822032600001": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T040600Z-chat-20",
-      "sequence": 743,
-      "claimed_at": "2026-11-29T04:09:49.190Z",
-      "expires_at": "2026-11-29T06:09:49.190Z"
-    },
-    "WOS-001592100100022": {
-      "worker": "MANUAL",
-      "run_token": "MANUAL-20261129T040600Z-chat-20",
-      "sequence": 744,
-      "claimed_at": "2026-11-29T04:09:49.190Z",
-      "expires_at": "2026-11-29T06:09:49.190Z"
-    },
     "WOS-001748886200001": {
       "worker": "MANUAL",
       "run_token": "MANUAL-20261129T0405-g62-b3",
