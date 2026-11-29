@@ -1,0 +1,338 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-manual-20261129T033214894Z-895-899",
+  "records": [
+    {
+      "sequence": 895,
+      "id": "WOS-000466345600018",
+      "title": "Promotion of Healthy Humor Cancer Education Messages for the Deaf Community",
+      "authors": "Engelberg, M; Nakaji, MC; Harry, KM; Wang, RM; Kennedy, A; Pan, TM; Sanchez, T; Sadler, GR",
+      "year": "2019",
+      "formal_publication_year": 2019,
+      "online_first_year": 2017,
+      "assignment_group": "I",
+      "doi": "10.1007/s13187-017-1305-5",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000466345600018/WOS-000466345600018.pdf",
+      "repository_pdf_blob_sha": "96dfce3f94478b6c7bd04f204d1fde9ed10cc198",
+      "evidence_url": "https://escholarship.org/content/qt5sb1x0b7/qt5sb1x0b7.pdf",
+      "pdf_page_count": 7,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "面向聋人社区的癌症知识娱乐教育",
+      "reason": "62名成年聋人观看ASL健康知识与幽默视频，采用前测、即时后测和一周随访测量知识；正文报告知识提高并维持一周，属于明确健康教育干预，不是常规医疗宣教。未设平行对照，不能确认幽默独立作用。",
+      "evidence_basis": "PDF_MIXED",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷323页：题名、作者、DOI与研究目标",
+          "source_url": "https://escholarship.org/content/qt5sb1x0b7/qt5sb1x0b7.pdf"
+        },
+        {
+          "source_id": "P0003",
+          "page": 3,
+          "supports": "印刷324页：教育干预设计和目标",
+          "source_url": "https://escholarship.org/content/qt5sb1x0b7/qt5sb1x0b7.pdf"
+        },
+        {
+          "source_id": "P0004",
+          "page": 4,
+          "supports": "印刷325页：对象、视频与测量流程",
+          "source_url": "https://escholarship.org/content/qt5sb1x0b7/qt5sb1x0b7.pdf"
+        },
+        {
+          "source_id": "P0005",
+          "page": 5,
+          "supports": "印刷326页：表1和表2，知识测量结果",
+          "source_url": "https://escholarship.org/content/qt5sb1x0b7/qt5sb1x0b7.pdf"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Promotion of Healthy Humor Cancer Education Messages for the Deaf Community",
+        "reason": "公开机构或出版方PDF可见题名、作者与DOI匹配；仓库文件字节未独立视觉核对，页码针对所列公开PDF。",
+        "source_id": "P0002"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成。已目视核对公开PDF第2、4、5页；正文其余依据实际可读文本片段，不声称全部逐页核读。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:07.596Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033214894Z-895-899"
+    },
+    {
+      "sequence": 896,
+      "id": "WOS-001472198000001",
+      "title": "Brown Noise and the Propagation of Expressivist Audist Attitudes",
+      "authors": "Burke, TB",
+      "year": "2025",
+      "formal_publication_year": 2025,
+      "online_first_year": 2025,
+      "assignment_group": "I",
+      "doi": "10.1002/hast.4980",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001472198000001/WOS-001472198000001.pdf",
+      "repository_pdf_blob_sha": "4315b5d68b91afe8edc1d03b7ab308494bc5fcae",
+      "evidence_url": "https://onlinelibrary.wiley.com/doi/10.1002/hast.4980",
+      "pdf_page_count": null,
+      "I1": "不明",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U08",
+        "U04"
+      ],
+      "study_content": "残疾伦理评论与聋人课堂经验",
+      "reason": "出版方明确为Another Voice评论，回应产前检测相关伦理论证，使用聋人大学课堂经验讨论歧视。未核实WOS文献类型是否Article/Review，且摘要不足以判断是否包含独立具体教育分析；暂待核，不凭评论名称直接排除。",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02",
+        "U08",
+        "U04"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "出版方明确为Another Voice评论，回应产前检测相关伦理论证，使用聋人大学课堂经验讨论歧视。未核实WOS文献类型是否Article/Review，且摘要不足以判断是否包含独立具体教育分析；暂待核，不凭评论名称直接排除。",
+          "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/hast.4980"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF字节可取得但未成功渲染或确认正文身份；已确认目标原始摘要题名作者及DOI。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成。仓库文件接口可返回base64，但容器DNS失败及网页raw访问失败，未完成仓库PDF文字提取与渲染；公开全文未取得。仅目标原始摘要审核。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:07.596Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033214894Z-895-899"
+    },
+    {
+      "sequence": 897,
+      "id": "WOS-001410103300001",
+      "title": "Learning About Classroom Accessibility From a Student-Instructor Partnership",
+      "authors": "Walter, C; Visconti, V",
+      "year": "2025",
+      "formal_publication_year": null,
+      "online_first_year": 2025,
+      "assignment_group": "I",
+      "doi": "10.1177/15248399251315455",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001410103300001/WOS-001410103300001.pdf",
+      "repository_pdf_blob_sha": "9a3baea4dafe1b5963c4a5d14a215b853798c7d0",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/39884869/",
+      "pdf_page_count": null,
+      "I1": "不明",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U08"
+      ],
+      "study_content": "听障研究生课堂无障碍及师生合作",
+      "reason": "原始摘要报告听障公共卫生研究生与教师合作的课程经验，结合听障研究生课堂体验的学生研究项目，讨论通用学习设计和合理便利。教育关联明确，但作者自称commentary，WOS Article/Review资格及正式卷期年份未独立确认，暂待核。",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02",
+        "U08"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "原始摘要报告听障公共卫生研究生与教师合作的课程经验，结合听障研究生课堂体验的学生研究项目，讨论通用学习设计和合理便利。教育关联明确，但作者自称commentary，WOS Article/Review资格及正式卷期年份未独立确认，暂待核。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39884869/"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF字节可取得但未成功渲染或确认正文身份；已确认目标原始摘要题名作者及DOI。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成。仓库文件接口可返回base64，但容器DNS失败及网页raw访问失败，未完成仓库PDF文字提取与渲染；公开全文未取得。仅目标原始摘要审核。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:07.596Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033214894Z-895-899"
+    },
+    {
+      "sequence": 898,
+      "id": "WOS-001736823600010",
+      "title": "Interprofessional recognition of audiology scope of practice in hearing and balance care: Evidence from the University of Sharjah",
+      "authors": "Ayas, M; Ravi, R; Gunjawate, DR",
+      "year": "2026",
+      "formal_publication_year": 2026,
+      "online_first_year": 2026,
+      "assignment_group": "I",
+      "doi": "10.1371/journal.pone.0347133",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001736823600010/WOS-001736823600010.pdf",
+      "repository_pdf_blob_sha": "730f75f562ff47d38893e5eac72310901ec9d2fd",
+      "evidence_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347133&type=printable",
+      "pdf_page_count": 12,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D09"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "卫生专业学生听力学职业职责知识与跨专业培养",
+      "reason": "研究在卫生科学教育环境中评估235名学生和教师对听力诊断、平衡服务及跨专业情景中听力学职业职责的认知，95.7%为学生。正文独立讨论课程改进和情景式跨专业学习。按相关专业人员职业知识学习D09纳入，非听障患者教育；边界需独立复核。",
+      "evidence_basis": "PDF_MIXED",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "研究文章、题名DOI、目的与对象",
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347133&type=printable"
+        },
+        {
+          "source_id": "P0003",
+          "page": 3,
+          "supports": "研究设计与职业培养背景",
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347133&type=printable"
+        },
+        {
+          "source_id": "P0005",
+          "page": 5,
+          "supports": "表1：学生与教师构成及听损诊断职责识别",
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347133&type=printable"
+        },
+        {
+          "source_id": "P0009",
+          "page": 9,
+          "supports": "教育与人员培养独立讨论",
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347133&type=printable"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Interprofessional recognition of audiology scope of practice in hearing and balance care: Evidence from the University of Sharjah",
+        "reason": "公开机构或出版方PDF可见题名、作者与DOI匹配；仓库文件字节未独立视觉核对，页码针对所列公开PDF。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成。已目视核对公开PDF第1、5、7、9页；正文其余依据实际可读文本片段，不声称全部逐页核读。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:07.596Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033214894Z-895-899"
+    },
+    {
+      "sequence": 899,
+      "id": "WOS-001345427400001",
+      "title": "It all made sense: ASL-first approach in classroom practice",
+      "authors": "Noschese, EJ",
+      "year": "2024",
+      "formal_publication_year": 2025,
+      "online_first_year": 2024,
+      "assignment_group": "I",
+      "doi": "10.1093/jdsade/enae045",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001345427400001/WOS-001345427400001.pdf",
+      "repository_pdf_blob_sha": "b9279b438b8a9df9d938d4554694b39ff523a406",
+      "evidence_url": "https://academic.oup.com/jdsde/article-abstract/30/1/94/7848906",
+      "pdf_page_count": null,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "ASL优先双语语法课程及聋生语言教学",
+      "reason": "出版方原始摘要确认定性研究访谈12名实施双语语法课程的聋教育教师，主题分析讨论课程实施、适应不同学习需求及师资培训。听障教育核心关联明确；教师感知不能等同客观学习效果。正式卷期2025年1月，在线首发2024年10月29日。",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "出版方原始摘要确认定性研究访谈12名实施双语语法课程的聋教育教师，主题分析讨论课程实施、适应不同学习需求及师资培训。听障教育核心关联明确；教师感知不能等同客观学习效果。正式卷期2025年1月，在线首发2024年10月29日。",
+          "source_url": "https://academic.oup.com/jdsde/article-abstract/30/1/94/7848906"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF字节可取得但未成功渲染或确认正文身份；已确认目标原始摘要题名作者及DOI。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成。仓库文件接口可返回base64，但容器DNS失败及网页raw访问失败，未完成仓库PDF文字提取与渲染；公开全文未取得。仅目标原始摘要审核。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:34:07.596Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033214894Z-895-899"
+    }
+  ]
+}
