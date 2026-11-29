@@ -1,0 +1,64 @@
+{
+  "schema_version": 4,
+  "worker": "A",
+  "run_token": "A-v4-inline-20261129T030336616Z",
+  "execution_context": "manual run_now inline in coordinator chat, not independent scheduled worker",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "id": "WOS-001369412300001",
+      "sequence": 712,
+      "title": "Awareness, knowledge, and practice among regular primary school teachers about hearing impairment",
+      "authors": "Dsouza, NA; Ranjan, R",
+      "doi": "10.4103/HBC.HBC_5_24",
+      "year": "2024",
+      "assignment_group": "F",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "pdf_content_status": "BYTES_FETCHED_RENDER_UNAVAILABLE",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001369412300001/WOS-001369412300001.pdf",
+      "pdf_blob_sha": "c904439059312b4f718c53bdecccff090300c333",
+      "evidence_url": "https://researcher.manipal.edu/en/publications/awareness-knowledge-and-practice-among-regular-primary-school-tea/",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001369412300001/metadata.json",
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "原始摘要身份由元数据及外部题名DOI确认，仓库PDF身份未核实",
+        "source_id": "ABSTRACT"
+      },
+      "reason": "目标原始摘要与机构研究门户题名、作者、DOI一致。研究调查270名普通小学教师对听障的认识、沟通调整和教师支持，且比较接受过听障儿童教育培训的教师表现，具备听障教育师资及学校支持的实质分析，符合D05与D01。仓库PDF已取得字节但未能渲染，暂作摘要纳入。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "教师问卷涵盖沟通调整与支持，并分析听障儿童教育培训与知识技能的关系",
+          "source_url": "https://researcher.manipal.edu/en/publications/awareness-knowledge-and-practice-among-regular-primary-school-tea/"
+        }
+      ],
+      "review_status": "仓库PDF字节已获取；容器下载尝试DNS失败，未能渲染。使用已核实机构研究门户原始摘要及仓库元数据；未核对仓库PDF正文、图表或页码。独立复核未完成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK_INLINE",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:05:45.204Z",
+      "reviewer_worker": "A",
+      "reviewer_run_token": "A-v4-inline-20261129T030336616Z"
+    }
+  ]
+}
