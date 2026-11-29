@@ -47,7 +47,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 442,
@@ -98,7 +107,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 443,
@@ -153,7 +171,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 444,
@@ -200,7 +227,16 @@
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
     "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
-    "eligibility_note": "按独立教育史论述纳入，非人物传记；期刊博览栏目短文的学术资格建议人工复核。"
+    "eligibility_note": "按独立教育史论述纳入，非人物传记；期刊博览栏目短文的学术资格建议人工复核。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 445,
@@ -251,7 +287,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 446,
@@ -296,7 +341,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 447,
@@ -346,7 +400,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 448,
@@ -402,7 +465,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 449,
@@ -452,7 +524,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 450,
@@ -502,7 +583,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 451,
@@ -553,7 +643,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 452,
@@ -604,7 +703,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 453,
@@ -650,7 +758,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 454,
@@ -711,7 +828,16 @@
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
     "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
-    "methodological_note": "表1—5中部分P值与作者显著性描述存在疑似不一致，未复算原始数据；主题纳入不代表统计结果可靠。"
+    "methodological_note": "表1—5中部分P值与作者显著性描述存在疑似不一致，未复算原始数据；主题纳入不代表统计结果可靠。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 455,
@@ -761,7 +887,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 456,
@@ -812,7 +947,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 457,
@@ -865,7 +1009,16 @@
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
     "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
-    "eligibility_note": "按包含听障专项教育分析的考察论述纳入，非纯动态新闻；建议独立复核。"
+    "eligibility_note": "按包含听障专项教育分析的考察论述纳入，非纯动态新闻；建议独立复核。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 458,
@@ -916,7 +1069,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 459,
@@ -977,7 +1139,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 460,
@@ -1027,6 +1198,15 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
-    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。"
+    "visual_method": "直接解码PDF原始JBIG2正文图层及主要DCT/JPEG图层，非OCR；按可见正文连续顺序核读，未进行整页合成；小型非决定性插图未逐一读取。",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   }
 ]
