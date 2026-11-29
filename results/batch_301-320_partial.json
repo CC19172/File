@@ -44,7 +44,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03297/CNKI-JNL-03297.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 302,
@@ -88,7 +97,16 @@
     },
     "pdf_content_status": "CONNECTOR_EMPTY_CONTENT",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03321/CNKI-JNL-03321.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 303,
@@ -132,7 +150,16 @@
     },
     "pdf_content_status": "CONNECTOR_EMPTY_CONTENT",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03322/CNKI-JNL-03322.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 304,
@@ -176,7 +203,16 @@
     },
     "pdf_content_status": "CONNECTOR_EMPTY_CONTENT",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03323/CNKI-JNL-03323.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 305,
@@ -228,7 +264,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03324/CNKI-JNL-03324.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 306,
@@ -276,7 +321,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03325/CNKI-JNL-03325.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 307,
@@ -318,7 +372,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03328/CNKI-JNL-03328.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 308,
@@ -376,7 +439,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03331/CNKI-JNL-03331.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 309,
@@ -420,7 +492,16 @@
     },
     "pdf_content_status": "CONNECTOR_EMPTY_CONTENT",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03353/CNKI-JNL-03353.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 310,
@@ -478,7 +559,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_PARTIAL_REVIEW",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03354/CNKI-JNL-03354.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 311,
@@ -520,7 +610,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03355/CNKI-JNL-03355.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 312,
@@ -573,7 +672,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03357/CNKI-JNL-03357.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 313,
@@ -626,7 +734,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03358/CNKI-JNL-03358.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 314,
@@ -670,7 +787,16 @@
     },
     "pdf_content_status": "CONNECTOR_EMPTY_CONTENT",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03359/CNKI-JNL-03359.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 315,
@@ -718,7 +844,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03364/CNKI-JNL-03364.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 316,
@@ -761,7 +896,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03367/CNKI-JNL-03367.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 317,
@@ -814,7 +958,16 @@
     },
     "pdf_content_status": "TARGET_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03375/CNKI-JNL-03375.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 318,
@@ -858,7 +1011,16 @@
     },
     "pdf_content_status": "PDF_BYTES_AVAILABLE_NOT_REVIEWED",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03376/CNKI-JNL-03376.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 319,
@@ -902,7 +1064,16 @@
     },
     "pdf_content_status": "CONNECTOR_EMPTY_CONTENT",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03378/CNKI-JNL-03378.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   },
   {
     "sequence": 320,
@@ -955,6 +1126,15 @@
     },
     "pdf_content_status": "TARGET_ARTICLE_WITH_ADJACENT_ARTICLE",
     "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03419/CNKI-JNL-03419.pdf",
-    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e"
+    "rules_blob_sha": "2d7d983c90935e405749ecfb5e54877b40a0447e",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "MANUAL",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天历史301–320审核及二次补审上传记录；具体模型和客户端未记录。"
   }
 ]
