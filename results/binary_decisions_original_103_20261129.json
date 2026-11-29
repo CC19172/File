@@ -233,9 +233,9 @@
   {
     "id": "WOS-000448636300004",
     "title": "Quality Education and Sustainable Learning Trajectories for Deaf Learners",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "ERIC文献记录确认讨论聋生教育中的口语法和手势教学，具体区分自然手语、教学手势以及无手势口语教学，属于聋教育方法史。",
+    "source_url": "https://eric.ed.gov/?id=EJ1195866"
   },
   {
     "id": "WOS-000200647300008",
@@ -289,9 +289,9 @@
   {
     "id": "WOS-A1984SV78000010",
     "title": "AFTER EARLY IDENTIFICATION WHAT FOLLOWS - A STUDY OF SOME ASPECTS OF DEAF EDUCATION FROM AN OTOLARYNGOLOGICAL VIEWPOINT",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "PubMed原始摘要及出版资料确认，该综述和案例追踪聋童从家庭训练到学前教育及进入普通学校的过程，涵盖明确的教学与安置内容。",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/6374342/"
   },
   {
     "id": "WOS-000200631200009",
@@ -373,9 +373,9 @@
   {
     "id": "WOS-000318199200015",
     "title": "HISTORY AND THEORY OF EXPERIMENT IN ZAGORSK. BEGINNING (I)",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "俄文期刊原始摘要确认这是扎戈尔斯克实验系列第一篇，专门分析苏联聋盲儿童的培养与教学实验，聋盲儿童为分析对象。",
+    "source_url": "https://pq.iphras.ru/article/view/5916"
   },
   {
     "id": "WOS-000760944900005",
