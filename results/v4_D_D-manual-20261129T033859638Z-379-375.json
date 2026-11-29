@@ -1,0 +1,315 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-manual-20261129T033859638Z-379-375",
+  "records": [
+    {
+      "sequence": 379,
+      "id": "CNKI-JNL-03873",
+      "title": "浅谈聋生语言康复训练的后续教育",
+      "authors": "魏彦晓",
+      "year": "2007-02-15",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03873/CNKI-JNL-03873.pdf",
+      "pdf_blob_sha": "83d3d018847ee44db9e8536fb740022f4c0dd4f0",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D03",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生语言康复训练后的学校语言教育、阅读教育及手语与汉语学习",
+      "reason": "正文讨论聋生早期语言康复后进入学校的沟通及语文学习问题，提出自然手语与汉语相结合、故事教学、个别化口语及唇读训练、阅读教学等具体策略。对象明确为聋生，直接涉及学校教学及儿童语言学习，符合教育核心主题；文章以实践论述为主，不将建议视为已验证的干预效果。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷42页：康复训练后入学的语言教育与沟通困难"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷43页：手语与汉语学习、故事教学、个别化训练及阅读策略"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "浅谈聋生语言康复训练的后续教育",
+        "reason": "可见题名与作者吻合。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；主要JBIG2正文目视核读，必要JPEG图层核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:47:58.587Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033859638Z-379-375"
+    },
+    {
+      "sequence": 378,
+      "id": "CNKI-JNL-03872",
+      "title": "《千手观音》给我们的启示",
+      "authors": "郭景彪",
+      "year": "2007-02-15",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03872/CNKI-JNL-03872.pdf",
+      "pdf_blob_sha": "f59f0ab1070078fcce20dbde82bdf7b3cf2edafd",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D12"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋人舞蹈教育、聋校艺术教学及特殊教育师资培养",
+      "reason": "文章虽由舞蹈作品引入，但并非仅作演出欣赏或人物传记。作者结合在聋校开展舞蹈教学的经历，分析示范、分解练习、反复训练及听障学生舞蹈教学特点，并提出特教师范院校舞蹈教师培养与课程改革建议，具备独立的具体教育论述。教育随笔体裁及证据等级需独立复核。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷35页：作者的聋校舞蹈教学实践与教学方法"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷36页：舞蹈教育师资培养及课程改革；相邻文章不作为证据"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "《千手观音》给我们的启示",
+        "reason": "可见题名与作者吻合。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；主要JBIG2正文目视核读，必要JPEG图层核读，未整页合成。教育随笔体裁边界待独立复核。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:47:58.587Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033859638Z-379-375"
+    },
+    {
+      "sequence": 377,
+      "id": "CNKI-JNL-03871",
+      "title": "以任务驱动提升聋校信息技术教育水平",
+      "authors": "冯钊修",
+      "year": "2007-02-15",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03871/CNKI-JNL-03871.pdf",
+      "pdf_blob_sha": "720ca6405c38084ac785b35753c3669f8e5d8257",
+      "pdf_page_count": 3,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校信息技术课程的任务驱动教学",
+      "reason": "正文以聋校信息技术课堂为对象，结合聋生学习特点论述任务驱动教学的设计与实施，包括创设学习情境、明确任务、分层安排汉字输入和图文编辑练习，以及运用学生自评、同伴评价和教师评价促进学习。属于直接的课程教学与教育技术应用，不是设备性能研究；未见严格对照效果评估。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷17页：任务驱动教学理论及聋生学习特点"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷18页：电脑操作与分层教学任务案例"
+        },
+        {
+          "source_id": "P0003",
+          "page": 3,
+          "supports": "印刷19页目标文章续文：教学评价及总结，排除相邻文献"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "以任务驱动提升聋校信息技术教育水平",
+        "reason": "可见题名与作者吻合。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；主要JBIG2正文目视核读，必要JPEG图层核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:47:58.587Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033859638Z-379-375"
+    },
+    {
+      "sequence": 376,
+      "id": "CNKI-JNL-03870",
+      "title": "构建社区化课程和教学机制 促进聋生生涯发展",
+      "authors": "杨砚焕;王伯埙",
+      "year": "2007-02-15",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03870/CNKI-JNL-03870.pdf",
+      "pdf_blob_sha": "78376a22ff7755390b50113ec933a31bb08c5d57",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D09",
+        "D12"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校社区化课程、社会适应与生涯教育机制",
+      "reason": "正文围绕聋生由特殊教育学校过渡至社区及成人生活的需要，提出个别化课程、语言交往工具课、社区化专项课程及社会实践，并论述学校、家庭和社会协同教育及家长指导。具有明确的聋生教育对象与课程机制分析；作者明确指出所提机制仍需在实验中完善，不视为已证实的生涯成效。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷15页：社区化教育问题、个别化教育及语言交往课程"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷16页：专项课程、社会实践、家庭教育与待完善机制"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "构建社区化课程和教学机制 促进聋生生涯发展",
+        "reason": "可见题名与作者吻合。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；主要JBIG2正文目视核读，必要JPEG图层核读，未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:47:58.587Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033859638Z-379-375"
+    },
+    {
+      "sequence": 375,
+      "id": "CNKI-JNL-03869",
+      "title": "探索融合之路——江苏省铜仙聋校开展融合教育的报告",
+      "authors": "沈玉林;鲍红安",
+      "year": "2007-02-15",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03869/CNKI-JNL-03869.pdf",
+      "pdf_blob_sha": "7af9764c261f8ce2f838a3c1d2f50a5bf1a77394",
+      "pdf_page_count": 6,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D07"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "铜山聋校学前及小学阶段融合教育实践",
+      "reason": "该文是期刊记者与通讯员对铜山聋校的教育实践报告，详细分析学前聋健合一、后续普特融合、小班分合教学、教师培训与辅导、合作学习和个别化教育及混合比例问题。虽采用报道体裁，但含独立具体教育实践分析，按中文期刊实质教育分析门槛暂纳入；文献类型边界须独立复核，叙述性成绩不能证明因果。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷5页：学前聋健合一与后续教育问题"
+        },
+        {
+          "source_id": "P0004",
+          "page": 4,
+          "supports": "印刷7页：小班分合教学与师资配置"
+        },
+        {
+          "source_id": "P0005",
+          "page": 5,
+          "supports": "印刷8页：合作学习、辅导教师与教学支持"
+        },
+        {
+          "source_id": "P0006",
+          "page": 6,
+          "supports": "印刷9页：个别化教育与班级混合比例"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "探索融合之路——江苏省铜山聋校开展融合教育的报告",
+        "reason": "首面JPEG题名与作者及六页正文一致；清单铜仙为铜山的文字误录。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；主要JBIG2正文目视核读，必要JPEG图层核读，未整页合成。六页文字及首面题名图层核读，未读取另一装饰图层；报道体裁边界待独立复核。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:47:58.587Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033859638Z-379-375"
+    }
+  ]
+}
