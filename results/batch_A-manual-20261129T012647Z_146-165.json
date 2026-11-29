@@ -1,0 +1,766 @@
+[
+  {
+    "sequence": 146,
+    "id": "CNKI-JNL-00885",
+    "title": "微信干预对工人听力防护和认知的影响",
+    "I1": "是",
+    "I2": "否",
+    "I3": "是",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E01",
+    "U_codes": [],
+    "study_content": "噪声作业工人微信听力防护教育的非随机对照研究。",
+    "reason": "344名噪声作业工人接受常规或微信干预；包含24期教育内容、答疑及自测。纳入条件是职业噪声暴露而非听力损失，听阈作为结局；基线表和结果均未对已听障工人提供专项教育分析。虽然教育设计明确，但属于一般职业人群听损预防，按对象不符排除。",
+    "evidence_basis": "PDF_MIXED",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "研究目标、样本和干预概要"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "噪声暴露入选条件、知识问卷和教育干预"
+      },
+      {
+        "source_id": "P0003",
+        "supports": "目视核对基线表，未按听障状态分组"
+      },
+      {
+        "source_id": "P0004",
+        "supports": "目视核对教育知识、行为及听阈结果表"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "微信干预对工人听力防护和认知的影响",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；正文文本与关键表格及流程图目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 147,
+    "id": "CNKI-JNL-00927",
+    "title": "特纳综合征女患儿的耳病发病率、危险因素及处理策略",
+    "I1": "不明",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 1,
+    "decision": "EXCLUDE",
+    "primary_E": "E03",
+    "U_codes": [],
+    "study_content": "特纳综合征患者耳科疾病患病率、危险因素及防治策略。",
+    "reason": "已确认目录中的摘要对应目标题名和ID，本地与仓库均无PDF。摘要报告168名特纳综合征患者的耳病患病情况及永久性听损，主要为临床危险因素与监测；患者教育是结论中的综合预防建议，非已实施或独立分析的教育内容。作者缺失且摘要末尾截断，文献资格不明，但已报告的核心研究设计支持摘要层面E03排除。",
+    "evidence_basis": "ABSTRACT_MISSING_PDF",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "pdf_content_status": "MISSING_PDF",
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要的目的、回顾性方法、耳病与听损结果以及预防建议"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "本地ZIP及GitHub文献目录均无PDF；使用同ID目录原始摘要及metadata.json核对",
+      "source_id": null
+    },
+    "review_status": "模型摘要初筛；摘要末尾截断；全文未取得；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 148,
+    "id": "CNKI-JNL-00993",
+    "title": "《中华聋哑协会成立纪念特刊》",
+    "I1": "否",
+    "I2": "是",
+    "I3": "不明",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "中华聋哑协会成立纪念特刊馆藏实物介绍。",
+    "reason": "单页图片展示馆藏纪念特刊及简短来源说明，提供历史资料线索，却未对聋教育制度、课程、教学或学习开展独立研究或论证。该记录本身是馆藏文物图录式介绍，而不是对纪念特刊的学术研究。依据文献资格E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "纪念特刊照片、署名及简短馆藏说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "《中华聋哑协会成立纪念特刊》",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 149,
+    "id": "CNKI-JNL-01000",
+    "title": "贴近特殊教育实际 提供有效专业支持——《特殊儿童教育指导手册》简介",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "特殊儿童教育指导手册丛书介绍。",
+    "reason": "页面标题明确为手册简介，描述不同特殊儿童指导手册的编写背景、内容与用途，配丛书封面。该条目是出版物介绍而不是指南正文或独立学术分析，不能因手册面向特殊教育而直接认定为听障教育研究。按文献资格E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "丛书封面、简介标题与编写特点介绍"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "贴近特殊教育实际 提供有效专业支持——《特殊儿童教育指导手册》简介",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 150,
+    "id": "CNKI-JNL-01027",
+    "title": "福建省三明市特殊教育学校(三明市特殊教育资源与指导中心) 有爱无碍 快乐成长",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "福建省三明市特殊教育学校及资源指导中心办学介绍。",
+    "reason": "单页以学校名称、办学理念、学生训练和活动照片及办学概况为主体，属于机构宣传介绍。没有独立研究问题、教学案例分析或学术论证。虽有教育服务信息，仍不符合学术论文资格，按E12排除；不由学校名称推断听障专项内容。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校标题、办学概况和活动图片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "福建省三明市特殊教育学校(三明市特殊教育资源与指导中心) 有爱无碍 快乐成长",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 151,
+    "id": "CNKI-JNL-01032",
+    "title": "老年性聋患者认知功能障碍及影响因素研究",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E06",
+    "U_codes": [],
+    "study_content": "老年性聋患者临床认知功能障碍的横断面比较。",
+    "reason": "仓库摘要对应题名、作者及ID，未取得目标PDF。报告117名老年性聋患者与97名对照的MoCA测验及听损程度关联，研究目的与主要测量为临床认知功能和影响因素，并非学习、语言经验或教育过程。摘要在单因素结果处截断，未推测缺失内容；按明确研究设计作E06摘要排除。",
+    "evidence_basis": "ABSTRACT_MISSING_PDF",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "pdf_content_status": "MISSING_PDF",
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要目的、横断面设计、MoCA及听力损失相关性结果"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "本地ZIP及GitHub文献目录均无PDF；使用同ID目录原始摘要及metadata.json核对",
+      "source_id": null
+    },
+    "review_status": "模型摘要初筛；摘要末尾截断；全文未取得；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 152,
+    "id": "CNKI-JNL-01097",
+    "title": "从聋生陈大和聋校毕业证书看武汉聋教育历史",
+    "I1": "不明",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "UNCERTAIN",
+    "primary_E": null,
+    "U_codes": [
+      "U08"
+    ],
+    "study_content": "借1954年聋校毕业证书梳理武汉聋教育及学校沿革。",
+    "reason": "正文以馆藏毕业证书为引子，具体梳理武昌聋哑学校从创办、招生、迁址、停复办、公办转制至职业教育及康复教育发展的历程。具有独立聋教育史内容，但属于特教文物背后的故事栏目，学术论文资格尚不能确认；并非仅围绕个人生平，保留U08。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U08"
+    ],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "毕业证书馆藏背景、聋校1932年以来制度与办学沿革"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "从聋生陈大和聋校毕业证书看武汉聋教育历史",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 153,
+    "id": "CNKI-JNL-01112",
+    "title": "黑龙江省教育厅、黑龙江省残联共建绥化学院特殊教育学院签约仪式",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "黑龙江省教育厅、省残联共建绥化学院特殊教育学院签约仪式报道。",
+    "reason": "两页图文报道签约过程、领导讲话、教师培养及特殊教育发展支持事项，并配仪式照片。该材料为新闻事件报道及政策合作宣传，而非独立学术分析；也未形成听障专项教育研究。按资格优先原则E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "签约仪式报道标题、现场照片和讲话"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "政策合作讲话、签约及活动报道"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "黑龙江省教育厅、黑龙江省残联共建绥化学院特殊教育学院签约仪式",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 154,
+    "id": "CNKI-JNL-01173",
+    "title": "医学听障生随专业就读融合教育支持服务体系建设研究——以滨州医学院为例",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D03",
+      "D05",
+      "D06",
+      "D07",
+      "D09"
+    ],
+    "L_level": 5,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "滨州医学院首批医学听障本科生随专业就读的融合支持服务体系探索。",
+    "reason": "目标论文明确以首批8名口腔医学技术专业听障生为背景，独立分析融合支持体系，提出同伴辅导、手语培训、学习资源中心、个别化教育计划、课程考核及实时字幕等具体设计。教育与听障为核心主题，符合I1至I4。论文主要是实践体系探索，不把提出的方案视为已验证干预效果。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "题名作者、期刊教育研究栏目、8名听障生背景及研究目标"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "同伴机制、个别化课程、手语服务及辅助教学具体方案"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "医学听障生随专业就读融合教育支持服务体系建设研究——以滨州医学院为例",
+      "reason": "目标论文位于PDF第1页下部及第2页，题名作者对应；相邻论文不构成错配",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；正文文本核查及首页目视确认；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 155,
+    "id": "CNKI-JNL-01211",
+    "title": "余敦清与80年代公派赴美进修聋教育的故事",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D05",
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "余敦清公派赴美进修聋教育的个人经历及照片。",
+    "reason": "文章以余敦清的个人学习、工作和出国进修经历为主，属于特教文物背后的故事栏目；第二页为历史留学生合影及编辑部信息。虽有聋教育师资发展史背景，但个人事迹回顾为主体，按明确排除人物传记的补充规则及E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "人物经历叙述与进修故事栏目"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "留学生历史合影及图片说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "余敦清与80年代公派赴美进修聋教育的故事",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 156,
+    "id": "CNKI-JNL-01255",
+    "title": "吴燕生与历史上的“北平市立聋哑学校”",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D08"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "吴燕生的生平、从事聋教育及北平市立聋哑学校创办经历。",
+    "reason": "正文主要以吴燕生个人生平、学习、任职、办学活动及贡献串联叙事，配人物照片；末段介绍馆藏学校概况的史料价值。虽有聋校发展及师资信息，文章整体为人物故事，未独立展开学校制度的学术研究。按人物传记不纳入及E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "人物生平叙述、办学经历及馆藏学校概况说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "吴燕生与历史上的“北平市立聋哑学校”",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 157,
+    "id": "CNKI-JNL-01263",
+    "title": "让每个生命活出丰盛——江苏省泰州市特殊教育学校校本课程建设成果巡礼",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "泰州市特殊教育学校校本课程建设成果巡礼。",
+    "reason": "页面以校本课程理念、特色活动与课程成果照片展示学校实践，属于办学成果巡礼式宣传。未形成独立学术研究或听障专项教学分析。教育实践信息可作为背景资料，但本条目资格不符，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "校本课程成果巡礼标题、课程理念及活动图片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "让每个生命活出丰盛——江苏省泰州市特殊教育学校校本课程建设成果巡礼",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 158,
+    "id": "CNKI-JNL-01264",
+    "title": "为孩子一生的成长奠基——云南省玉溪市特殊教育学校简介",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "玉溪市特殊教育学校办学简介。",
+    "reason": "单页图文介绍学校办学条件、学生情况、师资与活动，标题明确为学校简介，主要目的为机构展示。没有独立研究问题、分析方法或论证。不能由残疾学生受教育事实推断为学术教育研究，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校简介标题、概况及活动照片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "为孩子一生的成长奠基——云南省玉溪市特殊教育学校简介",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 159,
+    "id": "CNKI-JNL-01269",
+    "title": "华东师范大学教育康复学专业介绍",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "华东师范大学教育康复学专业介绍。",
+    "reason": "单页为高等特殊教育专业介绍栏目，说明学科发展、培养方向、专业建设及学术交流，配活动照片。属于院系专业简介，非独立教育研究论文。即使相关专业涉及听障康复，也不能由专业名称推断专项学术分析。按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "高等特殊教育专业介绍栏目、培养与学科建设说明"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "华东师范大学教育康复学专业介绍",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 160,
+    "id": "CNKI-JNL-01283",
+    "title": "爱是特教学生成长的基石",
+    "I1": "是",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D01",
+      "D02",
+      "D03",
+      "D07"
+    ],
+    "L_level": 3,
+    "decision": "INCLUDE",
+    "primary_E": null,
+    "U_codes": [],
+    "study_content": "特教教师关于爱的教育的实践论述，含独立聋班数学语言教学案例。",
+    "reason": "正文讨论多类残障学生，但第2页独立分析聋生加法文字题理解困难，比较动画演示与文字变式任务，指出仅靠直观演示不能解决词义理解，提出词语音形义、同义词替换与手语讲解策略。符合混合群体中听障专项教学分析。按期刊教学实践论述纳入，不将个案经验视为控制实验。",
+    "evidence_basis": "PDF_TEXT",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "INCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "中国德育期刊第一线栏目、文章教学实践论述及其他残疾案例"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "聋班数学文字题、直观演示局限及手语词义教学分析"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "爱是特教学生成长的基石",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；正文文本核查及首页目视确认；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 161,
+    "id": "CNKI-JNL-01298",
+    "title": "老年性聋患者近亲属心理健康状况及其影响因素的研究",
+    "I1": "是",
+    "I2": "是",
+    "I3": "否",
+    "I4": "否",
+    "D_codes": [],
+    "L_level": 2,
+    "decision": "EXCLUDE",
+    "primary_E": "E09",
+    "U_codes": [],
+    "study_content": "老年性聋患者近亲属心理健康及影响因素。",
+    "reason": "已确认目录摘要与题名、作者和ID一致，未取得PDF。157例近亲属采用SCL-90测量心理健康，教育程度作为心理评分的相关因素之一，与年龄、睡眠及患者听力情况共同分析；研究结局并非教育、学习或家庭教学支持。摘要末尾截断，不推定最终回归结果，按已明确的变量作用作摘要排除。",
+    "evidence_basis": "ABSTRACT_MISSING_PDF",
+    "decision_stage": "ABSTRACT_SCREENING",
+    "fulltext_decision": "UNCERTAIN",
+    "fulltext_U_codes": [
+      "U01"
+    ],
+    "pdf_content_status": "MISSING_PDF",
+    "evidence": [
+      {
+        "source_id": "ABSTRACT",
+        "supports": "摘要目的、心理量表、相关因素分析及教育程度的变量角色"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "UNCERTAIN",
+      "pdf_title": null,
+      "reason": "本地ZIP及GitHub文献目录均无PDF；使用同ID目录原始摘要及metadata.json核对",
+      "source_id": null
+    },
+    "review_status": "模型摘要初筛；摘要末尾截断；全文未取得；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 162,
+    "id": "CNKI-JNL-01331",
+    "title": "福建省三明市特殊教育学校 有爱无碍,快乐成长",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "福建省三明市特殊教育学校办学概况与宣传展示。",
+    "reason": "页面标有广告，主体为办学历史、机构概况、活动照片和教育成果介绍；并未开展独立学术研究。与同校其他宣传材料可能存在内容重叠，但未完成库内重复证据核验，故不使用E13，按明确非学术体裁E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "广告标记、学校概况及活动照片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "福建省三明市特殊教育学校 有爱无碍,快乐成长",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 163,
+    "id": "CNKI-JNL-01389",
+    "title": "南京师范大学出版社",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "南京师范大学出版社托育活动资源广告。",
+    "reason": "页面明确标注广告，呈现出版社联合推出的托育活动资源、产品图片及推广信息。清单题名为出版社名称，页面将其作为发布机构，实际宣传标题为2–3岁托育活动资源；对应的是广告条目而非论文。按E12排除，不将产品介绍当作独立学术研究。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "广告标记、出版社名称、托育资源宣传标题及产品展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "2–3岁托育活动资源",
+      "reason": "清单题名为发布出版社，页面明确标注该出版社和广告，属于该广告条目",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 164,
+    "id": "CNKI-JNL-01424",
+    "title": "尊重 挚爱 感恩 和谐——福建省厦门市特殊教育学校办学成果巡礼",
+    "I1": "否",
+    "I2": "是",
+    "I3": "是",
+    "I4": "是",
+    "D_codes": [
+      "D09",
+      "D12"
+    ],
+    "L_level": 3,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "福建省厦门市特殊教育学校办学成果巡礼。",
+    "reason": "两页图文展示学校教育、职业实训、艺术体育及学生成果，其中有聋生管乐队、听障毕业生等专项实例。尽管有听障教育实践信息，内容为学校办学成果宣传，未形成独立学术分析，按资格优先原则E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "学校办学成果巡礼标题、办学简介及图片"
+      },
+      {
+        "source_id": "P0002",
+        "supports": "职业实训、聋生管乐队和听障毕业生等成果展示"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "尊重 挚爱 感恩 和谐——福建省厦门市特殊教育学校办学成果巡礼",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  },
+  {
+    "sequence": 165,
+    "id": "CNKI-JNL-01494",
+    "title": "阜新市爱心启智园",
+    "I1": "否",
+    "I2": "不明",
+    "I3": "是",
+    "I4": "不明",
+    "D_codes": [],
+    "L_level": null,
+    "decision": "EXCLUDE",
+    "primary_E": "E12",
+    "U_codes": [],
+    "study_content": "阜新市爱心启智园社会组织风采展示。",
+    "reason": "页面明确为社会组织风采展示，介绍机构服务范围、儿童康复教育、人员和活动照片，功能是机构介绍而非独立学术研究。虽有康复和特殊教育服务，不足以确认听障专项教学分析；资格已明确不符，按E12排除。",
+    "evidence_basis": "PDF_VISUAL",
+    "decision_stage": "FULL_TEXT_SCREENING",
+    "fulltext_decision": "EXCLUDE",
+    "fulltext_U_codes": [],
+    "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+    "evidence": [
+      {
+        "source_id": "P0001",
+        "supports": "社会组织风采展示栏目、机构介绍及活动照片"
+      }
+    ],
+    "pdf_title_check": {
+      "status": "MATCH",
+      "pdf_title": "阜新市爱心启智园",
+      "reason": "页面题名与清单对应，允许标点及排版差异",
+      "source_id": "P0001"
+    },
+    "review_status": "模型初筛；单页或双页PDF目视核查；独立人工复核未完成",
+    "run_token": "A-manual-20261129T012647Z-146-165"
+  }
+]
