@@ -1,0 +1,211 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "assignment_groups": [],
+  "run_token": "MANUAL-20261129T0405-g62",
+  "started_at_utc": null,
+  "finished_at_utc": "2026-11-29T04:19:32.633Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/master_manifest.json",
+      "blob_sha": "5d4ed2ac7e893245e65daaa85a6fba0e6ba5a845"
+    },
+    {
+      "stage": "queue",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "results/progress_711.csv",
+      "note": "MANUAL全库增量选择；未用固定组队列；优先补充清单WOS记录；新二分类文件103个唯一ID实际覆盖已核对，与本轮无交集。"
+    },
+    {
+      "stage": "claim",
+      "status": "FAILED",
+      "error_code": "409",
+      "error_message": "首次认领SHA冲突，后续重读成功"
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "BLOCKED",
+      "note": "20篇均尝试；部分仓库PDF空响应或编码数据无法传入渲染环境，公开PDF可用6篇；12篇以原始摘要审核，2篇仅书目记录，无实质审核。"
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "OK",
+      "note": "4篇关键PDF页面目视核查；2篇PDF文本可读但截图失败；并非20篇全部目视审核。"
+    },
+    {
+      "stage": "review",
+      "status": "OK",
+      "note": "18篇实质初筛，2篇材料不足记录为待核查。独立复核未完成。"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "tool": "GitHub update_file",
+      "path": "coordination/claims.json",
+      "commit_sha": "909582eddf5f26436511d582791fa47d2461b04f",
+      "blob_sha": "06aed6a90cb655d8c0c6a2bd834f036c87ae6ec8",
+      "finished_at_utc": "2026-11-29T04:06:26.641Z",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b1"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "tool": "GitHub create_file + readback",
+      "path": "results/v4_MANUAL_MANUAL-20261129T0405-g62-b1.json",
+      "commit_sha": "72d39ae1a9a594f5e42cec7ac15f7f3f0dd5cf8b",
+      "blob_sha": "47bb9c696e47ab7ffe8da2bb925a0c8cc00eb0dc",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b1"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "tool": "GitHub update_file + readback",
+      "path": "coordination/claims.json",
+      "commit_sha": "b4c03cee86b5a18e254e55a132d50dd970af62a6",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b1"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "tool": "GitHub update_file",
+      "path": "coordination/claims.json",
+      "commit_sha": "0bd147b5b45833a3a475114f80eb2d217834f714",
+      "blob_sha": "a2b1e83d65e6588858682f103f1940bfcc73e395",
+      "finished_at_utc": "2026-11-29T04:08:18.772Z",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b2"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "tool": "GitHub create_file + readback",
+      "path": "results/v4_MANUAL_MANUAL-20261129T0405-g62-b2.json",
+      "commit_sha": "6f9f2a5a050879f59334b025a217c110168cae05",
+      "blob_sha": "1f6fa4c141a9fa8749a2d6e656c52e99180cf8eb",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b2"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "tool": "GitHub update_file + readback",
+      "path": "coordination/claims.json",
+      "commit_sha": "548ff7897e2c629eeb20517fbb9149be37cfdf58",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b2"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "tool": "GitHub update_file",
+      "path": "coordination/claims.json",
+      "commit_sha": "03a65c5a1d55ef9e6d10a85344fea19b75051bc4",
+      "blob_sha": "df9fd6bb3cb1cf5b511061642906dd5863d0d023",
+      "finished_at_utc": "2026-11-29T04:10:54.605Z",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b3"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "tool": "GitHub create_file + readback",
+      "path": "results/v4_MANUAL_MANUAL-20261129T0405-g62-b3.json",
+      "commit_sha": "f66ce02e9626e01397fec921bb8a70a89e40bcc1",
+      "blob_sha": "3f47fe9b66c8c0fae03812fee840712b6337cc71",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b3"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "tool": "GitHub update_file + readback",
+      "path": "coordination/claims.json",
+      "commit_sha": "7957c2aa0ce07f127661eccfaab50dac679f5d80",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b3"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "tool": "GitHub update_file",
+      "path": "coordination/claims.json",
+      "commit_sha": "6f2cd3cb81c80bbf5b40c0c22a28d1fa8ce6c554",
+      "blob_sha": "fbaee4d68f9d81ebd86d9428f8ebf08a483c7467",
+      "finished_at_utc": "2026-11-29T04:14:26.780Z",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b4"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "tool": "GitHub create_file + readback",
+      "path": "results/v4_MANUAL_MANUAL-20261129T0405-g62-b4.json",
+      "commit_sha": "905d573806d1ab5e42ce370ba4671bf0d9747b23",
+      "blob_sha": "c33ae8d5cb01f81059c9a4f51e77edf61601315f",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b4"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "tool": "GitHub update_file + readback",
+      "path": "coordination/claims.json",
+      "commit_sha": "b08d0dbbaf60fdc063036d4330c48908f262848e",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b4"
+    },
+    {
+      "stage": "submit",
+      "status": "FAILED",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b2",
+      "error_code": "409",
+      "error_message": "初次提交冲突，重读后成功"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b4",
+      "finished_at_utc": "2026-11-29T04:12:54.890Z",
+      "commit_sha": "875ea02255d359b7f95f9b9756313f5da553620c",
+      "blob_sha": "8619a7393c1ac1f1b7d407d145f9fbf0da0f6acc"
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "BLOCKED",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b4",
+      "error_message": "Code Mode exceeded maximum number of tool calls; released and subsequently reclaimed"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "sub_run_token": "MANUAL-20261129T0405-g62-b4",
+      "commit_sha": "30acfbc3a347e8dbc709a1dd2de055e398cfec11"
+    },
+    {
+      "stage": "sync",
+      "status": "PENDING",
+      "path": "results/progress_711.csv",
+      "blob_sha": "81baafec5e9d11e11653ffe48b0264c3c0e0d8c4",
+      "error_code": "invalid record",
+      "error_message": "V4 status coverage_errors: results/binary_decisions_original_103_20261129.json; 5 synced, 15 pending; all queues zero."
+    }
+  ],
+  "counts": {
+    "candidates": 20,
+    "claimed": 20,
+    "pdf_attempted": 20,
+    "substantive_review": 18,
+    "include": 7,
+    "exclude": 8,
+    "uncertain": 5,
+    "submitted": 20,
+    "synced": 5,
+    "incomplete": 2
+  },
+  "result_paths": [
+    "results/v4_MANUAL_MANUAL-20261129T0405-g62-b1.json",
+    "results/v4_MANUAL_MANUAL-20261129T0405-g62-b2.json",
+    "results/v4_MANUAL_MANUAL-20261129T0405-g62-b3.json",
+    "results/v4_MANUAL_MANUAL-20261129T0405-g62-b4.json"
+  ],
+  "final_status": "PARTIAL"
+}
