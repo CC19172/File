@@ -330,9 +330,9 @@
   {
     "id": "WOS-000448636300006",
     "title": "A Sustainability Perspective on the Potentialities of Being Deaf: Toward Further Reflexivity in Deaf Studies and Deaf Education",
-    "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "decision": "纳入",
+    "reason": "核对根特大学出版记录和可读期刊原文摘录。正文有专门段落讨论聋教育的演变、手语在聋教育中的地位，以及教育实践排除聋人经验造成的影响。按原文摘录判定，完整期刊正文尚未取得。",
+    "source_url": "https://openalex.org/W2786124272"
   },
   {
     "id": "WOS-000188900200197",
@@ -388,8 +388,8 @@
     "id": "WOS-000760944900005",
     "title": "Transitions Out of Early Intervention A Qualitative Investigation of Families' Experiences",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "出版社原始摘要确认采访了八名母亲，分析早期干预向学前特教转衔的焦虑、服务支持及课程经历，未报告听障儿童或听障家庭专项分析。按用户二分类口径排除，全文未取得。",
+    "source_url": "https://doi.org/10.1097/IYC.0000000000000211"
   },
   {
     "id": "CNKI-JNL-00354",
