@@ -1,0 +1,256 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T034909629Z-322-327",
+  "records": [
+    {
+      "id": "CNKI-JNL-03421",
+      "sequence": 322,
+      "title": "聋校语文教学生活化的实践与探索",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校语文课堂生活化教学的实践论述。",
+      "reason": "文章从聋生生活经验与语言文字理解的关系出发，具体分析校园观察与写句、课文情境模拟、户外观察写作、短信邮件练习及社会实践等教学实例，明确以书面语言能力和生活学习为目标。听障教育对象及具体教学内容均成立；未报告受控的教学效果测量。PDF首页下部为相邻文章，不计入证据。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "目标标题作者及上半部校园观察、语句学习教学设计"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "课文情境、户外写作、电子通信及社会实践案例"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋校语文教学生活化的实践与探索",
+        "reason": "目视核对目标题名及有署名作者，定位目标正文，附相邻条目不算错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "a4c975e6728d479a497a18d32c89b8d968eb5c6cd5825fde23da8c9d334f37d1",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，上一轮核读各目标页面，本轮重新核对第327篇三页；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:41.520Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034909629Z-322-327",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03422",
+      "sequence": 323,
+      "title": "放飞沉默的梦想——江苏省徐州市特殊教育中心办学纪实",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "徐州市特殊教育中心发展及聋健融合办学的记者纪实。",
+      "reason": "两页材料标明学校揽胜栏目，主要以采访校长教师、师生故事和办学成果介绍构成记者报道。第一部分有聋健融合幼儿园及小学班设置、个别训练等具体教育信息，但全文文体为学校纪实及宣传，非独立研究论证。按文献资格E12排除，不把报道中的升学和发展陈述当作独立研究结果。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "栏目、办学纪实题名及采访式融合教育报道"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "记者采访、师生事迹及获奖升学成果报道"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "放飞沉默的梦想——江苏省徐州市特殊教育中心办学纪实",
+        "reason": "目视核对目标题名及有署名作者，定位目标正文，附相邻条目不算错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "16226e8846385d5eac4c7509cb362790193332697a562f135362a485b94360e7",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，上一轮核读各目标页面，本轮重新核对第327篇三页；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:41.520Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034909629Z-322-327",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03424",
+      "sequence": 324,
+      "title": "班主任如何上好晨会课?",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "特殊学校班主任晨会课的经验答疑。",
+      "reason": "目标单页发表于讲述栏目下的信箱，以问答式实践建议介绍晨会内容选择、时效性、教育方法、自主性及连续性，其中有针对聋生助盲意识的情境体验示例。虽有教育案例，但整体属于编辑信箱中的经验咨询答复，而非独立学术研究文章，按E12排除；不否认实践建议的教育性质。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "信箱栏目、问句题名、晨会经验建议及聋生示例"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "班主任如何上好晨会课?",
+        "reason": "目视核对目标题名及有署名作者，定位目标正文，附相邻条目不算错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "88128a2e0a4504ae36fc46bc0cd6652f48df7eca049945c39e2051857c2dc07b",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，上一轮核读各目标页面，本轮重新核对第327篇三页；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:41.520Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034909629Z-322-327",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03438",
+      "sequence": 326,
+      "title": "共建和谐校园 共享幸福教育——江苏省江阴市特殊教育中心校掠影",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "江阴市特殊教育中心校彩页宣传介绍。",
+      "reason": "单页以学校掠影为题，说明听障、智障及学前教育学部、师生规模、校园理念、课程和荣誉，并配校舍、教师及学生职业培训、信息技术等活动照片及机构联系资料。其目的为机构形象和成果宣传，没有独立学术研究论证；按资格E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "学校掠影题名、机构概况、活动及宣传联系方式"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "共建和谐校园 共享幸福教育——江苏省江阴市特殊教育中心校掠影",
+        "reason": "目视核对目标题名及有署名作者，定位目标正文，附相邻条目不算错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "acb3c6a57f8183ccc3628f70563162369375ab9e1b8d8334993880f42c79fb02",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，上一轮核读各目标页面，本轮重新核对第327篇三页；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:41.520Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034909629Z-322-327",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03439",
+      "sequence": 327,
+      "title": "网络环境下聋生自主性学习初探",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生网络自主学习的教学策略与课堂实践。",
+      "reason": "文章论述网络环境下聋生自主学习，具体介绍校园网络资源、真实问题情境、扬州主题资料搜索实践、人机、生生和师生协作，以及每组2—3人的任务分工、自我评价与小组评价。具体教学过程与学习能力培养为核心，非单纯网络性能介绍；实践性论述未报告受控效果评价。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "目标上半部题名作者、网络教育环境及学习对象"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "真实任务、主题搜索及协作学习教学案例"
+        },
+        {
+          "source_id": "P0003",
+          "supports": "上部目标续文：协作方式、小组任务和评价策略"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "网络环境下聋生自主性学习初探",
+        "reason": "目视核对目标题名及有署名作者，定位目标正文，附相邻条目不算错配",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "bb7d58d2480736421da9cfd482bb9454ebed085f7ba96acbca44c454c6073b6a",
+      "review_status": "模型初筛；本地PDF哈希与补充清单一致，上一轮核读各目标页面，本轮重新核对第327篇三页；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:52:41.520Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T034909629Z-322-327",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
