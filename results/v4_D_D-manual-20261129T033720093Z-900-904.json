@@ -1,0 +1,282 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-manual-20261129T033720093Z-900-904",
+  "records": [
+    {
+      "sequence": 900,
+      "id": "WOS-001237834000001",
+      "title": "Association of metabolic syndrome and its components with hearing loss in low-income women: A population-based cross-sectional study",
+      "authors": "Xu, Y; Wang, GY; Wang, MX; Guo, SQ; Tu, J; Wang, JH; Ning, XJ; Li, X; Yang, D",
+      "year": "2024",
+      "formal_publication_year": 2024,
+      "online_first_year": 2024,
+      "assignment_group": "I",
+      "doi": "10.1016/j.cegh.2024.101623",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001237834000001/WOS-001237834000001.pdf",
+      "repository_pdf_blob_sha": "3f16271c349d7b485f9153b13ffefcd8048c940c",
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2213398424001192",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "代谢综合征与听力损失的流行病学关系",
+      "reason": "目标摘要明确为1448名低收入女性的横断面研究，结局是纯音测听，分析血压、血糖等因素，教育程度仅作为回归调整变量；不评估教育机会、教育学习或健康知识获取。按教育仅作协变量E09排除，仍保留全文待核。",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "目标摘要明确为1448名低收入女性的横断面研究，结局是纯音测听，分析血压、血糖等因素，教育程度仅作为回归调整变量；不评估教育机会、教育学习或健康知识获取。按教育仅作协变量E09排除，仍保留全文待核。",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S2213398424001192"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF字节可取得但本轮无法将英文PDF渲染或提取正文；公开全文未取得，已核对目标原始摘要。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始摘要替代审核，未核读PDF正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:38:30.250Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033720093Z-900-904"
+    },
+    {
+      "sequence": 901,
+      "id": "WOS-001851810200001",
+      "title": "Relationship between age-related hearing loss, phonological working memory, and global cognitive performance",
+      "authors": "Arjmandi, MK; Fridriksson, J; Ashjaei, S; Vandergriff, C; Norlund, SN; Nemati, S; Bonilha, L; Neils-Strunjas, J",
+      "year": "2026",
+      "formal_publication_year": 2026,
+      "online_first_year": 2026,
+      "assignment_group": "I",
+      "doi": "10.1016/j.heares.2026.109767",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001851810200001/WOS-001851810200001.pdf",
+      "repository_pdf_blob_sha": "cb37735d2379c1f0553532064975f0831ff55b8c",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42603510/",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "年龄相关听损与语音工作记忆、整体认知表现",
+      "reason": "目标摘要报告120名55—80岁成人完成纯音测听、非词复述及MoCA，以回归和中介模型分析听觉与认知关联。教育仅为控制变量，认知任务不是教育学习、语言发展或技能训练，主研究为非教育性认知心理，E06排除。",
+      "evidence_basis": "ABSTRACT_MISSING_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "目标摘要报告120名55—80岁成人完成纯音测听、非词复述及MoCA，以回归和中介模型分析听觉与认知关联。教育仅为控制变量，认知任务不是教育学习、语言发展或技能训练，主研究为非教育性认知心理，E06排除。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42603510/"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF读取返回空内容，公开全文未取得；原始摘要对应题名和DOI。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始摘要替代审核，未核读PDF正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:38:30.250Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033720093Z-900-904"
+    },
+    {
+      "sequence": 902,
+      "id": "WOS-001405658400001",
+      "title": "Neurovascular coupling dysfunction associated with inflammatory factors in sudden sensorineural hearing loss",
+      "authors": "Feng, CY; Li, S; Xing, CH; Xu, XM; Xu, JJ; Meng, W; Chen, YC; Che, ZG",
+      "year": "2025",
+      "formal_publication_year": 2025,
+      "online_first_year": 2025,
+      "assignment_group": "I",
+      "doi": "10.1016/j.neuroscience.2025.01.035",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001405658400001/WOS-001405658400001.pdf",
+      "repository_pdf_blob_sha": "126d7f76d6d77adc7ad0662bed3cc1464c7f7101",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/39826671/",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "突发性感音神经性听力损失的神经血管耦合机制",
+      "reason": "目标摘要报告48名患者与54名健康对照的神经影像及炎症指标关联研究，教育程度为匹配条件；目标与结局明确为临床病理机制，未测量语言学习或教育干预。按纯临床医学E03排除，非仅因涉及脑功能而排除。",
+      "evidence_basis": "ABSTRACT_MISSING_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "目标摘要报告48名患者与54名健康对照的神经影像及炎症指标关联研究，教育程度为匹配条件；目标与结局明确为临床病理机制，未测量语言学习或教育干预。按纯临床医学E03排除，非仅因涉及脑功能而排除。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39826671/"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF读取返回空内容，公开全文未取得；原始摘要对应题名和DOI。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始摘要替代审核，未核读PDF正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:38:30.250Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033720093Z-900-904"
+    },
+    {
+      "sequence": 903,
+      "id": "WOS-000616637900009",
+      "title": "Behavioural performance and self-report measures in children with unilateral hearing loss due to congenital aural atresia",
+      "authors": "Cañete, OM; Purdy, SC; Brown, CRS; Neeff, M; Thorne, PR",
+      "year": "2021",
+      "formal_publication_year": 2021,
+      "online_first_year": 2020,
+      "assignment_group": "I",
+      "doi": "10.1016/j.anl.2020.07.008",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000616637900009/WOS-000616637900009.pdf",
+      "repository_pdf_blob_sha": "7f2b05d4fd7ffee54bd444b6121cab0d9f0d86b9",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/32736886/",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "单侧听损儿童课堂聆听困难与功能表现",
+      "reason": "目标摘要报告12名单侧传导性听损儿童与15名健听对照，除听觉任务外采用LIFE测量课堂听力困难；结果具体报告噪声及集中聆听情境中课堂困难，属于实际教育情境结局，而非纯听力学检查。",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "目标摘要报告12名单侧传导性听损儿童与15名健听对照，除听觉任务外采用LIFE测量课堂听力困难；结果具体报告噪声及集中聆听情境中课堂困难，属于实际教育情境结局，而非纯听力学检查。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32736886/"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF字节可取得但本轮无法将英文PDF渲染或提取正文；公开全文未取得，已核对目标原始摘要。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始摘要替代审核，未核读PDF正文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:38:30.250Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033720093Z-900-904"
+    },
+    {
+      "sequence": 904,
+      "id": "WOS-001349558600001",
+      "title": "Challenging the norm: a critical look at deaf-hearing comparison studies in research",
+      "authors": "Holcomb, L; Hall, W; Gardiner-Walsh, SJ; Scott, J",
+      "year": "2024",
+      "formal_publication_year": 2025,
+      "online_first_year": 2024,
+      "assignment_group": "I",
+      "doi": "10.1093/jdsade/enae048",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001349558600001/WOS-001349558600001.pdf",
+      "repository_pdf_blob_sha": "cc04640e0b79c404edcacd21f38d2e801647a736",
+      "evidence_url": "https://academic.oup.com/jdsde/article-abstract/30/1/2/7875033",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋人教育研究中的聋人与健听者比较研究方法论",
+      "reason": "原始摘要说明审查20篇高被引比较研究，分析样本异质性、变量解释及听人常模偏倚对聋教育研究可靠性与伦理的影响。独立方法学分析达到L3；非教育干预成效证据。2025年卷期，2024年在线首发。已核实勘误仅更正作者姓名和摘要文字，非撤稿，DOI 10.1093/jdsade/enae057。",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "原始摘要说明审查20篇高被引比较研究，分析样本异质性、变量解释及听人常模偏倚对聋教育研究可靠性与伦理的影响。独立方法学分析达到L3；非教育干预成效证据。2025年卷期，2024年在线首发。已核实勘误仅更正作者姓名和摘要文字，非撤稿，DOI 10.1093/jdsade/enae057。",
+          "source_url": "https://academic.oup.com/jdsde/article-abstract/30/1/2/7875033"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF字节可取得但本轮无法将英文PDF渲染或提取正文；公开全文未取得，已核对目标原始摘要。",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始摘要替代审核，未核读PDF正文。勘误DOI 10.1093/jdsade/enae057 已核对。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:38:30.250Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T033720093Z-900-904"
+    }
+  ]
+}
