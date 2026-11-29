@@ -16,3 +16,7 @@ coordination/claims.json 格式：{"schema_version":1,"claims":{ "<文献ID>":{"
 5. 本协议是所有参与任务遵守的协作式租约，不是GitHub服务器对结果文件的强制事务锁。既有运行未加载协议、人工编辑、租约过期或跨文件非原子提交仍有风险；必须做结果提交前后检查。不得声称绝对消除冲突。
 ## 统计和终止
 每轮按最新manifest ID对账，报告总数、未审核、UNCERTAIN、冲突、明确INCLUDE/EXCLUDE、摘要已裁决但全文待核（单独统计、不重复相加）、认领中数量及剩余待处理。明确纳排不可把UNCERTAIN算作完成；CSV与批次不同步需注明。若全仓对账受限，报告统计范围和未知数，不编造；对账可分组读取，不能仅靠固定711或旧CSV。全库无可推进记录时报告真实阻碍及未解决ID，保持定期检查新增材料/规则/清单，无变化不写入或重复报告。
+
+
+## 审核模型与执行来源追溯（必填）
+从本规则生效起，每条新审核、补审和修订JSON记录必须添加 reviewer_provider（实际模型提供方，如 OpenAI、Alibaba；未知填 UNKNOWN）、reviewer_platform（实际入口/环境，如 ChatGPT_WEB、ChatGPT_TASK、ChatGPT_APP、API、LOCAL、OTHER；不明填 UNKNOWN）、reviewer_model（实际审核模型公开名称或运行环境明确提供的模型ID；不明填 UNKNOWN）、reviewer_model_version（可核实的版本/快照ID，否则 UNKNOWN）、reviewer_at_utc（实际审核时间，ISO 8601 UTC）、reviewer_worker（协作任务代号，非协作任务可填 MANUAL 或 UNKNOWN）、reviewer_run_token（实际运行标识，如无填 UNKNOWN）。区分作出纳排决定的模型与仅负责上传或同步的工具；多模型协作另以 reviewer_contributors 数组如实记录角色和来源。不得根据任务名、产品名、计划、旧记录猜测模型版本；ChatGPT 定时任务不能自动标为网页版手动审核，无法确定入口则使用 UNKNOWN 或准确的 ChatGPT_TASK。平台及模型信息仅用于追溯，不改变纳排标准或证据等级。修订保留原决定及原审核者信息，不用新模型覆盖历史来源。上传、同步历史结果不等于重新审核；未知历史字段保留缺失或 UNKNOWN，不回填猜测。独立批次和累计 JSON 保留逐条字段；全量进度 CSV 可在兼容现有列的前提下追加 reviewer_provider,reviewer_platform,reviewer_model,reviewer_model_version,reviewer_at_utc,reviewer_worker,reviewer_run_token 列，按ID同步对应实际决定的来源，禁止给未审核条目填写审核模型，保留其他任务字段及最新SHA，禁止改变既有前8列顺序。每轮汇报实际审核模型及入口，无法核实则标记 UNKNOWN。提交后回读验证新增记录的来源字段；若历史结果无来源，不得以当前上传模型代替。
