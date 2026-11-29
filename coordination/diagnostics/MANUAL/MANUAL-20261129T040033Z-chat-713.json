@@ -1,0 +1,92 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "assignment_groups": [
+    "F"
+  ],
+  "run_token": "MANUAL-20261129T040033Z-chat-713",
+  "started_at_utc": "2026-11-29T04:00:33.210Z",
+  "finished_at_utc": "2026-11-29T04:02:56.673Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub connector",
+      "path": "coordination/claims.json",
+      "blob_sha": "d5e33b037974ed134ed23d90027b5d21488d429b"
+    },
+    {
+      "stage": "queue",
+      "status": "OK",
+      "path": "coordination/queues/AF.json",
+      "blob_sha": "c202d1463d399cb2e4d463c1c0d6d77b3c9f9387",
+      "note": "Results tree mismatch triggered incremental path/SHA comparison; all indexed JSON matched at claim; 98 result JSON checked at submission."
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "started_at_utc": "2026-11-29T04:01:19.413Z",
+      "path": "coordination/claims.json",
+      "blob_sha": "9a8f4af354689fbd5c57494ff28996c518c2e96a",
+      "commit_sha": "ccf7ca9d30ffb91703e2426c578a7ac6005259d1"
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "OK",
+      "note": "Repository raw PDF unavailable (curl DNS resolution failure and web DisabledError). Publisher version of record obtained by DOI; repository byte equivalence unverified.",
+      "path": "https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/s12889-025-22146-z"
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "OK",
+      "note": "Publisher PDF pages 1,3–7 viewed; tables 1–4 checked; not all 12 pages viewed."
+    },
+    {
+      "stage": "review",
+      "status": "OK",
+      "finished_at_utc": "2026-11-29T04:02:23.606Z"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_MANUAL_MANUAL-20261129T040033Z-chat-713.json",
+      "blob_sha": "e8b2ef2ca4b5c453588f2d24217660d2d77bbe80",
+      "commit_sha": "86a01fa4e68f3f27bd03ab4065ba99d7dc36421d"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "blob_sha": "f6547402918707eb8016456b9977610f5ffe07ec",
+      "commit_sha": "8d3fcfd0d3887950a59647a16640c76d86d7ca9f"
+    },
+    {
+      "stage": "sync",
+      "status": "OK",
+      "finished_at_utc": "2026-11-29T04:02:39.781Z",
+      "path": "results/progress_711.csv",
+      "blob_sha": "e01b20c4ed8a277c95538e6f24cb83358f934588"
+    }
+  ],
+  "counts": {
+    "candidates": 1,
+    "claimed": 1,
+    "pdf_attempted": 1,
+    "substantive_review": 1,
+    "include": 1,
+    "exclude": 0,
+    "uncertain": 0,
+    "submitted": 1,
+    "synced": 1,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_MANUAL_MANUAL-20261129T040033Z-chat-713.json"
+  ],
+  "final_status": "SUCCESS",
+  "note": "Manual single-document batch chosen due to no assigned group and limited execution budget. No automation changes."
+}
