@@ -1,0 +1,128 @@
+{
+  "worker": "D",
+  "version": 1,
+  "run_token": "D-20261129T020933064Z-se5wu2kg",
+  "order": "descending",
+  "revision_basis": "稳定ID首次审核",
+  "base_commit": "eb684dc7d00e0c1f6e98ce2e937473ae381d0458",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T02:10:26.811Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261129T020933064Z-se5wu2kg",
+      "sequence": 299,
+      "id": "CNKI-JNL-03295",
+      "title": "让语文课堂充满愉悦",
+      "authors": "陈玉杰",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "让语文课堂充满愉悦",
+        "source_id": "P1",
+        "reason": "扫描首页题名与署名对应清单"
+      },
+      "pdf_authors": "陈玉杰",
+      "pdf_issue": "《现代特殊教育》2011年第12期",
+      "doi": null,
+      "pdf_doi_status": "核读页面及清单未见DOI",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03295/CNKI-JNL-03295.pdf",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "作者针对聋校语文课堂讨论如何营造愉悦学习环境，并独立分析图片、实物和多媒体如何呈现课文情境，举《曼谷的小象》及识字教学等例子，联系课堂参与和学习兴趣。所述表现为教师实践观察。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence_basis": "PDF_VISUAL",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "题名署名、聋校语文课堂及课例"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "页下续文的课堂参与和教学方式"
+        }
+      ],
+      "review_status": "目标全文为PDF第1–2页，第2页仅读目标续文；无关键图表或不可读目标页。独立复核未完成。"
+    },
+    {
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T02:10:26.811Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261129T020933064Z-se5wu2kg",
+      "sequence": 298,
+      "id": "CNKI-JNL-03294",
+      "title": "湖南省特教学校师资编制现状及建议",
+      "authors": "傅朝晖;朱永久;谷柳",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "湖南省特教学校师资编制现状及建议",
+        "source_id": "P1",
+        "reason": "扫描首页题名与署名对应清单"
+      },
+      "pdf_authors": "傅朝晖;朱永久;谷柳",
+      "pdf_issue": "《现代特殊教育》2011年第12期",
+      "doi": null,
+      "pdf_doi_status": "核读页面及清单未见DOI",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03294/CNKI-JNL-03294.pdf",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "37所特校的问卷研究汇总了各类学生及班级。作者说明跨部门任教使实际聋生师生比无法单列，但表3仍对聋生部或普通学校附设特教聋生班提出具体编制建议，并区分其他类别。听障专项的资源配置建议达到L3。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence_basis": "PDF_VISUAL",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "调查对象、方法及表1"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "跨部门任教限制及表3聋生班编制建议"
+        },
+        {
+          "source_id": "P3",
+          "pdf_page": 3,
+          "supports": "页下续文的编制管理建议"
+        }
+      ],
+      "review_status": "目标全文为PDF第1–3页，第3页仅读目标续文；目视核查表1–3，无不可读目标页。独立复核未完成。"
+    }
+  ]
+}
