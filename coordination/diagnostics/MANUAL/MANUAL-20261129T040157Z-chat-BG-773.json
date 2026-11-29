@@ -1,0 +1,101 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "assignment_groups": [
+    "G"
+  ],
+  "run_token": "MANUAL-20261129T040157Z-chat-BG-773",
+  "started_at_utc": "2026-11-29T04:01:57.268Z",
+  "finished_at_utc": "2026-11-29T04:04:23.513Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/claims.json",
+      "blob_sha": "9a8f4af354689fbd5c57494ff28996c518c2e96a",
+      "finished_at_utc": "2026-11-29T04:01:57.268Z"
+    },
+    {
+      "stage": "queue",
+      "status": "OK",
+      "tool": "GitHub fetch_file and directory metadata",
+      "path": "coordination/queues/BG.json",
+      "blob_sha": "ea3d95c23f0dd0d9f4115a0c9863fd614ea045d0",
+      "finished_at_utc": "2026-11-29T04:01:57.268Z"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "blob_sha": "e763d54d3b0cf1b9f4eead32b5ae75edf9546642",
+      "commit_sha": "bc4333d744259899a2b276a60c5c1b6bc5fad6aa",
+      "started_at_utc": "2026-11-29T04:02:12.181Z"
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "OK",
+      "tool": "GitHub fetch_file base64",
+      "path": "supplements/pending-20261129-092640/materials/WOS-001429958300001/WOS-001429958300001.pdf",
+      "blob_sha": "ffb390c0b4f7d7bd1f8cb9c28c5f96aaddbd52e8",
+      "error_message": "Raw URL DisabledError, container download URL not viewed, curl DNS failure; university PDF 403, publisher PDF inaccessible. GitHub returned base64 PDF bytes."
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "BLOCKED",
+      "error_code": "PDF_TRANSFER_UNAVAILABLE",
+      "error_message": "PDF bytes could not be transferred to rendering environment; no PDF pages or figures inspected."
+    },
+    {
+      "stage": "review",
+      "status": "OK",
+      "tool": "GitHub original abstract and publisher/university verification",
+      "path": "supplements/pending-20261129-092640/materials/WOS-001429958300001/abstract.txt",
+      "blob_sha": "2de095b9403fcf2482b51122b5a31a2e581c42d8",
+      "finished_at_utc": "2026-11-29T04:03:47.855Z"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_MANUAL_MANUAL-20261129T040157Z-chat-BG-773.json",
+      "commit_sha": "00727176fd67282d7e8bb7616dc08711839c4616",
+      "blob_sha": "12b2bf7716af62946c8036ea5616781414525016"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "commit_sha": "f97809739367c0ab8947f56319970546dd43a461",
+      "blob_sha": "9b474312309b85b10e2c858fd687ace96c3fab16",
+      "error_code": "409_RETRIED_SUCCESSFULLY",
+      "finished_at_utc": "2026-11-29T04:04:01.735Z"
+    },
+    {
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv",
+      "blob_sha": "5a767b9951b6bf267f6f528949aa39ada0f44782",
+      "finished_at_utc": "2026-11-29T04:04:23.513Z"
+    }
+  ],
+  "counts": {
+    "candidates": 1,
+    "claimed": 1,
+    "pdf_attempted": 1,
+    "substantive_review": 1,
+    "include": 0,
+    "exclude": 0,
+    "uncertain": 1,
+    "submitted": 1,
+    "synced": 1,
+    "incomplete": 1
+  },
+  "result_paths": [
+    "results/v4_MANUAL_MANUAL-20261129T040157Z-chat-BG-773.json"
+  ],
+  "final_status": "PARTIAL"
+}
