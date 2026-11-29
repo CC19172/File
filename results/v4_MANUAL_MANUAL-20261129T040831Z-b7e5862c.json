@@ -1,0 +1,799 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040831Z-b7e5862c",
+  "records": [
+    {
+      "id": "WOS-001866233500001",
+      "sequence": 804,
+      "title": "Bridging the policy-practice gap: A call for urgent early intervention and early education South African policy reform for children who are deaf or hard-of-hearing",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以学术政策分析梳理南非听障幼儿早期干预和早期教育制度，具体检查课程政策与执行衔接问题，提出可操作的政策服务路径",
+      "reason": "以学术政策分析梳理南非听障幼儿早期干预和早期教育制度，具体检查课程政策与执行衔接问题，提出可操作的政策服务路径。",
+      "evidence": [
+        {
+          "source_id": "P2",
+          "page": 2,
+          "quote": "k for children from birth to 4 years and the Curriculum Assessment Policy Statement (CAPS) Foundation Phase inclusive of Grade R (Department of Basic Education [DBE], ",
+          "supports": "以学术政策分析梳理南非听障幼儿早期干预和早期教育制度，具体检查课程政策与执行衔接问题，提出可操作的政策服务路径。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Bridging the policy-practice gap: A call for urgent early intervention and early education South African policy reform for children who are deaf or hard-of-hearing",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页政策依据、实施分析与路径。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001785606300001",
+      "sequence": 803,
+      "title": "Exploring social isolation in adolescents who are deaf or hard of hearing: professionals' perspectives",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "访谈服务听障青少年的专业人员，独立分析从小学升入中学时的社会孤立、交流与学校支持，并讨论具体的入学转衔安排",
+      "reason": "访谈服务听障青少年的专业人员，独立分析从小学升入中学时的社会孤立、交流与学校支持，并讨论具体的入学转衔安排。",
+      "evidence": [
+        {
+          "source_id": "P8",
+          "page": 8,
+          "quote": "transition period from primary to high school. A pro­ fessional emphasised the need for ongoing support, stating: “We’ve got to k",
+          "supports": "访谈服务听障青少年的专业人员，独立分析从小学升入中学时的社会孤立、交流与学校支持，并讨论具体的入学转衔安排。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Exploring social isolation in adolescents who are deaf or hard of hearing: professionals' perspectives",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、4–12页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-000837876300006",
+      "sequence": 802,
+      "title": "Early Intervention, Parent Talk, and Pragmatic Language in Children With Hearing Loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "纵向跟踪124名双侧听损儿童，以语用清单重复评价语言发展，分析早期干预及家长语言输入与儿童会话能力的关系",
+      "reason": "纵向跟踪124名双侧听损儿童，以语用清单重复评价语言发展，分析早期干预及家长语言输入与儿童会话能力的关系。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": " skills were evaluated annually by using the Pragmatics Checklist. RESULTS: The children’s pragmatic skills increased signiﬁcantly with age. Higher l",
+          "supports": "纵向跟踪124名双侧听损儿童，以语用清单重复评价语言发展，分析早期干预及家长语言输入与儿童会话能力的关系。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Early Intervention, Parent Talk, and Pragmatic Language in Children With Hearing Loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页设计及正文方法和纵向结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001053234100001",
+      "sequence": 801,
+      "title": "Retrospective assessment of the impact of an education specialist on the care of children with hearing loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "分析儿科听损门诊教育专员的转介、服务及家长反馈，包括协助制定或修订特殊教育计划，独立报告听障儿童教育支持",
+      "reason": "分析儿科听损门诊教育专员的转介、服务及家长反馈，包括协助制定或修订特殊教育计划，独立报告听障儿童教育支持。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ommon reasons for referral included need for special education plans to accommodate their hearing deficit (32) or family request to support for revision",
+          "supports": "分析儿科听损门诊教育专员的转介、服务及家长反馈，包括协助制定或修订特殊教育计划，独立报告听障儿童教育支持。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Retrospective assessment of the impact of an education specialist on the care of children with hearing loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页样本与服务结果及正文分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001124423200004",
+      "sequence": 800,
+      "title": "The Association Between Family Resources and Language Among Young Children Who are Deaf and Hard of Hearing",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对双侧听损儿童进行接受和表达性语言测评，分析家庭成长支持及其他资源与发展结果，儿童语言发展为独立主题",
+      "reason": "对双侧听损儿童进行接受和表达性语言测评，分析家庭成长支持及其他资源与发展结果，儿童语言发展为独立主题。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "uage measurement visit. Assessments measured receptive and expressive language, nonverbal IQ (NVIQ), and adaptive functioning. Results: Among the 85 children incl",
+          "supports": "对双侧听损儿童进行接受和表达性语言测评，分析家庭成长支持及其他资源与发展结果，儿童语言发展为独立主题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The Association Between Family Resources and Language Among Young Children Who are Deaf and Hard of Hearing",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页方法及正文家庭资源分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001224079000001",
+      "sequence": 799,
+      "title": "Australian families of deaf and hard of hearing children: Are they using sign?",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "分析澳大利亚州级资料库997个听障儿童家庭的澳大利亚手语使用及相关因素，直接研究早期家庭手语输入与干预背景",
+      "reason": "分析澳大利亚州级资料库997个听障儿童家庭的澳大利亚手语使用及相关因素，直接研究早期家庭手语输入与干预背景。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "Methods: We analysed the enrolment data from 997 families who participated in an Australian statewide hearing loss databank between 2012 and ",
+          "supports": "分析澳大利亚州级资料库997个听障儿童家庭的澳大利亚手语使用及相关因素，直接研究早期家庭手语输入与干预背景。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Australian families of deaf and hard of hearing children: Are they using sign?",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页目的和样本及正文分组结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001493212100007",
+      "sequence": 798,
+      "title": "Aberrant static and dynamic functional network connectivity in patients with noise-induced hearing loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E06",
+      "U_codes": [],
+      "study_content": "运用静息态影像比较噪声性听损患者与对照的静态和动态脑网络特征",
+      "reason": "运用静息态影像比较噪声性听损患者与对照的静态和动态脑网络特征。分析对象为神经影像机制，未评价学习、教育或行为训练。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "Original Article Aberrant static and dynamic functional network connectivity in patients with noise-induced hearing loss Ranran Huang 1, Aijie Wang 1, Yunxin Li",
+          "supports": "运用静息态影像比较噪声性听损患者与对照的静态和动态脑网络特征。分析对象为神经影像机制，未评价学习、教育或行为训练。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Aberrant static and dynamic functional network connectivity in patients with noise-induced hearing loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页身份与研究目的及正文成像分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001469859300001",
+      "sequence": 797,
+      "title": "Non-adherence to antidiabetic medications and associated factors among adult type 2 diabetes mellitus patients in Northeast Ethiopia: institutional based cross-sectional study",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E01",
+      "U_codes": [],
+      "study_content": "调查埃塞俄比亚2型糖尿病成人的抗糖尿病用药依从性及相关因素",
+      "reason": "调查埃塞俄比亚2型糖尿病成人的抗糖尿病用药依从性及相关因素。受教育程度为一般人群预测因素，未分析听障人群或教育。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "sa Primary Hospital. Participants A total of 327 adult type 2 DM patients receiving follow-­up care were included. Participants were selected proportionally ",
+          "supports": "调查埃塞俄比亚2型糖尿病成人的抗糖尿病用药依从性及相关因素。受教育程度为一般人群预测因素，未分析听障人群或教育。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Non-adherence to antidiabetic medications and associated factors among adult type 2 diabetes mellitus patients in Northeast Ethiopia: institutional based cross-sectional study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001718604200001",
+      "sequence": 796,
+      "title": "Integrating mental health assessment and intervention into cleft care: a prospective cohort study from a tertiary clinic in India",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "腭裂门诊队列研究精神健康筛查与临床随访，听损作为伴随状态与留存关联分析",
+      "reason": "腭裂门诊队列研究精神健康筛查与临床随访，听损作为伴随状态与留存关联分析。结果中没有独立的听障教育活动或语言发展分析。",
+      "evidence": [
+        {
+          "source_id": "P8",
+          "page": 8,
+          "quote": "ding 63 (30.0) 18 (18.7) 17 (31.5) 28 (46.7) Hearing impairment Yes 116 (55.2) 54 (56.3) 33 (61.1) 29 (48.3) χ2 = 1.48 (0.48) No 94 (44.8) 42 (43.7) 21",
+          "supports": "腭裂门诊队列研究精神健康筛查与临床随访，听损作为伴随状态与留存关联分析。结果中没有独立的听障教育活动或语言发展分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Integrating mental health assessment and intervention into cleft care: a prospective cohort study from a tertiary clinic in India",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、7–11页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001930693500001",
+      "sequence": 795,
+      "title": "Public Awareness of Disability Support Services and Support for Disability-Inclusive Measures in Saudi Arabia: A Cross-Sectional Online Survey",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "调查公众对残障支持及包容措施的知晓与认可度",
+      "reason": "调查公众对残障支持及包容措施的知晓与认可度。听损用于区分受访者熟悉的障碍类型，结果没有对听障教育政策、资源或培训进行专项分析。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "ontact with a family member, and among those most familiar with hearing impairment (β = −0.086, 95% CI −0.161 to −0.011, p = 0.024), compared with those familiar with",
+          "supports": "调查公众对残障支持及包容措施的知晓与认可度。听损用于区分受访者熟悉的障碍类型，结果没有对听障教育政策、资源或培训进行专项分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Public Awareness of Disability Support Services and Support for Disability-Inclusive Measures in Saudi Arabia: A Cross-Sectional Online Survey",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、6、11–13页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001219515700001",
+      "sequence": 794,
+      "title": "The error patterns of phonemes in children with prelingual hearing loss: A comparison between hearing aid and cochlear implant users",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E04",
+      "U_codes": [],
+      "study_content": "研究以单音节听辨测试比较助听器与人工耳蜗儿童的音素辨认错误",
+      "reason": "研究以单音节听辨测试比较助听器与人工耳蜗儿童的音素辨认错误。教育中心为样本来源，测试比较的是给定声压下的临床言语识别表现。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ition. Another limitation to consider is the presentation sound pressure level used in this study, which was set at 70dBHL. Though this was chosen to enhance spee",
+          "supports": "研究以单音节听辨测试比较助听器与人工耳蜗儿童的音素辨认错误。教育中心为样本来源，测试比较的是给定声压下的临床言语识别表现。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The error patterns of phonemes in children with prelingual hearing loss: A comparison between hearing aid and cochlear implant users",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4页目的、测试与讨论。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001619290000002",
+      "sequence": 793,
+      "title": "The acceptability of virtual diabetes self-management education and support (DSMES) in type 2 diabetes: An explorative qualitative study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D07",
+        "D10"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "虚拟糖尿病自我管理教育的访谈结果单独呈现听损教育者与听损学员的沟通适配实例，分析缩短听觉距离与静音后获得口译协助等具体教学可及性机制",
+      "reason": "虚拟糖尿病自我管理教育的访谈结果单独呈现听损教育者与听损学员的沟通适配实例，分析缩短听觉距离与静音后获得口译协助等具体教学可及性机制。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": " virtual programmes which helped accommodate attendees with hearing impairment: “I have some hearing loss and I wear hearing aids and simply not having that dista",
+          "supports": "虚拟糖尿病自我管理教育的访谈结果单独呈现听损教育者与听损学员的沟通适配实例，分析缩短听觉距离与静音后获得口译协助等具体教学可及性机制。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The acceptability of virtual diabetes self-management education and support (DSMES) in type 2 diabetes: An explorative qualitative study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、4–5页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001630577300001",
+      "sequence": 792,
+      "title": "Advancing inclusive practices in higher education: insights from Indonesia's approach to disability support",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "混合残障高校研究提供听障学生独立案例，报告无字幕视频造成的学习障碍、转录需求及制度调整建议，满足听障专项融合教育分析",
+      "reason": "混合残障高校研究提供听障学生独立案例，报告无字幕视频造成的学习障碍、转录需求及制度调整建议，满足听障专项融合教育分析。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "ring impairment highlights the importance of subtitles or video transcriptions for understanding audiovisual materials. When a lecturer displays learning videos t",
+          "supports": "混合残障高校研究提供听障学生独立案例，报告无字幕视频造成的学习障碍、转录需求及制度调整建议，满足听障专项融合教育分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Advancing inclusive practices in higher education: insights from Indonesia's approach to disability support",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2、4、6–8页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001552495000001",
+      "sequence": 791,
+      "title": "The Impact of Cochlear Implantation in Pediatric Patients on Quality of Life: A Systematic Review and Meta-Analysis",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对儿童人工耳蜗生活质量开展系统综述及荟萃分析，把学校功能列为独立分领域，分别比较多种量表及不同组别的学校表现",
+      "reason": "对儿童人工耳蜗生活质量开展系统综述及荟萃分析，把学校功能列为独立分领域，分别比较多种量表及不同组别的学校表现。",
+      "evidence": [
+        {
+          "source_id": "P5",
+          "page": 5,
+          "quote": " age groups and developmental states. HR-QoL Relative to the School Functioning Domain School functioning was scored higher among study subjects administered the Kiddy-KI",
+          "supports": "对儿童人工耳蜗生活质量开展系统综述及荟萃分析，把学校功能列为独立分领域，分别比较多种量表及不同组别的学校表现。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The Impact of Cochlear Implantation in Pediatric Patients on Quality of Life: A Systematic Review and Meta-Analysis",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6、8–11页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001816696200003",
+      "sequence": 790,
+      "title": "Epidemiological Determinants and Health-Related Predictors of Self-Perceived Health among Community-Dwelling Older Adults Aged 65 Years and Over: Evidence from a Community-Based Study Involving 10,321 Participants",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "土耳其社区老年人调查分析自评健康的影响因素，听损和教育程度分别进入健康模型，未对听障者教育或知识学习开展独立分析",
+      "reason": "土耳其社区老年人调查分析自评健康的影响因素，听损和教育程度分别进入健康模型，未对听障者教育或知识学习开展独立分析。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": " pared to those without (76.0%) (p < 0.001). Participants with low education (79.9%) had a higher prevalence than those with medium (67.0%) or high education (6",
+          "supports": "土耳其社区老年人调查分析自评健康的影响因素，听损和教育程度分别进入健康模型，未对听障者教育或知识学习开展独立分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Epidemiological Determinants and Health-Related Predictors of Self-Perceived Health among Community-Dwelling Older Adults Aged 65 Years and Over: Evidence from a Community-Based Study Involving 10,321 Participants",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、4–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-000862874000006",
+      "sequence": 789,
+      "title": "Expressive vocabulary of school-age children with mild to moderately severe hearing loss",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "比较轻至中重度双侧听损学龄儿童与健听同龄者，通过图片命名和词义定义独立评估表达词汇，并分析其与非词复述表现的关系",
+      "reason": "比较轻至中重度双侧听损学龄儿童与健听同龄者，通过图片命名和词义定义独立评估表达词汇，并分析其与非词复述表现的关系。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "ticipated in assessments of naming pictures, defining words, and repetition of nonwords and sentences. Results of the CHL group and the CNH gro",
+          "supports": "比较轻至中重度双侧听损学龄儿童与健听同龄者，通过图片命名和词义定义独立评估表达词汇，并分析其与非词复述表现的关系。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Expressive vocabulary of school-age children with mild to moderately severe hearing loss",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页测量与设计及正文结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001775114800001",
+      "sequence": 788,
+      "title": "Family-supported hearing aid use behaviour intervention to improve outcomes in older adults at high risk for dementia (SOUND): study protocol for a randomised controlled trial",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D05",
+        "D10",
+        "D11"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究方案为老年听损与轻度认知障碍人群设计家庭参与的助听器使用干预，含教材、听损知识与助听器操作技能教学，具备实质教育设计",
+      "reason": "研究方案为老年听损与轻度认知障碍人群设计家庭参与的助听器使用干预，含教材、听损知识与助听器操作技能教学，具备实质教育设计。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "ture hearing care and intervention awareness Training on hearing loss knowledge and hearing aid use skills TAM Implementer: researchers Subjects: participants and their family caregivers Tra",
+          "supports": "研究方案为老年听损与轻度认知障碍人群设计家庭参与的助听器使用干预，含教材、听损知识与助听器操作技能教学，具备实质教育设计。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Family-supported hearing aid use behaviour intervention to improve outcomes in older adults at high risk for dementia (SOUND): study protocol for a randomised controlled trial",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、5–7、9–11页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    },
+    {
+      "id": "WOS-001336612700001",
+      "sequence": 787,
+      "title": "The influence of frailty: How the associations between modifiable risk factors and dementia vary",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "以虚弱程度分层估计听损、教育程度等独立风险因素与痴呆的关联，教育作为归因风险因素，未分析听损者教育机会、技能培养或学习",
+      "reason": "以虚弱程度分层估计听损、教育程度等独立风险因素与痴呆的关联，教育作为归因风险因素，未分析听损者教育机会、技能培养或学习。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "l, and frail) in 10 modifiable risk factors (low education, physical inactivity, central obesity, social isolation, hearing impairment, hypertension, diabetes, hig",
+          "supports": "以虚弱程度分层估计听损、教育程度等独立风险因素与痴呆的关联，教育作为归因风险因素，未分析听损者教育机会、技能培养或学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The influence of frailty: How the associations between modifiable risk factors and dementia vary",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:09:37.674243+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040831Z-b7e5862c"
+    }
+  ]
+}
