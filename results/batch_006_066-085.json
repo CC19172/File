@@ -44,7 +44,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 67,
@@ -91,7 +100,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 68,
@@ -138,7 +156,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 69,
@@ -185,7 +212,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 70,
@@ -239,7 +275,16 @@
       "source_id": "P0001"
     },
     "pdf_content_status": "TARGET_ARTICLE",
-    "pdf_page_count": 13
+    "pdf_page_count": 13,
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 71,
@@ -286,7 +331,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 72,
@@ -333,7 +387,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 73,
@@ -380,7 +443,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 74,
@@ -427,7 +499,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 75,
@@ -474,7 +555,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 76,
@@ -521,7 +611,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 77,
@@ -568,7 +667,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 78,
@@ -615,7 +723,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 79,
@@ -662,7 +779,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 80,
@@ -715,7 +841,16 @@
       83,
       85
     ],
-    "duplicate_status": "UNVERIFIED"
+    "duplicate_status": "UNVERIFIED",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 81,
@@ -768,7 +903,16 @@
       83,
       85
     ],
-    "duplicate_status": "UNVERIFIED"
+    "duplicate_status": "UNVERIFIED",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 82,
@@ -815,7 +959,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 83,
@@ -868,7 +1021,16 @@
       81,
       85
     ],
-    "duplicate_status": "UNVERIFIED"
+    "duplicate_status": "UNVERIFIED",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 84,
@@ -915,7 +1077,16 @@
       "reason": "未提供目标PDF，无法核对身份。",
       "source_id": null
     },
-    "pdf_content_status": "MISSING"
+    "pdf_content_status": "MISSING",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   },
   {
     "sequence": 85,
@@ -968,6 +1139,15 @@
       81,
       83
     ],
-    "duplicate_status": "UNVERIFIED"
+    "duplicate_status": "UNVERIFIED",
+    "reviewer_provider": "UNKNOWN",
+    "reviewer_platform": "UNKNOWN",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "UNKNOWN",
+    "reviewer_run_token": "UNKNOWN",
+    "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+    "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
   }
 ]
