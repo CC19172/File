@@ -87,8 +87,9 @@
     "id": "WOS-000252300600008",
     "title": "Accomodations for athletic training students with hearing loss",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "已核实Newsham的2008年目标期刊论文DOI、卷期及页码。公开页面显示的调查摘要属于作者另一篇2006年文章，目标无可核读摘要和正文，按证据不足口径排除。",
+    "source_url": "",
+    "candidate_source_url": "https://doi.org/10.1123/att.13.1.24"
   },
   {
     "id": "WOS-000258013300001",
@@ -309,8 +310,8 @@
     "id": "WOS-000173894600006",
     "title": "Yours, mine, and ours - Analysis with a deaf patient and a hearing analyst",
     "decision": "排除",
-    "reason": "已用完整题名提交联网检索。筛选记录中尚无能确认听障与教育直接联系的原始证据，按用户指定二分类口径排除。",
-    "source_url": ""
+    "reason": "出版社与期刊档案共同确认该文为聋人患者与健听分析师之间的精神分析。公开材料未显示教学或学习研究，按二分类口径维持排除。全文受限。",
+    "source_url": "https://www.tandfonline.com/doi/full/10.1080/00107530.2001.10746434"
   },
   {
     "id": "WOS-000201772800005",
@@ -710,7 +711,7 @@
     "id": "CNKI-JNL-04960",
     "title": "痛并快乐着",
     "decision": "排除",
-    "reason": "仓库附件虽以PDF为后缀，实际文件头是知网KDH。公开检索未匹配到郭俊峰2006年的目标文章；按证据不足时排除的二分类口径维持排除。",
+    "reason": "仓库及本地存档的PDF和CAJ均为同一知网KDH文件，未获得可读正文；公开检索未匹配到郭俊峰2006年的目标文章。按证据不足口径排除。",
     "source_url": ""
   },
   {
