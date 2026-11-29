@@ -1,0 +1,297 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-manual-20261129T032110274Z-395-391",
+  "records": [
+    {
+      "sequence": 391,
+      "id": "CNKI-JNL-04020",
+      "title": "重视对聋童进行信息素养教育",
+      "authors": "葛修娟",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04020/CNKI-JNL-04020.pdf",
+      "pdf_blob_sha": "b49d6f2fdeb8817d3ab09ac212fd3aac8f98043d",
+      "pdf_page_count": 1,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋童信息素养教育",
+      "reason": "正文以聋童信息素养培养为核心，明确提出任务驱动的合作学习及信息技术与其他学科整合，举例通过计算机板报制作、历史地理材料检索及多媒体报告学习等课堂活动培养检索、编辑、表达和自主学习能力。具有听障教育对象与具体学习任务，不是单纯设备技术。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷20页：题名作者、信息素养教育目的、任务驱动与跨学科教学实例"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "重视对聋童进行信息素养教育",
+        "reason": "可见题名、署名及刊期与清单吻合",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层及主要JPEG图层视觉核读；未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:23:38.096Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032110274Z-395-391"
+    },
+    {
+      "sequence": 392,
+      "id": "CNKI-JNL-04108",
+      "title": "花儿为什么这样红——记黑龙江省龙江县特殊教育学校优秀教师尤雅文",
+      "authors": "刘醒东",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04108/CNKI-JNL-04108.pdf",
+      "pdf_blob_sha": "0fab7f6f002ba943f54e81e00f307241eb4d9490",
+      "pdf_page_count": 3,
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D12"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "优秀特教教师人物通讯",
+      "reason": "刊面标为生活栏目下的人物报道，全文以教师个人工作经历、舞蹈排练、比赛获奖和奉献事迹为叙事主线，虽有聋生舞蹈教学实例，但属于人物通讯而非独立学术教育论述。根据用户明确的人物传记排除规则，按资格E12排除，不以教育内容不足为由。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：题名作者、人物栏目及个人事迹叙事"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2—3页：舞蹈排练、个人经历、荣誉及报道结尾"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "花儿为什么这样红——记黑龙江省龙江县特殊教育学校优秀教师尤雅文",
+        "reason": "可见题名、署名及刊期与清单吻合",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层及主要JPEG图层视觉核读；未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:23:38.096Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032110274Z-395-391"
+    },
+    {
+      "sequence": 393,
+      "id": "CNKI-JNL-04109",
+      "title": "特教天地燕展翅——记江苏省如皋市聋哑学校教师丁山燕",
+      "authors": "冯建卫",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04109/CNKI-JNL-04109.pdf",
+      "pdf_blob_sha": "b1d8e9a3a7cff813622a95a41af807516daf41a1",
+      "pdf_page_count": 3,
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "聋校教师事迹人物通讯",
+      "reason": "标题JPEG图层明确标注生活栏目人物报道，正文以教师个人成长经历、课堂工作、班主任事迹、荣誉及资助学生等组织叙事。虽涉及聋童早期阅读与双语教学，但内容作为个人事迹呈现；用户明确排除人物传记，按E12排除。已取得决定性资格反证，不声称完整合成所有页面。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：标题JPEG图层、人物栏与教师个人事迹开篇"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "后续正文图层：班主任事迹、个人荣誉和教育奉献"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "特教天地燕展翅——记江苏省如皋市聋哑学校教师丁山燕",
+        "reason": "可见题名、署名及刊期与清单吻合",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层及主要JPEG图层视觉核读；未整页合成。资格反证明确，未声称逐页合成及完整核读。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:23:38.096Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032110274Z-395-391"
+    },
+    {
+      "sequence": 394,
+      "id": "CNKI-JNL-04110",
+      "title": "加强和改进未成年人思想道德建设讨论⑤ 培养聋生健全人格 促进思想道德建设",
+      "authors": "李凯英",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04110/CNKI-JNL-04110.pdf",
+      "pdf_blob_sha": "0af112057a4c88074ee7356cb253bb0e2116f380",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生学校道德教育与心理教育",
+      "reason": "文章分析聋生道德认知与自信等发展问题及学校、家庭和社会教育因素，具体提出结合生活实例调整教材、校内外实践、师生情感交流、行为目标与持续反馈等教育策略。属于针对听障学生的独立教育论述，不是单纯心理疾病研究；题名前的讨论栏目名不改变身份。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：实际题名、作者、聋生教育问题与学校家庭因素"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2页：教材调整、教育实践、行为指导及持续反馈"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "培养聋生健全人格 促进思想道德建设",
+        "reason": "清单附栏目名，实际题名作者刊期一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层及主要JPEG图层视觉核读；未整页合成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:23:38.096Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032110274Z-395-391"
+    },
+    {
+      "sequence": 395,
+      "id": "CNKI-JNL-04111",
+      "title": "聋校信息技术与课程整合的阶段性特点、困难与对策研究",
+      "authors": "陆军",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04111/CNKI-JNL-04111.pdf",
+      "pdf_blob_sha": "f2b7f4f4cc047e4be8894dc9dc56cb3c9581e852",
+      "pdf_page_count": 3,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D07",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校信息技术课程整合及教学改革",
+      "reason": "正文围绕聋校信息技术与课程整合阶段、教学资源及教师角色展开，表格比较不同信息工具对聋生学习的适应性，第二页具体论述校园网络和互联网环境下的探究学习，第三页分析师资、资源开发和教学设计。具备直接听障教学分析，非单纯设备性能研究。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：题名作者、信息工具与聋生适应性比较表"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2页：课程整合阶段、网络与探究学习"
+        },
+        {
+          "source_id": "P0003",
+          "page": 3,
+          "supports": "第3页：教师角色、资源库和教育策略"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聋校信息技术与课程整合的阶段性特点、困难与对策研究",
+        "reason": "可见题名、署名及刊期与清单吻合",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "review_status": "模型初筛，独立复核未完成；原始JBIG2正文图层及主要JPEG图层视觉核读；未整页合成。关键信息工具比较表已目视检查。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:23:38.096Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T032110274Z-395-391"
+    }
+  ]
+}
