@@ -1,0 +1,207 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040600Z-chat-20",
+  "records": [
+    {
+      "id": "WOS-A1994MW64000007",
+      "sequence": 740,
+      "title": "HEARING SCREENING IN AUSTRALIAN ABORIGINAL UNIVERSITY-STUDENTS",
+      "doi": "10.1016/S0033-3506(05)80034-4",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E04",
+      "U_codes": [],
+      "study_content": "三年澳大利亚原住民大学新生听力健康筛查计划，比较不同人群听损患病率，报告大学生单侧或双侧听损。",
+      "reason": "摘要所述实证内容为筛查及听损患病率比较，改善课堂聆听仅为建议，未报告独立课堂聆听或教育学习分析。研究目的和实证结局明确为听力筛查，摘要层面按E04排除，全文仍待核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "三年澳大利亚原住民大学新生听力健康筛查计划，比较不同人群听损患病率，报告大学生单侧或双侧听损。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-A1994MW64000007/metadata.json",
+          "source_sha": "599739f9d58439b7eb41d08dedf89d5cf057cba2"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "1b1ad04ec04623dd7c115686dffc0d95fac41c99",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:11:03.983Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001365279100001",
+      "sequence": 742,
+      "title": "Fostering inclusion in medical training: accommodations for hearing loss",
+      "doi": "10.1093/occmed/kqae094",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "意大利大学两名听障医疗专业学生临床培训的个案报告，分别采用适应听障的电子听诊器完成临床技能学习。",
+      "reason": "研究直接分析听障学生临床培训期间的个别技术便利及技能获取，核心为医学教育的融入与平等机会，不仅是设备性能评价。案例报告提供具体听障专项教育安排，符合纳入标准。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "意大利大学两名听障医疗专业学生临床培训的个案报告，分别采用适应听障的电子听诊器完成临床技能学习。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001365279100001/metadata.json",
+          "source_sha": "82b2e3635784457f58e0aa2af4ecf58090579efe"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "d910d4c43d733122ac0e94d603b48cca7dfa1a48",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:11:03.983Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001822032600001",
+      "sequence": 743,
+      "title": "A descriptive cost comparison of Listening and Spoken Language - South Africa versus traditional Speech-Language Therapy as therapeutic approaches for deaf and hard-of-hearing children in South Africa",
+      "doi": "10.4102/jphia.v17i1.1735",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D08"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "比较南非听障儿童两类早期语言干预的医疗、教育、家庭成本及学校安置，报告普通学校安置比例差异。",
+      "reason": "以听障儿童早期听说语言干预为研究对象，具体比较教育支出和普通学校安置结局，直接涉及语言发展、教育安置及资源分配；不是单纯临床疗效或卫生经济分析。摘要层面满足I1至I4。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "比较南非听障儿童两类早期语言干预的医疗、教育、家庭成本及学校安置，报告普通学校安置比例差异。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001822032600001/metadata.json",
+          "source_sha": "803ccda9ce0967364622d6808e8a6b1afe0d0f3e"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "c2fed7ca083148975eeb48862214eefc4d44dbf7",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:11:03.983Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    },
+    {
+      "id": "WOS-001592100100022",
+      "sequence": 744,
+      "title": "An Application-Based Hearing Assessment Among Medical Students Using Personal Listening Devices in a Private Medical College in South Chennai",
+      "doi": "10.4103/ijcm.ijcm_494_24",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E04",
+      "U_codes": [],
+      "study_content": "295名使用个人聆听设备的医学生接受手机测听及问卷调查，分析听损流行情况、使用设备及相关因素。",
+      "reason": "实证目标为听力筛查、听觉差异及一般大学生的听力保护态度，教育仅作为设备使用场景。未报告听障群体的学习、健康教育干预或听障专项教育分析；主要研究为听力学评估，摘要层面排除。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "295名使用个人聆听设备的医学生接受手机测听及问卷调查，分析听损流行情况、使用设备及相关因素。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001592100100022/metadata.json",
+          "source_sha": "9f2dc7b5941129120261d5012e9c711d1e8e6808"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "PDF二进制返回但当前环境不可渲染，正文身份未核。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "4749f1848212072532752a97d08fb260bacdb7d5",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02"
+      ],
+      "review_status": "模型初筛，独立复核未完成；原始元数据摘要核读，未目视PDF或核对正文页码。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:11:03.983Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040600Z-chat-20"
+    }
+  ]
+}
