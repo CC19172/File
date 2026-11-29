@@ -1,0 +1,723 @@
+[
+  {
+    "id": "WOS-001063585400001",
+    "title": "Psychosomatic aspects in otorhinolaryngology-historical milestones",
+    "decision": "排除",
+    "reason": "第5页将学校与家庭冲突作为心因性听力障碍的临床背景，第6页的咨询服务于耳鸣治疗，第7页详述的是耳鼻喉医师的通用心身医学课程，涵盖鉴别诊断与患者沟通。对应段落未建立面向听障者的独立教育分析。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T032707Z.json"
+  },
+  {
+    "id": "WOS-001750090600001",
+    "title": "Educational Strategies in Children's Oral Health: A Critical Integrative Review on Pedagogical Foundations",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-001814545000003",
+    "title": "Exploring British Sign Language (BSL) Terminology in Animation and Games",
+    "decision": "纳入",
+    "reason": "SAGE正文确认聋生课堂术语障碍与教学案例",
+    "source_url": "https://journals.sagepub.com/doi/full/10.1177/17468477261445395"
+  },
+  {
+    "id": "WOS-001906185400001",
+    "title": "Hearing Intervention for Older Adults With Mild Cognitive Impairment",
+    "decision": "纳入",
+    "reason": "JAMA正文确认听损人群接受结构化听力保健课程",
+    "source_url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2854483"
+  },
+  {
+    "id": "WOS-001920597200001",
+    "title": "Graphic Memoirs as a Tool for Dismantling Ableism: A Pilot Study",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1983RV48300005",
+    "title": "MANAGING THE COMMUNICATION AND EDUCATION NEEDS OF CONGENITALLY HEARING-IMPAIRED PATIENTS",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1997WU92200001",
+    "title": "Best academic practices for inclusive classrooms",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1992GY78700003",
+    "title": "EDUCATION OF HEARING-IMPAIRED CHILDREN IN THE UNITED-STATES",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000279319800015",
+    "title": "The University of Hartford and CREC Soundbridge: A New Master's of Education in Aural Habilitation and Education of Hearing Impaired Children",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1982PK46800007",
+    "title": "AUDIOLOGY IN HEARING EDUCATION - TEMPORAL INTEGRATION FUNCTIONS IN HEARING-IMPAIRED CHILDREN",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1982PK46800008",
+    "title": "AUDIOLOGY IN HEARING EDUCATION - REVISION BEHAVIORS OF NORMAL AND HEARING-IMPAIRED CHILDREN",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-001695923400001",
+    "title": "Relationship of assistive technology availability, use, and academic performance among pupils with disabilities",
+    "decision": "纳入",
+    "reason": "出版社关键词明确列出 hearing impairment；目标摘要报告学校辅助技术设备使用与残障学生学业表现的关联。用户确认按听障与教育两方面均有来源的初筛口径纳入。听障分项结果待全文验证。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035310Z.json"
+  },
+  {
+    "id": "WOS-000252300600008",
+    "title": "Accomodations for athletic training students with hearing loss",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000258013300001",
+    "title": "Issues and Trends in American Annals of the Deaf Publications 2001 to 2007",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1979GM14400011",
+    "title": "EDUCATION OF INDIVIDUALS WITH SEVERE HEARING-LOSS",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000279319800014",
+    "title": "Washington University School of Medicine: A Distinctive Program in Deaf Education Studies at the Program in Audiology and Communication Sciences (PACS)",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000208023100020",
+    "title": "The history of special education Italy and Europe Regarding a recent volume on the education of deaf people in the XIXth century",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1997XT20900020",
+    "title": "Deafness and education research group",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1971L138600007",
+    "title": "EDUCATION OF DEAF IN CANADA",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1956XE99000013",
+    "title": "TRENDS IN EDUCATION OF THE DEAF",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000206699200001",
+    "title": "HISTORY OF THE EDUCATION OF THE DEAF",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1986E303100003",
+    "title": "EDUCATIONAL-ASPECTS OF TELEVISION SUBTITLING IN DEAF EDUCATION",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000201489000203",
+    "title": "Deaf mutism and the education of affected people.",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000188726000133",
+    "title": "The education of the deaf in the United States",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000188900700503",
+    "title": "Remarks on the so-called re-education of the deaf.",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000200672800011",
+    "title": "Functional examination of hearing, deafmutism and education of the deaf",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000207194900015",
+    "title": "FUNCTIONAL EXAMINATION OF HEARING DEAF-MUTISM AND EDUCATION OF THE DEAF",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-001267526900008",
+    "title": "Deaf Literature: Balancing Authenticity, Representation, and Education in True Biz",
+    "decision": "排除",
+    "reason": "期刊目录将目标条目列在书评栏目，期刊电子刊载题名和作者对应，正文性质是评论 Sara Nović 的小说 True Biz。按不符合筛选所需文献类型排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T040448Z.json"
+  },
+  {
+    "id": "WOS-000207240700007",
+    "title": "FUNCTIONAL EXAMINATION OF HEARING; DEAF-MUTISM AND EDUCATION OF THE DEAF",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1986E303100004",
+    "title": "TECHNICAL ASPECTS OF TELEVISION SUBTITLING IN THE EDUCATION OF THE DEAF",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000200674600007",
+    "title": "Functional examination of hearing; deaf-mutism and education of the deaf",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000672754400005",
+    "title": "THE INSERTION AND PERMANENCE OF DEAF STUDENTS IN INTEGRAL TECHNICAL EDUCATION",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000200674000015",
+    "title": "Functional examination of hearing; Deaf-mutism and education of the deaf",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000448636300004",
+    "title": "Quality Education and Sustainable Learning Trajectories for Deaf Learners",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000200647300008",
+    "title": "The functional examination of hearing - Deaf-mutism and the education of the deaf",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000279319800016",
+    "title": "Fontbonne University: Collaboration in Speech-Language Pathology and Early Intervention in Deaf Education",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000206920200002",
+    "title": "OF THE UTILIZATION OF CHLOROFORM IN THE RE-EDUCATION OF DEAF AND DUMB PSYCHICS",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000246772200002",
+    "title": "Anti-subordination above all: A disability perspective",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000209721500003",
+    "title": "The Benevolent Education of Maritime Laborers at America's First Schools for the Deaf",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-001160740600001",
+    "title": "A critical sociocultural turn in deaf education: operationalizing the Enduring Principles of Learning within the bright triad",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000448636300005",
+    "title": "What's It Like to Be Deaf? Reflections on Signed Language, Sustainable Development, and Equal Opportunities",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-A1984SV78000010",
+    "title": "AFTER EARLY IDENTIFICATION WHAT FOLLOWS - A STUDY OF SOME ASPECTS OF DEAF EDUCATION FROM AN OTOLARYNGOLOGICAL VIEWPOINT",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000200631200009",
+    "title": "Funtctional examination of hearing - Deaf-mutism and the education of the deaf : Annual review of the literature",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000173894600006",
+    "title": "Yours, mine, and ours - Analysis with a deaf patient and a hearing analyst",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000201772800005",
+    "title": "Defects in the zone of language (word-deafness and word-blindness) and their influence in education and behavior.",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000200629400007",
+    "title": "The functional examination of hearing - Deaf-mutism and the education of the deaf annual review of the literature",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000448636300006",
+    "title": "A Sustainability Perspective on the Potentialities of Being Deaf: Toward Further Reflexivity in Deaf Studies and Deaf Education",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000188900200197",
+    "title": "The education of the deaf - Its present state in England, with suggestions as to its future modifications and development.",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000188900200256",
+    "title": "The education of the deaf: Its present state in England, with suggestions as to its future modifications and development.",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000188900200226",
+    "title": "The education of the deaf: Its present state in England, with suggestions as to its future modifications and development.",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000334058200002",
+    "title": "Prominent Messages in Television Drama Switched at Birth Promote Attitude Change Toward Deafness",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-001121313500001",
+    "title": "An Examination of the Social Skills of Preschool-Age Children with Cochlear Implants",
+    "decision": "纳入",
+    "reason": "土耳其期刊正文报告34名人工耳蜗儿童和36名有听力同龄儿童的对照，并在人工耳蜗组内比较入园与未入园儿童。学业支持技能包括回答问题、遵循指令和完成活动，研究单独报告入园组在该维度上的优势。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T040448Z.json"
+  },
+  {
+    "id": "WOS-000200514300010",
+    "title": "The functional examination of hearing - Annual summary on the problems of the deaf, papers relating to deaf-mutism and education of deaf children, mechanical devices for hearing, lip reading, and so forth",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000318199200015",
+    "title": "HISTORY AND THEORY OF EXPERIMENT IN ZAGORSK. BEGINNING (I)",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "WOS-000760944900005",
+    "title": "Transitions Out of Early Intervention A Qualitative Investigation of Families' Experiences",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-00354",
+    "title": "为造福聋生,杜文昌筹款办聋校",
+    "decision": "排除",
+    "reason": "该页为《特教文物背后的故事》栏目，由博物馆人员讲述杜文昌募捐、办学及宣传事迹，配以馆藏捐款汇票和演出照片的说明。全文体裁为围绕创办人的人物纪事，按补充规则排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035347Z.json"
+  },
+  {
+    "id": "CNKI-JNL-00685",
+    "title": "打开公德福屏聋哑义务学校的历史尘封",
+    "decision": "排除",
+    "reason": "该页为《特教文物背后的故事》栏目，由博物馆人员讲述两件馆藏筹款文物及聋校沿革。虽交代入学和课程情况，整体为博物馆文物故事栏目文章，按非学术条目排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035347Z.json"
+  },
+  {
+    "id": "CNKI-JNL-01097",
+    "title": "从聋生陈大和聋校毕业证书看武汉聋教育历史",
+    "decision": "排除",
+    "reason": "第1页为《特教文物背后的故事》栏目馆藏故事，由博物馆馆长讲述学校纪念活动、武汉聋校沿革及馆藏毕业证书。按栏目非学术纪事排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02305",
+    "title": "“师生互动”模式在特校教育教学中的运用",
+    "decision": "纳入",
+    "reason": "第1页结合聋生课堂实践，说明教师如何用肢体示范、情境提问及道具制作开展语文和舞蹈教学。第三节具体描述聋生因听觉缺失难理解动作时如何示范表情和动作。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02307",
+    "title": "聋人大学生二维动画设计的教学方法研究",
+    "decision": "纳入",
+    "reason": "苏力健以聋人大学生的动画学习特点为依据，提出调整文字脚本与角色设计课时、增加人体结构与动态速写练习，并把序列帧制作作为教学重点。正文有具体课程设计与实践观察，符合高等教育和职业技能培养。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T033304Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02339",
+    "title": "浅谈如何突破英语听力障碍",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-02356",
+    "title": "听障人群信息感知特征的分析",
+    "decision": "纳入",
+    "reason": "第2页第三节分析听障学生阅读理解、词汇和语法困难、机械记忆策略和课外语言强化机会，联系听障学习者的语言经验及学习过程。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035703Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02371",
+    "title": "浅谈高校聋生思想政治教育",
+    "decision": "纳入",
+    "reason": "第1页明确将高等特殊教育院校的聋人大学生作为对象，并分节讨论借助学生组织、校园文化活动及学校传统实施思想政治教育，联系其沟通状况和校园参与。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02455",
+    "title": "可视化技术在聋生教学中的应用研究",
+    "decision": "纳入",
+    "reason": "丁颖用VisualEyes设计聋生教学资源，设置实验班与对照班各62人。第三节交代教学资源设计和分班实施，表1与表2比较期末成绩。原文提供具体教学设计与学习结果，符合教育技术纳入要求。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T033304Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02458",
+    "title": "聋哑语文课堂教学有效性研究",
+    "decision": "纳入",
+    "reason": "第1页分析聋生在语言理解和表达方面的困难，提出营造学习环境、利用情感和生活情境、直观教学等具体方法，包括用信息技术在课堂呈现超市购物过程。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02459",
+    "title": "刍议互联网技术同特教美术课堂教学的整合",
+    "decision": "纳入",
+    "reason": "第1页独立讨论听障学生美术课堂教学，列出用多媒体呈现作品、用文字交流工具答疑、上传作品获得反馈和进行同伴互评等教学做法。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02464",
+    "title": "新生儿听力障碍早期筛查的临床分析",
+    "decision": "排除",
+    "reason": "第1至3页目标正文为新生儿听力筛查临床分析。第2页所列主要指标为初筛、复筛、转诊及确诊，健康教育主要向家长说明筛查与复查的重要性，以提高筛查率。语训仅简述去向与结局，未给出独立教育分析。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035703Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02466",
+    "title": "论舞蹈教育对特殊儿童身心发展的影响",
+    "decision": "排除",
+    "reason": "第1页以聋人舞蹈节目为开篇例子，并将听力障碍与视力、肢体等障碍并列。后续舞蹈教育论证和建议均针对一般特殊儿童，未对听障儿童的教育需求或教学过程作独立分析。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02468",
+    "title": "乌鲁木齐市特殊体育教育的现状的调查与研究",
+    "decision": "纳入",
+    "reason": "刘跃峰和王丽娜调查乌鲁木齐聋哑学校及聋哑班的153名高年级学生、4名体育教师，报告学生运动项目选择、课堂参与动机和教师手语沟通问题，并提出具体课程改进。研究对象及结果直接对应听障学校体育教育。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T033304Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02475",
+    "title": "厦门市心欣幼儿园",
+    "decision": "排除",
+    "reason": "第1页为幼儿园图文宣传页，内容包括机构简介、活动照片、荣誉和教材展示，属于机构介绍，按非学术条目排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02527",
+    "title": "人人都有特殊需要,人人都需要特殊教育",
+    "decision": "排除",
+    "reason": "第1页为《中国特殊教育》期刊宣传页，内容是办刊宗旨、栏目、读者对象、订阅及投稿信息，按非学术条目排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035614Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02639",
+    "title": "人人都有特殊需要,人人都需要特殊教育",
+    "decision": "排除",
+    "reason": "第1页展示期刊封面、栏目介绍、订阅及投稿方式，全文是期刊广告。听力障碍研究仅为栏目名，按类型不符排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035703Z.json"
+  },
+  {
+    "id": "CNKI-JNL-02950",
+    "title": "让每位聋生都昂起头来——上海市聋哑青年技术学校践行陈鹤琴教育思想办学纪实",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-02964",
+    "title": "尊重、和睦、宁静的挪威聋童教育",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03003",
+    "title": "东瀛之窗看特教——赴日访学纪闻",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03296",
+    "title": "语文教学要培养聋生的交往能力",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03321",
+    "title": "手语翻译人员",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03322",
+    "title": "努力践行“一切为了聋生”的办学理念——湖北省武汉市第二聋校揽胜",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03323",
+    "title": "让职业教育为聋生插上腾飞的翅膀——湖北省武汉市第二聋校职业教育纪实",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03353",
+    "title": "园林式的美丽校园 快乐成长的精神家园——福建省南平市盲聋哑学校掠影",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03359",
+    "title": "打造适应地方经济发展的聋人职业教育——浙江省温岭市聋哑学校职业教育剪影",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03378",
+    "title": "为了班主任的幸福人生",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-03420",
+    "title": "生存教育:聋校教育的新观念",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04396",
+    "title": "从“大禹治水”谈网络道德教育",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04590",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "页面上方为特教短波栏目，汇编学校建设、募捐、免收费入学及医院挂牌等短讯，分别署名。下半页属于相邻文章的续页。目标条目是新闻简讯合集，按非学术条目排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035347Z.json"
+  },
+  {
+    "id": "CNKI-JNL-04598",
+    "title": "中国特教的世纪回顾",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04599",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04610",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04618",
+    "title": "中国特殊教育的世纪回顾",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04619",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04640",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04737",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04750",
+    "title": "排除障碍 架设桥梁——美国聋人实习教师在中国",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04759",
+    "title": "教育短波",
+    "decision": "排除",
+    "reason": "PDF第1页明确标为教育短波，汇编海南教师收入、教育发展项目与教材清理新闻，各条列明新闻来源。依据目标栏目首页可确认是新闻汇编，类型不符。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T040023Z.json"
+  },
+  {
+    "id": "CNKI-JNL-04775",
+    "title": "教师风采",
+    "decision": "排除",
+    "reason": "PDF第1页题名为教师风采，主体是王泽宇个人简介、教学荣誉、班级管理特点和照片，属于人物介绍，按非学术条目排除。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T040023Z.json"
+  },
+  {
+    "id": "CNKI-JNL-04806",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04815",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04823",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04828",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04865",
+    "title": "特教短波",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04960",
+    "title": "痛并快乐着",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  },
+  {
+    "id": "CNKI-JNL-04982",
+    "title": "大前庭水管综合征的相关因素分析及健康教育",
+    "decision": "纳入",
+    "reason": "题名明确列出健康教育；目标摘要片段描述大前庭水管综合征导致的感音神经性听力下降。用户确认按题名及摘要片段纳入，具体教育内容及文章类型待全文核验。",
+    "source_url": "https://github.com/CC19172/File/blob/41f73bd62d52195dd7c6e7f0ef8956c1000a4ade/results/v4_MANUAL_MANUAL-codex-20261129T035310Z.json"
+  },
+  {
+    "id": "WOS-001851986100001",
+    "title": "Hearing-related quality of life in children with otitis media with effusion: The impact of hearing loss presence and laterality",
+    "decision": "排除",
+    "reason": "现有证据未能同时确认听障与教育直接相关，按指定二分类口径排除。",
+    "source_url": ""
+  }
+]
