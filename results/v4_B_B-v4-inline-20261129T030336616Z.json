@@ -1,0 +1,61 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-v4-inline-20261129T030336616Z",
+  "execution_context": "manual run_now inline in coordinator chat, not independent scheduled worker",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "id": "WOS-A1992HG94200013",
+      "sequence": 772,
+      "title": "HEALTH MEASURES CORRELATES IN A FRENCH ELDERLY COMMUNITY POPULATION - THE PAQUID STUDY",
+      "authors": "BARBERGERGATEAU, P; CHASLERIE, A; DARTIGUES, JF; COMMENGES, D; GAGNON, M; SALAMON, R",
+      "doi": "10.1093/geronj/47.2.S88",
+      "year": "1992",
+      "assignment_group": "G",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_MISSING_PDF_BYTES",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "pdf_content_status": "FETCH_RETURNED_EMPTY_CONTENT",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1992HG94200013/WOS-A1992HG94200013.pdf",
+      "pdf_blob_sha": "5f9b929046b8b9e897edc517d30560e6ad20d668",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/1538080/",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A1992HG94200013/metadata.json",
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "原始摘要身份由元数据及外部题名DOI确认，仓库PDF身份未核实",
+        "source_id": "ABSTRACT"
+      },
+      "reason": "清单及补充元数据的原始摘要表明PAQUID研究分析社区老年人的健康与日常活动依赖，受教育程度和听觉障碍均为健康依赖的相关因素，而非听障教育的对象、干预或结果。摘要中明示的分析属于教育背景变量，依E09摘要排除，全文仍待核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "依赖程度为研究结局；教育程度和听觉障碍作为各自相关因素进入分析",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/1538080/"
+        }
+      ],
+      "review_status": "GitHub PDF读取返回空内容；目标DOI和PubMed题名检索吻合，仓库原始摘要用于判断；PubMed打开无可读正文。未核查PDF或图表。独立复核未完成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK_INLINE",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:05:50.017Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-v4-inline-20261129T030336616Z"
+    }
+  ]
+}
