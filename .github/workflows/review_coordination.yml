@@ -1,0 +1,60 @@
+name: Literature review coordination V4
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,40 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'results/*.json'
+      - 'results/progress_711.csv'
+      - 'manifest.json'
+      - 'supplements/**/manifest.csv'
+      - 'screening_rules.txt'
+      - 'review_instructions.txt'
+      - 'coordination/README.md'
+      - 'scripts/reconcile_v4.py'
+      - '.github/workflows/review_coordination.yml'
+permissions:
+  contents: write
+concurrency:
+  group: review-coordination-v4-main
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /coordination/**
+            /results/**
+            /scripts/**
+            /manifest.json
+            /screening_rules.txt
+            /review_instructions.txt
+            /supplements/*/manifest.csv
+      - name: Validate and reconcile with non-fast-forward retry
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "review-coordination[bot]"
+          git config user.email "review-coordination[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch --depth=1 origin main
+            git reset --hard FETCH_HEAD
+            python3 scripts/reconcile_v4.py --self-test
+            python3 scripts/reconcile_v4.py
+            git add coordination/master_manifest.json coordination/result_index.json coordination/queues coordination/v4_status.json results/progress_711.csv
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "V4 reconcile review queues and derived progress"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Branch moved or push rejected; retry from current head ($attempt/3)"
+          done
+          echo "::error::Reconciliation push failed after three attempts; no force push used."
+          exit 1
