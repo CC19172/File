@@ -1,0 +1,451 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T033825Z-d050e90b",
+  "records": [
+    {
+      "id": "WOS-A1987H414400002",
+      "sequence": 1000,
+      "title": "PROGNOSIS OF PERINATAL BRAIN-DAMAGE - A PROSPECTIVE-STUDY OF A ONE YEAR BIRTH COHORT OF 12000 CHILDREN",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "围产脑损伤队列将学校安置与年级表现列为独立结果，解释接受特殊教育的儿童中两名智力正常者为何进入聋校，并区别于智力受损儿童的教育安置",
+      "reason": "围产脑损伤队列将学校安置与年级表现列为独立结果，解释接受特殊教育的儿童中两名智力正常者为何进入聋校，并区别于智力受损儿童的教育安置。听障专项安置分析虽小，但指向明确。",
+      "evidence": [
+        {
+          "source_id": "P6",
+          "page": 6,
+          "quote": "psy or CP but in a special school (Table V), 2 were in a school for the deaf but their IQ was normal and one child, with an IQ of 76, was in a school for the me",
+          "supports": "围产脑损伤队列将学校安置与年级表现列为独立结果，解释接受特殊教育的儿童中两名智力正常者为何进入聋校，并区别于智力受损儿童的教育安置。听障专项安置分析虽小，但指向明确。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "PROGNOSIS OF PERINATAL BRAIN-DAMAGE - A PROSPECTIVE-STUDY OF A ONE YEAR BIRTH COHORT OF 12000 CHILDREN",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、6–7页关键正文与表格文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-001719293800001",
+      "sequence": 999,
+      "title": "Morphological description of compounds in Zimbabwean Sign Language",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E10",
+      "U_codes": [],
+      "study_content": "文章以津巴布韦手语自然语料分析复合词构成、次序和形态结构",
+      "reason": "文章以津巴布韦手语自然语料分析复合词构成、次序和形态结构。教育出现于手语法定地位及使用场景的背景，正文分析语言形式，未研究手语教学或学习。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "The primary data for this study consisted of naturalistic ZSL discourse sourced from online platforms. Following the approach of scholars who utilise video",
+          "supports": "文章以津巴布韦手语自然语料分析复合词构成、次序和形态结构。教育出现于手语法定地位及使用场景的背景，正文分析语言形式，未研究手语教学或学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Morphological description of compounds in Zimbabwean Sign Language",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–10页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-000523598100005",
+      "sequence": 998,
+      "title": "An educational game to teach numbers in Brazilian Sign Language while having fun",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "MatLIBRAS Racing 以巴西手语数字为明确教学目标，把算术任务与手语选项结合",
+      "reason": "MatLIBRAS Racing 以巴西手语数字为明确教学目标，把算术任务与手语选项结合。38名大学生参与游戏试验，研究通过测验、观察及问卷分析学习体验和资源可用性。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": "0 (ten) minutes, solving math operations and learning BSL signs of numbers used in those calculations during this time. Meanwhile, the remaining group watched",
+          "supports": "MatLIBRAS Racing 以巴西手语数字为明确教学目标，把算术任务与手语选项结合。38名大学生参与游戏试验，研究通过测验、观察及问卷分析学习体验和资源可用性。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "An educational game to teach numbers in Brazilian Sign Language while having fun",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、7–11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-001908270800001",
+      "sequence": 997,
+      "title": "Deaf 1 youth perspectives on self-determination and the Self-Determined Learning Model of Instruction (SDLMI)",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "14名聋青少年及青年讨论自我决定技能和自我决定学习教学模式",
+      "reason": "14名聋青少年及青年讨论自我决定技能和自我决定学习教学模式。访谈分析目标设定、规划、学生发声及聋生使用该模式所需的沟通支持，属于具体教学和教育转衔分析。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "ate offered for completion of the interview. The 14 participants ranged in age from 16 to 22 years old (M = 18); see Table 1. The SDLMI was designed for mi",
+          "supports": "14名聋青少年及青年讨论自我决定技能和自我决定学习教学模式。访谈分析目标设定、规划、学生发声及聋生使用该模式所需的沟通支持，属于具体教学和教育转衔分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Deaf 1 youth perspectives on self-determination and the Self-Determined Learning Model of Instruction (SDLMI)",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1、3–11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-001586081200001",
+      "sequence": 996,
+      "title": "'Mansplaining' - Reflections on Teaching Adults in University Classrooms",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D07"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "共同民族志包括一名由译员支持学习的聋人研究生的课堂经验，以具体现身反思分析教学互动和可及性，提出从课堂设计起点纳入多模态通达以及适配教师教学方法",
+      "reason": "共同民族志包括一名由译员支持学习的聋人研究生的课堂经验，以具体现身反思分析教学互动和可及性，提出从课堂设计起点纳入多模态通达以及适配教师教学方法。",
+      "evidence": [
+        {
+          "source_id": "P19",
+          "page": 19,
+          "quote": "dialogue space by following these practices. Design for Multimodal Accessibility From the Outset HRD Instructors should remain sensitive to the diversity of student",
+          "supports": "共同民族志包括一名由译员支持学习的聋人研究生的课堂经验，以具体现身反思分析教学互动和可及性，提出从课堂设计起点纳入多模态通达以及适配教师教学方法。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "'Mansplaining' - Reflections on Teaching Adults in University Classrooms",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、7–8、12–20页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-001932646000001",
+      "sequence": 995,
+      "title": "Lorlatinib-associated sensorineural deafness in a non-small cell lung cancer patient with ALK-fusion: a Case Report",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "单病例报告描述肺癌患者使用洛拉替尼后出现持续性感音神经性聋及其他神经系统不良反应",
+      "reason": "单病例报告描述肺癌患者使用洛拉替尼后出现持续性感音神经性聋及其他神经系统不良反应。结论针对用药安全和临床识别，未涉及患者健康教育、技能训练或教育安排。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "TYPE Case Report PUBLISHED 02 November 2026 DOI 10.3389/fphar.2026.1969621 Lorlatinib-associated sen",
+          "supports": "单病例报告描述肺癌患者使用洛拉替尼后出现持续性感音神经性聋及其他神经系统不良反应。结论针对用药安全和临床识别，未涉及患者健康教育、技能训练或教育安排。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Lorlatinib-associated sensorineural deafness in a non-small cell lung cancer patient with ALK-fusion: a Case Report",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页病例报告标识、题名、摘要及正文关键段落。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-001508327500001",
+      "sequence": 994,
+      "title": "Preliminary development of the deaf childhood experiences scale",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D05",
+        "D06"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "通过聋人成年参与者访谈和问卷开发童年经历量表，独立设计、筛选并保留家庭早期手语输入、学校用手语及教师态度等具体测量条目，实质涉及听障儿童语言环境与教育经历",
+      "reason": "通过聋人成年参与者访谈和问卷开发童年经历量表，独立设计、筛选并保留家庭早期手语输入、学校用手语及教师态度等具体测量条目，实质涉及听障儿童语言环境与教育经历。",
+      "evidence": [
+        {
+          "source_id": "P7",
+          "page": 7,
+          "quote": " use sign language with you consistently? 5) Did you use sign language at school? 6) Did you learn sign language before you were 5 years old? 7) Did you often feel ",
+          "supports": "通过聋人成年参与者访谈和问卷开发童年经历量表，独立设计、筛选并保留家庭早期手语输入、学校用手语及教师态度等具体测量条目，实质涉及听障儿童语言环境与教育经历。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Preliminary development of the deaf childhood experiences scale",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–7页方法、结果及量表文本。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-001648982200001",
+      "sequence": 993,
+      "title": "Sign Dance Maker: A Generative AI-Assisted Framework for Inclusive Music Performance Support for Sign Language Interpreters",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E08",
+      "U_codes": [],
+      "study_content": "研究让专业手语译员评价生成式辅助工具，目标是改善音乐表演翻译与编舞准备，主要结果是创作、认知负担和表演可及性",
+      "reason": "研究让专业手语译员评价生成式辅助工具，目标是改善音乐表演翻译与编舞准备，主要结果是创作、认知负担和表演可及性。未将译员技能学习或听障者艺术学习作为独立内容。",
+      "evidence": [
+        {
+          "source_id": "P21",
+          "page": 21,
+          "quote": "d to support sign lan­ guage interpreters in inclusive music performances. Through our study involving professional inter­ preters, we identified key challen",
+          "supports": "研究让专业手语译员评价生成式辅助工具，目标是改善音乐表演翻译与编舞准备，主要结果是创作、认知负担和表演可及性。未将译员技能学习或听障者艺术学习作为独立内容。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Sign Dance Maker: A Generative AI-Assisted Framework for Inclusive Music Performance Support for Sign Language Interpreters",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–3、5–8、12–21页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-000606840000013",
+      "sequence": 992,
+      "title": "Language and Reading Comprehension Abilities of Elementary School-Aged Deaf Children",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03",
+        "D06"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "对32名三至六年级聋童比较美国手语与英语式手语的叙事理解，并测量阅读、词汇及句段理解",
+      "reason": "对32名三至六年级聋童比较美国手语与英语式手语的叙事理解，并测量阅读、词汇及句段理解。正文直接检验手语形式与书面阅读能力的关系，回答聋童双语教育问题。",
+      "evidence": [
+        {
+          "source_id": "P4",
+          "page": 4,
+          "quote": "children’s comprehension of narratives using two wordless storybooks from the “Frog, where are you?” series. The first book, A Boy, a Dog, a Frog, and a",
+          "supports": "对32名三至六年级聋童比较美国手语与英语式手语的叙事理解，并测量阅读、词汇及句段理解。正文直接检验手语形式与书面阅读能力的关系，回答聋童双语教育问题。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Language and Reading Comprehension Abilities of Elementary School-Aged Deaf Children",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–10页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    },
+    {
+      "id": "WOS-001079174800001",
+      "sequence": 991,
+      "title": "Why the long nose?: A sociolinguistic analysis of deaf migrants' language learning experiences in adult education",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D06",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "在瑞典四所民众高等学校通过课堂观察与访谈，分析聋人移民学习瑞典语和瑞典手语的过程，以及家庭沟通、既往教育和文化差异如何影响成人课堂学习",
+      "reason": "在瑞典四所民众高等学校通过课堂观察与访谈，分析聋人移民学习瑞典语和瑞典手语的过程，以及家庭沟通、既往教育和文化差异如何影响成人课堂学习。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "rvations and semi-structured in­ terviews in four folk high schools in Sweden, this study examines how deaf migrants’ linguistic and cultural backgroun",
+          "supports": "在瑞典四所民众高等学校通过课堂观察与访谈，分析聋人移民学习瑞典语和瑞典手语的过程，以及家庭沟通、既往教育和文化差异如何影响成人课堂学习。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Why the long nose?: A sociolinguistic analysis of deaf migrants' language learning experiences in adult education",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–3、4–8页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:39:15.484754+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T033825Z-d050e90b"
+    }
+  ]
+}
