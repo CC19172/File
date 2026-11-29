@@ -1,0 +1,243 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "run_token": "B-manual-20261129T035314017Z-supplement5",
+  "records": [
+    {
+      "id": "CNKI-JNL-03441",
+      "sequence": 328,
+      "title": "前进中的江苏省无锡市特殊教育学校",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "无锡市特殊教育学校七十周年办学宣传。",
+      "reason": "首页以校庆图文介绍学校沿革、听障学生教育阶段、师资校舍及减免高中学费政策，配领导视察与校园照片。材料的体裁为校况宣传及纪念介绍，并非独立学术研究。明确资格反证后提前停止核读，不将后续未查看页视为已审。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "校庆标题、学校办学概况与宣传照片"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "前进中的江苏省无锡市特殊教育学校",
+        "reason": "目视核对题名及有署名作者，定位目标条目",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "d283a1d582c52b972ca382667af2f440a2a37ddbd116ce9bfbee70bbeefec440",
+      "review_status": "模型初筛；本地PDF哈希一致，第1页确定资格反证后提前终止，未查看后续页；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:54:43.794Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T035314017Z-supplement5",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03460",
+      "sequence": 329,
+      "title": "阳光少女从长江起舞——记阳光舞蹈艺术教育的探索者、长江艺校校长、太原市政协委员刘海红女士",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "不明",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "舞蹈学校校长刘海红的人物报道。",
+      "reason": "首页副标题及杂志社执行主编署名明确为人物专题，以校长个人经历、办学愿望、师生感情及舞蹈教育理念为主，并配大幅合影。符合用户明确排除的人物传记式报道体裁。教育主题本身不改变资格判断；听障专项内容不作推测，资格反证后停止核读。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "人物专题副标题、署名、个人经历及办学叙述"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "阳光少女从长江起舞——记阳光舞蹈艺术教育的探索者、长江艺校校长、太原市政协委员刘海红女士",
+        "reason": "目视核对题名及有署名作者，定位目标条目",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "9add210c4c2cb00e3b8fc68d67af3b8769ddf5903eaf026c5aeecb61409591d0",
+      "review_status": "模型初筛；本地PDF哈希一致，第1页确定资格反证后提前终止，未查看后续页；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:54:43.794Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T035314017Z-supplement5",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03516",
+      "sequence": 330,
+      "title": "针对聋童特殊需要的全纳教育探索",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "其他期刊关于聋童全纳教育研究的文摘。",
+      "reason": "单页左栏目标条目标注文摘，开篇注明来源为刘胜林发表于《中国特殊教育》2009年第1期的论文，右栏顶部续文末尾署摘编者雨林。虽讨论课程参与、个别辅导、教师责任及家长决策，但本条目是他文摘述，不是独立学术论文。按既往文摘口径E12排除。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "文摘栏目、原论文来源与摘编者署名及融合教育内容"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "针对聋童特殊需要的全纳教育探索",
+        "reason": "目视核对题名及有署名作者，定位目标条目",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "8a7dbd8d4da2e7a1ed7633f5ba34cc288c23b4c04b2bc5e69f6eb1bc29a4e2a5",
+      "review_status": "模型初筛；本地PDF哈希一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:54:43.794Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T035314017Z-supplement5",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03526",
+      "sequence": 331,
+      "title": "庆“六一”农工党区委向聋儿献爱心",
+      "assignment_group": "C",
+      "I1": "否",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "EXCLUDE",
+      "primary_E": "E12",
+      "U_codes": [],
+      "study_content": "儿童节向聋儿捐赠的公益活动图文简报。",
+      "reason": "目标为单页中部新闻，介绍农工党区委组织有关支部到聋儿听力语言康复中心举办儿童节及捐赠活动，并附合影。材料为公益活动报道，未形成独立教育研究或教学分析。按文献资格E12排除，页面上部及下部的其他新闻不作目标证据。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "中部目标标题、儿童节捐赠简报与活动照片"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "庆“六一”农工党区委向聋儿献爱心",
+        "reason": "目视核对题名及有署名作者，定位目标条目",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "080f49c76c9ee98e44f8108ddf0e0326e7d73db5b59c8aad34b5b1a20bf0b7f3",
+      "review_status": "模型初筛；本地PDF哈希一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:54:43.794Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T035314017Z-supplement5",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    },
+    {
+      "id": "CNKI-JNL-03535",
+      "sequence": 332,
+      "title": "全面规划 科学发展",
+      "assignment_group": "C",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D08",
+        "D09"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "杭州聋人学校发展规划与教育政策落实的校长实践论述。",
+      "reason": "作者结合全国特教工作会议精神独立论述校内发展规划、青年教师及职教师资建设，并具体分析聋健融合学前部招生与康复教育安排、职业高中新增选修课及实训、分流教育和校本教材建设。达到听障专项教育管理论证L3，按实践论述纳入；拟实施措施不能当作已完成效果，资格边界建议复核。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "supports": "观点栏目、规划制定、青年教师及职教师资建设"
+        },
+        {
+          "source_id": "P0002",
+          "supports": "学前融合招生、职业选修课与实训、分流教育及校本课程方案"
+        }
+      ],
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "pdf_content_status": "TARGET_ARTICLE_OR_ITEM",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "全面规划 科学发展",
+        "reason": "目视核对题名及有署名作者，定位目标条目",
+        "source_id": "P0001"
+      },
+      "pdf_sha256": "3ff8dc82cd5f60bcb648b27bc5c6789a14e4b3ebc731988e2bad44b1ca4d224c",
+      "review_status": "模型初筛；本地PDF哈希一致，目标各页目视核读；独立人工复核未完成",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:54:43.794Z",
+      "reviewer_worker": "B",
+      "reviewer_run_token": "B-manual-20261129T035314017Z-supplement5",
+      "rule_sha": "5741c1e40663348f74834d81fa0989570415f202"
+    }
+  ]
+}
