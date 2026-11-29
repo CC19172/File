@@ -62,7 +62,16 @@
         "author_status": "MATCH",
         "pdf_issue": "刊名及卷期未见于所供页面",
         "issue_status": "NOT_VISIBLE"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 660,
@@ -112,7 +121,16 @@
         "author_status": "MATCH",
         "pdf_issue": "刊名及卷期未见于所供页面",
         "issue_status": "NOT_VISIBLE"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 659,
@@ -160,7 +178,16 @@
         "author_status": "MATCH",
         "pdf_issue": "刊名及卷期未见于所供页面",
         "issue_status": "NOT_VISIBLE"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 658,
@@ -210,7 +237,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 657,
@@ -263,7 +299,16 @@
         "pdf_issue": "现代特殊教育，版边显示2003·6",
         "manifest_date": "2000-11-15",
         "issue_status": "MISMATCH"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 656,
@@ -312,7 +357,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 655,
@@ -361,7 +415,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 654,
@@ -410,7 +473,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 653,
@@ -459,7 +531,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 652,
@@ -508,7 +589,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 651,
@@ -557,7 +647,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 650,
@@ -603,7 +702,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 649,
@@ -651,7 +759,16 @@
         "author_status": "NO_PERSONAL_AUTHOR_IN_MANIFEST",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 648,
@@ -699,7 +816,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 647,
@@ -748,7 +874,16 @@
         "author_status": "NO_PERSONAL_AUTHOR_IN_MANIFEST",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 646,
@@ -798,7 +933,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 645,
@@ -846,7 +990,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第6期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 644,
@@ -894,7 +1047,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第5期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 643,
@@ -943,7 +1105,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第5期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     },
     {
       "original_index": 642,
@@ -991,7 +1162,16 @@
         "author_status": "MATCH",
         "pdf_issue": "现代特殊教育，2000年第5期",
         "issue_status": "CONSISTENT_YEAR"
-      }
+      },
+      "reviewer_provider": "UNKNOWN",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "UNKNOWN",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "UNKNOWN",
+      "reviewer_worker": "UNKNOWN",
+      "reviewer_run_token": "UNKNOWN",
+      "reviewer_provenance_status": "HISTORICAL_UNVERIFIED",
+      "reviewer_provenance_basis": "历史结果未明确记录实际审核模型或运行平台，GitHub提交者及任务范围不足以独立确认。"
     }
   ]
 }
