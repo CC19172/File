@@ -40,6 +40,15 @@
     "review_status": "模型初筛访问尝试；实际核读页数0；未取得原始摘要；独立复核未完成。",
     "pdf_pages": 3,
     "read_pages": [],
-    "search_attempt": "精确题名+作者网页检索，未取得经身份确认的原始摘要"
+    "search_attempt": "精确题名+作者网页检索，未取得经身份确认的原始摘要",
+    "reviewer_provider": "OpenAI",
+    "reviewer_platform": "ChatGPT_TASK_INLINE",
+    "reviewer_model": "UNKNOWN",
+    "reviewer_model_version": "UNKNOWN",
+    "reviewer_at_utc": "UNKNOWN",
+    "reviewer_worker": "B",
+    "reviewer_run_token": "B-manual-20261129T013055243Z",
+    "reviewer_provenance_status": "PLATFORM_CONFIRMED_MODEL_UNKNOWN",
+    "reviewer_provenance_basis": "本聊天立即触发任务、实际审核及GitHub逐篇上传记录；具体模型版本及客户端未记录。"
   }
 ]
