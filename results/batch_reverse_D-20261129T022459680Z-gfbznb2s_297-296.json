@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "worker": "D",
+  "run_token": "D-20261129T022459680Z-gfbznb2s",
+  "order": "descending",
+  "base_commit": "89c16806bd4c8aa86a661789aa3adb488ad9f5cb",
+  "revision_basis": "稳定ID首次审核",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T02:26:03.933Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261129T022459680Z-gfbznb2s",
+      "id": "CNKI-JNL-03293",
+      "sequence": 297,
+      "title": "聚焦责任,不言放弃,让受教育者做有用之人——北京启喑实验学校办学思想与文化的传承",
+      "authors": "王克南",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "聚焦责任,不言放弃,让受教育者做有用之人——北京启喑实验学校办学思想与文化的传承",
+        "source_id": "P1",
+        "reason": "目视核对题名和署名与清单一致"
+      },
+      "pdf_authors": "王克南",
+      "pdf_issue": "《现代特殊教育》2011年第12期",
+      "doi": null,
+      "pdf_doi_status": "清单和目标正文未见DOI",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03293/CNKI-JNL-03293.pdf",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D08",
+        "D09"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "作者梳理两所聋校的办学沿革与合并后的课程体系，具体分析语言素养课程、普高课程板块、职高课程模块与职业技能鉴定。文中有独立的聋校历史及课程分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence_basis": "PDF_VISUAL",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "页下目标文题名、署名及聋校历史"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "课程沿革与合并后办学体系"
+        },
+        {
+          "source_id": "P3",
+          "pdf_page": 3,
+          "supports": "语言素养、普高和职高课程安排及技能鉴定"
+        }
+      ],
+      "review_status": "目视核读PDF第1–3页目标正文，排除同页另文；查看第2页配图及图注，无关键数据图表，无不可读目标页。独立复核未完成。"
+    },
+    {
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T02:26:03.933Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-20261129T022459680Z-gfbznb2s",
+      "id": "CNKI-JNL-03251",
+      "sequence": 296,
+      "title": "生命教育:要从原点出发——在班务管理中渗透生命教育",
+      "authors": "朱爱萍",
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "生命教育:要从原点出发——在班务管理中渗透生命教育",
+        "source_id": "P1",
+        "reason": "目视核对题名和署名与清单一致"
+      },
+      "pdf_authors": "朱爱萍",
+      "pdf_issue": "《现代特殊教育》2011年第10期",
+      "doi": null,
+      "pdf_doi_status": "清单和目标正文未见DOI",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-03251/CNKI-JNL-03251.pdf",
+      "pdf_content_status": "TARGET_FULL_TEXT",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "reason": "作者围绕班务管理中的生命教育，针对听障学生详细描述聋健儿童共同活动、家政与综合实践课中的生活训练及家校支持。消防和交通安全活动为教育实践例证，论文未报告量化教育效果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence_basis": "PDF_VISUAL",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "pdf_page": 1,
+          "supports": "页下目标文题名、署名及教育主题"
+        },
+        {
+          "source_id": "P2",
+          "pdf_page": 2,
+          "supports": "聋健共同活动、生活技能教学与家校支持"
+        },
+        {
+          "source_id": "P3",
+          "pdf_page": 3,
+          "supports": "页顶目标续文的总结"
+        }
+      ],
+      "review_status": "目视核读PDF第1–3页目标正文，排除同页另文；无关键图表，无不可读目标页。独立复核未完成。"
+    }
+  ]
+}
