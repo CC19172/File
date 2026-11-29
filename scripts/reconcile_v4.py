@@ -77,6 +77,15 @@ def matches(row,r):
 def valid_v4(r):
     if not all(isinstance(r.get(k),str) and r[k] for k in PROVENANCE): return False
     if not r.get("reason") or not r.get("evidence") or not r.get("review_status"): return False
+    checks=[r.get(k) for k in ("I1","I2","I3","I4")]
+    if any(x not in {"是","否","不明"} for x in checks): return False
+    u=r.get("U_codes");d=r.get("D_codes");e=r.get("primary_E");level=r.get("L_level")
+    if not isinstance(u,list) or not isinstance(d,list): return False
+    if any(x not in {"D%02d"%i for i in range(1,13)} for x in d): return False
+    if any(x not in {"U%02d"%i for i in range(1,11)} for x in u): return False
+    if r["decision"]=="INCLUDE" and (checks!=["是"]*4 or not d or type(level)!=int or level<3 or level>5 or e or u): return False
+    if r["decision"]=="EXCLUDE" and ("否" not in checks or e not in {"E%02d"%i for i in range(1,17)} or u): return False
+    if r["decision"]=="UNCERTAIN" and (e or not u): return False
     if r.get("decision_stage") not in {"FULL_TEXT_SCREENING","ABSTRACT_SCREENING"}: return False
     if r["decision_stage"]=="FULL_TEXT_SCREENING" and r.get("evidence_basis") not in {"PDF_TEXT","PDF_VISUAL","PDF_MIXED"}: return False
     if r["decision_stage"]=="ABSTRACT_SCREENING" and (not str(r.get("evidence_basis","")).startswith("ABSTRACT") or r.get("fulltext_decision")!="UNCERTAIN"): return False
@@ -233,17 +242,17 @@ def reconcile():
     for pair,(a,b) in PAIRS.items():
         x,y=select(eligible,b),select(eligible,a)
         own=[]
-        for n in range(max(len(x),len(y))):
-            if n<len(x):own.append(x[n])
-            if n<len(y):own.append(y[n])
+        for n in range(0,max(len(x),len(y)),5):
+            own.extend(x[n:n+5]);own.extend(y[n:n+5])
         other=[r for r in eligible if r["assignment_group"] not in (a,b)]
-        dump(OUT/(pair+".json"),{"schema_version":4,"generated_at_utc":now,"worker":a,"groups":[a,b],"basis":basis,"coverage_complete":not errors,"blockers":errors,"candidates":own[:40],"fallback_candidates":other[:10],"recheck_candidates":(select(recheck,b)+select(recheck,a))[:20],"note":"Queue is not a claim. Verify basis against current main; CAS claim and recheck before writing. Rechecks require actual new evidence."})
+        # Keep the dispatch payload compact; fallback and recheck only when needed.
+        dump(OUT/(pair+".json"),{"schema_version":4,"generated_at_utc":now,"worker":a,"groups":[a,b],"basis":basis,"coverage_complete":not errors,"blockers":errors,"candidates":own[:20],"fallback_candidates":other[:5] if not own else [],"recheck_candidates":(select(recheck,b)+select(recheck,a))[:5] if not own else [],"note":"Queue is not a claim. Verify basis against current main; CAS claim and recheck before writing. Rechecks require actual new evidence."})
     summary={"schema_version":4,"generated_at_utc":now,"source_commit":git("rev-parse","HEAD"),"total":len(by),"csv_counts":dict(counts),"active_claims":len(active),"abstract_fulltext_pending_lower_bound":len(pending),"unsynced_or_conflicting":conflicts,"coverage_errors":errors,"changed_result_files":changed,"synced_ids":sorted(set(sync)),"invalid_v4_records":invalid_v4,"queues":{pair:sum(r["assignment_group"] in pair for r in eligible) for pair in PAIRS},"scope":"CSV plus verified index; historical variation not automatically adjudicated. Pending abstract count is conservative, not exact."}
     dump("coordination/v4_status.json",summary);print(json.dumps(summary,ensure_ascii=False))
     return summary
 
 def self_test():
-    p={k:"UNKNOWN" for k in PROVENANCE};r={"id":"X","decision":"INCLUDE","primary_E":None,"U_codes":[],"reason":"evidence","evidence":[{"source_id":"P1"}],"review_status":"independent review pending","decision_stage":"FULL_TEXT_SCREENING","evidence_basis":"PDF_VISUAL",**p,"reviewer_at_utc":"2026-11-29T00:00:00Z"}
+    p={k:"UNKNOWN" for k in PROVENANCE};r={"id":"X","decision":"INCLUDE","I1":"是","I2":"是","I3":"是","I4":"是","D_codes":["D01"],"L_level":3,"primary_E":None,"U_codes":[],"reason":"evidence","evidence":[{"source_id":"P1"}],"review_status":"independent review pending","decision_stage":"FULL_TEXT_SCREENING","evidence_basis":"PDF_VISUAL",**p,"reviewer_at_utc":"2026-11-29T00:00:00Z"}
     assert extract({"records":[r]})[0][0]=="X"
     assert extract({"records":[{"id":"X","before":dict(r,decision="UNCERTAIN"),"after":r}]})[0][1]==r
     assert valid_v4(r) and not valid_v4(dict(r,evidence=[]))
