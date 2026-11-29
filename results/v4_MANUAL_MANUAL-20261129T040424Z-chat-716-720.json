@@ -1,0 +1,244 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040424Z-chat-716-720",
+  "records": [
+    {
+      "assignment_group": "F",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:06:49.978Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040424Z-chat-716-720",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "repository_pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001788781800005/WOS-001788781800005.pdf",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001788781800005/metadata.json",
+      "sequence": 716,
+      "id": "WOS-001788781800005",
+      "title": "Psychological changes in students with hearing impairment after backflow: a qualitative study",
+      "authors": "Chai, L; Wang, XC; Chen, YM; Gu, ZW; Wang, QQ; Wang, TZ",
+      "year": "2026",
+      "doi": "10.1186/s40359-026-04621-3",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "听障学生从普通学校返回特殊教育学校后的心理适应及支持",
+      "reason": "原始摘要明确为听障学生教育安置转换的纵向质性研究，追踪6名学生一年，三轮访谈并结合家长、教师、同伴及学校观察资料。研究直接分析回流后心理适应阶段与模式，教育环境转换及个别化支持为核心内容，符合D01、D04及D05。全文HTML可交叉印证；未渲染PDF，仍按摘要纳入。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "摘要方法与结果：六名听障学生返回特校后的三轮访谈、适应阶段与模式；家校多源资料。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42045941/"
+        }
+      ],
+      "pdf_content_status": "PDF_NOT_RENDERED",
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "GitHub base64返回内容但未渲染；出版社PDF请求失败、PMC PDF返回HTML下载提示。题名作者DOI以目标原始摘要核实。",
+        "source_id": null
+      },
+      "evidence_basis": "ABSTRACT_PDF_UNAVAILABLE",
+      "review_status": "模型初筛，独立复核未完成；原始摘要判定，PMC全文HTML交叉核实，未核读PDF页图。",
+      "metadata_sha": "42742dc5525d196f3571f8755a17ab4102789266",
+      "pdf_blob_sha": "9c0a3f857600996a6329bbabb03743d1799c3fe2"
+    },
+    {
+      "assignment_group": "F",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:06:49.978Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040424Z-chat-716-720",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "repository_pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000937937200004/WOS-000937937200004.pdf",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-000937937200004/metadata.json",
+      "sequence": 717,
+      "id": "WOS-000937937200004",
+      "title": "Challenges and trends in the use of technology by hearing impaired students in higher education",
+      "authors": "Batanero, JMF; Rueda, MM; Cerero, JF; García, SA",
+      "year": "2022",
+      "doi": "10.3233/TAD-220372",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "高等教育听障学生ICT支持的系统性文献综述",
+      "reason": "出版社正式记录明确为2022年Review article，原始摘要报告针对高等教育听障学生的ICT支持研究，在三数据库检索2010—2020年文献，纳入17项研究进行文献计量和主题分析。教育技术与听障大学生是核心研究对象，非单纯设备性能研究。另取得校样文本但非正式版且页面渲染403，按摘要纳入并保留全文待核。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "出版社摘要明确综述范围、听障大学生教育ICT支持、检索与17项纳入研究。",
+          "source_url": "https://journals.sagepub.com/doi/10.3233/TAD-220372"
+        }
+      ],
+      "pdf_content_status": "FORMAL_PDF_UNVERIFIED",
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF返回3660字符base64，未渲染；出版社PDF重定向至摘要，另获大学仓储校样文本但截图403，非正式版本。",
+        "source_id": null
+      },
+      "evidence_basis": "ABSTRACT_PDF_UNAVAILABLE",
+      "review_status": "模型初筛，独立复核未完成；正式出版社摘要；校样文本仅交叉印证，未完成目标正式PDF视觉审核。",
+      "metadata_sha": "b60503d168e1f51982679656797a630e2ace025c",
+      "pdf_blob_sha": "5e9583e6c3324149dc33a3acc56788dfa0f894aa"
+    },
+    {
+      "assignment_group": "F",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:06:49.978Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040424Z-chat-716-720",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "repository_pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001356401200001/WOS-001356401200001.pdf",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001356401200001/metadata.json",
+      "sequence": 719,
+      "id": "WOS-001356401200001",
+      "title": "Assessing Current Knowledge of Hearing Impairment With Diabetes by Surveying Providers With CBDCE Certification",
+      "authors": "Zelnicek, TD; Sewell, HE; Planas, LG; Skaggs, JC; Lim, J; Johnson, CE; O'Neal, KS",
+      "year": "2025",
+      "doi": "10.1177/26350106241296484",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 1,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "糖尿病照护专业人员对听损临床筛查、转诊与助听器的知识态度实践调查",
+      "reason": "研究以1495名糖尿病照护专业人员为对象，调查听损作为并发症的认知、听力筛查重要性、临床转诊与非处方助听器认知。虽涉及专业人员知识和培训建议，正文目标及结果为临床管理，并非面向听障者的健康素养、学习训练或教育支持；讨论的继续教育建议不构成独立听障教育分析，排除E03。",
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "正式期刊2025年51(1)，题名、作者、DOI及临床知识态度实践调查摘要。"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "研究五项具体目标均为筛查、并发症、转诊或助听器认知。"
+        },
+        {
+          "source_id": "P0006",
+          "page": 6,
+          "supports": "图2及表2比较糖尿病并发症和筛查重要性；药师部分聚焦助听器及转诊相关职责。"
+        },
+        {
+          "source_id": "P0008",
+          "page": 8,
+          "supports": "表4临床转诊障碍；讨论培训建议，结论为提高临床认识及转诊。"
+        }
+      ],
+      "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/26350106241296484",
+      "pdf_page_count": 10,
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Assessing Current Knowledge of Hearing Impairment With Diabetes by Surveying Providers With CBDCE Certification",
+        "reason": "出版社正式PDF首页题名作者DOI与清单一致；仓库PDF字节未比较。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "evidence_basis": "PDF_MIXED",
+      "review_status": "模型初筛，独立复核未完成；出版社PDF文本核读，实际目视PDF第1、2、6、8页及图2、表2、表4，未逐页目视全部10页。",
+      "metadata_sha": "5dd900a33bfe63ccf5b77f0666a4b055bf5254bd",
+      "pdf_blob_sha": "ed3aaa0b85a989b44f6e25260ebfef50fa7979bf"
+    },
+    {
+      "assignment_group": "F",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:06:49.978Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040424Z-chat-716-720",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "repository_pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001915753900001/WOS-001915753900001.pdf",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001915753900001/metadata.json",
+      "sequence": 720,
+      "id": "WOS-001915753900001",
+      "title": "Cross-seasonal thermal comfort and indoor environmental perception of hearing-impaired students in a cold-region special education school",
+      "authors": "She, XY; He, JH; Jiang, L; Wang, ZH; Zhao, LH; Zhen, M",
+      "year": "2027",
+      "doi": "10.1016/j.buildenv.2026.115464",
+      "I1": "不明",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U08",
+        "U04",
+        "U01"
+      ],
+      "study_content": "特殊教育学校听障学生跨季节热舒适和室内环境感知调查",
+      "reason": "清单关联摘要描述847份有效问卷与现场环境测量，主要结局为热舒适及室内环境满意度，不能确认是否存在独立教学或教育无障碍分析。清单年份2027，DOI含2026但不能证明正式年份；检索到的二手页面DOI错配，出版社及Crossref请求未成功，故正式出版资格暂不确定。不凭学校场景或未核实年份裁决。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "仓库目标ID关联原始摘要明确研究人群及环境舒适度结局，未充分支持教育关联；同条元数据年份2027。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "仓库PDF base64返回空内容，raw URL DisabledError，DOI请求失败。",
+        "source_id": null
+      },
+      "pdf_content_status": "PDF_UNAVAILABLE",
+      "evidence_basis": "ABSTRACT_PDF_UNAVAILABLE",
+      "review_status": "模型初筛，独立复核未完成；仅目标清单关联摘要和元数据，外部二手来源DOI冲突不作资格证据。",
+      "metadata_sha": "ca53850b1d9a970ef9c2cb8337e6985057318512",
+      "pdf_blob_sha": "df4b498cc8fc4a6ec678a6866a8b6eb7dcd"
+    }
+  ]
+}
