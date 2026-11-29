@@ -1,0 +1,348 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T034821Z-1a13d548",
+  "records": [
+    {
+      "id": "WOS-001530017000001",
+      "sequence": 954,
+      "title": "Ear health, binaural processing, and phonological awareness in urban Australian First Nations and non-First Nations primary-school children",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D02",
+        "D03"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "研究在澳大利亚小学测量耳健康、双耳聆听及早期识字相关音韵意识，报告聆听能力与音韵意识的关联，并具体讨论耳健康差异与课堂音韵教学",
+      "reason": "研究在澳大利亚小学测量耳健康、双耳聆听及早期识字相关音韵意识，报告聆听能力与音韵意识的关联，并具体讨论耳健康差异与课堂音韵教学。",
+      "evidence": [
+        {
+          "source_id": "P9",
+          "page": 9,
+          "quote": "score % correct) and phonological awareness (FELA score to advanced probe). As seen in Figure 3, First Nations children showed a significant positive corre­ ",
+          "supports": "研究在澳大利亚小学测量耳健康、双耳聆听及早期识字相关音韵意识，报告聆听能力与音韵意识的关联，并具体讨论耳健康差异与课堂音韵教学。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Ear health, binaural processing, and phonological awareness in urban Australian First Nations and non-First Nations primary-school children",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第2–4、6、8–12页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    },
+    {
+      "id": "WOS-000491242600013",
+      "sequence": 953,
+      "title": "Sensorineural Impairments, Cardiovascular Risk Factors, and 10-Year Incidence of Cognitive Impairment and Decline in Midlife: The Beaver Dam Offspring Study",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "中年队列分析听觉与视觉损害、心血管因素对十年认知下降的预测",
+      "reason": "中年队列分析听觉与视觉损害、心血管因素对十年认知下降的预测。教育程度是模型协变量，论文未研究认知学习过程、教育机会或针对听障者的教育项目。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "odels were constructed for each outcome that included age, sex, education, sensorineural impairments, and the CVRF covariates that remained significant at th",
+          "supports": "中年队列分析听觉与视觉损害、心血管因素对十年认知下降的预测。教育程度是模型协变量，论文未研究认知学习过程、教育机会或针对听障者的教育项目。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Sensorineural Impairments, Cardiovascular Risk Factors, and 10-Year Incidence of Cognitive Impairment and Decline in Midlife: The Beaver Dam Offspring Study",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页研究目的、模型与结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    },
+    {
+      "id": "WOS-001782987500001",
+      "sequence": 952,
+      "title": "The intelligent ear: AI and hearing aids information seeking and users' discussion on social media",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D10"
+      ],
+      "L_level": 4,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "以助听器使用者等在 Reddit 的信息需求为对象，对讨论主题及可获得的助听器知识进行实证分析，并讨论数字健康素养与信息障碍，符合面向听障者的健康教育资源范围",
+      "reason": "以助听器使用者等在 Reddit 的信息需求为对象，对讨论主题及可获得的助听器知识进行实证分析，并讨论数字健康素养与信息障碍，符合面向听障者的健康教育资源范围。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "he purpose of this study was to evaluate the availability of online information on AI-enhanced hearing aids for patients, focusing on the social media platform Reddit. Methods: Data were coll",
+          "supports": "以助听器使用者等在 Reddit 的信息需求为对象，对讨论主题及可获得的助听器知识进行实证分析，并讨论数字健康素养与信息障碍，符合面向听障者的健康教育资源范围。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "The intelligent ear: AI and hearing aids information seeking and users' discussion on social media",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、8–9页目标、信息主题与健康素养讨论。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    },
+    {
+      "id": "WOS-001091510300001",
+      "sequence": 951,
+      "title": "Multidisciplinary Optimal Outcomes Reporting and Team Clinic Retention in Isolated Nonsyndromic Cleft Palate",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "孤立性腭裂队列的结局为临床复诊留存及外科、耳鼻喉、听力和言语病理指标",
+      "reason": "孤立性腭裂队列的结局为临床复诊留存及外科、耳鼻喉、听力和言语病理指标。听损属于听力结局，言语治疗需求是临床指标，未分析教育或语言习得。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "n exists between the expanded out- comes and persistence with team care follow-up through age 9. Design: Retrospective cohort study. Setting: Cleft team at large ped",
+          "supports": "孤立性腭裂队列的结局为临床复诊留存及外科、耳鼻喉、听力和言语病理指标。听损属于听力结局，言语治疗需求是临床指标，未分析教育或语言习得。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Multidisciplinary Optimal Outcomes Reporting and Team Clinic Retention in Isolated Nonsyndromic Cleft Palate",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1页研究目标和结局及正文随访分析。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    },
+    {
+      "id": "WOS-001246360200001",
+      "sequence": 950,
+      "title": "Four-Hour-Delayed Gadolinium 3D REAL IR and SPACE FLAIR MRI Correlated to Meniere Disease Histology",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "研究比较梅尼埃病病例的延迟增强 MRI 与组织病理，旨在表征内淋巴积水并支持诊断，研究材料与结局均为临床影像和病理",
+      "reason": "研究比较梅尼埃病病例的延迟增强 MRI 与组织病理，旨在表征内淋巴积水并支持诊断，研究材料与结局均为临床影像和病理。",
+      "evidence": [
+        {
+          "source_id": "P3",
+          "page": 3,
+          "quote": "Ark et al 3 Figure 1. Postmortem patient 1—Meniere disease histopathology and living patients 3 and 4—affected ears—MRI (histopathologic images of the affect",
+          "supports": "研究比较梅尼埃病病例的延迟增强 MRI 与组织病理，旨在表征内淋巴积水并支持诊断，研究材料与结局均为临床影像和病理。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Four-Hour-Delayed Gadolinium 3D REAL IR and SPACE FLAIR MRI Correlated to Meniere Disease Histology",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–6页研究目的、病例、图注及讨论。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    },
+    {
+      "id": "WOS-001428480600001",
+      "sequence": 949,
+      "title": "Current status of research on the modifiable risk factors of dementia in India: A scoping review",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E09",
+      "U_codes": [],
+      "study_content": "综述印度痴呆可改变危险因素，教育程度是早年风险指标，听损是单独的潜在风险因素",
+      "reason": "综述印度痴呆可改变危险因素，教育程度是早年风险指标，听损是单独的潜在风险因素。纳入结果及讨论未开展听障群体的学习或教育机会分析。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "only 15 that met the criteria were analyzed. Low education, depression, hypertension, and socioeconomic factors were commonly examined whereas hearing loss, high Low-De",
+          "supports": "综述印度痴呆可改变危险因素，教育程度是早年风险指标，听损是单独的潜在风险因素。纳入结果及讨论未开展听障群体的学习或教育机会分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Current status of research on the modifiable risk factors of dementia in India: A scoping review",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–4、7–9页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    },
+    {
+      "id": "WOS-001519811900018",
+      "sequence": 948,
+      "title": "Recent Trends in Ménière's Disease Management in India: Results from the DIRECTION Cross-sectional Online Survey",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E03",
+      "U_codes": [],
+      "study_content": "对印度临床人员的调查集中于梅尼埃病症状、诊断及管理方式",
+      "reason": "对印度临床人员的调查集中于梅尼埃病症状、诊断及管理方式。调查未评价人员培训、听障患者学习或疾病知识教育资源。",
+      "evidence": [
+        {
+          "source_id": "P1",
+          "page": 1,
+          "quote": "sectional survey was conducted to record the responses of HCPs regarding MD symptoms, patient complaints, diagnosis, and dosing regimen of preferred medication. The sur",
+          "supports": "对印度临床人员的调查集中于梅尼埃病症状、诊断及管理方式。调查未评价人员培训、听障患者学习或疾病知识教育资源。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Recent Trends in Ménière's Disease Management in India: Results from the DIRECTION Cross-sectional Online Survey",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–5页调查方法和结果。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    },
+    {
+      "id": "WOS-001105670600001",
+      "sequence": 947,
+      "title": "Proliferation of noise pollution: Implication on health and community perception in coastal slums",
+      "I1": "是",
+      "I2": "是",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 0,
+      "decision": "EXCLUDE",
+      "primary_E": "E07",
+      "U_codes": [],
+      "study_content": "沿海社区研究评估噪声暴露、居民感知及健康影响",
+      "reason": "沿海社区研究评估噪声暴露、居民感知及健康影响。听损是噪声相关健康结局，没有面向听障者的健康知识学习或教育服务专项分析。",
+      "evidence": [
+        {
+          "source_id": "P11",
+          "page": 11,
+          "quote": "Current evidence from this study showed that hearing loss is asso­ ciated with noise pollution. Respondents exposed to noise pollution had an elevate",
+          "supports": "沿海社区研究评估噪声暴露、居民感知及健康影响。听损是噪声相关健康结局，没有面向听障者的健康知识学习或教育服务专项分析。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Proliferation of noise pollution: Implication on health and community perception in coastal slums",
+        "source_id": "P1",
+        "reason": "首页题名、作者与清单一致"
+      },
+      "review_status": "模型初筛，独立复核未完成。核读第1–2、7、11页关键正文。",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "EXCLUDE",
+      "evidence_basis": "PDF_TEXT",
+      "pdf_content_status": "TARGET_FULLTEXT",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "CHATGPT_APP",
+      "reviewer_model": "GPT-6",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:49:44.950992+00:00",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T034821Z-1a13d548"
+    }
+  ]
+}
