@@ -70,6 +70,41 @@
       "sequence": 725,
       "claimed_at": "2026-11-29T04:05:59.012Z",
       "expires_at": "2026-11-29T06:05:59.012Z"
+    },
+    "WOS-001645925200001": {
+      "worker": "MANUAL",
+      "run_token": "MANUAL-20261129T0405-g62-b1",
+      "sequence": 726,
+      "claimed_at": "2026-11-29T04:06:26.641Z",
+      "expires_at": "2026-11-29T06:06:26.641Z"
+    },
+    "WOS-001449530200011": {
+      "worker": "MANUAL",
+      "run_token": "MANUAL-20261129T0405-g62-b1",
+      "sequence": 727,
+      "claimed_at": "2026-11-29T04:06:26.641Z",
+      "expires_at": "2026-11-29T06:06:26.641Z"
+    },
+    "WOS-A1995TM74800005": {
+      "worker": "MANUAL",
+      "run_token": "MANUAL-20261129T0405-g62-b1",
+      "sequence": 728,
+      "claimed_at": "2026-11-29T04:06:26.641Z",
+      "expires_at": "2026-11-29T06:06:26.641Z"
+    },
+    "WOS-001424645300001": {
+      "worker": "MANUAL",
+      "run_token": "MANUAL-20261129T0405-g62-b1",
+      "sequence": 729,
+      "claimed_at": "2026-11-29T04:06:26.641Z",
+      "expires_at": "2026-11-29T06:06:26.641Z"
+    },
+    "WOS-001008065300004": {
+      "worker": "MANUAL",
+      "run_token": "MANUAL-20261129T0405-g62-b1",
+      "sequence": 730,
+      "claimed_at": "2026-11-29T04:06:26.641Z",
+      "expires_at": "2026-11-29T06:06:26.641Z"
     }
   }
 }
