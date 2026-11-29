@@ -1,0 +1,105 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "assignment_groups": [
+    "B",
+    "G"
+  ],
+  "run_token": "B-v4-inline-20261129T030336616Z",
+  "execution_context": "ChatGPT_TASK_INLINE in coordinator conversation; not independent scheduled worker",
+  "started_at_utc": null,
+  "finished_at_utc": "2026-11-29T03:07:27.448Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "ChatGPT_TASK_INLINE",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/claims.json",
+      "blob_sha": "d6061babfd0807a645ff83f99ad9cebd91d8b737"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "queue",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/queues/BG.json",
+      "blob_sha": "87c78c5ca246752c8911a9e819ad5fa55f4ec8f5"
+    },
+    {
+      "started_at_utc": "2026-11-29T03:03:36.616Z",
+      "finished_at_utc": null,
+      "stage": "claim",
+      "status": "OK",
+      "commit_sha": "c874cea4c13b396b4cf4faaff9037d32deebda1a",
+      "path": "coordination/claims.json"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_fetch",
+      "status": "FAILED",
+      "blob_sha": "5f9b929046b8b9e897edc517d30560e6ad20d668",
+      "error_message": "PDF bytes empty"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_visual",
+      "status": "BLOCKED",
+      "error_message": "PDF读取内容为空；核实摘要"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T03:05:50.017Z",
+      "stage": "review",
+      "status": "OK",
+      "decision": "EXCLUDE"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_B_B-v4-inline-20261129T030336616Z.json",
+      "blob_sha": "2b506cf2733f8534e376a3a9858412bc3e28dd68"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "release",
+      "status": "OK",
+      "commit_sha": "317c7630f9330ccbde15feb8db1b4dfef7f45dc4"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T03:06:50.946Z",
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv"
+    }
+  ],
+  "counts": {
+    "candidates": 1,
+    "claimed": 1,
+    "pdf_attempted": 1,
+    "substantive_review": 1,
+    "include": 0,
+    "exclude": 1,
+    "uncertain": 0,
+    "submitted": 1,
+    "synced": 1,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_B_B-v4-inline-20261129T030336616Z.json"
+  ],
+  "final_status": "SUCCESS",
+  "limitations": "PDF读取内容为空；核实摘要"
+}
