@@ -1,0 +1,79 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "assignment_groups": [
+    "D"
+  ],
+  "run_token": "D-manual-20261129T031748012Z-400-396",
+  "execution_context": "Manual user-requested review in this conversation, not independent scheduled worker",
+  "started_at_utc": "2026-11-29T03:17:48.012Z",
+  "finished_at_utc": "2026-11-29T03:29:49.851Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "queue",
+      "status": "OK",
+      "path": "coordination/queues/DI.json",
+      "blob_sha": "3ee68f576dd40e778448ee51eae110235c10197f"
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "commit_sha": "ea24bb201279b7d054d690fe105e0d1fb493048e",
+      "path": "coordination/claims.json"
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "PARTIAL",
+      "error_message": "CNKI-JNL-04116: 1.416 MB PDF returned empty content; blob request rejected (UTF-8 only); raw URL access failed; no target abstract verified."
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "PARTIAL",
+      "reviewed": 4,
+      "method": "Extracted original JBIG2/JPEG layers; not full-page compositing."
+    },
+    {
+      "stage": "review",
+      "status": "PARTIAL"
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_D_D-manual-20261129T031748012Z-400-396.json",
+      "commit_sha": "2fbfc5f334b443bfe513c3e43bebea70dc3006fd",
+      "blob_sha": "0c26723a46f106ec46e543bae43633281c1b075e"
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "commit_sha": "70a675122dfca6dce3e3a976835573d81a68dc23"
+    },
+    {
+      "stage": "sync",
+      "status": "PARTIAL",
+      "path": "results/progress_711.csv",
+      "error_message": "CNKI-JNL-04116 metadata-only UNCERTAIN rejected by V4 stage/evidence validator. Kept unsynced; no fabricated evidence or direct CSV change."
+    }
+  ],
+  "counts": {
+    "candidates": 5,
+    "claimed": 5,
+    "pdf_attempted": 5,
+    "substantive_review": 4,
+    "include": 4,
+    "exclude": 0,
+    "uncertain": 1,
+    "submitted": 5,
+    "synced": 4,
+    "incomplete": 1
+  },
+  "result_paths": [
+    "results/v4_D_D-manual-20261129T031748012Z-400-396.json"
+  ],
+  "final_status": "PARTIAL",
+  "limitations": "Model preliminary screening only; independent review pending; no full-page compositing. Missing-source case requires readable PDF/original abstract or an explicit schema-supported unresolved state."
+}
