@@ -1,0 +1,121 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "assignment_groups": [],
+  "selection_policy": "All unreviewed stable IDs; WOS supplements prioritized for original abstract availability; 5 per claim; skip active claims and verified historical records",
+  "run_token": "MANUAL-20261129T040600Z-chat-20",
+  "started_at_utc": "2026-11-29T04:05:33.366Z",
+  "finished_at_utc": "2026-11-29T04:13:38.853Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "stage": "connect",
+      "status": "OK",
+      "path": "coordination/claims.json",
+      "blob_sha": "fe3dcdc2b9399b4e2f340469c50d307153af4dda"
+    },
+    {
+      "stage": "queue",
+      "status": "OK",
+      "path": "coordination/master_manifest.json",
+      "blob_sha": "5d4ed2ac7e893245e65daaa85a6fba0e6ba5a845",
+      "note": "Five queues read initially; current progress, master and result index rechecked before later claims; unknown coverage none."
+    },
+    {
+      "stage": "claim",
+      "status": "OK",
+      "commits": [
+        "b9400b789322e60ab2b48e65cca4bf5a3bad26ea",
+        "184c62353c78d9e96a614ef11fbf6840438d4705",
+        "3497fbd1774c295fb4cbe7f1e02157e4ef6bd3e4",
+        "057bb76972bc4dca261d251c7cefd0d0cf60c02e"
+      ],
+      "note": "409 conflicts retried with fresh SHA; 20 unique IDs claimed."
+    },
+    {
+      "stage": "pdf_fetch",
+      "status": "PARTIAL",
+      "note": "GitHub base64 returned PDF-like headers for 16 IDs; other responses empty. Raw URL web DisabledError for first batch; container curl DNS resolution failed."
+    },
+    {
+      "stage": "pdf_visual",
+      "status": "BLOCKED",
+      "error_code": "PDF_TRANSFER_UNAVAILABLE",
+      "error_message": "No PDF bytes available in rendering environment; no pages or figures visually inspected."
+    },
+    {
+      "stage": "review",
+      "status": "PARTIAL",
+      "note": "19 original abstracts assessed; no original abstract for sequence 741. PubMed metadata 13992948 only, no full text read. No decision submitted for 741."
+    },
+    {
+      "stage": "submit",
+      "status": "OK",
+      "commits": [
+        "56195fed27b98e480bfa04ea2e23d1af36415815",
+        "b79f3aa81dad2e9b1b9e68cee247df2a15ade30d",
+        "25e8f57f18da699c945d967ce27a340146dddff9",
+        "91ae50ddb4637409dc0de9edff3ebc2cd575490b"
+      ],
+      "paths": [
+        "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch01.json",
+        "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch02.json",
+        "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch03.json",
+        "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch04.json"
+      ],
+      "blob_shas": [
+        "bf7fed2238205e4466b1dbf110a8daf317230b4c",
+        "a9724dc98dc9ea77a96b6b957f8557b5c7343dde",
+        "f37fa73752bf85e4c7b2637677527a9b64c4a832",
+        "c2f734a17ecc7668820dc7c73dffe05711cadc3f"
+      ]
+    },
+    {
+      "stage": "release",
+      "status": "OK",
+      "commits": [
+        "56b622b5847ea72541e080edeccfbf62f772cdff",
+        "7e9449f86b8c6c26c11c876d162cc0ef158c1908",
+        "7399a08bc2101900cf989bbb0ef080a2ae7b1136",
+        "660d1f096f3b3c7bea9bbf2170e6a5579d10976e"
+      ],
+      "blob_sha": "d6061babfd0807a645ff83f99ad9cebd91d8b737",
+      "note": "All own locks released, other locks retained; 409 retried."
+    },
+    {
+      "stage": "sync",
+      "status": "PENDING",
+      "blob_sha": "81baafec5e9d11e11653ffe48b0264c3c0e0d8c4",
+      "count": 5
+    }
+  ],
+  "counts": {
+    "candidates": 20,
+    "claimed": 20,
+    "pdf_attempted": 20,
+    "substantive_review": 19,
+    "include": 5,
+    "exclude": 11,
+    "uncertain": 3,
+    "submitted": 19,
+    "synced": 5,
+    "incomplete": 1
+  },
+  "result_paths": [
+    "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch01.json",
+    "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch02.json",
+    "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch03.json",
+    "results/v4_MANUAL_MANUAL-20261129T040600Z-chat-20-batch04.json"
+  ],
+  "incomplete_ids": [
+    {
+      "id": "WOS-A19636371B00022",
+      "sequence": 741,
+      "reason": "Original abstract empty; PubMed metadata only; binary retrieved but no rendering. Unreviewed."
+    }
+  ],
+  "final_status": "PARTIAL"
+}
