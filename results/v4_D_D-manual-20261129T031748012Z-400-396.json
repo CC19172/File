@@ -1,0 +1,300 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "run_token": "D-manual-20261129T031748012Z-400-396",
+  "records": [
+    {
+      "sequence": 396,
+      "id": "CNKI-JNL-04112",
+      "title": "道德教育重在育心",
+      "authors": "刘琴",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04112/CNKI-JNL-04112.pdf",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:20:31.617Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031748012Z-400-396",
+      "pdf_blob_sha": "76e45e942bc131ceca331a8b54cf63d272bd8e1f",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋校道德教育、心理教育与家庭学校协作",
+      "reason": "正文明确以聋生道德观念和心理发展为对象，提出学校情境教育、角色扮演、课堂讨论、学科渗透以及家庭学校联络记录。第二页下方续文论述学校与家庭共同教育及心理辅导。具有直接针对聋生的教育内容，不是一般道德宣传。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：题名作者、聋生德育与情境体验教学"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2页下方目标续文：家校联络、集体活动与心理教育"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "道德教育重在育心",
+        "reason": "可见题名、作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "review_status": "模型初筛，独立复核未完成；直接解码主要JBIG2正文及JPEG图层，目标正文逐页目视核读；未整页合成。"
+    },
+    {
+      "sequence": 397,
+      "id": "CNKI-JNL-04113",
+      "title": "听障教育研究 教会聋生与人交往",
+      "authors": "刘德华",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04113/CNKI-JNL-04113.pdf",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:20:31.617Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031748012Z-400-396",
+      "pdf_blob_sha": "5106cdfd30e938a560c263278a28cc19edc09898",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "聋生人际沟通能力的学校教育",
+      "reason": "正文以聋校学生交往能力为培养目标，讨论教师课堂鼓励、行为习惯培养、同伴合作和沟通技能教学。第二页提出在教学和家庭实践中训练主动交往、交流准备和反思。具体教育策略与聋生学校适应及社会参与直接相关。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：题名作者、自信培养及课堂教育实例"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "第2页：交往技能、同伴合作、家长配合和反思"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "教会聋生与人交往",
+        "reason": "清单题名前含栏目名；可见实际题名、作者及刊期吻合。",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "review_status": "模型初筛，独立复核未完成；直接解码主要JBIG2正文及JPEG图层，目标正文逐页目视核读；未整页合成。"
+    },
+    {
+      "sequence": 398,
+      "id": "CNKI-JNL-04114",
+      "title": "听障儿童随班就读学好语文的一点尝试",
+      "authors": "李海涛;刘志平",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04114/CNKI-JNL-04114.pdf",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:20:31.617Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031748012Z-400-396",
+      "pdf_blob_sha": "e5a7d636b728753e24124044fa4796fc7a1b71ef",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D02",
+        "D03",
+        "D07"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "随班就读听障儿童语文教学实践",
+      "reason": "作者讨论普通小学听障学生的语文学习支持，包括教师鼓励、拼音活动卡片、多媒体课件、生活情境口语和写作练习。第二页目标续文提出阅读、仿写、看图作文与周记教学。对象与教学目标明确，排除相邻非目标文章内容。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "印刷23页上部：题名作者、听障语文教学及多媒体方法"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷24页下部：阅读写作、生活情境及学习策略"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "听障儿童随班就读学好语文的一点尝试",
+        "reason": "可见题名、作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "review_status": "模型初筛，独立复核未完成；直接解码主要JBIG2正文及JPEG图层，目标正文逐页目视核读；未整页合成。"
+    },
+    {
+      "sequence": 399,
+      "id": "CNKI-JNL-04115",
+      "title": "自然、和谐的教育——澳洲特殊教育观感",
+      "authors": "鲍永清",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04115/CNKI-JNL-04115.pdf",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:20:31.617Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031748012Z-400-396",
+      "pdf_blob_sha": "79791f3c86d7b75db859ad3c6ef88a1ef46a8b7b",
+      "pdf_page_count": 2,
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D05",
+        "D06",
+        "D08"
+      ],
+      "L_level": 3,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "澳洲特殊教育考察及听障教育分析",
+      "reason": "虽涉及多类特殊需要学生，作者具体介绍聋童教育安置选择、口语和手语双语课堂、手语翻译及教师巡回指导，并描述维多利亚聋学院的课堂观察，讨论连续教育服务和师资配置。属包含听障专项教育论证的考察文章，达到L3；学术类型边界建议独立复核。",
+      "evidence_basis": "PDF_VISUAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "INCLUDE",
+      "fulltext_U_codes": [],
+      "evidence": [
+        {
+          "source_id": "P0001",
+          "page": 1,
+          "supports": "第1页：题名JPEG图层与正文作者，聋童教育安置、语言选择及翻译支持"
+        },
+        {
+          "source_id": "P0002",
+          "page": 2,
+          "supports": "印刷36页：聋学院双语课堂观察、听障教育连续服务及教学建议"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "自然、和谐的教育——澳洲特殊教育观感",
+        "reason": "可见题名、作者及刊期与清单一致",
+        "source_id": "P0001"
+      },
+      "pdf_content_status": "TARGET_ARTICLE",
+      "review_status": "模型初筛，独立复核未完成；直接解码主要JBIG2正文及JPEG图层，目标正文逐页目视核读；未整页合成。"
+    },
+    {
+      "sequence": 400,
+      "id": "CNKI-JNL-04116",
+      "title": "待到山花烂漫时——苏州市特殊教育现代化建设巡礼(下)",
+      "authors": "王丽珍;沈玉林;秦宁人",
+      "year": "2005",
+      "assignment_group": "D",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/review/CNKI/CNKI-JNL-04116/CNKI-JNL-04116.pdf",
+      "rule_version": "screening_rules.txt blob 5741c1e40663348f74834d81fa0989570415f202",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:20:31.617Z",
+      "reviewer_worker": "D",
+      "reviewer_run_token": "D-manual-20261129T031748012Z-400-396",
+      "pdf_blob_sha": "2e9b552a7a9052948c81c6330367bbea76c7b433",
+      "I1": "不明",
+      "I2": "不明",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U01",
+        "U02",
+        "U08",
+        "U03",
+        "U04"
+      ],
+      "study_content": "无法取得可读原文或已确认原始摘要",
+      "reason": "仓库目录显示PDF存在且大小1416039字节，但GitHub文件读取接口返回空内容，blob接口返回HTTP 400仅支持UTF-8；容器无法解析raw.githubusercontent.com。对应metadata.json和原始manifest的摘要均为空，题名作者检索未获目标原始摘要。不能判断文献资格或听障专项教育内容，不依据题名排除。",
+      "evidence_basis": "METADATA_ONLY",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01",
+        "U02",
+        "U08",
+        "U03",
+        "U04"
+      ],
+      "evidence": [
+        {
+          "source_id": "META",
+          "supports": "清单及对应metadata.json确认题名、作者与日期，摘要为空；无可核读PDF正文。"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "PDF字节未取得，无法核对正文题名",
+        "source_id": null
+      },
+      "pdf_content_status": "UNREADABLE_OR_UNAVAILABLE",
+      "review_status": "模型初筛；未核读正文；独立复核未完成。技术访问障碍，非实质内容审核。"
+    }
+  ]
+}
