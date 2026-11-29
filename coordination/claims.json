@@ -1,4 +1,12 @@
 {
   "schema_version": 1,
-  "claims": {}
+  "claims": {
+    "WOS-001456730800017": {
+      "worker": "MANUAL",
+      "run_token": "MANUAL-20261129T040033Z-chat-713",
+      "sequence": 713,
+      "claimed_at": "2026-11-29T04:01:19.413Z",
+      "expires_at": "2026-11-29T06:01:19.413Z"
+    }
+  }
 }
