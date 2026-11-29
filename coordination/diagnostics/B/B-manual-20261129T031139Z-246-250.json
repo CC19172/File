@@ -1,0 +1,113 @@
+{
+  "schema_version": 4,
+  "worker": "B",
+  "assignment_groups": [
+    "B"
+  ],
+  "run_token": "B-manual-20261129T031139Z-246-250",
+  "started_at_utc": "2026-11-29T03:11:39Z",
+  "finished_at_utc": null,
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file",
+      "path": "coordination/claims.json",
+      "blob_sha": null
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "queue",
+      "status": "OK",
+      "tool": "master_manifest + CSV + result_index + results directory",
+      "path": "coordination/master_manifest.json",
+      "blob_sha": "5d4ed2ac7e893245e65daaa85a6fba0e6ba5a845",
+      "note": "按用户明确指定的旧序号区间安全增量选择，已读取BG队列，但未盲用其候选"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "claim",
+      "status": "OK",
+      "tool": "GitHub update_file + fetch_file",
+      "path": "coordination/claims.json",
+      "commit_sha": "b11e4bf9a0e7ae3897bac7348c807638f9b8840d"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_fetch",
+      "status": "OK",
+      "tool": "本地原始ZIP + SHA256核对",
+      "note": "五份PDF均与master补充清单哈希一致"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_visual",
+      "status": "OK",
+      "tool": "PDF页面渲染及视觉核读",
+      "note": "目标页面核读"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T03:13:00Z",
+      "stage": "review",
+      "status": "OK",
+      "tool": "GPT-6.2"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "submit",
+      "status": "OK",
+      "tool": "GitHub create_file + fetch_file",
+      "path": "results/v4_B_B-manual-20261129T031139Z-246-250.json",
+      "commit_sha": "b58034739af4ef15e00b16e83c264021ce6df79a",
+      "blob_sha": "3d02fdc5d8be5e3a4d82611fa38b35cdc0809ce7"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "release",
+      "status": "OK",
+      "tool": "GitHub update_file + fetch_file",
+      "path": "coordination/claims.json",
+      "commit_sha": "16e403b2b2c72c968200b22d14ec58ff33adaba6"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "sync",
+      "status": "OK",
+      "tool": "GitHub Actions + 回读CSV和索引",
+      "path": "results/progress_711.csv",
+      "blob_sha": "7bc596b267e0f7a41739ad78818aa50ac441ef18",
+      "index_sha": "a73a4f1de258850edb8688e24ed78cfb74daa2b8"
+    }
+  ],
+  "counts": {
+    "candidates": 5,
+    "claimed": 5,
+    "pdf_attempted": 5,
+    "substantive_review": 5,
+    "include": 3,
+    "exclude": 2,
+    "uncertain": 0,
+    "submitted": 5,
+    "synced": 5,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_B_B-manual-20261129T031139Z-246-250.json"
+  ],
+  "final_status": "SUCCESS",
+  "note": "实际手动审核，非定时任务；各技术阶段未单独采集的精确UTC时间置null。"
+}
