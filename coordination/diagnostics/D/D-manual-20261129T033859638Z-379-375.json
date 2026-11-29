@@ -1,0 +1,99 @@
+{
+  "schema_version": 4,
+  "worker": "D",
+  "assignment_groups": [
+    "D",
+    "I"
+  ],
+  "active_assignment_group": "D",
+  "run_token": "D-manual-20261129T033859638Z-379-375",
+  "started_at_utc": "2026-11-29T03:38:59.638Z",
+  "finished_at_utc": "2026-11-29T03:49:26.844Z",
+  "reviewer_provider": "OpenAI",
+  "reviewer_platform": "UNKNOWN",
+  "reviewer_model": "GPT-6.2",
+  "reviewer_model_version": "UNKNOWN",
+  "stages": [
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "connect",
+      "status": "OK",
+      "tool": "GitHub fetch_file"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "queue",
+      "status": "OK",
+      "blob_sha": "40d8ce99c0ceedfc42935d4b32561b3199a24464"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "claim",
+      "status": "OK",
+      "commit_sha": "38d514291c5c2ca8fb450c166ef70e9ebec2d207"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_fetch",
+      "status": "OK"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "pdf_visual",
+      "status": "OK",
+      "error_message": "批量图像返回AioRpcError，改为逐篇及分页图层后完成正文核读；375未读取第二装饰JPEG图层"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": "2026-11-29T03:47:58.587Z",
+      "stage": "review",
+      "status": "OK"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "submit",
+      "status": "OK",
+      "path": "results/v4_D_D-manual-20261129T033859638Z-379-375.json",
+      "blob_sha": "5e1638047be56fd3d619aa8edbcd5bca923d5b82",
+      "commit_sha": "c3942df2a5d4160da2155e4e38ef0992673d5f1f"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "release",
+      "status": "OK",
+      "commit_sha": "5265749aaf01f071a129ac5ad4d259461c91db89"
+    },
+    {
+      "started_at_utc": null,
+      "finished_at_utc": null,
+      "stage": "sync",
+      "status": "OK",
+      "path": "results/progress_711.csv",
+      "verification": "回读五条CSV记录均已审核且run_token匹配；索引覆盖完整"
+    }
+  ],
+  "counts": {
+    "candidates": 5,
+    "claimed": 5,
+    "pdf_attempted": 5,
+    "substantive_review": 5,
+    "include": 5,
+    "exclude": 0,
+    "uncertain": 0,
+    "submitted": 5,
+    "synced": 5,
+    "incomplete": 0
+  },
+  "result_paths": [
+    "results/v4_D_D-manual-20261129T033859638Z-379-375.json"
+  ],
+  "final_status": "SUCCESS",
+  "limitations": "375、378体裁边界待独立复核。阶段精确时间未知者填null；未完整合成页面。诊断初次提交409冲突，重读后重试。"
+}
