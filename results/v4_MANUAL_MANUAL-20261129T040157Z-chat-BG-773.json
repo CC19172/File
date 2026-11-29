@@ -1,0 +1,66 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T040157Z-chat-BG-773",
+  "records": [
+    {
+      "id": "WOS-001429958300001",
+      "sequence": 773,
+      "title": "Consensus on topics related to defining the functional definition of deafblindness in the Netherlands: A Delphi study",
+      "doi": "10.1177/02646196251317964",
+      "assignment_group": "G",
+      "publication_year": 2026,
+      "online_first_year": 2025,
+      "I1": "是",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U02",
+        "U04"
+      ],
+      "study_content": "荷兰45名具有生活或职业经验的专家参加三轮德尔菲调查，对聋盲功能定义相关的30项陈述进行评议，24项达成共识。",
+      "reason": "目标为聋盲功能定义专家共识，明确涉及听觉与视觉双重障碍，教育服务准入是研究背景。但摘要仅报告总体共识结果，未列出八项主题及具体教育准入条款，尚不能确定是否有独立教育制度或资源分析达到L3。不能据此排除D08，也不能确认纳入。PDF二进制已获取但未能传入页面渲染环境，故保留待核查。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "page": null,
+          "supports": "原始摘要报告教育及康复服务准入的背景、德尔菲调查设计与总体共识结果，但未列具体主题或教育相关结果。",
+          "source_path": "supplements/pending-20261129-092640/materials/WOS-001429958300001/abstract.txt",
+          "source_sha": "2de095b9403fcf2482b51122b5a31a2e581c42d8"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "GitHub二进制返回PDF文件头，但未能传入渲染环境，未核对PDF正文题名。"
+      },
+      "pdf_content_status": "PDF_BYTES_RETRIEVED_NOT_RENDERED",
+      "pdf_blob_sha": "ffb390c0b4f7d7bd1f8cb9c28c5f96aaddbd52e8",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02",
+        "U04"
+      ],
+      "review_status": "模型初筛，独立复核未完成。原始摘要与清单及出版方和大学机构页面核对；未取得可渲染PDF正文，未查看PDF页面、表图。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:03:47.855Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T040157Z-chat-BG-773",
+      "external_verification_urls": [
+        "https://journals.sagepub.com/doi/10.1177/02646196251317964",
+        "https://research.rug.nl/en/publications/consensus-on-topics-related-to-defining-the-functional-definition/"
+      ]
+    }
+  ]
+}
