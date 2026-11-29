@@ -1,0 +1,249 @@
+{
+  "schema_version": 4,
+  "worker": "MANUAL",
+  "run_token": "MANUAL-20261129T0405-g62-b4",
+  "records": [
+    {
+      "id": "WOS-A19636371B00022",
+      "sequence": 741,
+      "title": "EDUCATION OF CHILDREN WITH HEARING IMPAIRMENTS",
+      "doi": "10.1016/S0022-3476(63)80403-5",
+      "publication_year": "1963",
+      "I1": "不明",
+      "I2": "不明",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U01",
+        "U08"
+      ],
+      "study_content": "目标文献书目可核对，原始摘要为空且未取得可阅读正文，不能仅凭题名判断资格和教育内容。",
+      "reason": "目标文献书目可核对，原始摘要为空且未取得可阅读正文，不能仅凭题名判断资格和教育内容。",
+      "evidence": [
+        {
+          "source_id": "META",
+          "supports": "目标文献书目可核对，原始摘要为空且未取得可阅读正文，不能仅凭题名判断资格和教育内容。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/13992948/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-A19636371B00022/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF返回编码内容但无法转入渲染环境；PubMed无摘要。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNAVAILABLE",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF返回编码内容但无法转入渲染环境；PubMed无摘要。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:03.042Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b4"
+    },
+    {
+      "id": "WOS-001001162300001",
+      "sequence": 755,
+      "title": "Literacy, numeracy, and problem-solving skills of adults with disabilities in STEM fields",
+      "doi": "10.1177/14782103231177107",
+      "publication_year": "2024",
+      "I1": "是",
+      "I2": "不明",
+      "I3": "是",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U05"
+      ],
+      "study_content": "研究成人技能与STEM学位的关联，但摘要将视障和/或听障合并报告，不能确认听障专项教育数据或独立分析，需查全文。",
+      "reason": "研究成人技能与STEM学位的关联，但摘要将视障和/或听障合并报告，不能确认听障专项教育数据或独立分析，需查全文。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "研究成人技能与STEM学位的关联，但摘要将视障和/或听障合并报告，不能确认听障专项教育数据或独立分析，需查全文。",
+          "source_url": "https://journals.sagepub.com/doi/abs/10.1177/14782103231177107",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001001162300001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF返回空内容，公开摘要和目标元数据对应，未获可读全文。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF返回空内容，公开摘要和目标元数据对应，未获可读全文。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:03.042Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b4"
+    },
+    {
+      "id": "WOS-001313529300001",
+      "sequence": 756,
+      "title": "Factors associated with cognitive impairment in patients with atrial fibrillation: A systematic review and meta-analysis",
+      "doi": "10.1016/j.archger.2024.105619",
+      "publication_year": "2025",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "系统综述综合房颤患者认知障碍的相关因素，听力损失与教育程度分别作为风险或保护因素，研究对象并非听障教育人群，未分析听障专项教育结果。",
+      "reason": "系统综述综合房颤患者认知障碍的相关因素，听力损失与教育程度分别作为风险或保护因素，研究对象并非听障教育人群，未分析听障专项教育结果。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "系统综述综合房颤患者认知障碍的相关因素，听力损失与教育程度分别作为风险或保护因素，研究对象并非听障教育人群，未分析听障专项教育结果。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39243535/",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001313529300001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF编码数据无法转入渲染环境；依据目标原始摘要。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF编码数据无法转入渲染环境；依据目标原始摘要。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:03.043Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b4"
+    },
+    {
+      "id": "WOS-001769305200001",
+      "sequence": 757,
+      "title": "Cognitive status and associated risk factors in high-risk older adults of China: a population-based cross-sectional study",
+      "doi": "10.1186/s12877-026-07412-y",
+      "publication_year": "2026",
+      "I1": "是",
+      "I2": "否",
+      "I3": "否",
+      "I4": "否",
+      "D_codes": [],
+      "L_level": 2,
+      "decision": "EXCLUDE",
+      "primary_E": "E02",
+      "U_codes": [],
+      "study_content": "海南高风险老年人认知状态研究，PDF第10页表3将教育程度和听力损失分别纳入认知结局回归模型；未建立听障专项教育分析，教育仅为风险相关变量。",
+      "reason": "海南高风险老年人认知状态研究，PDF第10页表3将教育程度和听力损失分别纳入认知结局回归模型；未建立听障专项教育分析，教育仅为风险相关变量。",
+      "evidence": [
+        {
+          "source_id": "P10",
+          "page": 10,
+          "supports": "海南高风险老年人认知状态研究，PDF第10页表3将教育程度和听力损失分别纳入认知结局回归模型；未建立听障专项教育分析，教育仅为风险相关变量。",
+          "source_url": "https://link.springer.com/content/pdf/10.1186/s12877-026-07412-y.pdf"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "MATCH",
+        "pdf_title": "Cognitive status and associated risk factors in high-risk older adults of China: a population-based cross-sectional study",
+        "source_id": "P1",
+        "reason": "公开目标论文题名、作者、DOI一致；非仓库字节核验"
+      },
+      "pdf_content_status": "TARGET_FULLTEXT_EXTERNAL",
+      "decision_stage": "FULL_TEXT_SCREENING",
+      "evidence_basis": "PDF_MIXED",
+      "fulltext_decision": "EXCLUDE",
+      "fulltext_U_codes": [],
+      "review_status": "模型初筛，独立复核未完成。公开出版社PDF核对题名作者DOI，目视第1、10页及表3，结合全文文本核查研究对象、方法和结果；未逐页目视。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:03.043Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b4"
+    },
+    {
+      "id": "WOS-001572549100001",
+      "sequence": 758,
+      "title": "Does General Education Lead to Higher Educational Attainment? Nuanced Insights From French Retrospective Longitudinal Data",
+      "doi": "10.1177/10442073251370993",
+      "publication_year": "2026",
+      "I1": "是",
+      "I2": "是",
+      "I3": "是",
+      "I4": "是",
+      "D_codes": [
+        "D01",
+        "D03",
+        "D08"
+      ],
+      "L_level": 5,
+      "decision": "INCLUDE",
+      "primary_E": null,
+      "U_codes": [],
+      "study_content": "利用法国回顾性纵向调查分析不同教育安置与残障人群教育成就的关联，并明确报告重度听障亚组在学校类型之间的教育成就差异较小或不存在，符合听障专项教育分析。",
+      "reason": "利用法国回顾性纵向调查分析不同教育安置与残障人群教育成就的关联，并明确报告重度听障亚组在学校类型之间的教育成就差异较小或不存在，符合听障专项教育分析。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "利用法国回顾性纵向调查分析不同教育安置与残障人群教育成就的关联，并明确报告重度听障亚组在学校类型之间的教育成就差异较小或不存在，符合听障专项教育分析。",
+          "source_url": "https://journals.sagepub.com/doi/10.1177/10442073251370993",
+          "repository_metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001572549100001/metadata.json"
+        }
+      ],
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "source_id": null,
+        "reason": "仓库PDF编码数据无法转入渲染环境，出版社原始摘要与2026年卷期记录对应。"
+      },
+      "pdf_content_status": "PDF_ACCESS_FAILED",
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_PDF_ACCESS_FAILED",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U01"
+      ],
+      "review_status": "模型初筛，独立复核未完成。仓库PDF编码数据无法转入渲染环境，出版社原始摘要与2026年卷期记录对应。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "UNKNOWN",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T04:18:03.043Z",
+      "reviewer_worker": "MANUAL",
+      "reviewer_run_token": "MANUAL-20261129T0405-g62-b4"
+    }
+  ]
+}
