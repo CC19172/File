@@ -1,40 +1,4 @@
 {
   "schema_version": 1,
-  "claims": {
-    "WOS-001369412300001": {
-      "worker": "A",
-      "run_token": "A-v4-inline-20261129T030336616Z",
-      "sequence": 712,
-      "claimed_at": "2026-11-29T03:03:36.616Z",
-      "expires_at": "2026-11-29T05:03:36.616Z"
-    },
-    "WOS-A1992HG94200013": {
-      "worker": "B",
-      "run_token": "B-v4-inline-20261129T030336616Z",
-      "sequence": 772,
-      "claimed_at": "2026-11-29T03:03:36.616Z",
-      "expires_at": "2026-11-29T05:03:36.616Z"
-    },
-    "WOS-001851986100001": {
-      "worker": "C",
-      "run_token": "C-v4-inline-20261129T030336616Z",
-      "sequence": 833,
-      "claimed_at": "2026-11-29T03:03:36.616Z",
-      "expires_at": "2026-11-29T05:03:36.616Z"
-    },
-    "WOS-001245438000003": {
-      "worker": "D",
-      "run_token": "D-v4-inline-20261129T030336616Z",
-      "sequence": 894,
-      "claimed_at": "2026-11-29T03:03:36.616Z",
-      "expires_at": "2026-11-29T05:03:36.616Z"
-    },
-    "WOS-001754090400001": {
-      "worker": "E",
-      "run_token": "E-v4-inline-20261129T030336616Z",
-      "sequence": 955,
-      "claimed_at": "2026-11-29T03:03:36.616Z",
-      "expires_at": "2026-11-29T05:03:36.616Z"
-    }
-  }
+  "claims": {}
 }
