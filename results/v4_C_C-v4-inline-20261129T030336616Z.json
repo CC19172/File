@@ -1,0 +1,65 @@
+{
+  "schema_version": 4,
+  "worker": "C",
+  "run_token": "C-v4-inline-20261129T030336616Z",
+  "execution_context": "manual run_now inline in coordinator chat, not independent scheduled worker",
+  "screening_rules_sha": "5741c1e40663348f74834d81fa0989570415f202",
+  "review_instructions_sha": "32a2f75ce66dfb8e82e4f74fdc7b9c66e8edf4c1",
+  "records": [
+    {
+      "id": "WOS-001851986100001",
+      "sequence": 833,
+      "title": "Hearing-related quality of life in children with otitis media with effusion: The impact of hearing loss presence and laterality",
+      "authors": "Hira, B; Alkaya, M; Yuksel, M; Nemli, N; Dogan, M",
+      "doi": "10.1016/j.ijporl.2026.112977",
+      "year": "2026",
+      "assignment_group": "H",
+      "I1": "是",
+      "I2": "是",
+      "I3": "不明",
+      "I4": "不明",
+      "D_codes": [],
+      "L_level": null,
+      "decision": "UNCERTAIN",
+      "primary_E": null,
+      "U_codes": [
+        "U02",
+        "U04"
+      ],
+      "decision_stage": "ABSTRACT_SCREENING",
+      "evidence_basis": "ABSTRACT_UNREADABLE_PDF",
+      "fulltext_decision": "UNCERTAIN",
+      "fulltext_U_codes": [
+        "U02",
+        "U04"
+      ],
+      "pdf_content_status": "BYTES_FETCHED_RENDER_UNAVAILABLE",
+      "pdf_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001851986100001/WOS-001851986100001.pdf",
+      "pdf_blob_sha": "b4096d9a0d4d2d0f1b08b5d62f4717d44ff29b46",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42604604/",
+      "metadata_url": "https://raw.githubusercontent.com/CC19172/File/main/supplements/pending-20261129-092640/materials/WOS-001851986100001/metadata.json",
+      "pdf_title_check": {
+        "status": "UNCERTAIN",
+        "pdf_title": null,
+        "reason": "原始摘要身份由元数据及外部题名DOI确认，仓库PDF身份未核实",
+        "source_id": "ABSTRACT"
+      },
+      "reason": "目标摘要报告中耳积液儿童的听力相关生活质量及环境、活动、情绪维度，母亲受教育程度亦有组间差异。摘要未明确环境或活动维度是否包含独立学校学习分析，现有信息不足以断定不存在合格听障教育内容。正文未能渲染，保留待核查而不按单纯临床题名排除。",
+      "evidence": [
+        {
+          "source_id": "ABSTRACT",
+          "supports": "比较听损侧别与生活质量，未交代环境和活动维度的具体教育条目或专项结果",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42604604/"
+        }
+      ],
+      "review_status": "PDF字节取得但未能渲染；出版方摘要页面打开403，PubMed题名和DOI搜索吻合，按仓库原始摘要作待核判断。未核读正文页码或图表；独立复核未完成。",
+      "reviewer_provider": "OpenAI",
+      "reviewer_platform": "ChatGPT_TASK_INLINE",
+      "reviewer_model": "GPT-6.2",
+      "reviewer_model_version": "UNKNOWN",
+      "reviewer_at_utc": "2026-11-29T03:05:54.352Z",
+      "reviewer_worker": "C",
+      "reviewer_run_token": "C-v4-inline-20261129T030336616Z"
+    }
+  ]
+}
